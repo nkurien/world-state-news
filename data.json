@@ -1,202 +1,290 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-30T07:31:00.144573+00:00",
+  "last_updated": "2026-11-30T08:01:01.209844+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 318
+      "ms": 309
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 366
+      "ms": 559
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 249
+      "ms": 167
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 231
+      "ms": 190
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 276
+      "ms": 225
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 254
+      "ms": 305
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 689
+      "ms": 1554
     },
     "El País": {
       "ok": true,
       "count": 62,
       "error": null,
-      "ms": 517
+      "ms": 233
     },
     "Euronews": {
       "ok": true,
-      "count": 40,
+      "count": 41,
       "error": null,
-      "ms": 103
+      "ms": 153
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 208
+      "ms": 108
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 637
+      "ms": 825
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 323
+      "ms": 450
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 211
+      "ms": 110
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 153
+      "ms": 351
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 229
+      "ms": 112
     },
     "RNZ": {
       "ok": true,
-      "count": 43,
+      "count": 40,
       "error": null,
-      "ms": 406
+      "ms": 500
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 617
+      "ms": 553
     },
     "Semafor": {
       "ok": true,
       "count": 163,
       "error": null,
-      "ms": 528
+      "ms": 326
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 733
+      "ms": 463
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 356
+      "ms": 278
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3089
+      "ms": 3172
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 270
+      "ms": 112
     },
     "The Independent": {
       "ok": true,
-      "count": 32,
+      "count": 31,
       "error": null,
-      "ms": 203
+      "ms": 200
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 248
+      "ms": 135
     }
   },
   "breaking": [
     {
-      "title": "Kim Jong Un to visit China, says state media",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-30T06:37:43+00:00",
+      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
+      "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-30T07:51:28+00:00",
       "score": 4,
       "other_sources": [
         {
+          "source": "France24",
+          "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
+          "title": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
+          "published": "2026-11-30T00:46:32+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3376178/hong-kongs-first-astronaut-will-need-3-6-months-rehab-after-mission-source",
+          "title": "‘Filled with excitement and gratitude’: Hong Kong’s first astronaut returns to Earth",
+          "published": "2026-11-29T22:57:57+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
+          "title": "Pakistani astronaut returns to Earth after historic trip to China’s space station",
+          "published": "2026-11-29T16:27:26+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
+      "title": "Indonesia’s Prabowo claims former police chief wanted to ‘kill’ him",
+      "url": "https://www.aljazeera.com/news/2026/11/30/indonesias-prabowo-claims-former-police-chief-wanted-to-kill-him?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-30T07:19:10+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/",
+          "title": "Indonesia’s Prabowo alleges former police chief tried to remove him from office and ‘kill’ him",
+          "published": "2026-11-30T06:04:00+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-alleges-former-police-chief-tried-to-remove-him-from-office-and-kill-him",
+          "title": "Indonesian President Prabowo alleges ex-police chief tried to remove him from office and ‘kill’ him",
+          "published": "2026-11-30T04:30:00+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376229/indonesias-prabowo-says-ex-police-chief-listyo-wanted-kill-him-treason-plot",
+          "title": "Indonesia’s Prabowo says ex-police chief Listyo ‘wanted to kill’ him in treason plot",
+          "published": "2026-11-30T03:28:02+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
+      "title": "At least 24 dead after Myanmar school bus plunges into ravine",
+      "url": "https://www.abc.net.au/news/2026-11-30/fatal-myanmar-bus-crash-near-mandalay/107444250",
+      "source": "ABC Australia",
+      "published": "2026-11-30T07:46:45+00:00",
+      "score": 3,
+      "other_sources": [
+        {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
-          "title": "North Korea’s Kim Jong Un to visit China at the invitation of President Xi Jinping",
-          "published": "2026-11-30T02:37:39+00:00"
+          "url": "https://www.thehindu.com/news/international/myanmar-bus-carrying-students-and-teachers-crashes-into-ravine-killing-at-least-24/article71760031.ece",
+          "title": "Myanmar bus carrying students and teachers crashes into ravine, killing at least 24",
+          "published": "2026-11-30T07:26:48+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/myanmar-bus-crashes-into-ravine-killing-at-least-24",
+          "title": "Myanmar bus crashes into ravine, killing at least 24",
+          "published": "2026-11-30T06:35:00+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un on state visit",
+      "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+      "source": "The Hindu",
+      "published": "2026-11-30T07:15:33+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "title": "Kim Jong Un to visit China, says state media",
+          "published": "2026-11-30T06:37:43+00:00"
         },
         {
           "source": "France24",
           "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
           "title": "North Korea’s Kim Jong Un to meet Xi Jinping on state visit to China",
           "published": "2026-11-30T02:28:04+00:00"
-        },
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "North Korean leader Kim Jong-un to head to China on state visit",
+      "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+      "source": "Euronews",
+      "published": "2026-11-30T05:20:22+00:00",
+      "score": 3,
+      "other_sources": [
         {
           "source": "Straits Times",
           "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation",
           "title": "North Korean leader Kim Jong Un to visit China: State media",
           "published": "2026-11-30T01:27:23+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "Ex-Philippines leader Duterte faces blockbuster ICC trial",
-      "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/crime-legal/philippines-duterte-icc-trial/",
-      "source": "Japan Times",
-      "published": "2026-11-30T04:35:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
-          "title": "Ex-Philippines president Duterte faces blockbuster ICC trial for crimes against humanity",
-          "published": "2026-11-30T03:09:22+00:00"
         },
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/ex-philippine-leader-duterte-faces-icc-murder-trial",
-          "title": "Ex-Philippine leader Duterte faces ICC murder trial",
-          "published": "2026-11-30T00:07:24+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china",
+          "title": "North Korean leader Kim Jong-un to visit China, Beijing says",
+          "published": "2026-11-30T01:06:33+00:00"
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Rugby: France beat South Africa to win inaugural Nations Championship",
+      "url": "https://www.france24.com/en/tv-shows/sports/20261130-rugby-france-beat-south-africa-win-inaugural-nations-championship",
+      "source": "France24",
+      "published": "2026-11-30T07:35:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/sports/2026/11/30/more-sports/france-south-africa-nations-championship/",
+          "title": "France edges South Africa in thriller to win inaugural Nations Championship title",
+          "published": "2026-11-30T02:37:00+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Spain’s far right wins chance to govern for first time since Franco as Pedro Sánchez defeated",
@@ -215,81 +303,17 @@
       "consensus": 2.5
     },
     {
-      "title": "North Korean leader Kim Jong-un to head to China on state visit",
-      "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+      "title": "\"He deserves to lose\": Trump welcomes Sánchez's defeat in Spain",
+      "url": "https://www.euronews.com/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain",
       "source": "Euronews",
-      "published": "2026-11-30T05:20:22+00:00",
+      "published": "2026-11-30T07:44:44+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china",
-          "title": "North Korean leader Kim Jong-un to visit China, Beijing says",
-          "published": "2026-11-30T01:06:33+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
-      "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-30T04:47:46+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/papua-new-guinea-leader-says-closed-taiwan-office-to-secure-china-backing",
-          "title": "Papua New Guinea leader says he closed Taiwan office to secure China backing",
-          "published": "2026-11-30T02:13:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
-      "source": "SCMP",
-      "published": "2026-11-30T06:16:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/gunmen-kill-11-coal-miners-in-pakistans-balochistan",
-          "title": "Gunmen kill 11 coal miners in Pakistan's Balochistan",
-          "published": "2026-11-29T15:47:13+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
-      "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
-      "source": "The Hindu",
-      "published": "2026-11-30T06:04:15+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say",
-          "title": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say",
-          "published": "2026-11-29T08:22:10+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Indonesia’s Prabowo alleges former police chief tried to remove him from office and ‘kill’ him",
-      "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/",
-      "source": "Japan Times",
-      "published": "2026-11-30T06:04:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-alleges-former-police-chief-tried-to-remove-him-from-office-and-kill-him",
-          "title": "Indonesia President Prabowo alleges ex-police chief tried to remove him from office and ‘kill’ him",
-          "published": "2026-11-30T04:30:00+00:00"
+          "source": "El País",
+          "url": "https://english.elpais.com/usa/2026-11-29/trump-on-pedro-sanchezs-election-defeat-he-did-a-terrible-job-he-deserves-to-lose-thats-great-news.html",
+          "title": "Trump, on Pedro Sánchez’s election defeat: ‘He did a terrible job; he deserves to lose. That’s great news’",
+          "published": "2026-11-29T22:56:33+00:00"
         }
       ],
       "consensus": 2.0
@@ -371,6 +395,34 @@
       "consensus": 5.0
     },
     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "source": "NPR World",
+      "published": "2026-11-29T11:29:44+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/pakistan-saudi-arabia-defence-pact-houthi-attack-b3093393.html",
+          "title": "Pakistan deploys troops to Saudi Arabia as Houthi attacks escalate",
+          "published": "2026-11-29T10:53:14+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
+          "title": "Pakistan deploys troops in Saudi Arabia, army says",
+          "published": "2026-11-29T09:02:20+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+          "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+          "published": "2026-11-29T08:50:25+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
       "title": "Saudi coalition, Houthis trade strikes after evacuation warnings",
       "url": "https://www.thehindu.com/news/international/saudi-coalition-houthis-trade-strikes-after-evacuation-warnings/article71758870.ece",
       "source": "The Hindu",
@@ -427,6 +479,28 @@
       "consensus": 4.5
     },
     {
+      "title": "Ex-Philippines leader Duterte faces blockbuster ICC trial",
+      "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/crime-legal/philippines-duterte-icc-trial/",
+      "source": "Japan Times",
+      "published": "2026-11-30T04:35:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/asia-pacific/20261130-ex-philippines-leader-duterte-faces-blockbuster-icc-trial-for-crimes-against-humanity",
+          "title": "Ex-Philippines president Duterte faces blockbuster ICC trial for crimes against humanity",
+          "published": "2026-11-30T03:09:22+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/ex-philippine-leader-duterte-faces-icc-murder-trial",
+          "title": "Ex-Philippine leader Duterte faces ICC murder trial",
+          "published": "2026-11-30T00:07:24+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Israel to seek death penalty for Palestinian in first case under new law",
       "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
       "source": "Al Jazeera",
@@ -466,50 +540,6 @@
           "url": "https://www.channelnewsasia.com/world/los-angeles-earthquake-magnitude-5-6590066",
           "title": "Earthquake, multiple aftershocks rattle Los Angeles",
           "published": "2026-11-28T23:19:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "SpaceX rejects report Iran used Musk’s Starlink in attacks on US forces",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
-      "source": "SCMP",
-      "published": "2026-11-29T18:18:19+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/elon-musk-spacex-iranian-forces-starlink-washington-post-b3093510.html",
-          "title": "Elon Musk’s SpaceX hits back at report that Starlink was used by Iranian forces against US",
-          "published": "2026-11-29T17:30:04+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
-          "title": "Iran used Starlink in attacks on U.S. forces: report",
-          "published": "2026-11-29T00:25:25+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-      "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
-      "source": "Euronews",
-      "published": "2026-11-29T11:34:50+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/pakistan-saudi-arabia-defence-pact-houthi-attack-b3093393.html",
-          "title": "Pakistan deploys troops to Saudi Arabia as Houthi attacks escalate",
-          "published": "2026-11-29T10:53:14+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/pakistan-deploys-troops-in-saudi-arabia-army-says",
-          "title": "Pakistan deploys troops in Saudi Arabia, army says",
-          "published": "2026-11-29T09:02:20+00:00"
         }
       ],
       "consensus": 3.5
@@ -559,6 +589,28 @@
       "consensus": 3.5
     },
     {
+      "title": "SpaceX says Washington Post reporting Iran used Starlink to attack US forces is 'patently false'",
+      "url": "https://www.channelnewsasia.com/world/spacex-says-washington-post-reporting-iran-used-starlink-attack-us-forces-patently-false-6591071",
+      "source": "CNA",
+      "published": "2026-11-29T19:42:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+          "title": "SpaceX rejects report Iran used Musk’s Starlink in attacks on US forces",
+          "published": "2026-11-29T18:18:19+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
+          "title": "Iran used Starlink in attacks on U.S. forces: report",
+          "published": "2026-11-29T00:25:25+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
       "title": "Philippines challenges Chinese vessel over 'illegal' survey off northern province",
       "url": "https://www.thehindu.com/news/international/philippines-challenges-chinese-vessel-over-illegal-survey-off-northern-province/article71757178.ece",
       "source": "The Hindu",
@@ -581,33 +633,17 @@
       "consensus": 3.0
     },
     {
-      "title": "France edges South Africa in thriller to win inaugural Nations Championship title",
-      "url": "https://www.japantimes.co.jp/sports/2026/11/30/more-sports/france-south-africa-nations-championship/",
-      "source": "Japan Times",
-      "published": "2026-11-30T02:37:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/sport/20261129-france-beat-sout-africa-to-win-rugby-s-inaugural-nations-championship",
-          "title": "France beat Sout Africa to win rugby’s inaugural Nations Championship",
-          "published": "2026-11-29T19:17:17+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Pakistani astronaut returns to Earth after landmark mission to China’s space station",
-      "url": "https://www.france24.com/en/asia-pacific/20261130-pakistan-astronaut-earth-mission-china-space-station",
-      "source": "France24",
-      "published": "2026-11-30T00:46:32+00:00",
+      "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
+      "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-11-30T04:47:46+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
-          "title": "Pakistani astronaut returns to Earth after historic trip to China’s space station",
-          "published": "2026-11-29T16:27:26+00:00"
+          "url": "https://www.straitstimes.com/asia/australianz/papua-new-guinea-leader-says-closed-taiwan-office-to-secure-china-backing",
+          "title": "Papua New Guinea leader says he closed Taiwan office to secure China backing",
+          "published": "2026-11-30T02:13:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -645,22 +681,6 @@
       "consensus": 2.5
     },
     {
-      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-29T21:14:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/spacex-says-washington-post-reporting-iran-used-starlink-attack-us-forces-patently-false-6591071",
-          "title": "SpaceX says Washington Post reporting Iran used Starlink to attack US forces is 'patently false'",
-          "published": "2026-11-29T19:42:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Spain vote count under way in election that could see right unseat Sanchez",
       "url": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
       "source": "France24",
@@ -688,22 +708,6 @@
           "url": "https://www.rfi.fr/en/france/20261129-france-exhumes-former-minister-robert-boulin-body-in-47-year-old-cold-case",
           "title": "France exhumes former minister's body in 47-year-old cold case",
           "published": "2026-11-29T14:52:15+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-      "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-      "source": "France24",
-      "published": "2026-11-29T17:34:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-          "published": "2026-11-29T11:29:44+00:00"
         }
       ],
       "consensus": 2.5
@@ -755,6 +759,38 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
+      "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece",
+      "source": "The Hindu",
+      "published": "2026-11-30T07:26:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say",
+          "title": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say",
+          "published": "2026-11-29T08:22:10+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
+      "source": "SCMP",
+      "published": "2026-11-30T06:16:01+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/gunmen-kill-11-coal-miners-in-pakistans-balochistan",
+          "title": "Gunmen kill 11 coal miners in Pakistan's Balochistan",
+          "published": "2026-11-29T15:47:13+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Israel approves international stabilisation force to enter Gaza",
@@ -917,73 +953,73 @@
       "consensus": 1.5
     },
     {
-      "title": "Nathan Lyon to play on following Test axing",
-      "url": "https://www.abc.net.au/news/2026-11-30/nathan-lyon-australia-test-cricket-new-zealand/107444224",
-      "source": "ABC Australia",
-      "published": "2026-11-30T07:28:52+00:00",
+      "title": "Indonesia’s Papua spaceport plan faces clan revolt as Russia and India circle",
+      "url": "https://www.scmp.com/week-asia/people/article/3376279/indonesias-papua-spaceport-plan-faces-clan-revolt-russia-and-india-circle",
+      "source": "SCMP",
+      "published": "2026-11-30T08:00:19+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "New Narita-Haneda rail connection planned for 2032",
-      "url": "https://www.japantimes.co.jp/business/2026/11/30/companies/haneda-narita-train-route/",
+      "title": "Amid unpredictable snowfall, Nagano Prefecture ski resorts turn to snow machines",
+      "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/artificial-snow-nagano-el-nino/",
       "source": "Japan Times",
-      "published": "2026-11-30T07:24:00+00:00",
+      "published": "2026-11-30T08:00:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Government imposes new $1,500 fee for visa applicants in Australia",
-      "url": "https://www.abc.net.au/news/2026-11-30/federal-government-new-visa-fee-1500-for-onshore-applicants/107441992",
-      "source": "ABC Australia",
-      "published": "2026-11-30T07:17:04+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Bangladesh garment workers return to factories as protests ease",
-      "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-garment-workers-return-to-factories-as-protests-ease",
+      "title": "India’s Parliament overhaul Bill sparks opposition alarm",
+      "url": "https://www.straitstimes.com/asia/south-asia/indias-parliament-overhaul-bill-sparks-opposition-alarm",
       "source": "Straits Times",
-      "published": "2026-11-30T07:15:00+00:00",
+      "published": "2026-11-30T07:55:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Thailand passes clean air Bill to tackle pollution",
-      "url": "https://www.straitstimes.com/asia/se-asia/thailand-passes-clean-air-bill-to-tackle-pollution",
-      "source": "Straits Times",
-      "published": "2026-11-30T07:15:00+00:00",
+      "title": "Over 8 in 10 Singapore residents back death penalty for serious crimes, survey shows",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376283/over-8-10-singapore-residents-back-death-penalty-serious-crimes-survey-shows",
+      "source": "SCMP",
+      "published": "2026-11-30T07:54:47+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Kinder Book, which first introduced Anpanman, celebrates its centennial",
-      "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/society/kinder-book-100-years/",
-      "source": "Japan Times",
-      "published": "2026-11-30T07:06:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "What happens next after Spain’s general election? The result that opens the door for far-right coalition",
-      "url": "https://www.independent.co.uk/news/world/europe/spain-election-results-pedro-sanchez-peoples-party-b3093676.html",
+      "title": "Who is Alberto Núñez Feijóo? The quiet civil servant set to become Spain’s prime minister",
+      "url": "https://www.independent.co.uk/news/world/europe/spain-election-alberto-nunez-feijoo-pp-vox-b3093644.html",
       "source": "The Independent",
-      "published": "2026-11-30T07:05:44+00:00",
+      "published": "2026-11-30T07:53:32+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Ex-Philippines president Rodrigo Duterte on trial for alleged crimes against humanity",
-      "url": "https://www.abc.net.au/news/2026-11-30/former-philippine-leader-rodrigo-duterte-on-trial/107435994",
+      "title": "WWII fighter pilot's logbook stolen from locked cabinet at war museum",
+      "url": "https://www.abc.net.au/news/2026-11-30/wwii-pilot-logbook-stolen-from-darwin-military-museum/107443612",
       "source": "ABC Australia",
-      "published": "2026-11-30T07:03:47+00:00",
+      "published": "2026-11-30T07:49:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "A-bomb survivor protests Japan’s absence from nuclear arms ban talks",
+      "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/a-bomb-survivor-angry-japan-absence-nuke-ban-talks/",
+      "source": "Japan Times",
+      "published": "2026-11-30T07:49:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Chinese envoy who threatened Takaichi’s beheading over Taiwan remarks leaves post",
+      "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/politics/china-osaka-consul-general-leaves-japan/",
+      "source": "Japan Times",
+      "published": "2026-11-30T07:48:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1018,8 +1054,8 @@
       "symbol": "^FTSE",
       "price": 10698.81,
       "currency": "GBP",
-      "change": 89.51,
-      "change_percent": 0.84,
+      "change": 0.0,
+      "change_percent": 0.0,
       "name": "FTSE 100"
     }
   ],
@@ -1037,8 +1073,8 @@
         "symbol": "^FTSE",
         "price": 10698.81,
         "currency": "GBP",
-        "change": 89.51,
-        "change_percent": 0.84,
+        "change": 0.0,
+        "change_percent": 0.0,
         "name": "FTSE 100"
       },
       {
@@ -1085,26 +1121,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3692.4,
+        "price": 3684.2,
         "currency": "USD",
-        "change": 23.9,
-        "change_percent": 0.65,
+        "change": 15.7,
+        "change_percent": 0.43,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 44.52,
+        "price": 44.38,
         "currency": "USD",
-        "change": 0.82,
-        "change_percent": 1.87,
+        "change": 0.68,
+        "change_percent": 1.55,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 91.89,
+        "price": 91.76,
         "currency": "USD",
-        "change": 1.05,
-        "change_percent": 1.16,
+        "change": 0.92,
+        "change_percent": 1.01,
         "name": "Brent Crude"
       },
       {
@@ -1112,7 +1148,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.16,
+        "change_percent": -0.2,
         "name": "EUR/USD"
       },
       {
@@ -1120,12 +1156,12 @@
         "price": 1.31,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.15,
+        "change_percent": -0.19,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 159.64,
+        "price": 159.65,
         "currency": "JPY",
         "change": 0.13,
         "change_percent": 0.08,
@@ -1133,10 +1169,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 59814.06,
+        "price": 59622.83,
         "currency": "USD",
-        "change": -139.6,
-        "change_percent": -0.23,
+        "change": -330.83,
+        "change_percent": -0.55,
         "name": "Bitcoin"
       }
     ],
@@ -1237,16 +1273,16 @@
           "snippet": "Homo erectus may have been around for several thousand more years than previously thought"
         },
         {
-          "title": "Jilly Cooper: ‘magpie’ or plagiarist?",
-          "url": "https://theweek.com/culture-life/books/jilly-cooper-magpie-or-plagiarist",
-          "published": "2026-11-29T08:00:00+00:00",
-          "snippet": "Allegations have been made against the ‘queen of the bonkbuster’, casting doubt over her canon"
-        },
-        {
           "title": "Drug rapes: a horrifying trend",
           "url": "https://theweek.com/crime/drug-rapes-a-horrifying-trend",
           "published": "2026-11-29T08:00:00+00:00",
           "snippet": "High-profile cases involving Gisèle Pelicot and Joanne Young have highlighted the crime, but the practice, often under-reported, is becoming disturbingly common"
+        },
+        {
+          "title": "Jilly Cooper: ‘magpie’ or plagiarist?",
+          "url": "https://theweek.com/culture-life/books/jilly-cooper-magpie-or-plagiarist",
+          "published": "2026-11-29T08:00:00+00:00",
+          "snippet": "Allegations have been made against the ‘queen of the bonkbuster’, casting doubt over her canon"
         }
       ]
     },
@@ -1446,16 +1482,9 @@
         "published": "2026-11-30T04:27:07.818000+00:00"
       },
       {
-        "title": "Emulator for Symbolics XL-1200 Lisp machine",
-        "url": "https://unya.github.io/xl1200-emu/",
-        "score": 21,
-        "source": "Hacker News",
-        "published": "2026-11-30T04:17:15+00:00"
-      },
-      {
         "title": "Sudoku's Hidden Rule",
         "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-        "score": 137,
+        "score": 152,
         "source": "Hacker News",
         "published": "2026-11-30T03:49:48+00:00"
       },
@@ -1470,21 +1499,21 @@
       {
         "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
         "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-        "score": 63,
+        "score": 66,
         "source": "Hacker News",
         "published": "2026-11-30T01:40:11+00:00"
       },
       {
         "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
         "url": "https://health.clevelandclinic.org/ozempic-babies",
-        "score": 146,
+        "score": 164,
         "source": "Hacker News",
         "published": "2026-11-29T23:42:42+00:00"
       },
       {
         "title": "Claude and I found a dwarf planet candidate",
         "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "score": 306,
+        "score": 318,
         "source": "Hacker News",
         "published": "2026-11-29T23:39:37+00:00"
       },
@@ -1492,7 +1521,7 @@
         "title": "Gram 3.6.1 released",
         "url": "https://gram-editor.com/posts/release-3.6.1/",
         "comments_url": "https://lobste.rs/s/6eokxr/gram_3_6_1_released",
-        "score": 17,
+        "score": 19,
         "source": "Lobste.rs",
         "published": "2026-11-29T23:39:30.479000+00:00"
       },
@@ -1507,28 +1536,28 @@
       {
         "title": "Cyanobacterium can adapt to simulated Martian conditions",
         "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-        "score": 83,
+        "score": 85,
         "source": "Hacker News",
         "published": "2026-11-29T23:36:54+00:00"
       },
       {
         "title": "Self-hosted software development factory",
         "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-        "score": 140,
+        "score": 151,
         "source": "Hacker News",
         "published": "2026-11-29T23:36:19+00:00"
       },
       {
         "title": "Post-quantum encryption adoption",
         "url": "https://radar.cloudflare.com/post-quantum",
-        "score": 217,
+        "score": 229,
         "source": "Hacker News",
         "published": "2026-11-29T23:31:48+00:00"
       },
       {
         "title": "Banned from Google?",
         "url": "https://bannedfromgoogle.com/",
-        "score": 472,
+        "score": 487,
         "source": "Hacker News",
         "published": "2026-11-29T23:02:27+00:00"
       },
@@ -1536,9 +1565,17 @@
         "title": "I ported my Vulkan game engine to macOS in one day",
         "url": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
         "comments_url": "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one",
-        "score": 16,
+        "score": 15,
         "source": "Lobste.rs",
         "published": "2026-11-29T22:36:51.010000+00:00"
+      },
+      {
+        "title": "Why I can't sell you a €1 email inbox",
+        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "comments_url": "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
+        "score": 68,
+        "source": "Lobste.rs",
+        "published": "2026-11-29T20:18:12.367000+00:00"
       }
     ],
     "reddit": [

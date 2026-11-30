@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-30T16:01:08.798944+00:00",
+  "last_updated": "2026-11-30T16:30:58.988256+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 510
+      "ms": 149
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 276
+      "ms": 110
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 235
+      "ms": 186
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 187
+      "ms": 116
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 415
+      "ms": 321
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 305
+      "ms": 221
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 978
+      "ms": 473
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 399
+      "ms": 262
     },
     "Euronews": {
-      "ok": true,
-      "count": 41,
-      "error": null,
-      "ms": 219
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3149
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 178
+      "ms": 276
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 550
+      "ms": 341
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 319
+      "ms": 181
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 253
+      "ms": 92
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 131
+      "ms": 2473
     },
     "RFI English": {
       "ok": true,
-      "count": 20,
+      "count": 21,
       "error": null,
-      "ms": 289
+      "ms": 298
     },
     "RNZ": {
       "ok": true,
       "count": 40,
       "error": null,
-      "ms": 409
+      "ms": 270
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 617
+      "ms": 740
     },
     "Semafor": {
       "ok": true,
       "count": 164,
       "error": null,
-      "ms": 539
+      "ms": 274
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 729
+      "ms": 581
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 373
+      "ms": 283
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3162
+      "ms": 3077
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 243
+      "ms": 191
     },
     "The Independent": {
       "ok": true,
-      "count": 42,
+      "count": 46,
       "error": null,
-      "ms": 170
+      "ms": 298
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 210
+      "ms": 157
     }
   },
   "breaking": [
@@ -189,6 +189,34 @@
       "consensus": 7.5
     },
     {
+      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+      "source": "NPR World",
+      "published": "2026-11-30T15:52:50+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-11-30/indonesia-president-alleges-ex-police-chief-wants-to-kill-him/107443312",
+          "title": "Indonesia's president alleges ex-police chief wants to kill him",
+          "published": "2026-11-30T06:34:54+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/",
+          "title": "Indonesia’s Prabowo alleges former police chief tried to remove him from office and ‘kill’ him",
+          "published": "2026-11-30T06:04:00+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-alleges-former-police-chief-tried-to-remove-him-from-office-and-kill-him",
+          "title": "Indonesian President Prabowo alleges ex-police chief tried to remove him from office and ‘kill’ him",
+          "published": "2026-11-30T04:30:00+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
       "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
       "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -217,6 +245,28 @@
       "consensus": 5.0
     },
     {
+      "title": "The Latest: White House downplays Jensen Huang security risk as he heads to Capitol Hill",
+      "url": "https://www.independent.co.uk/news/world/americas/donald-trump-nvidia-white-house-patty-murray-democrats-b3094054.html",
+      "source": "The Independent",
+      "published": "2026-11-30T16:08:55+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/white-house-downplays-security-risk-of-jensen-huangs-affair-as-nvidia-ceo-heads-to-capitol-hill/article71759597.ece",
+          "title": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
+          "published": "2026-11-30T03:09:45+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/11/25/2026/jensen-huang-to-face-questioning-on-capitol-hill",
+          "title": "Jensen Huang to face questioning on Capitol Hill",
+          "published": "2026-11-25T17:35:40+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
       "title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
       "url": "https://www.france24.com/en/video/20261130-paris-court-upholds-sarkozy-s-5-year-prison-sentence-in-libya-funding-case",
       "source": "France24",
@@ -239,26 +289,20 @@
       "consensus": 4.0
     },
     {
-      "title": "Pedro Sánchez resigns as Socialist leader and gives up his seat after election defeat",
-      "url": "https://en.mercopress.com/2026/11/30/pedro-sanchez-resigns-as-socialist-leader-and-gives-up-his-seat-after-election-defeat?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "published": "2026-11-30T13:20:00+00:00",
-      "score": 3,
+      "title": "Paris court upholds former president Nicolas Sarkozy's 5-year sentence for criminal conspiracy",
+      "url": "https://www.cbc.ca/news/world/nicolas-sarkozy-jail-sentence-upheld-9.7441554?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-11-30T16:19:16+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "Politico EU",
-          "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "title": "Spain’s Sánchez quits as Socialist leader after election defeat",
-          "published": "2026-11-30T10:56:41+00:00"
-        },
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html",
-          "title": "Spain’s Pedro Sánchez resigns as PSOE leader after election defeat",
-          "published": "2026-11-30T10:49:14+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/france/20261130-live-french-ex-president-sarkozy-awaits-verdict-possible-return-prison-libyan-funding-case",
+          "title": "🔴 Paris appeals court upholds former president Sarkozy's five-year sentence over seeking Libya financing",
+          "published": "2026-11-30T14:14:21+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 2.5
     },
     {
       "title": "Ebola deaths in DR Congo top 6,000: health authorities",
@@ -291,38 +335,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Former French president Sarkozy loses appeal over Libya campaign conspiracy",
-      "url": "https://www.abc.net.au/news/2026-12-01/sarkozy-appeal-criminal-appeal-france/107444974",
-      "source": "ABC Australia",
-      "published": "2026-11-30T15:12:25+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/paris-appeals-court-sentences-sarkozy-to-five-years-in-jail/article71761813.ece",
-          "title": "Paris appeals court sentences former French President Sarkozy to five years in jail",
-          "published": "2026-11-30T14:38:55+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-11-30T13:22:22+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
-          "title": "Israel approves international stabilisation force to enter Gaza",
-          "published": "2026-11-30T03:52:01+00:00"
-        }
-      ],
-      "consensus": 2.5
     }
   ],
   "world": [
@@ -331,7 +343,7 @@
       "url": "https://www.aljazeera.com/news/2026/11/30/bus-carrying-students-and-school-staff-crashes-in-myanmar-killing-24?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-11-30T10:12:29+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "CBC World",
@@ -346,19 +358,13 @@
           "published": "2026-11-30T09:19:05+00:00"
         },
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24",
-          "title": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
-          "published": "2026-11-30T08:43:54+00:00"
-        },
-        {
           "source": "Straits Times",
           "url": "https://www.straitstimes.com/asia/se-asia/myanmar-bus-crashes-into-ravine-killing-at-least-24",
           "title": "Myanmar bus crashes into ravine, killing at least 24",
           "published": "2026-11-30T06:35:00+00:00"
         }
       ],
-      "consensus": 6.5
+      "consensus": 5.0
     },
     {
       "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
@@ -387,6 +393,28 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "Pedro Sánchez resigns as Socialist leader and gives up his seat after election defeat",
+      "url": "https://en.mercopress.com/2026/11/30/pedro-sanchez-resigns-as-socialist-leader-and-gives-up-his-seat-after-election-defeat?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "MercoPress",
+      "published": "2026-11-30T13:20:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Politico EU",
+          "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "title": "Spain’s Sánchez quits as Socialist leader after election defeat",
+          "published": "2026-11-30T10:56:41+00:00"
+        },
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/spain/2026-11-30/spains-pedro-sanchez-resigns-as-psoe-leader-after-election-defeat.html",
+          "title": "Spain’s Pedro Sánchez resigns as PSOE leader after election defeat",
+          "published": "2026-11-30T10:49:14+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
@@ -471,6 +499,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Former French president Sarkozy loses appeal over Libya campaign conspiracy",
+      "url": "https://www.abc.net.au/news/2026-12-01/sarkozy-appeal-criminal-appeal-france/107444974",
+      "source": "ABC Australia",
+      "published": "2026-11-30T15:12:25+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/paris-appeals-court-sentences-sarkozy-to-five-years-in-jail/article71761813.ece",
+          "title": "Paris appeals court sentences former French President Sarkozy to five years in jail",
+          "published": "2026-11-30T14:38:55+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Israel's Eisenkot, Netanyahu find no agreement at coalition talks",
       "url": "https://www.france24.com/en/video/20261130-israel-s-eisenkot-netanyahu-find-no-agreement-at-coalition-talks",
       "source": "France24",
@@ -487,65 +531,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Is North Korean leader Kim Jong-un’s China trip linked to the Xi-Trump summit?",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit",
-      "source": "SCMP",
-      "published": "2026-11-30T12:22:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
-          "title": "North Korean leader Kim Jong-un to head to China on state visit",
-          "published": "2026-11-30T05:20:22+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says",
-      "url": "https://www.euronews.com/2026/11/30/chinese-spacecraft-with-pakistani-astronaut-returns-to-earth-state-media-says",
-      "source": "Euronews",
-      "published": "2026-11-30T09:57:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
-          "title": "Pakistani astronaut returns to Earth after historic trip to China’s space station",
-          "published": "2026-11-29T16:27:26+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+      "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-11-30T09:43:01+00:00",
+      "published": "2026-11-30T13:22:22+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
-          "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
-          "published": "2026-11-29T11:34:50+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
-      "url": "https://www.thehindu.com/news/international/white-house-downplays-security-risk-of-jensen-huangs-affair-as-nvidia-ceo-heads-to-capitol-hill/article71759597.ece",
-      "source": "The Hindu",
-      "published": "2026-11-30T03:09:45+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/11/25/2026/jensen-huang-to-face-questioning-on-capitol-hill",
-          "title": "Jensen Huang to face questioning on Capitol Hill",
-          "published": "2026-11-25T17:35:40+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
+          "title": "Israel approves international stabilisation force to enter Gaza",
+          "published": "2026-11-30T03:52:01+00:00"
         }
       ],
       "consensus": 2.5
@@ -567,22 +563,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Duterte on ICC trial over Philippines drug war killings",
-      "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
-      "source": "Euronews",
-      "published": "2026-11-29T19:40:26+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918?cmp=rss",
-          "title": "Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings",
-          "published": "2026-11-29T14:18:06+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
       "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
       "source": "NPR World",
@@ -594,22 +574,6 @@
           "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
           "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
           "published": "2026-11-29T08:50:25+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
-      "url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
-      "source": "Euronews",
-      "published": "2026-11-29T08:10:55+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/entertainment/us-musician-and-beach-boys-co-founder-mike-love-dies-aged-85-6590476",
-          "title": "US musician and Beach Boys co-founder Mike Love dies aged 85",
-          "published": "2026-11-29T06:01:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -679,38 +643,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Iraq hands life terms to seven more French nationals over IS membership",
-      "url": "https://www.rfi.fr/en/international/20261130-iraq-hands-life-terms-to-seven-more-french-nationals-over-is-membership",
-      "source": "RFI English",
-      "published": "2026-11-30T11:30:09+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/iraq-hands-life-terms-to-seven-more-french-nationals-over-islamic-state-membership",
-          "title": "Iraq hands life terms to seven more French nationals over Islamic State membership",
-          "published": "2026-11-30T08:23:35+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
-      "url": "https://www.euronews.com/2026/11/30/chile-arrests-14-french-athletes-over-alleged-damage-to-atacama-giant-geoglyph",
-      "source": "Euronews",
-      "published": "2026-11-30T09:00:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-          "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-          "published": "2026-11-30T06:29:34+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Is Russia putting a nuclear weapon in space? That would be a direct violation of international law",
       "url": "https://www.cbc.ca/news/science/russia-nuclear-weapon-9.7439192?cmp=rss",
       "source": "CBC World",
@@ -727,22 +659,6 @@
       "consensus": 2.0
     },
     {
-      "title": "\"He deserves to lose\": Trump welcomes Sánchez's defeat in Spain",
-      "url": "https://www.euronews.com/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain",
-      "source": "Euronews",
-      "published": "2026-11-30T07:44:44+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/usa/2026-11-29/trump-on-pedro-sanchezs-election-defeat-he-did-a-terrible-job-he-deserves-to-lose-thats-great-news.html",
-          "title": "Trump, on Pedro Sánchez’s election defeat: ‘He did a terrible job; he deserves to lose. That’s great news’",
-          "published": "2026-11-29T22:56:33+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
       "url": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
       "source": "SCMP",
@@ -754,22 +670,6 @@
           "url": "https://www.straitstimes.com/asia/gunmen-kill-11-coal-miners-in-pakistans-balochistan",
           "title": "Gunmen kill 11 coal miners in Pakistan's Balochistan",
           "published": "2026-11-29T15:47:13+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Indonesia’s Prabowo alleges former police chief tried to remove him from office and ‘kill’ him",
-      "url": "https://www.japantimes.co.jp/news/2026/11/30/asia-pacific/politics/indonesia-prabowo-police-chief-assassination/",
-      "source": "Japan Times",
-      "published": "2026-11-30T06:04:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-alleges-former-police-chief-tried-to-remove-him-from-office-and-kill-him",
-          "title": "Indonesian President Prabowo alleges ex-police chief tried to remove him from office and ‘kill’ him",
-          "published": "2026-11-30T04:30:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -839,58 +739,118 @@
       "consensus": 2.0
     },
     {
-      "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
-      "url": "http://www.africanews.com/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation/",
-      "source": "Africanews",
-      "published": "2026-11-29T21:25:41+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
-          "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
-          "published": "2026-11-29T21:18:28+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Germany, Luxembourg condemn attack on journalists in West Bank",
+      "url": "https://www.thehindu.com/news/international/germany-luxembourg-condemn-attack-on-journalists-in-west-bank/article71762289.ece",
+      "source": "The Hindu",
+      "published": "2026-11-30T16:28:41+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
-      "url": "http://www.africanews.com/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa/",
-      "source": "Africanews",
-      "published": "2026-11-29T20:19:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
-          "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
-          "published": "2026-11-29T20:19:01+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Two men 'sorry' for break-in at Prince William and Princess Kate's home",
+      "url": "https://www.abc.net.au/news/2026-12-01/royal-family-break-in-two-men-sorry/107445072",
+      "source": "ABC Australia",
+      "published": "2026-11-30T16:22:43+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "UK: London's Cake and Bake Show honours David Attenborough's centenary",
-      "url": "http://www.africanews.com/2026/11/27/uk-londons-cake-and-bake-show-honours-david-attenboroughs-centenary/",
-      "source": "Africanews",
-      "published": "2026-11-27T14:48:48+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/11/27/uk-londons-cake-and-bake-show-honours-david-attenboroughs-centenary",
-          "title": "UK: London's Cake and Bake Show honours David Attenborough's centenary",
-          "published": "2026-11-27T14:48:42+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Andy Burnham says AI at ‘tipping point’ of harm",
+      "url": "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-11-30T16:18:51+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Sarkozy vows to fight on after appeal court upholds criminal conspiracy verdict",
+      "url": "https://www.rfi.fr/en/france/20261130-sarkozy-vows-to-fight-on-after-appeal-court-upholds-criminal-conspiracy-verdict",
+      "source": "RFI English",
+      "published": "2026-11-30T16:13:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Tiny Caribbean island considers $1B deal with Belgian Bitcoin tycoon",
+      "url": "https://www.independent.co.uk/news/world/americas/nevis-island-caribbean-bitcoin-destiny-b3094018.html",
+      "source": "The Independent",
+      "published": "2026-11-30T16:12:37+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Which generation expects to be left out of housing market?",
+      "url": "https://www.rnz.co.nz/news/business/2915152/which-generation-expects-to-be-left-out-of-housing-market",
+      "source": "RNZ",
+      "published": "2026-11-30T16:09:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "El Niño event to dry out North Island soil, bring stormier weather to South",
+      "url": "https://www.rnz.co.nz/news/weather/2915151/el-nino-event-to-dry-out-north-island-soil-bring-stormier-weather-to-south",
+      "source": "RNZ",
+      "published": "2026-11-30T16:09:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Russian Central Bank Suspends Crypto Operations for ‘Unfriendly’ Foreigners",
+      "url": "https://www.themoscowtimes.com/2026/11/30/russian-central-bank-suspends-crypto-operations-for-unfriendly-foreigners-a812412",
+      "source": "The Moscow Times",
+      "published": "2026-11-30T16:07:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "How Democrats can reshape US health policy without passing new laws",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/congress-health-policy-vaccines-trump-b3094037.html",
+      "source": "The Independent",
+      "published": "2026-11-30T16:06:11+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "France braces for groceries price hike",
+      "url": "https://www.france24.com/en/video/20261130-france-braces-for-groceries-price-hike",
+      "source": "France24",
+      "published": "2026-11-30T15:59:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Pedro Sánchez quits as party leader after bruising loss in Spanish election with far-right eyeing power",
+      "url": "https://www.independent.co.uk/news/world/europe/spain-election-pedro-sanchez-vox-b3093487.html",
+      "source": "The Independent",
+      "published": "2026-11-30T15:59:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "Indian, Filipino officials discuss joint development of defence equipment",
       "url": "https://www.thehindu.com/news/national/indian-filipino-officials-discuss-joint-development-of-defence-equipment/article71761575.ece",
       "source": "The Hindu",
       "published": "2026-11-30T15:58:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump turns on struggling Netanyahu by urging Israel not to strike Iran until they have a government",
+      "url": "https://www.independent.co.uk/news/world/middle-east/trump-netanyahu-iran-israel-government-b3093998.html",
+      "source": "The Independent",
+      "published": "2026-11-30T15:57:40+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -914,10 +874,10 @@
       "consensus": 1.0
     },
     {
-      "title": "Pedro Sánchez quits as party leader after bruising loss in Spanish election with far-right eyeing power",
-      "url": "https://www.independent.co.uk/news/world/europe/spain-election-pedro-sanchez-vox-b3093487.html",
+      "title": "More than 38,000 Ukrainian children snatched by Russia since 2022, harrowing new report finds",
+      "url": "https://www.independent.co.uk/news/world/europe/ukrainian-children-russia-abducted-deportation-b3092169.html",
       "source": "The Independent",
-      "published": "2026-11-30T15:52:49+00:00",
+      "published": "2026-11-30T15:54:21+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -939,57 +899,39 @@
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
-    },
-    {
-      "title": "Why businesspeople are feeling the financial pain",
-      "url": "https://www.rnz.co.nz/news/business/2914939/why-businesspeople-are-feeling-the-financial-pain",
-      "source": "RNZ",
-      "published": "2026-11-30T15:49:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "A four-party negotiation. What could go wrong?",
-      "url": "https://www.rnz.co.nz/news/politics_election-2026/2914937/a-four-party-negotiation-what-could-go-wrong",
-      "source": "RNZ",
-      "published": "2026-11-30T15:49:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7323.07,
+      "price": 7329.94,
       "currency": "USD",
-      "change": 25.58,
-      "change_percent": 0.35,
+      "change": 32.45,
+      "change_percent": 0.44,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 140.04,
+      "price": 140.26,
       "currency": "GBP",
-      "change": 1.84,
-      "change_percent": 1.33,
+      "change": 2.06,
+      "change_percent": 1.49,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 24329.81,
+      "price": 24351.12,
       "currency": "USD",
-      "change": 200.31,
-      "change_percent": 0.83,
+      "change": 221.62,
+      "change_percent": 0.92,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10716.37,
+      "price": 10721.05,
       "currency": "GBP",
-      "change": 17.56,
-      "change_percent": 0.16,
+      "change": 22.24,
+      "change_percent": 0.21,
       "name": "FTSE 100"
     }
   ],
@@ -997,34 +939,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7323.07,
+        "price": 7329.94,
         "currency": "USD",
-        "change": 25.58,
-        "change_percent": 0.35,
+        "change": 32.45,
+        "change_percent": 0.44,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10716.37,
+        "price": 10721.05,
         "currency": "GBP",
-        "change": 17.56,
-        "change_percent": 0.16,
+        "change": 22.24,
+        "change_percent": 0.21,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 50819.71,
+        "price": 50825.46,
         "currency": "USD",
-        "change": 44.77,
-        "change_percent": 0.09,
+        "change": 50.52,
+        "change_percent": 0.1,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24329.81,
+        "price": 24351.12,
         "currency": "USD",
-        "change": 200.31,
-        "change_percent": 0.83,
+        "change": 221.62,
+        "change_percent": 0.92,
         "name": "NASDAQ Composite"
       },
       {
@@ -1037,44 +979,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25414.28,
+        "price": 25426.94,
         "currency": "EUR",
-        "change": -26.96,
-        "change_percent": -0.11,
+        "change": -14.3,
+        "change_percent": -0.06,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8164.07,
+        "price": 8170.95,
         "currency": "EUR",
-        "change": 7.98,
-        "change_percent": 0.1,
+        "change": 14.86,
+        "change_percent": 0.18,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3665.7,
+        "price": 3667.6,
         "currency": "USD",
-        "change": -2.8,
-        "change_percent": -0.08,
+        "change": -0.9,
+        "change_percent": -0.02,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.23,
+        "price": 43.48,
         "currency": "USD",
-        "change": -0.48,
-        "change_percent": -1.09,
+        "change": -0.22,
+        "change_percent": -0.5,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 89.29,
+        "price": 89.13,
         "currency": "USD",
-        "change": 1.24,
-        "change_percent": 1.41,
+        "change": 1.08,
+        "change_percent": 1.23,
         "name": "Brent Crude"
       },
       {
@@ -1082,7 +1024,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": -0.01,
-        "change_percent": -0.53,
+        "change_percent": -0.57,
         "name": "EUR/USD"
       },
       {
@@ -1090,81 +1032,81 @@
         "price": 1.3,
         "currency": "USD",
         "change": -0.01,
-        "change_percent": -0.52,
+        "change_percent": -0.55,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 159.77,
+        "price": 159.67,
         "currency": "JPY",
-        "change": 0.26,
-        "change_percent": 0.16,
+        "change": 0.15,
+        "change_percent": 0.1,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 58821.17,
+        "price": 58853.5,
         "currency": "USD",
-        "change": -1132.49,
-        "change_percent": -1.89,
+        "change": -1100.16,
+        "change_percent": -1.84,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 492.77,
+        "price": 492.15,
         "currency": "USD",
-        "change": -0.08,
-        "change_percent": -0.02,
+        "change": -0.7,
+        "change_percent": -0.14,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 354.76,
+        "price": 354.11,
         "currency": "USD",
-        "change": -3.78,
-        "change_percent": -1.06,
+        "change": -4.43,
+        "change_percent": -1.24,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 149.12,
+        "price": 150.03,
         "currency": "USD",
-        "change": -1.37,
-        "change_percent": -0.91,
+        "change": -0.46,
+        "change_percent": -0.3,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 288.56,
+        "price": 289.62,
         "currency": "USD",
-        "change": 13.61,
-        "change_percent": 4.95,
+        "change": 14.66,
+        "change_percent": 5.33,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 257.29,
+        "price": 256.38,
         "currency": "USD",
-        "change": 3.17,
-        "change_percent": 1.25,
+        "change": 2.26,
+        "change_percent": 0.89,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 406.02,
+        "price": 406.62,
         "currency": "USD",
-        "change": 6.02,
-        "change_percent": 1.5,
+        "change": 6.62,
+        "change_percent": 1.66,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 627.99,
+        "price": 627.12,
         "currency": "USD",
-        "change": -0.97,
-        "change_percent": -0.15,
+        "change": -1.84,
+        "change_percent": -0.29,
         "name": "Meta"
       }
     ]
@@ -1279,19 +1221,19 @@
         {
           "title": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
           "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
-          "published": "2026-11-30T15:43:34+00:00",
+          "published": "2026-11-30T16:19:02+00:00",
           "snippet": "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’"
         },
         {
-          "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
-          "url": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
-          "published": "2026-11-30T14:53:05+00:00",
-          "snippet": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt"
+          "title": "UK commits extra £2.2bn to troubled Ajax programme despite damning report",
+          "url": "https://www.ft.com/content/a8d1f64c-b0aa-40ac-a9be-ddea263bba26?syn-25a6b1a6=1",
+          "published": "2026-11-30T16:07:51+00:00",
+          "snippet": "Review identifies failures in quality control, safety oversight and military’s willingness to listen to its own personnel"
         },
         {
           "title": "US tech stocks rise at end of bruising month",
           "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-          "published": "2026-11-30T14:38:18+00:00",
+          "published": "2026-11-30T16:01:33+00:00",
           "snippet": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain"
         }
       ]
@@ -1403,36 +1345,50 @@
         "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
         "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
         "comments_url": "https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-11-30T15:52:24.601000+00:00"
       },
       {
-        "title": "The TV Mahjong Game: Straight and to the Point",
-        "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
-        "score": 7,
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "score": 35,
         "source": "Hacker News",
-        "published": "2026-11-30T15:06:39+00:00"
+        "published": "2026-11-30T15:41:36+00:00"
       },
       {
-        "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
-        "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
-        "score": 185,
+        "title": "Goldman Sachs values Stack Overflow, which Prosus acquired for $1.8B, at $50M",
+        "url": "https://twitter.com/refsrc/status/2127426272737612080",
+        "score": 43,
         "source": "Hacker News",
-        "published": "2026-11-30T14:53:22+00:00"
+        "published": "2026-11-30T15:36:53+00:00"
+      },
+      {
+        "title": "Self-improving software is inevitable",
+        "url": "https://boristane.com/blog/self-improving-software-is-inevitable/",
+        "score": 10,
+        "source": "Hacker News",
+        "published": "2026-11-30T15:33:41+00:00"
+      },
+      {
+        "title": "The TV Mahjong Game: Straight and to the Point",
+        "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
+        "score": 19,
+        "source": "Hacker News",
+        "published": "2026-11-30T15:06:39+00:00"
       },
       {
         "title": "What formal verification is in reality",
         "url": "https://formalverification.fail/",
         "comments_url": "https://lobste.rs/s/lmslep/what_formal_verification_is_reality",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-11-30T14:32:23.672000+00:00"
       },
       {
-        "title": "Worms – A macOS timer that fills your screen with nematodes",
-        "url": "https://worm.sonnet.io",
-        "comments_url": "https://lobste.rs/s/1omqhv/worms_macos_timer_fills_your_screen_with",
+        "title": "Let me Give You Worms ·",
+        "url": "https://untested.sonnet.io/notes/let-me-give-you-worms/",
+        "comments_url": "https://lobste.rs/s/1omqhv/let_me_give_you_worms",
         "score": 5,
         "source": "Lobste.rs",
         "published": "2026-11-30T14:27:32.448000+00:00"
@@ -1446,23 +1402,31 @@
         "published": "2026-11-30T13:59:00.280000+00:00"
       },
       {
+        "title": "The Math Behind Counter-Strike Surfing",
+        "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+        "comments_url": "https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing",
+        "score": 3,
+        "source": "Lobste.rs",
+        "published": "2026-11-30T13:58:44.716000+00:00"
+      },
+      {
         "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
         "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-        "score": 72,
+        "score": 104,
         "source": "Hacker News",
         "published": "2026-11-30T13:15:32+00:00"
       },
       {
         "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
         "url": "https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/",
-        "score": 24,
+        "score": 31,
         "source": "Hacker News",
         "published": "2026-11-30T13:09:32+00:00"
       },
       {
         "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
         "url": "https://weights-as-code.pages.dev/",
-        "score": 247,
+        "score": 278,
         "source": "Hacker News",
         "published": "2026-11-30T13:00:19+00:00"
       },
@@ -1470,16 +1434,9 @@
         "title": "Roc version 0.1.0, eight years in the making",
         "url": "https://rtfeldman.com/roc-0.1.0",
         "comments_url": "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making",
-        "score": 54,
+        "score": 57,
         "source": "Lobste.rs",
         "published": "2026-11-30T12:52:37.778000+00:00"
-      },
-      {
-        "title": "Letter to a Junior Technical Writer",
-        "url": "https://passo.uno/letter-to-a-junior-tech-writer/",
-        "score": 34,
-        "source": "Hacker News",
-        "published": "2026-11-30T12:48:22+00:00"
       },
       {
         "title": "Try incoherent traits on stable Rust today with Context-Generic Programming",
@@ -1492,24 +1449,9 @@
       {
         "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
         "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-        "score": 91,
+        "score": 100,
         "source": "Hacker News",
         "published": "2026-11-30T12:41:57+00:00"
-      },
-      {
-        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-        "url": "https://github.com/QuixiAI/nvdriver",
-        "score": 247,
-        "source": "Hacker News",
-        "published": "2026-11-30T12:24:47+00:00"
-      },
-      {
-        "title": "An O(N) implicit representation for the Koch Snowflake",
-        "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
-        "comments_url": "https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch",
-        "score": 6,
-        "source": "Lobste.rs",
-        "published": "2026-11-30T12:18:39.603000+00:00"
       }
     ],
     "reddit": [

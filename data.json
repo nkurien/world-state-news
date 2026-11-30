@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-30T04:01:01.014701+00:00",
+  "last_updated": "2026-11-30T04:30:55.440295+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 253
+      "ms": 234
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 183
+      "ms": 246
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 237
+      "ms": 81
     },
     "BBC News": {
       "ok": true,
       "count": 31,
       "error": null,
-      "ms": 210
+      "ms": 91
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 393
+      "ms": 199
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 304
+      "ms": 242
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 629
+      "ms": 422
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 267
+      "ms": 266
     },
     "Euronews": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 110
+      "ms": 393
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 309
+      "ms": 81
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 660
+      "ms": 408
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 314
+      "ms": 1080
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 272
+      "ms": 356
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 101
+      "ms": 376
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 428
+      "ms": 105
     },
     "RNZ": {
       "ok": true,
-      "count": 45,
+      "count": 43,
       "error": null,
-      "ms": 367
+      "ms": 297
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 616
+      "ms": 606
     },
     "Semafor": {
       "ok": true,
       "count": 164,
       "error": null,
-      "ms": 380
+      "ms": 290
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 512
+      "ms": 515
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 257
+      "ms": 289
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3076
+      "ms": 3136
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 160
+      "ms": 194
     },
     "The Independent": {
       "ok": true,
-      "count": 32,
+      "count": 33,
       "error": null,
-      "ms": 133
+      "ms": 293
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 157
+      "ms": 76
     }
   },
   "breaking": [
@@ -295,6 +295,22 @@
       "consensus": 3.5
     },
     {
+      "title": "Spanish election may give far right power for first time since dictatorship",
+      "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758",
+      "source": "ABC Australia",
+      "published": "2026-11-30T04:06:49+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/spain-election-far-right-government-peoples-party-vox-6591391",
+          "title": "Spain's PP wins election, may bring far right into government for first time since Franco",
+          "published": "2026-11-29T23:07:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "France edges South Africa in thriller to win inaugural Nations Championship title",
       "url": "https://www.japantimes.co.jp/sports/2026/11/30/more-sports/france-south-africa-nations-championship/",
       "source": "Japan Times",
@@ -322,22 +338,6 @@
           "url": "https://www.thehindu.com/news/international/israel-approves-pilot-deployment-of-international-stabilisation-force-in-gaza/article71758721.ece",
           "title": "Israel approves ‘pilot’ deployment of international stabilisation force in Gaza",
           "published": "2026-11-29T21:10:13+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-      "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-      "source": "France24",
-      "published": "2026-11-30T03:51:47+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/africa/ebola-outbreak-deaths-deadliest-bundibugyo-b3093470.html",
-          "title": "Congo Ebola death toll soars past 6,000 in nation’s deadliest outbreak on record",
-          "published": "2026-11-29T15:28:02+00:00"
         }
       ],
       "consensus": 2.0
@@ -544,22 +544,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
           "title": "Pakistani astronaut returns to Earth after historic trip to China’s space station",
           "published": "2026-11-29T16:27:26+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump taunts Sánchez over Spanish election defeat",
-      "url": "https://www.politico.eu/article/spain-election-2026-donald-trump-taunts-pedro-sanchez-over-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-11-30T00:18:53+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-          "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-          "published": "2026-11-29T22:59:53+00:00"
         }
       ],
       "consensus": 2.5
@@ -789,6 +773,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+      "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+      "source": "France24",
+      "published": "2026-11-30T03:51:47+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/africa/ebola-outbreak-deaths-deadliest-bundibugyo-b3093470.html",
+          "title": "Congo Ebola death toll soars past 6,000 in nation’s deadliest outbreak on record",
+          "published": "2026-11-29T15:28:02+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Spain election results: Europe loses its loudest left-wing leader as Pedro Sanchez defeated",
       "url": "https://www.thehindu.com/news/international/spain-election-results-pedro-sanchez-defeated-europe-loses-its-loudest-left-wing-leader-as/article71758886.ece",
       "source": "The Hindu",
@@ -997,28 +997,28 @@
       "consensus": 1.5
     },
     {
-      "title": "After a brutal killing, East Timor confronts its gender violence crisis",
-      "url": "https://www.scmp.com/week-asia/people/article/3376217/after-brutal-killing-east-timor-confronts-its-gender-violence-crisis",
-      "source": "SCMP",
-      "published": "2026-11-30T04:00:16+00:00",
+      "title": "Indonesia’s President Prabowo alleges former police chief tried to remove him from office and ‘kill’ him",
+      "url": "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-alleges-former-police-chief-tried-to-remove-him-from-office-and-kill-him",
+      "source": "Straits Times",
+      "published": "2026-11-30T04:30:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "All the rare earth elements in deep-sea fish teeth: where do they all come from?",
-      "url": "https://www.scmp.com/news/china/science/article/3375899/all-rare-earth-elements-deep-sea-fish-teeth-where-do-they-all-come",
-      "source": "SCMP",
-      "published": "2026-11-30T04:00:14+00:00",
+      "title": "Tsunami warning issued after massive 7.5 earthquake strikes near Alaska",
+      "url": "https://www.independent.co.uk/news/world/americas/alaska-earthquake-tsunami-warning-today-latest-news-b3093648.html",
+      "source": "The Independent",
+      "published": "2026-11-30T04:23:16+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "'Substantial strengthening' of ACT's firearms laws to be debated",
-      "url": "https://www.abc.net.au/news/2026-11-30/act-government-to-debate-proposed-crack-down-on-gun-laws/107441628",
+      "title": "Former childcare centre director fined $2,500 over toddler's 2023 death",
+      "url": "https://www.abc.net.au/news/2026-11-30/humpty-doo-childcare-rachel-march-fined-ebony-thompson-death/107442134",
       "source": "ABC Australia",
-      "published": "2026-11-30T03:49:56+00:00",
+      "published": "2026-11-30T04:16:54+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1094,10 +1094,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 59703.18,
+        "price": 59805.41,
         "currency": "JPY",
-        "change": 992.07,
-        "change_percent": 1.69,
+        "change": 1094.3,
+        "change_percent": 1.86,
         "name": "Nikkei 225"
       },
       {
@@ -1120,26 +1120,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3690.2,
+        "price": 3694.0,
         "currency": "USD",
-        "change": 21.7,
-        "change_percent": 0.59,
+        "change": 25.5,
+        "change_percent": 0.7,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 44.48,
+        "price": 44.51,
         "currency": "USD",
-        "change": 0.78,
-        "change_percent": 1.79,
+        "change": 0.8,
+        "change_percent": 1.84,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 91.79,
+        "price": 91.75,
         "currency": "USD",
-        "change": 0.95,
-        "change_percent": 1.05,
+        "change": 0.91,
+        "change_percent": 1.0,
         "name": "Brent Crude"
       },
       {
@@ -1147,7 +1147,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.16,
+        "change_percent": -0.15,
         "name": "EUR/USD"
       },
       {
@@ -1155,23 +1155,23 @@
         "price": 1.31,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.11,
+        "change_percent": -0.09,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 159.5,
+        "price": 159.41,
         "currency": "JPY",
-        "change": -0.02,
-        "change_percent": -0.01,
+        "change": -0.1,
+        "change_percent": -0.06,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 60409.43,
+        "price": 60155.67,
         "currency": "USD",
-        "change": 455.77,
-        "change_percent": 0.76,
+        "change": 202.01,
+        "change_percent": 0.34,
         "name": "Bitcoin"
       }
     ],
@@ -1342,22 +1342,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Why spend retirement worrying about tax?",
+          "url": "https://www.ft.com/content/9aeea83c-afe4-4073-b233-81b2b0a52da3",
+          "published": "2026-11-30T04:00:05+00:00",
+          "snippet": "Relocating to minimise death duties comes with big trade-offs"
+        },
+        {
           "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
           "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
           "published": "2026-11-30T03:14:50+00:00",
           "snippet": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday"
         },
         {
-          "title": "Spain’s far right wins chance to govern as Sánchez defeated",
+          "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
           "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
           "published": "2026-11-30T00:47:39+00:00",
           "snippet": "Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule"
-        },
-        {
-          "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
-          "url": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
-          "published": "2026-11-30T00:14:52+00:00",
-          "snippet": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU"
         }
       ]
     },
@@ -1465,6 +1465,21 @@
   "web": {
     "tech": [
       {
+        "title": "Refurb weekend: Silicon Graphics Fuel ... times two",
+        "url": "http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html",
+        "comments_url": "https://lobste.rs/s/6ymvpf/refurb_weekend_silicon_graphics_fuel",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-11-30T04:27:07.818000+00:00"
+      },
+      {
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+        "score": 9,
+        "source": "Hacker News",
+        "published": "2026-11-30T03:49:48+00:00"
+      },
+      {
         "title": "“This message has been on the screen for almost two hours now.”",
         "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
         "comments_url": "https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost",
@@ -1475,21 +1490,21 @@
       {
         "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
         "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-        "score": 21,
+        "score": 29,
         "source": "Hacker News",
         "published": "2026-11-30T01:40:11+00:00"
       },
       {
         "title": "Researchers make AI text generation up to 7.5x faster without changing output",
         "url": "https://arxiv.org/abs/2611.33896",
-        "score": 40,
+        "score": 57,
         "source": "Hacker News",
         "published": "2026-11-30T01:08:47+00:00"
       },
       {
         "title": "Claude and I found a dwarf planet candidate",
         "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "score": 209,
+        "score": 219,
         "source": "Hacker News",
         "published": "2026-11-29T23:39:37+00:00"
       },
@@ -1497,7 +1512,7 @@
         "title": "Gram 3.6.1 released",
         "url": "https://gram-editor.com/posts/release-3.6.1/",
         "comments_url": "https://lobste.rs/s/6eokxr/gram_3_6_1_released",
-        "score": 8,
+        "score": 9,
         "source": "Lobste.rs",
         "published": "2026-11-29T23:39:30.479000+00:00"
       },
@@ -1512,28 +1527,28 @@
       {
         "title": "Cyanobacterium can adapt to simulated Martian conditions",
         "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-        "score": 61,
+        "score": 65,
         "source": "Hacker News",
         "published": "2026-11-29T23:36:54+00:00"
       },
       {
         "title": "Self-hosted software development factory",
         "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-        "score": 64,
+        "score": 74,
         "source": "Hacker News",
         "published": "2026-11-29T23:36:19+00:00"
       },
       {
         "title": "Post-Quantum Encryption Adoption",
         "url": "https://radar.cloudflare.com/post-quantum",
-        "score": 142,
+        "score": 158,
         "source": "Hacker News",
         "published": "2026-11-29T23:31:48+00:00"
       },
       {
         "title": "Banned from Google?",
         "url": "https://bannedfromgoogle.com/",
-        "score": 355,
+        "score": 373,
         "source": "Hacker News",
         "published": "2026-11-29T23:02:27+00:00"
       },
@@ -1549,32 +1564,16 @@
         "title": "Why I can't sell you a €1 email inbox",
         "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
         "comments_url": "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox",
-        "score": 50,
+        "score": 51,
         "source": "Lobste.rs",
         "published": "2026-11-29T20:18:12.367000+00:00"
       },
       {
         "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
         "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-        "score": 300,
+        "score": 317,
         "source": "Hacker News",
         "published": "2026-11-29T19:54:02+00:00"
-      },
-      {
-        "title": "If you want failover to work, use it often",
-        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-        "comments_url": "https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often",
-        "score": 8,
-        "source": "Lobste.rs",
-        "published": "2026-11-29T18:55:41.362000+00:00"
-      },
-      {
-        "title": "A decades-old bug in Knuth's long division",
-        "url": "https://kolja.rs/algorithm-d/",
-        "comments_url": "https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division",
-        "score": 21,
-        "source": "Lobste.rs",
-        "published": "2026-11-29T18:48:55.159000+00:00"
       }
     ],
     "reddit": [

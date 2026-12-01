@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-01T06:01:04.155884+00:00",
+  "last_updated": "2026-12-01T06:30:53.979036+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 216
+      "ms": 554
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 241
+      "ms": 253
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 240
+      "ms": 271
     },
     "BBC News": {
       "ok": true,
-      "count": 29,
+      "count": 22,
       "error": null,
-      "ms": 197
+      "ms": 268
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 246
+      "ms": 229
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 119
+      "ms": 295
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 599
+      "ms": 760
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 423
+      "ms": 250
     },
     "Euronews": {
       "ok": true,
-      "count": 41,
+      "count": 40,
       "error": null,
-      "ms": 64
+      "ms": 133
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 249
+      "ms": 222
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 504
+      "ms": 809
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 317
+      "ms": 253
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 202
+      "ms": 284
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 2223
+      "ms": 131
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 2785
+      "ms": 144
     },
     "RNZ": {
       "ok": true,
       "count": 46,
       "error": null,
-      "ms": 255
+      "ms": 322
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 630
+      "ms": 581
     },
     "Semafor": {
       "ok": true,
       "count": 166,
       "error": null,
-      "ms": 528
+      "ms": 436
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 480
+      "ms": 582
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 349
+      "ms": 306
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3171
+      "ms": 3189
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 244
+      "ms": 148
     },
     "The Independent": {
       "ok": true,
-      "count": 74,
+      "count": 75,
       "error": null,
-      "ms": 142
+      "ms": 284
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 212
+      "ms": 119
     }
   },
   "breaking": [
@@ -153,8 +153,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-01T05:15:15+00:00",
-      "score": 8,
+      "score": 9,
       "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/live-news/20261201-north-korea-s-kim-jong-un-in-china-for-state-visit-with-xi",
+          "title": "North Korea's Kim Jong Un in China for state visit with Xi",
+          "published": "2026-12-01T04:49:15+00:00"
+        },
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
@@ -180,12 +186,6 @@
           "published": "2026-12-01T01:47:24+00:00"
         },
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "title": "North Korea's Kim Jong Un heads to China for state visit",
-          "published": "2026-12-01T01:11:55+00:00"
-        },
-        {
           "source": "Straits Times",
           "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-leaves-for-china-visit-kcna-reports",
           "title": "North Korea’s Kim heads to Beijing for state visit, seeking deeper China ties",
@@ -196,17 +196,35 @@
           "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-xml-mrss",
           "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
           "published": "2026-11-30T09:54:00+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+          "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+          "published": "2026-11-30T09:12:54+00:00"
         }
       ],
-      "consensus": 9.5
+      "consensus": 10.5
     },
     {
       "title": "US judge pauses scheduled firing-squad execution of Fort Hood shooter",
       "url": "https://www.euronews.com/2026/12/01/us-judge-pauses-scheduled-firing-squad-execution-of-fort-hood-shooter",
       "source": "Euronews",
       "published": "2026-12-01T04:26:16+00:00",
-      "score": 5,
+      "score": 7,
       "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/nidal-hasan-fort-hood-firing-squad-execution-b3094237.html",
+          "title": "Firing squad execution of Fort Hood shooter blocked by judge with three days to spare",
+          "published": "2026-12-01T02:03:03+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+          "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+          "published": "2026-12-01T00:21:48+00:00"
+        },
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
@@ -232,35 +250,29 @@
           "published": "2026-11-30T19:12:00+00:00"
         }
       ],
-      "consensus": 6.5
+      "consensus": 8.5
     },
     {
-      "title": "Judge halts firing squad execution of Fort Hood gunman",
-      "url": "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "published": "2026-12-01T04:00:00+00:00",
-      "score": 4,
+      "title": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline",
+      "url": "https://www.independent.co.uk/news/world/americas/cyber-attack-canada-hacked-ai-b3094295.html",
+      "source": "The Independent",
+      "published": "2026-12-01T06:25:17+00:00",
+      "score": 3,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/nidal-hasan-fort-hood-firing-squad-execution-b3094237.html",
-          "title": "Firing squad execution of Fort Hood shooter blocked by judge with three days to spare",
-          "published": "2026-12-01T02:03:03+00:00"
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "published": "2026-12-01T06:21:51+00:00"
         },
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-          "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-          "published": "2026-12-01T00:21:48+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
-          "title": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution",
-          "published": "2026-11-30T23:54:46+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "published": "2026-12-01T04:05:16+00:00"
         }
       ],
-      "consensus": 4.5
+      "consensus": 4.0
     },
     {
       "title": "Nvidia's Jensen Huang faces US Congress for questioning over spy scandal",
@@ -285,22 +297,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline",
-      "url": "https://www.independent.co.uk/news/world/americas/cyber-attack-canada-hacked-ai-b3094295.html",
-      "source": "The Independent",
-      "published": "2026-12-01T04:51:29+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
-          "title": "Canadian government detects suspected AI-assisted cyberattack",
-          "published": "2026-12-01T04:05:16+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
       "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
       "source": "Al Jazeera",
@@ -317,29 +313,52 @@
       "consensus": 2.5
     },
     {
-      "title": "Australia imposes US$1,000 onshore visa fee to curb migration, visa overstays",
-      "url": "https://www.channelnewsasia.com/world/australia-onshore-visa-fee-curb-migration-overstays-6594821",
-      "source": "CNA",
-      "published": "2026-12-01T04:17:13+00:00",
+      "title": "Judge halts firing squad execution of Fort Hood gunman",
+      "url": "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "MercoPress",
+      "published": "2026-12-01T04:00:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/australia-imposes-1000-onshore-visa-fee-to-curb-migration-visa-overstays",
-          "title": "Australia imposes $1,200 onshore visa fee to curb migration, visa overstays",
-          "published": "2026-12-01T02:12:28+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
+          "title": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution",
+          "published": "2026-11-30T23:54:46+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Israel's Netanyahu calls for rally as unity talks break down",
+      "url": "https://www.channelnewsasia.com/world/israel-netanyahu-unity-talks-6595321",
+      "source": "CNA",
+      "published": "2026-12-01T06:10:15+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-unity-talks-with-netanyahu-break-down/article71763564.ece",
+          "title": "Eisenkot says Israel unity talks with Netanyahu break down",
+          "published": "2026-12-01T01:28:37+00:00"
         }
       ],
       "consensus": 2.0
     },
     {
-      "title": "Anti-corruption drive: China takes another swing at golf, closing dozens of courses",
-      "url": "https://www.scmp.com/news/china/politics/article/3376387/anti-corruption-drive-china-takes-another-swing-golf-closing-dozens-courses",
-      "source": "SCMP",
-      "published": "2026-12-01T06:00:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "China hosts Taiwan opposition after election setback and repeats call for ‘reunification’",
+      "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
+      "source": "Japan Times",
+      "published": "2026-12-01T06:07:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
+          "title": "China hosts Taiwan opposition KMT after election setback, repeats call for ‘reunification’",
+          "published": "2026-11-30T23:52:36+00:00"
+        }
+      ],
+      "consensus": 2.0
     }
   ],
   "world": [
@@ -438,28 +457,6 @@
       "consensus": 3.0
     },
     {
-      "title": "Chile arrests 14 French athletes over geoglyph trespassing",
-      "url": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing",
-      "source": "France24",
-      "published": "2026-11-30T19:49:33+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/chile-arrests-14-french-athletes-over-alleged-damage-to-atacama-giant-geoglyph",
-          "title": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
-          "published": "2026-11-30T09:00:10+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-          "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-          "published": "2026-11-30T06:29:34+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
       "title": "Estonia shuts its border with Russia",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
       "source": "Al Jazeera",
@@ -487,22 +484,6 @@
           "url": "https://www.independent.co.uk/news/world/americas/lamont-ice-arrest-california-grocery-store-b3094176.html",
           "title": "Video shows ICE drag man out of grocery store as crowd clings to his legs in California",
           "published": "2026-11-30T21:41:41+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Eisenkot says Israel unity talks with Netanyahu break down",
-      "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-unity-talks-with-netanyahu-break-down/article71763564.ece",
-      "source": "The Hindu",
-      "published": "2026-12-01T01:28:37+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
-          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
-          "published": "2026-11-29T11:46:08+00:00"
         }
       ],
       "consensus": 2.5
@@ -748,10 +729,10 @@
       "consensus": 2.5
     },
     {
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-11-30T15:46:43+00:00",
+      "title": "Pedro Sánchez quits as party leader after bruising loss in Spanish election with far-right eyeing power",
+      "url": "https://www.independent.co.uk/news/world/europe/spain-election-pedro-sanchez-vox-b3093487.html",
+      "source": "The Independent",
+      "published": "2026-11-30T15:59:07+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -828,6 +809,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Israel's Eisenkot downplays unity government option after meeting Netanyahu",
+      "url": "https://www.thehindu.com/news/international/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu/article71758398.ece",
+      "source": "The Hindu",
+      "published": "2026-11-29T16:50:11+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/israel-eisenkot-netanyahu-9.7440920?cmp=rss",
+          "title": "Israel's Gadi Eisenkot downplays reports of possible unity government after meeting Benjamin Netanyahu",
+          "published": "2026-11-29T14:32:47+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Russian flotilla heading to Libya turns around after warship sunk in Benghazi",
       "url": "http://www.africanews.com/2026/11/28/russian-flotilla-heading-to-libya-turns-around-after-warship-sunk-in-benghazi/",
       "source": "Africanews",
@@ -876,17 +873,17 @@
       "consensus": 2.5
     },
     {
-      "title": "China hosts Taiwan opposition after election setback",
-      "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
-      "source": "Japan Times",
-      "published": "2026-12-01T02:29:00+00:00",
+      "title": "Australia imposes US$1,000 onshore visa fee to curb migration, visa overstays",
+      "url": "https://www.channelnewsasia.com/world/australia-onshore-visa-fee-curb-migration-overstays-6594821",
+      "source": "CNA",
+      "published": "2026-12-01T04:17:13+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
-          "title": "China hosts Taiwan opposition KMT after election setback, repeats call for ‘reunification’",
-          "published": "2026-11-30T23:52:36+00:00"
+          "url": "https://www.straitstimes.com/asia/australianz/australia-imposes-1000-onshore-visa-fee-to-curb-migration-visa-overstays",
+          "title": "Australia imposes $1,200 onshore visa fee to curb migration, visa overstays",
+          "published": "2026-12-01T02:12:28+00:00"
         }
       ],
       "consensus": 2.0
@@ -903,6 +900,22 @@
           "url": "https://www.japantimes.co.jp/business/2026/12/01/tech/samsung-heavy-floating-data-center/",
           "title": "Samsung Heavy aims for world’s first large floating data center",
           "published": "2026-12-01T01:10:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Chile arrests 14 French athletes over geoglyph trespassing",
+      "url": "https://www.france24.com/en/chile-arrests-14-french-athletes-over-geoglyph-trespassing",
+      "source": "France24",
+      "published": "2026-11-30T19:49:33+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/chile-arrests-14-french-athletes-over-alleged-damage-to-atacama-giant-geoglyph",
+          "title": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
+          "published": "2026-11-30T09:00:10+00:00"
         }
       ],
       "consensus": 2.0
@@ -1004,10 +1017,10 @@
       "consensus": 1.5
     },
     {
-      "title": "Confusion reigns for players and officials ahead of sandpaper forum",
-      "url": "https://www.abc.net.au/news/2026-12-01/cricketers-association-tells-players-to-wait-on-sandpaper-forum/107446680",
-      "source": "ABC Australia",
-      "published": "2026-12-01T05:54:20+00:00",
+      "title": "Anthropic delays release of its next models by at least 6 weeks",
+      "url": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-01T06:28:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1083,10 +1096,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60425.22,
+        "price": 60395.28,
         "currency": "JPY",
-        "change": 354.47,
-        "change_percent": 0.59,
+        "change": 324.53,
+        "change_percent": 0.54,
         "name": "Nikkei 225"
       },
       {
@@ -1109,26 +1122,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3661.2,
+        "price": 3660.1,
         "currency": "USD",
-        "change": -4.6,
-        "change_percent": -0.13,
+        "change": -5.7,
+        "change_percent": -0.16,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.77,
+        "price": 43.7,
         "currency": "USD",
-        "change": 0.35,
-        "change_percent": 0.82,
+        "change": 0.28,
+        "change_percent": 0.65,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 89.21,
+        "price": 89.84,
         "currency": "USD",
-        "change": 1.25,
-        "change_percent": 1.42,
+        "change": 1.88,
+        "change_percent": 2.14,
         "name": "Brent Crude"
       },
       {
@@ -1136,7 +1149,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.03,
+        "change_percent": 0.06,
         "name": "EUR/USD"
       },
       {
@@ -1144,23 +1157,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.04,
+        "change_percent": 0.05,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
         "price": 159.88,
         "currency": "JPY",
-        "change": 0.32,
-        "change_percent": 0.2,
+        "change": 0.33,
+        "change_percent": 0.21,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 60379.22,
+        "price": 60291.91,
         "currency": "USD",
-        "change": 837.21,
-        "change_percent": 1.41,
+        "change": 749.9,
+        "change_percent": 1.26,
         "name": "Bitcoin"
       }
     ],
@@ -1255,22 +1268,22 @@
       "column": "briefings",
       "entries": [
         {
-          "title": "What we have learned from the government’s new Bigfoot files",
-          "url": "https://theweek.com/culture-life/bigfoot-file-forest-service-sasquatch",
-          "published": "2026-11-30T20:28:57+00:00",
-          "snippet": "Sasquatch enthusiasts are cautiously optimistic as decades of research are made public"
+          "title": "Easy sudoku: daily puzzle from The Week",
+          "url": "https://theweek.com/puzzles/easy-sudoku-december-2026",
+          "published": "2026-12-01T06:00:00+00:00",
+          "snippet": "Test your logic every day with our number challenge"
         },
         {
-          "title": "Grand Theft Auto VI: America in a cracked mirror",
-          "url": "https://theweek.com/culture-life/games/grand-theft-auto-vi-america-in-a-cracked-mirror",
-          "published": "2026-11-30T20:08:03+00:00",
-          "snippet": "More than a mere ‘simulation of criminal excess’"
+          "title": "Medium sudoku: daily puzzle from The Week",
+          "url": "https://theweek.com/puzzles/medium-sudoku-december-2026",
+          "published": "2026-12-01T06:00:00+00:00",
+          "snippet": "Test your logic every day with our number challenge"
         },
         {
-          "title": "How GTA VI changed the game",
-          "url": "https://theweek.com/culture-life/games/gtavi-grand-theft-auto-game-release",
-          "published": "2026-11-30T19:06:27+00:00",
-          "snippet": "A big, splashy hit that's become a cultural sensation"
+          "title": "Hard sudoku: daily puzzle from The Week",
+          "url": "https://theweek.com/puzzles/hard-sudoku-december-2026",
+          "published": "2026-12-01T06:00:00+00:00",
+          "snippet": "Test your logic every day with our number challenge"
         }
       ]
     },
@@ -1456,21 +1469,28 @@
       {
         "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
         "url": "https://blog.cloudflare.com/open-clairic/",
-        "score": 55,
+        "score": 69,
         "source": "Hacker News",
         "published": "2026-12-01T03:08:58+00:00"
       },
       {
+        "title": "Post-quantum cryptography is still safe",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "score": 82,
+        "source": "Hacker News",
+        "published": "2026-12-01T01:34:31+00:00"
+      },
+      {
         "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
         "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-        "score": 93,
+        "score": 98,
         "source": "Hacker News",
         "published": "2026-12-01T00:50:51+00:00"
       },
       {
         "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
         "url": "https://adventofpuzzles.io/",
-        "score": 127,
+        "score": 140,
         "source": "Hacker News",
         "published": "2026-12-01T00:01:11+00:00"
       },
@@ -1478,35 +1498,35 @@
         "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
         "url": "https://cirg.org/statements/1/",
         "comments_url": "https://lobste.rs/s/zoulel/initial_assessment_anthropic_s_findings",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-11-30T23:04:07.400000+00:00"
       },
       {
         "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
         "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-        "score": 219,
+        "score": 227,
         "source": "Hacker News",
         "published": "2026-11-30T23:00:42+00:00"
       },
       {
         "title": "Best Buy will officially sell physical media in stores again",
         "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-        "score": 326,
+        "score": 340,
         "source": "Hacker News",
         "published": "2026-11-30T22:58:26+00:00"
       },
       {
         "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
         "url": "https://cirg.org/statements/1/",
-        "score": 473,
+        "score": 506,
         "source": "Hacker News",
         "published": "2026-11-30T22:55:32+00:00"
       },
       {
         "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
         "url": "https://bel.belfortlabs.com/",
-        "score": 110,
+        "score": 117,
         "source": "Hacker News",
         "published": "2026-11-30T22:27:19+00:00"
       },
@@ -1519,9 +1539,16 @@
         "published": "2026-11-30T22:07:15.285000+00:00"
       },
       {
+        "title": "Writing a paper is no longer a signal",
+        "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+        "score": 183,
+        "source": "Hacker News",
+        "published": "2026-11-30T21:27:13+00:00"
+      },
+      {
         "title": "Usb2shell: Root on Linux from a USB Plug-In",
         "url": "https://usb2shell.com/",
-        "score": 194,
+        "score": 203,
         "source": "Hacker News",
         "published": "2026-11-30T21:26:04+00:00"
       },
@@ -1529,38 +1556,23 @@
         "title": "Now It Can Be Told",
         "url": "https://scottaaronson.blog/?p=10405",
         "comments_url": "https://lobste.rs/s/jm6vtf/now_it_can_be_told",
-        "score": 26,
+        "score": 27,
         "source": "Lobste.rs",
         "published": "2026-11-30T20:51:01.314000+00:00"
       },
       {
         "title": "CrowdGPT – A Collaboratively Trained AI",
         "url": "https://www.crowdgpt.net/",
-        "score": 388,
+        "score": 397,
         "source": "Hacker News",
         "published": "2026-11-30T19:48:01+00:00"
       },
       {
-        "title": "History of John Backus's functional programming project",
-        "url": "https://softwarepreservation.computerhistory.org/FP/",
-        "score": 16,
-        "source": "Hacker News",
-        "published": "2026-11-30T19:39:10+00:00"
-      },
-      {
         "title": "People must remain in control of the future",
         "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-        "score": 195,
+        "score": 207,
         "source": "Hacker News",
         "published": "2026-11-30T18:49:06+00:00"
-      },
-      {
-        "title": "An Introduction to Probabilistic Programming (2021)",
-        "url": "https://arxiv.org/abs/1809.10756",
-        "comments_url": "https://lobste.rs/s/qtjgym/introduction_probabilistic",
-        "score": 3,
-        "source": "Lobste.rs",
-        "published": "2026-11-30T18:47:51.951000+00:00"
       }
     ],
     "reddit": [

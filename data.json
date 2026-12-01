@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-01T14:01:06.249647+00:00",
+  "last_updated": "2026-12-01T14:30:59.521927+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 514
+      "ms": 240
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 409
+      "ms": 184
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 201
+      "ms": 177
     },
     "BBC News": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 496
+      "ms": 213
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 162
+      "ms": 220
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 113
+      "ms": 283
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 468
+      "ms": 619
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 523
+      "ms": 380
     },
     "Euronews": {
-      "ok": true,
-      "count": 44,
-      "error": null,
-      "ms": 166
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3178
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 154
+      "ms": 177
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 480
+      "ms": 371
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 257
+      "ms": 209
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 404
+      "ms": 244
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 201
+      "ms": 191
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 271
+      "ms": 329
     },
     "RNZ": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 338
+      "ms": 381
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 690
+      "ms": 740
     },
     "Semafor": {
       "ok": true,
       "count": 185,
       "error": null,
-      "ms": 672
+      "ms": 581
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 409
+      "ms": 677
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 397
+      "ms": 429
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3203
+      "ms": 3223
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 299
+      "ms": 148
     },
     "The Independent": {
       "ok": true,
-      "count": 81,
+      "count": 82,
       "error": null,
-      "ms": 162
+      "ms": 466
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 266
+      "ms": 157
     }
   },
   "breaking": [
@@ -201,12 +201,52 @@
       "consensus": 9.5
     },
     {
-      "title": "North Korea's leader Kim Jong-un arrives in Beijing for historic state visit",
-      "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
-      "source": "Euronews",
-      "published": "2026-12-01T11:31:54+00:00",
-      "score": 6,
+      "title": "Red carpet rolled out for North Korea's Kim on first China state visit",
+      "url": "https://www.france24.com/en/video/20261201-red-carpet-rolled-out-for-north-korea-s-kim-on-first-china-state-visit",
+      "source": "France24",
+      "published": "2026-12-01T14:10:21+00:00",
+      "score": 5,
       "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+          "published": "2026-12-01T12:57:05+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376466/north-koreas-kim-jong-un-receives-grand-welcome-first-state-visit-china",
+          "title": "North Korea’s Kim Jong-un receives grand welcome for first state visit to China",
+          "published": "2026-12-01T12:51:44+00:00"
+        },
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288",
+          "title": "China and North Korea to 'strengthen cooperation' after state visit",
+          "published": "2026-12-01T11:39:00+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/kim-jong-un-visit-china-9.7442859?cmp=rss",
+          "title": "North Korea's Kim Jong Un meets with Xi Jinping in Beijing in 1st state visit to China in decades",
+          "published": "2026-12-01T09:55:08+00:00"
+        }
+      ],
+      "consensus": 6.5
+    },
+    {
+      "title": "Xi Jinping welcomes Kim Jong-un in Beijing for the first state visit by a North Korean leader in 44 years",
+      "url": "https://english.elpais.com/international/2026-12-01/xi-jinping-welcomes-kim-jong-un-in-beijing-for-the-first-state-visit-by-a-north-korean-leader-in-44-years.html",
+      "source": "El País",
+      "published": "2026-12-01T12:54:52+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376411/why-hasnt-north-korean-leader-kim-jong-un-flown-abroad-8-years",
+          "title": "Why hasn’t North Korean leader Kim Jong-un flown abroad in 8 years?",
+          "published": "2026-12-01T12:00:11+00:00"
+        },
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
@@ -214,22 +254,10 @@
           "published": "2026-12-01T11:00:41+00:00"
         },
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/kim-jong-un-visit-china-9.7442859?cmp=rss",
-          "title": "North Korea's Kim Jong Un meets with Xi Jinping in Beijing in 1st state visit to China in decades",
-          "published": "2026-12-01T09:55:08+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
-          "title": "North Korea’s Kim arrives in Beijing by armored train for state visit",
-          "published": "2026-12-01T08:14:00+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-arrives-in-beijing-for-his-first-state-visit-to-china",
-          "title": "North Korea’s Kim arrives in Beijing by armoured train for state visit",
-          "published": "2026-12-01T08:00:00+00:00"
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+          "published": "2026-11-30T09:54:00+00:00"
         },
         {
           "source": "NPR World",
@@ -238,48 +266,20 @@
           "published": "2026-11-30T08:40:34+00:00"
         }
       ],
-      "consensus": 7.0
+      "consensus": 6.0
     },
     {
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-01T13:46:27+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
-          "title": "Israeli settlers set fire to three churches in West Bank",
-          "published": "2026-12-01T12:00:20+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
-          "title": "Israeli settlers vandalise, set fire to churches in occupied West Bank",
-          "published": "2026-12-01T10:07:02+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank",
-          "title": "Israeli settlers set fire to churches and priest's vehicle in occupied West Bank",
-          "published": "2026-12-01T09:26:03+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "Nvidia's Jensen Huang appears before U.S. lawmakers for first time since alleged spy scandal",
-      "url": "https://www.cbc.ca/news/world/jensen-huang-nvidia-congress-9.7442890?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-01T13:18:36+00:00",
+      "published": "2026-12-01T13:35:22+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
-          "title": "Nvidia's Jensen Huang faces US Congress for questioning over spy scandal",
-          "published": "2026-12-01T04:44:09+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/nvidia-huang-us-congress-spy-scandal-6594841",
+          "title": "Nvidia's Huang faces US Congress grilling over spy scandal",
+          "published": "2026-12-01T02:27:31+00:00"
         },
         {
           "source": "The Hindu",
@@ -288,64 +288,52 @@
           "published": "2026-12-01T01:37:18+00:00"
         }
       ],
-      "consensus": 4.0
-    },
-    {
-      "title": "UN slams likely Israeli 'crimes against humanity' in Lebanon",
-      "url": "https://www.france24.com/en/video/20261201-un-slams-likely-israeli-crimes-against-humanity-in-lebanon",
-      "source": "France24",
-      "published": "2026-12-01T12:17:37+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
-          "title": "UN accuses Israel of likely 'crimes against humanity' in Lebanon",
-          "published": "2026-12-01T10:27:37+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3376431/un-finds-likely-israeli-war-crimes-and-crimes-against-humanity-lebanon-war",
-          "title": "UN finds likely Israeli war crimes and crimes against humanity in Lebanon war",
-          "published": "2026-12-01T09:32:02+00:00"
-        }
-      ],
       "consensus": 3.5
     },
     {
-      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-01T12:57:05+00:00",
-      "score": 3,
+      "title": "Israel's Eisenkot agrees coalition deal in key step to ousting Netanyahu",
+      "url": "https://www.france24.com/en/video/20261201-israel-s-eisenkot-agrees-coalition-deal-in-key-step-to-ousting-netanyahu",
+      "source": "France24",
+      "published": "2026-12-01T14:07:39+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "El País",
-          "url": "https://english.elpais.com/international/2026-12-01/xi-jinping-welcomes-kim-jong-un-in-beijing-for-the-first-state-visit-by-a-north-korean-leader-in-44-years.html",
-          "title": "Xi Jinping welcomes Kim Jong-un in Beijing for the first state visit by a North Korean leader in 44 years",
-          "published": "2026-12-01T12:54:52+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
-          "title": "North Korean leader Kim Jong-un to head to China on state visit",
-          "published": "2026-11-30T05:20:22+00:00"
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-01/israeli-coalition-deal-eisenkot/107449526",
+          "title": "Eisenkot moves closer to ousting Netanyahu with key coalition deal",
+          "published": "2026-12-01T12:58:52+00:00"
         }
       ],
-      "consensus": 3.0
+      "consensus": 2.5
     },
     {
-      "title": "Scenes from Estonia's border with Russia as all crossings shut down",
-      "url": "https://www.euronews.com/2026/12/01/scenes-from-estonias-border-with-russia-as-all-crossings-shut-down",
-      "source": "Euronews",
-      "published": "2026-12-01T13:48:39+00:00",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-01T13:46:27+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
-          "title": "Why is Estonia closing all border crossings with Russia?",
-          "published": "2026-12-01T10:03:04+00:00"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
+          "title": "Israeli settlers set fire to three churches in West Bank",
+          "published": "2026-12-01T12:00:20+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "UK residence in Kyiv struck by shrapnel from Russian attack",
+      "url": "https://www.politico.eu/article/uk-residence-kyiv-struck-by-russian-attack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-01T13:33:32+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376439/russia-launches-drones-ukraine-zelensky-warns-ballistic-missile-threat",
+          "title": "UK summons Russian envoy after Kyiv residence damaged in deadly Ukraine attack",
+          "published": "2026-12-01T09:50:09+00:00"
         }
       ],
       "consensus": 2.5
@@ -373,14 +361,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-01T09:58:55+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/01/us-judge-pauses-scheduled-firing-squad-execution-of-fort-hood-shooter",
-          "title": "US judge pauses scheduled firing-squad execution of Fort Hood shooter",
-          "published": "2026-12-01T04:26:16+00:00"
-        },
         {
           "source": "MercoPress",
           "url": "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
@@ -394,35 +376,13 @@
           "published": "2026-12-01T02:03:03+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-planned-execution-of-fort-hood-military-base-shooter/article71762925.ece",
-          "title": "We are a nation of laws: U.S. Judge pauses planned execution of Fort Hood shooter",
-          "published": "2026-11-30T23:55:35+00:00"
-        }
-      ],
-      "consensus": 6.0
-    },
-    {
-      "title": "US postpones execution of Fort Hood shooter Nidal Hasan",
-      "url": "https://www.france24.com/en/video/20261201-us-postpones-execution-of-fort-hood-shooter-nidal-hasan",
-      "source": "France24",
-      "published": "2026-12-01T10:58:13+00:00",
-      "score": 3,
-      "other_sources": [
-        {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492?cmp=rss",
           "title": "U.S. judge temporarily halts firing squad execution of Fort Hood shooter Nidal Hasan",
           "published": "2026-11-30T22:38:40+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/nidal-hasan-execution-us-army-fort-shooter-6593741",
-          "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-          "published": "2026-11-30T19:12:00+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 5.0
     },
     {
       "title": "Canada detects suspected AI-assisted cyberattack and warns some services could go offline",
@@ -469,26 +429,26 @@
       "consensus": 4.0
     },
     {
-      "title": "Bus on school trip plunges into Myanmar ravine, killing 24 students and staff",
-      "url": "https://www.cbc.ca/news/world/myanmar-bus-crash-students-9.7441414?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-11-30T09:41:04+00:00",
+      "title": "US postpones execution of Fort Hood shooter Nidal Hasan",
+      "url": "https://www.france24.com/en/video/20261201-us-postpones-execution-of-fort-hood-shooter-nidal-hasan",
+      "source": "France24",
+      "published": "2026-12-01T10:58:13+00:00",
       "score": 3,
       "other_sources": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/myanmar-bus-carrying-students-and-teachers-crashes-into-ravine-killing-at-least-24/article71760031.ece",
-          "title": "Myanmar bus carrying students and teachers crashes into ravine, killing at least 24",
-          "published": "2026-11-30T09:19:05+00:00"
+          "url": "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-planned-execution-of-fort-hood-military-base-shooter/article71762925.ece",
+          "title": "We are a nation of laws: U.S. Judge pauses planned execution of Fort Hood shooter",
+          "published": "2026-11-30T23:55:35+00:00"
         },
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/myanmar-bus-carrying-high-school-students-crashes-into-ravine-killing-at-least-24",
-          "title": "Myanmar bus carrying high school students crashes into ravine, killing at least 24",
-          "published": "2026-11-30T08:43:54+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/nidal-hasan-execution-us-army-fort-shooter-6593741",
+          "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+          "published": "2026-11-30T19:12:00+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 3.5
     },
     {
       "title": "Australia imposes $1,000 onshore visa fee to curb migration, visa overstays",
@@ -513,33 +473,17 @@
       "consensus": 3.0
     },
     {
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-01T13:35:22+00:00",
+      "title": "UN slams likely Israeli 'crimes against humanity' in Lebanon",
+      "url": "https://www.france24.com/en/video/20261201-un-slams-likely-israeli-crimes-against-humanity-in-lebanon",
+      "source": "France24",
+      "published": "2026-12-01T12:17:37+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/nvidia-huang-us-congress-spy-scandal-6594841",
-          "title": "Nvidia's Huang faces US Congress grilling over spy scandal",
-          "published": "2026-12-01T02:27:31+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "North Korea’s Kim Jong-un receives grand welcome for first state visit to China",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376466/north-koreas-kim-jong-un-receives-grand-welcome-first-state-visit-china",
-      "source": "SCMP",
-      "published": "2026-12-01T12:51:44+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-          "published": "2026-11-30T09:54:00+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376431/un-finds-likely-israeli-war-crimes-and-crimes-against-humanity-lebanon-war",
+          "title": "UN finds likely Israeli war crimes and crimes against humanity in Lebanon war",
+          "published": "2026-12-01T09:32:02+00:00"
         }
       ],
       "consensus": 2.5
@@ -556,22 +500,6 @@
           "url": "https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432",
           "title": "'Slopaganda' named Oxford's 2026 word of the year",
           "published": "2026-12-01T05:13:21+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "China and North Korea to 'strengthen cooperation' after state visit",
-      "url": "https://www.abc.net.au/news/2026-12-01/kim-jong-un-visits-china-for-first-state-visit/107449288",
-      "source": "ABC Australia",
-      "published": "2026-12-01T11:39:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261201-status-and-an-economic-lifeline-north-korea-s-kim-meets-xi-on-china-state-visit",
-          "title": "'Status and an economic lifeline': North Korea's Kim meets Xi on China state visit",
-          "published": "2026-12-01T10:54:44+00:00"
         }
       ],
       "consensus": 2.5
@@ -641,22 +569,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Chinese man arrested after student pushed to death at Tokyo station",
-      "url": "https://www.euronews.com/2026/12/01/chinese-man-arrested-after-student-pushed-to-death-at-tokyo-station",
-      "source": "Euronews",
-      "published": "2026-12-01T10:26:59+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/woman-fatally-hit-by-train-in-tokyo-man-arrested-for-pushing-her-on-tracks",
-          "title": "Chinese man arrested in Japan over train station death chose stop without barriers",
-          "published": "2026-12-01T00:58:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
       "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
       "source": "Al Jazeera",
@@ -668,22 +580,6 @@
           "url": "https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-world-4025-xml-mrss",
           "title": "Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh",
           "published": "2026-11-30T18:29:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Interpol makes Silver Notice permanent to track criminal assets stashed across borders",
-      "url": "https://www.euronews.com/2026/12/01/interpol-makes-silver-notice-permanent-to-track-criminal-assets-stashed-across-borders",
-      "source": "Euronews",
-      "published": "2026-12-01T09:33:19+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376394/interpol-passes-silver-notice-allowing-criminal-assets-be-traced-across-borders",
-          "title": "Interpol passes ‘silver notice’ allowing criminal assets to be traced across borders",
-          "published": "2026-12-01T06:33:25+00:00"
         }
       ],
       "consensus": 2.5
@@ -721,22 +617,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump 'committed' to Gaza peace plan after Board of Peace talks",
-      "url": "https://www.euronews.com/2026/12/01/trump-committed-to-gaza-peace-plan-after-board-of-peace-talks",
-      "source": "Euronews",
-      "published": "2026-12-01T08:03:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-president-donald-trump-meets-board-of-peace-on-gaza-plan/article71763616.ece",
-          "title": "U.S. President Donald Trump meets ‘Board of Peace’ on Gaza plan",
-          "published": "2026-12-01T02:48:36+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
       "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -764,22 +644,6 @@
           "url": "https://www.independent.co.uk/news/world/americas/lamont-ice-arrest-california-grocery-store-b3094176.html",
           "title": "Video shows ICE drag man out of grocery store as crowd clings to his legs in California",
           "published": "2026-11-30T21:41:41+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Six missing, 15 injured in explosion on Colombian cargo ship",
-      "url": "https://www.thehindu.com/news/international/explosion-on-colombian-cargo-ship/article71763570.ece",
-      "source": "The Hindu",
-      "published": "2026-12-01T01:24:25+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia",
-          "title": "Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia",
-          "published": "2026-11-30T22:01:03+00:00"
         }
       ],
       "consensus": 2.5
@@ -892,6 +756,22 @@
           "url": "https://www.thehindu.com/news/international/white-house-downplays-security-risk-of-jensen-huangs-affair-as-nvidia-ceo-heads-to-capitol-hill/article71759597.ece",
           "title": "White House downplays security risk of Jensen Huang's affair as Nvidia CEO heads to Capitol Hill",
           "published": "2026-11-30T03:09:45+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Bus on school trip plunges into Myanmar ravine, killing 24 students and staff",
+      "url": "https://www.cbc.ca/news/world/myanmar-bus-crash-students-9.7441414?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-11-30T09:41:04+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/myanmar-bus-carrying-students-and-teachers-crashes-into-ravine-killing-at-least-24/article71760031.ece",
+          "title": "Myanmar bus carrying students and teachers crashes into ravine, killing at least 24",
+          "published": "2026-11-30T09:19:05+00:00"
         }
       ],
       "consensus": 2.5
@@ -1025,6 +905,22 @@
       "consensus": 2.0
     },
     {
+      "title": "North Korea’s Kim arrives in Beijing by armored train for state visit",
+      "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit/",
+      "source": "Japan Times",
+      "published": "2026-12-01T08:14:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-arrives-in-beijing-for-his-first-state-visit-to-china",
+          "title": "North Korea’s Kim arrives in Beijing by armoured train for state visit",
+          "published": "2026-12-01T08:00:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Skiing in luxury, Kim’s daughter highlights North Korean wealth divide",
       "url": "https://www.straitstimes.com/asia/east-asia/skiing-in-luxury-kims-daughter-highlights-north-korean-wealth-divide",
       "source": "Straits Times",
@@ -1055,39 +951,119 @@
         }
       ],
       "consensus": 2.0
+    },
+    {
+      "title": "China hosts Taiwan opposition after election setback and repeats call for ‘reunification’",
+      "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/china-taiwan-opposition-reunification/",
+      "source": "Japan Times",
+      "published": "2026-12-01T06:07:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
+          "title": "China hosts Taiwan opposition KMT after election setback, repeats call for ‘reunification’",
+          "published": "2026-11-30T23:52:36+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "French MEP Rima Hassan given six-month suspended sentence over social media post",
+      "url": "https://www.thehindu.com/news/international/french-mep-rima-hassan-given-six-month-suspended-sentence-over-social-media-post/article71763240.ece",
+      "source": "The Hindu",
+      "published": "2026-11-30T23:58:50+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/french-mep-hassan-given-6-month-suspended-sentence-over-social-media-post",
+          "title": "French MEP Hassan given 6-month suspended sentence over social media post",
+          "published": "2026-11-30T11:57:39+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+      "url": "https://www.channelnewsasia.com/world/board-peace-gaza-israel-trump-january-6593611",
+      "source": "CNA",
+      "published": "2026-11-30T18:36:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say/article71762525.ece",
+          "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+          "published": "2026-11-30T18:22:18+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Vietnam court commutes 'thousands' of death sentences, says state media",
+      "url": "https://www.thehindu.com/news/international/vietnam-court-commutes-thousands-of-death-sentences-says-state-media/article71762553.ece",
+      "source": "The Hindu",
+      "published": "2026-11-30T18:25:01+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/top-vietnam-court-commutes-thousands-of-death-sentences-state-media",
+          "title": "Top Vietnam court commutes thousands of death sentences: State media",
+          "published": "2026-11-30T14:15:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Is Russia putting a nuclear weapon in space? That would be a direct violation of international law",
+      "url": "https://www.cbc.ca/news/science/russia-nuclear-weapon-9.7439192?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-11-30T09:00:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/11/24/2026/reports-say-russia-is-prepping-to-launch-a-nuclear-weapon-into-space",
+          "title": "Russia reportedly to launch a nuclear weapon into space",
+          "published": "2026-11-24T12:01:13+00:00"
+        }
+      ],
+      "consensus": 2.0
     }
   ],
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7344.73,
+      "price": 7373.74,
       "currency": "USD",
-      "change": 47.24,
-      "change_percent": 0.65,
+      "change": 29.01,
+      "change_percent": 0.39,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 140.98,
+      "price": 140.9,
       "currency": "GBP",
-      "change": 0.96,
-      "change_percent": 0.69,
+      "change": 0.88,
+      "change_percent": 0.63,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 24479.21,
+      "price": 24534.4,
       "currency": "USD",
-      "change": 349.71,
-      "change_percent": 1.45,
+      "change": 55.19,
+      "change_percent": 0.23,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10763.1,
+      "price": 10773.7,
       "currency": "GBP",
-      "change": 67.94,
-      "change_percent": 0.64,
+      "change": 78.54,
+      "change_percent": 0.73,
       "name": "FTSE 100"
     }
   ],
@@ -1095,34 +1071,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7344.73,
+        "price": 7373.74,
         "currency": "USD",
-        "change": 47.24,
-        "change_percent": 0.65,
+        "change": 29.01,
+        "change_percent": 0.39,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10763.1,
+        "price": 10773.7,
         "currency": "GBP",
-        "change": 67.94,
-        "change_percent": 0.64,
+        "change": 78.54,
+        "change_percent": 0.73,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 50823.73,
+        "price": 50929.35,
         "currency": "USD",
-        "change": 48.79,
-        "change_percent": 0.1,
+        "change": 105.62,
+        "change_percent": 0.21,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24479.21,
+        "price": 24534.4,
         "currency": "USD",
-        "change": 349.71,
-        "change_percent": 1.45,
+        "change": 55.19,
+        "change_percent": 0.23,
         "name": "NASDAQ Composite"
       },
       {
@@ -1135,44 +1111,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25500.68,
+        "price": 25492.95,
         "currency": "EUR",
-        "change": 127.0,
-        "change_percent": 0.5,
+        "change": 119.27,
+        "change_percent": 0.47,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8174.99,
+        "price": 8185.37,
         "currency": "EUR",
-        "change": 24.88,
-        "change_percent": 0.31,
+        "change": 35.26,
+        "change_percent": 0.43,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3675.4,
+        "price": 3669.8,
         "currency": "USD",
-        "change": 9.6,
-        "change_percent": 0.26,
+        "change": 4.0,
+        "change_percent": 0.11,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.98,
+        "price": 43.87,
         "currency": "USD",
-        "change": 0.55,
-        "change_percent": 1.28,
+        "change": 0.45,
+        "change_percent": 1.03,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 90.97,
+        "price": 91.29,
         "currency": "USD",
-        "change": 3.01,
-        "change_percent": 3.42,
+        "change": 3.33,
+        "change_percent": 3.79,
         "name": "Brent Crude"
       },
       {
@@ -1180,7 +1156,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.1,
+        "change_percent": 0.06,
         "name": "EUR/USD"
       },
       {
@@ -1188,7 +1164,7 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.06,
+        "change_percent": -0.05,
         "name": "GBP/USD"
       },
       {
@@ -1196,73 +1172,73 @@
         "price": 159.91,
         "currency": "JPY",
         "change": 0.36,
-        "change_percent": 0.23,
+        "change_percent": 0.22,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 60366.81,
+        "price": 60222.29,
         "currency": "USD",
-        "change": 824.8,
-        "change_percent": 1.39,
+        "change": 680.28,
+        "change_percent": 1.14,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 487.2,
+        "price": 483.89,
         "currency": "USD",
-        "change": -5.65,
-        "change_percent": -1.15,
+        "change": -3.31,
+        "change_percent": -0.68,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 354.0,
+        "price": 349.73,
         "currency": "USD",
-        "change": -4.54,
-        "change_percent": -1.27,
+        "change": -4.27,
+        "change_percent": -1.21,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 152.55,
+        "price": 157.96,
         "currency": "USD",
-        "change": 2.06,
-        "change_percent": 1.37,
+        "change": 5.41,
+        "change_percent": 3.55,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 295.16,
+        "price": 296.31,
         "currency": "USD",
-        "change": 20.2,
-        "change_percent": 7.35,
+        "change": 1.15,
+        "change_percent": 0.39,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 258.74,
+        "price": 253.14,
         "currency": "USD",
-        "change": 4.62,
-        "change_percent": 1.82,
+        "change": -5.6,
+        "change_percent": -2.16,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 413.73,
+        "price": 417.24,
         "currency": "USD",
-        "change": 13.73,
-        "change_percent": 3.43,
+        "change": 3.5,
+        "change_percent": 0.85,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 633.47,
+        "price": 637.65,
         "currency": "USD",
-        "change": 4.51,
-        "change_percent": 0.72,
+        "change": 4.18,
+        "change_percent": 0.66,
         "name": "Meta"
       }
     ]
@@ -1375,22 +1351,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
-          "url": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
-          "published": "2026-12-01T12:54:56+00:00",
-          "snippet": "One of the biggest industry players resists ‘disproportionate costs’ despite being vocal on climate change"
+          "title": "UN finds evidence of Israeli war crimes in Lebanon",
+          "url": "https://www.ft.com/content/06e46ca3-3c4e-401a-9cf4-45ff7f5fa4ee?syn-25a6b1a6=1",
+          "published": "2026-12-01T14:17:29+00:00",
+          "snippet": "Israel dismisses results of inquiry that finds lethal drone strikes deliberately targeted Red Cross paramedics and ambulances"
         },
         {
-          "title": "Trump and Huang can’t save each other",
-          "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
-          "published": "2026-12-01T12:38:55+00:00",
-          "snippet": "Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America"
+          "title": "Modi wins vote to expand India’s parliament as opposition cries foul",
+          "url": "https://www.ft.com/content/53e8a407-447d-48aa-9bee-55e70f3f940f?syn-25a6b1a6=1",
+          "published": "2026-12-01T14:15:55+00:00",
+          "snippet": "Contentious plan to redraw constituency boundaries sparks fears of gerrymandering"
         },
         {
-          "title": "ECB warns Giorgia Meloni’s government over bank tax plans",
-          "url": "https://www.ft.com/content/b2a3df64-4d18-4838-b6c2-ab3b36787892?syn-25a6b1a6=1",
-          "published": "2026-12-01T12:36:08+00:00",
-          "snippet": "Prime minister’s ruling coalition wants to increase the corporation tax rate for financial institutions in its final budget before next year’s general election"
+          "title": "Huang to be grilled by Congress over affair with suspected spy",
+          "url": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1",
+          "published": "2026-12-01T14:00:02+00:00",
+          "snippet": "Also in today’s newsletter, is America’s fracking boom over?"
         }
       ]
     },
@@ -1400,7 +1376,13 @@
       "column": "global",
       "entries": [
         {
-          "title": "What ‘Mindfulness’ Gets Wrong",
+          "title": "Congress Is Trying to Turn America Into Texas",
+          "url": "https://www.theatlantic.com/ideas/2026/12/baaja-permitting-reform-bureaucracy/689609/?utm_source=feed",
+          "published": "2026-12-01T14:30:00+00:00",
+          "snippet": "And that’s a good thing for environmentalists."
+        },
+        {
+          "title": "What ‘Mindfulness’ Misses",
           "url": "https://www.theatlantic.com/ideas/2026/12/meditation-mindfulness-wellness-problem/689525/?utm_source=feed",
           "published": "2026-12-01T14:00:00+00:00",
           "snippet": "Go ahead, let your mind wander."
@@ -1410,12 +1392,6 @@
           "url": "https://www.theatlantic.com/politics/2026/12/peace-corps-tech-ai/689605/?utm_source=feed",
           "published": "2026-12-01T13:00:00+00:00",
           "snippet": "The Trump administration wants volunteers to become global ambassadors for American tech."
-        },
-        {
-          "title": "<em>Pitchfork</em> Still Matters",
-          "url": "https://www.theatlantic.com/magazine/2027/01/pitchfork-music-criticism/689410/?utm_source=feed",
-          "published": "2026-12-01T13:00:00+00:00",
-          "snippet": "Why music lovers can’t resist its purple praise and red-hot pans."
         }
       ]
     },
@@ -1498,16 +1474,24 @@
   "web": {
     "tech": [
       {
+        "title": "[Django] Welcome Our Executive Director",
+        "url": "https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/",
+        "comments_url": "https://lobste.rs/s/1h3yet/django_welcome_our_executive_director",
+        "score": 0,
+        "source": "Lobste.rs",
+        "published": "2026-12-01T14:10:06.610000+00:00"
+      },
+      {
         "title": "Advent of Code 2026",
         "url": "https://adventofcode.com/2026",
-        "score": 30,
+        "score": 119,
         "source": "Hacker News",
         "published": "2026-12-01T13:47:57+00:00"
       },
       {
         "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
         "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-        "score": 10,
+        "score": 64,
         "source": "Hacker News",
         "published": "2026-12-01T13:36:15+00:00"
       },
@@ -1515,14 +1499,14 @@
         "title": "“…and the proof is checked in Lean”",
         "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
         "comments_url": "https://lobste.rs/s/bmrool/proof_is_checked_lean",
-        "score": 12,
+        "score": 16,
         "source": "Lobste.rs",
         "published": "2026-12-01T12:26:10.113000+00:00"
       },
       {
         "title": "Squashfs: Fix a lot of AI issues and AI style issues",
         "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-        "score": 130,
+        "score": 149,
         "source": "Hacker News",
         "published": "2026-12-01T12:13:00+00:00"
       },
@@ -1537,49 +1521,42 @@
       {
         "title": "Baggins End",
         "url": "https://www.bagginsend.net/",
-        "score": 27,
+        "score": 33,
         "source": "Hacker News",
         "published": "2026-12-01T11:48:09+00:00"
       },
       {
         "title": "Show HN: A GUI for polishing the text your coding agent writes",
         "url": "https://draftmux.raine.dev/",
-        "score": 73,
+        "score": 88,
         "source": "Hacker News",
         "published": "2026-12-01T11:29:50+00:00"
       },
       {
         "title": "Goals don't work. Rely on your values",
         "url": "https://adam.ci/train/goals-do-not-work/",
-        "score": 80,
+        "score": 103,
         "source": "Hacker News",
         "published": "2026-12-01T11:00:09+00:00"
       },
       {
-        "title": "Hetzner Inference API",
-        "url": "https://www.hetzner.com/ai/inference-api/",
-        "score": 316,
-        "source": "Hacker News",
-        "published": "2026-12-01T08:51:47+00:00"
-      },
-      {
         "title": "Bob's Company",
         "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-        "score": 290,
+        "score": 311,
         "source": "Hacker News",
         "published": "2026-12-01T08:46:34+00:00"
       },
       {
         "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
         "url": "https://blog.cloudflare.com/open-clairic/",
-        "score": 220,
+        "score": 228,
         "source": "Hacker News",
         "published": "2026-12-01T03:08:58+00:00"
       },
       {
         "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
         "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-        "score": 232,
+        "score": 245,
         "source": "Hacker News",
         "published": "2026-12-01T00:50:51+00:00"
       },
@@ -1587,21 +1564,21 @@
         "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
         "url": "https://cirg.org/statements/1/",
         "comments_url": "https://lobste.rs/s/zoulel/initial_assessment_anthropic_s_findings",
-        "score": 18,
+        "score": 19,
         "source": "Lobste.rs",
         "published": "2026-11-30T23:04:07.400000+00:00"
       },
       {
         "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
         "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-        "score": 526,
+        "score": 539,
         "source": "Hacker News",
         "published": "2026-11-30T22:58:26+00:00"
       },
       {
         "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
         "url": "https://cirg.org/statements/1/",
-        "score": 723,
+        "score": 733,
         "source": "Hacker News",
         "published": "2026-11-30T22:55:32+00:00"
       }

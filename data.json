@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-02T12:01:10.998135+00:00",
+  "last_updated": "2026-12-02T12:30:59.377862+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 303
+      "ms": 307
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 426
+      "ms": 219
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 273
+      "ms": 128
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 418
+      "ms": 90
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 367
+      "ms": 747
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 208
+      "ms": 174
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 695
+      "ms": 130
     },
     "El País": {
       "ok": true,
       "count": 62,
       "error": null,
-      "ms": 523
+      "ms": 292
     },
     "Euronews": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 110
+      "ms": 44
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 1153
+      "ms": 114
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 347
+      "ms": 427
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 227
+      "ms": 410
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 115
+      "ms": 87
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 242
+      "ms": 339
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 76
+      "ms": 101
     },
     "RNZ": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 566
+      "ms": 140
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 815
+      "ms": 765
     },
     "Semafor": {
       "ok": true,
-      "count": 216,
+      "count": 218,
       "error": null,
-      "ms": 718
+      "ms": 846
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 581
+      "ms": 737
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 339
+      "ms": 173
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3160
+      "ms": 3217
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 338
+      "ms": 226
     },
     "The Independent": {
       "ok": true,
-      "count": 96,
+      "count": 93,
       "error": null,
-      "ms": 270
+      "ms": 232
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 254
+      "ms": 232
     }
   },
   "breaking": [
@@ -279,6 +279,22 @@
       "consensus": 3.5
     },
     {
+      "title": "Pope Leo condemns ‘racist’ settler attacks on Palestinian churches",
+      "url": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-02T11:56:59+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports",
+          "title": "Pope condemns 'racist' Israeli settler attacks on Christian churches in occupied West Bank",
+          "published": "2026-12-02T06:52:49+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "China and North Korea draw closer as leaders pledge deeper cooperation",
       "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
       "source": "Euronews",
@@ -290,22 +306,6 @@
           "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
           "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
           "published": "2026-12-02T10:22:26+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "How Donald Trump and Pete Hegseth derailed Fort Hood shooter Nidal Hasan’s firing squad execution",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/nidal-hasan-military-execution-paused-b3095318.html",
-      "source": "The Independent",
-      "published": "2026-12-02T11:22:20+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "Judge halts firing squad execution of Fort Hood gunman",
-          "published": "2026-12-01T04:00:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -327,17 +327,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Pope slams ‘racist’ attacks on churches in West Bank",
-      "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
-      "source": "The Hindu",
-      "published": "2026-12-02T10:33:12+00:00",
+      "title": "Iranian drone that killed six soldiers in Kuwait evaded US defences, Army inquiry says",
+      "url": "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
+      "source": "Euronews",
+      "published": "2026-12-02T10:22:45+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports",
-          "title": "Pope condemns 'racist' Israeli settler attacks on Christian churches in occupied West Bank",
-          "published": "2026-12-02T06:52:49+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says/article71768004.ece",
+          "title": "Iranian drone that killed 6 soldiers in Kuwait evaded U.S. defences, Army inquiry says",
+          "published": "2026-12-02T05:59:13+00:00"
         }
       ],
       "consensus": 2.5
@@ -391,34 +391,6 @@
       "consensus": 8.0
     },
     {
-      "title": "Who is accompanying North Korean leader Kim Jong Un on his state visit to China?",
-      "url": "https://www.straitstimes.com/asia/who-is-accompanying-north-korean-leader-kim-jong-un-on-his-state-visit-to-china",
-      "source": "Straits Times",
-      "published": "2026-12-02T08:23:36+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-          "title": "North Korea and China pledged closer ties in Kim's first state visit",
-          "published": "2026-12-02T05:04:02+00:00"
-        },
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
-          "title": "Kim Jong Un arrives in Beijing for first state visit to China",
-          "published": "2026-12-01T16:05:35+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
-          "title": "North Korea's Kim Jong-un arrives in Beijing for his first state visit to China",
-          "published": "2026-12-01T11:00:41+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
       "title": "Israeli settler attacks on West Bank churches spark outcry",
       "url": "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/",
       "source": "Japan Times",
@@ -445,6 +417,28 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Who is accompanying North Korean leader Kim Jong Un on his state visit to China?",
+      "url": "https://www.straitstimes.com/asia/who-is-accompanying-north-korean-leader-kim-jong-un-on-his-state-visit-to-china",
+      "source": "Straits Times",
+      "published": "2026-12-02T08:23:36+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "published": "2026-12-02T05:04:02+00:00"
+        },
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
+          "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+          "published": "2026-12-01T16:05:35+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "Michael Caine, two-time Oscar-winning British actor, dies at 93",
@@ -486,28 +480,6 @@
           "url": "https://www.channelnewsasia.com/business/nvidia-jensen-huang-accused-willful-blindness-us-congress-6597131",
           "title": "Nvidia's Jensen Huang accused of 'willful blindness' after US Congress grilling",
           "published": "2026-12-02T03:35:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
-      "url": "https://www.channelnewsasia.com/world/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-6597926",
-      "source": "CNA",
-      "published": "2026-12-02T08:01:41+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss",
-          "title": "Papua New Guinea rejects Bougainville’s bid for independence",
-          "published": "2026-12-02T04:50:35+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid",
-          "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
-          "published": "2026-12-02T02:22:42+00:00"
         }
       ],
       "consensus": 3.5
@@ -590,22 +562,6 @@
           "url": "https://www.thehindu.com/news/international/lebanon-government-hardens-stance-on-hezbollah-despite-street-protests/article71767683.ece",
           "title": "Lebanon government hardens stance on Hezbollah despite street protests",
           "published": "2026-12-02T08:15:11+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Iranian drone that killed six soldiers in Kuwait evaded US defences, Army inquiry says",
-      "url": "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
-      "source": "Euronews",
-      "published": "2026-12-02T10:22:45+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says/article71768004.ece",
-          "title": "Iranian drone that killed 6 soldiers in Kuwait evaded U.S. defences, Army inquiry says",
-          "published": "2026-12-02T05:59:13+00:00"
         }
       ],
       "consensus": 2.5
@@ -723,6 +679,22 @@
       "consensus": 2.5
     },
     {
+      "title": "North Korea's leader Kim Jong-un arrives in Beijing for historic state visit",
+      "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
+      "source": "Euronews",
+      "published": "2026-12-01T11:31:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
+          "title": "North Korea's Kim Jong-un arrives in Beijing for his first state visit to China",
+          "published": "2026-12-01T11:00:41+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "French court upholds Sarkozy jail term over Libya financing",
       "url": "http://www.africanews.com/2026/11/30/french-court-upholds-sarkozy-jail-term-over-libya-financing/",
       "source": "Africanews",
@@ -801,6 +773,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "China holds air patrols in East China Sea in response to Japan",
+      "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/patrols-east-china-sea/",
+      "source": "Japan Times",
+      "published": "2026-12-02T11:58:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/chinas-military-says-it-conducted-combat-readiness-air-patrols-over-east-china-sea",
+          "title": "China’s military says it conducted combat readiness air patrols over East China Sea",
+          "published": "2026-12-02T11:27:52+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Rubio warns of growing threat of Ukraine war spilling over",
@@ -899,6 +887,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
+      "url": "https://www.channelnewsasia.com/world/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-6597926",
+      "source": "CNA",
+      "published": "2026-12-02T08:01:41+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid",
+          "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
+          "published": "2026-12-02T02:22:42+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Japan enacts law allowing police to remotely access criminal groups’ devices",
       "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/japan-police-remote-analysis/",
       "source": "Japan Times",
@@ -958,22 +962,6 @@
           "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376508/thai-court-upholds-acquittal-thaksin-shinawatra-royal-insult-case",
           "title": "Thai court upholds acquittal of Thaksin Shinawatra in royal insult case",
           "published": "2026-12-02T02:48:30+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Thailand readies glittering crematorium for former queen",
-      "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/thailand-crematorium-former-queen/",
-      "source": "Japan Times",
-      "published": "2026-12-02T03:13:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/thailand-readies-glittering-crematorium-for-former-queen",
-          "title": "Thailand readies glittering crematorium for former queen",
-          "published": "2026-12-01T11:50:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -1043,19 +1031,19 @@
       "consensus": 1.5
     },
     {
-      "title": "Mexico's role in the AI supply chain grows as tech exports surge",
-      "url": "https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge",
-      "source": "Semafor",
-      "published": "2026-12-02T12:00:15+00:00",
+      "title": "The case for a 5-way summit at the G20 in Miami",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3376375/case-5-way-summit-g20-miami",
+      "source": "SCMP",
+      "published": "2026-12-02T12:30:08+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Chinese intelligence agency warns foreign spies are trying to recruit people online",
-      "url": "https://www.scmp.com/news/china/politics/article/3376559/chinese-intelligence-agency-warns-foreign-spies-are-trying-recruit-people-online",
-      "source": "SCMP",
-      "published": "2026-12-02T12:00:10+00:00",
+      "title": "Modi charts path to 2029 vote with sweeping electoral overhaul in India",
+      "url": "https://www.straitstimes.com/asia/modi-charts-path-to-2029-vote-with-sweeping-electoral-overhaul-in-india",
+      "source": "Straits Times",
+      "published": "2026-12-02T12:28:21+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1072,10 +1060,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 141.26,
+      "price": 141.4,
       "currency": "GBP",
-      "change": -0.24,
-      "change_percent": -0.17,
+      "change": -0.1,
+      "change_percent": -0.07,
       "name": "FTSE All-World ETF"
     },
     {
@@ -1088,10 +1076,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 10850.24,
+      "price": 10857.46,
       "currency": "GBP",
-      "change": 64.85,
-      "change_percent": 0.6,
+      "change": 72.07,
+      "change_percent": 0.67,
       "name": "FTSE 100"
     }
   ],
@@ -1107,10 +1095,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 10850.24,
+        "price": 10857.46,
         "currency": "GBP",
-        "change": 64.85,
-        "change_percent": 0.6,
+        "change": 72.07,
+        "change_percent": 0.67,
         "name": "FTSE 100"
       },
       {
@@ -1139,44 +1127,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25692.85,
+        "price": 25715.58,
         "currency": "EUR",
-        "change": 134.05,
-        "change_percent": 0.52,
+        "change": 156.78,
+        "change_percent": 0.61,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8302.72,
+        "price": 8307.38,
         "currency": "EUR",
-        "change": 85.03,
-        "change_percent": 1.03,
+        "change": 89.69,
+        "change_percent": 1.09,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3659.9,
+        "price": 3663.4,
         "currency": "USD",
-        "change": 32.2,
-        "change_percent": 0.89,
+        "change": 35.7,
+        "change_percent": 0.98,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 44.09,
+        "price": 44.12,
         "currency": "USD",
-        "change": 0.81,
-        "change_percent": 1.88,
+        "change": 0.85,
+        "change_percent": 1.96,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 96.2,
+        "price": 96.39,
         "currency": "USD",
-        "change": 1.41,
-        "change_percent": 1.49,
+        "change": 1.6,
+        "change_percent": 1.69,
         "name": "Brent Crude"
       },
       {
@@ -1184,7 +1172,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.12,
+        "change_percent": 0.06,
         "name": "EUR/USD"
       },
       {
@@ -1192,23 +1180,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.11,
+        "change_percent": 0.08,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.41,
+        "price": 161.37,
         "currency": "JPY",
-        "change": 0.63,
-        "change_percent": 0.39,
+        "change": 0.6,
+        "change_percent": 0.37,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 59957.06,
+        "price": 59950.0,
         "currency": "USD",
-        "change": 324.61,
-        "change_percent": 0.54,
+        "change": 317.55,
+        "change_percent": 0.53,
         "name": "Bitcoin"
       }
     ],
@@ -1379,6 +1367,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Lack of AI stocks helps London’s FTSE 100 outpace Wall Street",
+          "url": "https://www.ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0?syn-25a6b1a6=1",
+          "published": "2026-12-02T11:56:08+00:00",
+          "snippet": "UK index beats S&P 500 and Nasdaq 100 over five years thanks to high dividend yields and low weighting in tech"
+        },
+        {
           "title": "No threat from suspicious package found at UK-US military base, says MoD",
           "url": "https://www.ft.com/content/d7efe0f5-1c48-4be9-a1b0-90378bf705b5?syn-25a6b1a6=1",
           "published": "2026-12-02T11:22:24+00:00",
@@ -1389,12 +1383,6 @@
           "url": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
           "published": "2026-12-02T11:17:40+00:00",
           "snippet": "Chip group’s general counsel faces questions over Jensen Huang’s affairs and suspected chip smuggling by Nvidia customers"
-        },
-        {
-          "title": "In Paris, leftwing economists feel they are winning the battle",
-          "url": "https://www.ft.com/content/091616f2-1584-438d-8c47-8c7a485a0833",
-          "published": "2026-12-02T11:14:00+00:00",
-          "snippet": "The first Summit Against International Oligarchy was an upbeat affair with calls for media protection, wealth taxes and deprivatised AI ownership"
         }
       ]
     },
@@ -1404,7 +1392,13 @@
       "column": "global",
       "entries": [
         {
-          "title": "The Weird Thing About San Francisco's Hottest Start-Ups",
+          "title": "The YouTube Agnostic Who Takes God Seriously",
+          "url": "https://www.theatlantic.com/culture/2026/12/alex-oconnor-youtube/689613/?utm_source=feed",
+          "published": "2026-12-02T12:30:00+00:00",
+          "snippet": "Alex O’Connor used to be a brash skeptic. Now he’s asking sincere-sounding questions—and gaining a lot more followers."
+        },
+        {
+          "title": "The Weird Thing About San Francisco’s Hottest Start-Ups",
           "url": "https://www.theatlantic.com/technology/2026/12/fake-start-ups/689603/?utm_source=feed",
           "published": "2026-12-02T12:00:00+00:00",
           "snippet": "The AI industry is investing big in fiction."
@@ -1414,12 +1408,6 @@
           "url": "https://www.theatlantic.com/newsletters/2026/12/trumps-name-change-obsession-super-intelligence/689617/?utm_source=feed",
           "published": "2026-12-01T23:12:00+00:00",
           "snippet": "His commitment to calling it super intelligence won’t change the trajectory of the technology."
-        },
-        {
-          "title": "The Problem Netanyahu’s Departure Won’t Solve",
-          "url": "https://www.theatlantic.com/ideas/2026/12/israel-government-eisenkot-netanyahu/689615/?utm_source=feed",
-          "published": "2026-12-01T20:42:00+00:00",
-          "snippet": "Israel’s new government will have to break some of its promises."
         }
       ]
     },
@@ -1512,16 +1500,9 @@
       {
         "title": "Show HN: Code like a Viking (Hávamál programming language)",
         "url": "https://joisig.com/code-like-a-viking",
-        "score": 4,
+        "score": 8,
         "source": "Hacker News",
         "published": "2026-12-02T10:27:45+00:00"
-      },
-      {
-        "title": "I'm tired of being around smokers – Xetera",
-        "url": "https://xetera.dev/article/tired-of-smokers",
-        "score": 9,
-        "source": "Hacker News",
-        "published": "2026-12-02T10:22:11+00:00"
       },
       {
         "title": "The Cabinet of Keyboard Curiosities",
@@ -1534,7 +1515,7 @@
       {
         "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
         "url": "https://deepmind.google/models/gemma/cellgemma/",
-        "score": 195,
+        "score": 224,
         "source": "Hacker News",
         "published": "2026-12-02T08:41:23+00:00"
       },
@@ -1542,7 +1523,7 @@
         "title": "Take care redacting WebP images",
         "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
         "comments_url": "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images",
-        "score": 25,
+        "score": 29,
         "source": "Lobste.rs",
         "published": "2026-12-02T07:16:08.667000+00:00"
       },
@@ -1565,7 +1546,7 @@
       {
         "title": "TinyGo 0.45.0",
         "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-        "score": 194,
+        "score": 202,
         "source": "Hacker News",
         "published": "2026-12-02T03:49:59+00:00"
       },
@@ -1573,14 +1554,14 @@
         "title": "Hare 0.26.3 released",
         "url": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released/",
         "comments_url": "https://lobste.rs/s/ilslmt/hare_0_26_3_released",
-        "score": 20,
+        "score": 21,
         "source": "Lobste.rs",
         "published": "2026-12-02T03:05:05.955000+00:00"
       },
       {
         "title": "OpenMono: The open-source mono font",
         "url": "https://openmono.com/",
-        "score": 216,
+        "score": 231,
         "source": "Hacker News",
         "published": "2026-12-02T02:50:06+00:00"
       },
@@ -1595,14 +1576,14 @@
       {
         "title": "Code-driven AI illustrations are more useful than images from image models",
         "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-        "score": 265,
+        "score": 283,
         "source": "Hacker News",
         "published": "2026-12-02T01:56:11+00:00"
       },
       {
         "title": "Finding your ISP router's credentials",
         "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
-        "score": 158,
+        "score": 172,
         "source": "Hacker News",
         "published": "2026-12-02T00:08:29+00:00"
       },
@@ -1613,6 +1594,14 @@
         "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-02T00:02:31.885000+00:00"
+      },
+      {
+        "title": "Langium is an open source language engineering tool with first-class support for the Language Server Protocol",
+        "url": "https://langium.org/",
+        "comments_url": "https://lobste.rs/s/1gxnep/langium_is_open_source_language",
+        "score": 4,
+        "source": "Lobste.rs",
+        "published": "2026-12-01T23:47:55.769000+00:00"
       }
     ],
     "reddit": [

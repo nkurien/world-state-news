@@ -1,153 +1,187 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-02T22:01:02.874097+00:00",
+  "last_updated": "2026-12-02T22:30:53.627978+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 271
+      "ms": 277
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 214
+      "ms": 319
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 240
+      "ms": 281
     },
     "BBC News": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "ms": 260
+      "ms": 330
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 170
+      "ms": 286
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 192
+      "ms": 94
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 546
+      "ms": 501
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 282
+      "ms": 361
     },
     "Euronews": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 152
+      "ms": 181
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 240
+      "ms": 115
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 297
+      "ms": 310
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 271
+      "ms": 252
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 172
+      "ms": 157
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 484
+      "ms": 153
     },
     "RFI English": {
       "ok": true,
       "count": 23,
       "error": null,
-      "ms": 222
+      "ms": 191
     },
     "RNZ": {
       "ok": true,
       "count": 40,
       "error": null,
-      "ms": 208
+      "ms": 365
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 622
+      "ms": 615
     },
     "Semafor": {
       "ok": true,
       "count": 232,
       "error": null,
-      "ms": 436
+      "ms": 545
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 463
+      "ms": 586
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 218
+      "ms": 212
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3099
+      "ms": 3198
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 162
+      "ms": 258
     },
     "The Independent": {
       "ok": true,
-      "count": 87,
+      "count": 85,
       "error": null,
-      "ms": 134
+      "ms": 132
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 130
+      "ms": 237
     }
   },
   "breaking": [
+    {
+      "title": "North Korean leader Kim visits Tianjin in China, KCNA reports",
+      "url": "https://www.straitstimes.com/asia/north-korean-leader-kim-visits-tianjin-in-china-kcna-reports",
+      "source": "Straits Times",
+      "published": "2026-12-02T22:08:56+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/xi-jinping-south-korea-chinese-kim-jong-un-russia-b3095530.html",
+          "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
+          "published": "2026-12-02T15:06:12+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "published": "2026-12-02T05:04:02+00:00"
+        },
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
+          "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+          "published": "2026-12-01T16:05:35+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
+          "title": "North Korea's Kim Jong-un arrives in Beijing for his first state visit to China",
+          "published": "2026-12-01T11:00:41+00:00"
+        }
+      ],
+      "consensus": 6.0
+    },
     {
       "title": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
       "url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714",
@@ -188,28 +222,6 @@
           "url": "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
           "title": "Heavy rain floods tents of displaced Palestinian families in Gaza Strip",
           "published": "2026-12-02T16:19:25+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "King Charles speaks out against Israeli settler attacks on churches",
-      "url": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-02T19:03:13+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944?cmp=rss",
-          "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
-          "published": "2026-12-02T17:53:24+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
-          "title": "Pope slams ‘racist’ attacks on churches in West Bank",
-          "published": "2026-12-02T10:33:12+00:00"
         }
       ],
       "consensus": 4.0
@@ -281,39 +293,33 @@
       "consensus": 3.5
     },
     {
-      "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
-      "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
-      "source": "The Hindu",
-      "published": "2026-12-02T19:06:41+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/senate-epstein-files-bill-passes-trump-b3095622.html",
-          "title": "Epstein files bill heads to Trump’s desk after passing in the Senate",
-          "published": "2026-12-02T17:50:41+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
-          "title": "Epstein bill heads to Trump’s desk after unanimous approval by US Senate",
-          "published": "2026-12-02T17:20:29+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Trump threatens to block ‘unfair’ John Wayne Airport name change",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-airport-name-removed-1971-comments-b3095712.html",
-      "source": "The Independent",
-      "published": "2026-12-02T20:07:04+00:00",
+      "title": "US Supreme Court weighs state bans on assault-style rifles",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-02T22:20:42+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/entertainment/john-wayne-airport-name-controversy-9.7443384?cmp=rss",
-          "title": "Orange County drops John Wayne from airport name",
-          "published": "2026-12-01T22:52:25+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-supreme-court-conservatives-sceptical-bans-assault-rifles-6600001",
+          "title": "US Supreme Court conservatives sceptical of bans on assault rifles",
+          "published": "2026-12-02T18:34:54+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Ford recalls 800,000 SUVs after deaths linked to leaking exhaust part",
+      "url": "https://www.cbc.ca/news/world/ford-recall-bronco-sport-escape-suv-exhaust-leak-deaths-9.7445531?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-02T22:08:51+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/ford-recall-carbon-monoxide-exhaust-leak-suvs-b3095488.html",
+          "title": "Ford recalls 800,000 SUVs for carbon monoxide leaks after two deaths",
+          "published": "2026-12-02T15:43:51+00:00"
         }
       ],
       "consensus": 2.5
@@ -355,34 +361,6 @@
       "consensus": 6.5
     },
     {
-      "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
-      "url": "https://www.independent.co.uk/news/world/americas/xi-jinping-south-korea-chinese-kim-jong-un-russia-b3095530.html",
-      "source": "The Independent",
-      "published": "2026-12-02T15:06:12+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/who-is-accompanying-north-korean-leader-kim-jong-un-on-his-state-visit-to-china",
-          "title": "Who is accompanying North Korean leader Kim Jong Un on his state visit to China?",
-          "published": "2026-12-02T08:23:36+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-          "title": "North Korea and China pledged closer ties in Kim's first state visit",
-          "published": "2026-12-02T05:04:02+00:00"
-        },
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
-          "title": "Kim Jong Un arrives in Beijing for first state visit to China",
-          "published": "2026-12-01T16:05:35+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
       "title": "UN accuses Israel of war crimes and possible crimes against humanity in Lebanon",
       "url": "https://www.rfi.fr/en/international/20261201-un-accuses-israel-of-war-crimes-and-possible-crimes-against-humanity-in-lebanon",
       "source": "RFI English",
@@ -411,6 +389,28 @@
       "consensus": 5.0
     },
     {
+      "title": "King Charles speaks out against Israeli settler attacks on churches",
+      "url": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-02T19:03:13+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944?cmp=rss",
+          "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
+          "published": "2026-12-02T17:53:24+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+          "title": "Pope slams ‘racist’ attacks on churches in West Bank",
+          "published": "2026-12-02T10:33:12+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
       "title": "Michael Caine, two-time Oscar-winning British actor, dies at 93",
       "url": "https://en.mercopress.com/2026/12/02/michael-caine-two-time-oscar-winning-british-actor-dies-at-93?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
       "source": "MercoPress",
@@ -433,6 +433,28 @@
       "consensus": 4.0
     },
     {
+      "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
+      "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
+      "source": "The Hindu",
+      "published": "2026-12-02T19:06:41+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/senate-epstein-files-bill-passes-trump-b3095622.html",
+          "title": "Epstein files bill heads to Trump’s desk after passing in the Senate",
+          "published": "2026-12-02T17:50:41+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
+          "title": "Epstein bill heads to Trump’s desk after unanimous approval by US Senate",
+          "published": "2026-12-02T17:20:29+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Jensen Huang’s ‘willful blindness’: US Congress grills Nvidia founder for more than 11 hours",
       "url": "https://english.elpais.com/usa/2026-12-02/jensen-huangs-willful-blindness-us-congress-grills-nvidia-founder-for-more-than-11-hours.html",
       "source": "El País",
@@ -450,28 +472,6 @@
           "url": "https://www.channelnewsasia.com/business/nvidia-jensen-huang-accused-willful-blindness-us-congress-6597131",
           "title": "Nvidia's Jensen Huang accused of 'willful blindness' after US Congress grilling",
           "published": "2026-12-02T03:35:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Xi Jinping pledges closer party ties with North Korea during Kim Jong-un’s historic visit",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376544/xi-jinping-pledges-closer-party-ties-north-korea-during-kim-jong-uns-historic-visit",
-      "source": "SCMP",
-      "published": "2026-12-02T06:32:49+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/xi-gives-north-koreas-kim-a-lavish-welcome-in-beijing-pledges-closer-economic-ties",
-          "title": "China, North Korea agree to tighten ties on ‘historic’ Kim visit: Xi",
-          "published": "2026-12-02T04:16:00+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-          "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
-          "published": "2026-12-01T01:47:24+00:00"
         }
       ],
       "consensus": 3.5
@@ -521,28 +521,6 @@
       "consensus": 3.0
     },
     {
-      "title": "China tested new space weapon in orbit in October",
-      "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
-      "source": "Japan Times",
-      "published": "2026-12-02T08:07:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
-          "title": "China tested new space weapon in orbit in October: report",
-          "published": "2026-12-02T08:05:49+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/china-tested-new-space-weapon-in-orbit-in-october-sources-say",
-          "title": "China tested new space weapon in orbit in October, sources say",
-          "published": "2026-12-01T16:07:36+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
       "title": "US Congress passes a new Epstein files bill. What would it do?",
       "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
       "source": "Al Jazeera",
@@ -554,6 +532,22 @@
           "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-xml-mrss",
           "title": "US Congress seeks further 'Epstein files' release",
           "published": "2026-12-02T19:43:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump threatens to block ‘unfair’ John Wayne Airport name change",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-airport-name-removed-1971-comments-b3095712.html",
+      "source": "The Independent",
+      "published": "2026-12-02T20:07:04+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/entertainment/john-wayne-airport-name-controversy-9.7443384?cmp=rss",
+          "title": "Orange County drops John Wayne from airport name",
+          "published": "2026-12-01T22:52:25+00:00"
         }
       ],
       "consensus": 2.5
@@ -586,22 +580,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
           "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
           "published": "2026-12-02T17:17:36+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "US carmaker Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
-      "url": "https://www.aljazeera.com/news/2026/12/2/us-carmaker-ford-recalls-nearly-800000-suvs-over-carbon-monoxide-risk?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-02T17:38:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/ford-recall-carbon-monoxide-exhaust-leak-suvs-b3095488.html",
-          "title": "Ford recalls 800,000 SUVs for carbon monoxide leaks after two deaths",
-          "published": "2026-12-02T15:43:51+00:00"
         }
       ],
       "consensus": 2.5
@@ -799,22 +777,6 @@
       "consensus": 2.5
     },
     {
-      "title": "North Korea's leader Kim Jong-un arrives in Beijing for historic state visit",
-      "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
-      "source": "Euronews",
-      "published": "2026-12-01T11:31:54+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
-          "title": "North Korea's Kim Jong-un arrives in Beijing for his first state visit to China",
-          "published": "2026-12-01T11:00:41+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Trump 'committed' to Gaza peace plan after Board of Peace talks",
       "url": "https://www.euronews.com/2026/12/01/trump-committed-to-gaza-peace-plan-after-board-of-peace-talks",
       "source": "Euronews",
@@ -850,7 +812,7 @@
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-02T21:41:44+00:00",
+      "published": "2026-12-02T22:23:32+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -1007,6 +969,22 @@
       "consensus": 2.0
     },
     {
+      "title": "China tested new space weapon in orbit in October",
+      "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
+      "source": "Japan Times",
+      "published": "2026-12-02T08:07:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
+          "title": "China tested new space weapon in orbit in October: report",
+          "published": "2026-12-02T08:05:49+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
       "url": "https://www.channelnewsasia.com/world/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-6597926",
       "source": "CNA",
@@ -1034,6 +1012,22 @@
           "url": "https://www.straitstimes.com/asia/east-asia/japan-enacts-law-allowing-police-to-remotely-access-crime-rings-phones",
           "title": "Japan enacts law allowing police to remotely access crime rings’ phones",
           "published": "2026-12-02T04:53:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "North Korea’s Kim tells Xi ties with China are ‘first strategic task’",
+      "url": "https://www.thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece",
+      "source": "The Hindu",
+      "published": "2026-12-02T07:05:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna-says",
+          "title": "Kim tells China’s Xi North Korea’s primary strategic task is boosting their ties, KCNA says",
+          "published": "2026-12-01T22:42:51+00:00"
         }
       ],
       "consensus": 2.0
@@ -1135,26 +1129,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3687.6,
+        "price": 3686.1,
         "currency": "USD",
-        "change": 59.9,
-        "change_percent": 1.65,
+        "change": 58.4,
+        "change_percent": 1.61,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 44.8,
+        "price": 44.74,
         "currency": "USD",
-        "change": 1.52,
-        "change_percent": 3.52,
+        "change": 1.47,
+        "change_percent": 3.39,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 93.03,
+        "price": 93.01,
         "currency": "USD",
-        "change": 0.85,
-        "change_percent": 0.92,
+        "change": 0.83,
+        "change_percent": 0.9,
         "name": "Brent Crude"
       },
       {
@@ -1162,7 +1156,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.18,
+        "change_percent": -0.15,
         "name": "EUR/USD"
       },
       {
@@ -1175,18 +1169,18 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 160.8,
+        "price": 160.79,
         "currency": "JPY",
-        "change": 0.03,
-        "change_percent": 0.02,
+        "change": 0.01,
+        "change_percent": 0.01,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 59132.36,
+        "price": 59251.98,
         "currency": "USD",
-        "change": -500.09,
-        "change_percent": -0.84,
+        "change": -380.47,
+        "change_percent": -0.64,
         "name": "Bitcoin"
       }
     ],
@@ -1357,22 +1351,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+          "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+          "published": "2026-12-02T22:02:02+00:00",
+          "snippet": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat"
+        },
+        {
+          "title": "BlackRock to launch ‘superfund’ to vie for British pensions",
+          "url": "https://www.ft.com/content/a24e5f85-833e-40a5-b527-eeb96e3c6ec0?syn-25a6b1a6=1",
+          "published": "2026-12-02T21:29:25+00:00",
+          "snippet": "New consolidator would compete with North American rivals Apollo and Brookfield"
+        },
+        {
           "title": "US tech stocks fall after Huang’s testimony in Washington",
           "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
           "published": "2026-12-02T21:18:00+00:00",
           "snippet": "Nvidia shares lower following CEO’s admission that chips had been smuggled into China"
-        },
-        {
-          "title": "Flock to cut 28% of workforce as AI ‘surveillance state’ backlash takes toll",
-          "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
-          "published": "2026-12-02T21:15:23+00:00",
-          "snippet": "Start-up says past year has been ‘challenging’ as US lawmakers take steps to limit use of its camera technology"
-        },
-        {
-          "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
-          "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
-          "published": "2026-12-02T21:01:18+00:00",
-          "snippet": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy"
         }
       ]
     },
@@ -1480,25 +1474,40 @@
   "web": {
     "tech": [
       {
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "comments_url": "https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-02T22:25:01.657000+00:00"
+      },
+      {
         "title": "After a year of tinkering, my factory is finally running smoothly",
         "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-        "score": 7,
+        "score": 18,
         "source": "Hacker News",
         "published": "2026-12-02T21:52:43+00:00"
       },
       {
         "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
         "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-        "score": 84,
+        "score": 164,
         "source": "Hacker News",
         "published": "2026-12-02T21:26:00+00:00"
       },
       {
         "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
         "url": "https://therightsmonster.org/",
-        "score": 14,
+        "score": 21,
         "source": "Hacker News",
         "published": "2026-12-02T20:55:39+00:00"
+      },
+      {
+        "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+        "url": "https://guitarist.tools",
+        "score": 27,
+        "source": "Hacker News",
+        "published": "2026-12-02T20:40:38+00:00"
       },
       {
         "title": "Peer (to peer) Programming",
@@ -1511,58 +1520,43 @@
       {
         "title": "Anthropic and OpenAI should release their secret internal models",
         "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-        "score": 245,
+        "score": 313,
         "source": "Hacker News",
         "published": "2026-12-02T20:28:54+00:00"
       },
       {
         "title": "OpenSSH Post-Quantum Cryptography",
         "url": "https://www.openssh.org/pq.html",
-        "score": 66,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-02T19:42:32+00:00"
       },
       {
         "title": "What to Make of the NSA Advisory",
         "url": "https://words.filippo.io/nsa-advisory/",
-        "score": 289,
+        "score": 339,
         "source": "Hacker News",
         "published": "2026-12-02T19:24:41+00:00"
-      },
-      {
-        "title": "What to Make of the NSA Advisory",
-        "url": "https://words.filippo.io/nsa-advisory/",
-        "comments_url": "https://lobste.rs/s/jz4gjm/what_make_nsa_advisory",
-        "score": 53,
-        "source": "Lobste.rs",
-        "published": "2026-12-02T19:18:57.294000+00:00"
       },
       {
         "title": "NPM crossed 1T monthly downloads in September",
         "url": "https://jonchurch.com/npm-global-trend/",
         "comments_url": "https://lobste.rs/s/miqjpe/npm_crossed_1t_monthly_downloads",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-02T18:56:24.528000+00:00"
       },
       {
-        "title": "Truss: A programming language optimized for agent-written software",
-        "url": "https://github.com/finiteloop/truss",
-        "score": 72,
-        "source": "Hacker News",
-        "published": "2026-12-02T18:51:35+00:00"
-      },
-      {
         "title": "Zig gets improved float parser/formatter",
         "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-        "score": 115,
+        "score": 124,
         "source": "Hacker News",
         "published": "2026-12-02T18:42:21+00:00"
       },
       {
         "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
         "url": "https://8e9f.github.io/amber_eye/",
-        "score": 124,
+        "score": 132,
         "source": "Hacker News",
         "published": "2026-12-02T18:38:35+00:00"
       },
@@ -1577,7 +1571,7 @@
       {
         "title": "AI adoption is an org design problem",
         "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-        "score": 74,
+        "score": 83,
         "source": "Hacker News",
         "published": "2026-12-02T18:22:32+00:00"
       },

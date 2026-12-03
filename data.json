@@ -1,160 +1,166 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-03T15:30:58.886201+00:00",
+  "last_updated": "2026-12-03T16:01:09.956502+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 434
+      "ms": 400
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 435
+      "ms": 135
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 266
+      "ms": 140
     },
     "BBC News": {
       "ok": true,
       "count": 35,
       "error": null,
-      "ms": 370
+      "ms": 90
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 322
+      "ms": 247
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 209
+      "ms": 222
     },
     "Deutsche Welle": {
       "ok": true,
-      "count": 12,
+      "count": 11,
       "error": null,
-      "ms": 482
+      "ms": 518
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 418
+      "ms": 241
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 165
+      "ms": 265
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 320
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+      "ms": 3378
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 439
+      "ms": 295
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 344
+      "ms": 246
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 280
+      "ms": 75
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 90
+      "ms": 172
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 425
+      "ms": 160
     },
     "RNZ": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 444
+      "ms": 178
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 662
+      "ms": 745
     },
     "Semafor": {
       "ok": true,
-      "count": 222,
+      "count": 223,
       "error": null,
-      "ms": 556
+      "ms": 370
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 483
+      "ms": 761
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 487
+      "ms": 265
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3056
+      "ms": 3402
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 236
+      "ms": 153
     },
     "The Independent": {
       "ok": true,
-      "count": 72,
+      "count": 77,
       "error": null,
-      "ms": 140
+      "ms": 404
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 314
+      "ms": 201
     }
   },
   "breaking": [
     {
-      "title": "Nvidia CEO Jensen Huang takes the hot seat to testify over security and affair with accused Chinese spy: Live updates",
+      "title": "Nvidia CEO Jensen Huang called a liar in tense Senate grilling over chip sales to China: Live updates",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-nvidia-ceo-hearing-live-updates-b3095725.html",
       "source": "The Independent",
-      "published": "2026-12-03T15:00:05+00:00",
+      "published": "2026-12-03T15:49:49+00:00",
       "score": 5,
       "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls",
+          "title": "Nvidia CEO Jensen Huang testifies to US House committee over chip export controls",
+          "published": "2026-12-03T15:32:13+00:00"
+        },
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
@@ -166,12 +172,6 @@
           "url": "https://www.semafor.com/article/12/03/2026/nvidia-ceo-jensen-huang-faces-us-senators-in-public-grilling",
           "title": "Nvidia CEO Jensen Huang faces US senators in public grilling",
           "published": "2026-12-03T11:31:12+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
-          "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
-          "published": "2026-12-03T06:13:42+00:00"
         },
         {
           "source": "Euronews",
@@ -227,26 +227,20 @@
       "consensus": 3.5
     },
     {
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+      "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-03T15:17:53+00:00",
-      "score": 3,
+      "published": "2026-12-03T13:58:20+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/in-shock-move-norway-s-lawmakers-oust-nobel-peace-prize-chair",
-          "title": "In shock move, Norway's lawmakers oust Nobel Peace Prize chair",
-          "published": "2026-12-03T11:09:41+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/joergen-watne-frydnes-nobel-peace-prize-chair-norway-b3095669.html",
-          "title": "Nobel Peace Prize chair ousted by Norway in rare upheaval",
-          "published": "2026-12-02T17:58:48+00:00"
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/02/more-than-100-feared-dead-on-migrant-boat-off-mauritania/",
+          "title": "More than 100 feared dead on migrant boat off Mauritania",
+          "published": "2026-12-03T09:08:40+00:00"
         }
       ],
-      "consensus": 3.0
+      "consensus": 2.5
     },
     {
       "title": "Russian strike on Kyiv shopping centre kills four",
@@ -265,6 +259,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Nvidia CEO faces public grilling at US Senate",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-6602891",
+      "source": "CNA",
+      "published": "2026-12-03T15:34:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+          "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+          "published": "2026-12-03T06:13:42+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-03T15:17:53+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/joergen-watne-frydnes-nobel-peace-prize-chair-norway-b3095669.html",
+          "title": "Nobel Peace Prize chair ousted by Norway in rare upheaval",
+          "published": "2026-12-02T17:58:48+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Strongest El Niño on record set to peak in coming weeks, UN warns",
       "url": "https://www.euronews.com/2026/12/03/strongest-el-nino-on-record-set-to-peak-in-coming-weeks-un-warns",
       "source": "Euronews",
@@ -276,38 +302,6 @@
           "url": "https://english.elpais.com/climate/2026-12-03/the-strongest-el-nino-on-record-will-last-until-may-extending-its-devastating-path.html",
           "title": "The strongest El Niño on record will last until May, extending its devastating path",
           "published": "2026-12-03T09:18:37+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "EU accuses Meta of failing to protect social media users from scam ads",
-      "url": "https://www.scmp.com/news/world/europe/article/3376774/eu-accuses-meta-failing-protect-social-media-users-scam-ads",
-      "source": "SCMP",
-      "published": "2026-12-03T14:41:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/eu-meta-scam-ads-facebook-instagram-6602376",
-          "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
-          "published": "2026-12-03T11:53:06+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "UK to ban schools, hospitals from paying ransomware demands",
-      "url": "https://www.channelnewsasia.com/world/uk-ban-schools-hospitals-pay-ransomware-6602531",
-      "source": "CNA",
-      "published": "2026-12-03T12:55:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/03/world/uk-ban-schools-hospitals-ransomware/",
-          "title": "U.K. to ban schools and hospitals from paying ransomware demands",
-          "published": "2026-12-03T11:29:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -399,28 +393,6 @@
       "consensus": 4.5
     },
     {
-      "title": "More than 100 feared dead on migrant boat off Mauritania",
-      "url": "https://www.france24.com/en/video/20261203-more-than-100-feared-dead-on-migrant-boat-off-mauritania",
-      "source": "France24",
-      "published": "2026-12-03T11:10:49+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/02/more-than-100-feared-dead-on-migrant-boat-off-mauritania/",
-          "title": "More than 100 feared dead on migrant boat off Mauritania",
-          "published": "2026-12-03T09:08:40+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
-          "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-          "published": "2026-12-02T20:42:41+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Rubio warns of the Ukraine war ‘metastasizing’ into a wider conflict with ‘unimaginable dangers’",
       "url": "https://www.independent.co.uk/news/world/europe/poland-nato-russian-missiles-rubio-b3096071.html",
       "source": "The Independent",
@@ -465,28 +437,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Jensen Huang’s ‘willful blindness’: US Congress grills Nvidia founder for more than 11 hours",
-      "url": "https://english.elpais.com/usa/2026-12-02/jensen-huangs-willful-blindness-us-congress-grills-nvidia-founder-for-more-than-11-hours.html",
-      "source": "El País",
-      "published": "2026-12-02T08:21:17+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece",
-          "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
-          "published": "2026-12-02T08:02:05+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/business/nvidia-jensen-huang-accused-willful-blindness-us-congress-6597131",
-          "title": "Nvidia's Jensen Huang accused of 'willful blindness' after US Congress grilling",
-          "published": "2026-12-02T03:35:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "China has not accepted North Korea as nuclear weapons state, says South Korea official",
       "url": "https://www.thehindu.com/news/international/china-has-not-accepted-north-korea-as-nuclear-weapons-state-says-south-korea-official/article71772899.ece",
       "source": "The Hindu",
@@ -509,22 +459,6 @@
       "consensus": 3.0
     },
     {
-      "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-      "url": "https://www.france24.com/en/video/20261203-eisenkot-s-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand",
-      "source": "France24",
-      "published": "2026-12-03T11:44:28+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece",
-          "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-          "published": "2026-12-03T00:37:39+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "North Korea’s taekwondo added to UNESCO’s Intangible Cultural Heritage list",
       "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
       "source": "Al Jazeera",
@@ -536,22 +470,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-taekwondo-joins-unesco-intangible-heritage-list",
           "title": "North Korea’s taekwondo joins UNESCO intangible heritage list",
           "published": "2026-12-03T08:25:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit",
-      "url": "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit",
-      "source": "France24",
-      "published": "2026-12-03T11:20:28+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459?cmp=rss",
-          "title": "Brazen daytime missile and drone strikes across Ukraine leave 21 dead, damage German Embassy and opera house",
-          "published": "2026-12-02T11:57:51+00:00"
         }
       ],
       "consensus": 2.5
@@ -781,6 +699,22 @@
       "consensus": 2.5
     },
     {
+      "title": "EU accuses Meta of failing to protect social media users from scam ads",
+      "url": "https://www.scmp.com/news/world/europe/article/3376774/eu-accuses-meta-failing-protect-social-media-users-scam-ads",
+      "source": "SCMP",
+      "published": "2026-12-03T14:41:31+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/eu-meta-scam-ads-facebook-instagram-6602376",
+          "title": "EU says Meta failing to protect Facebook, Instagram users from scam ads",
+          "published": "2026-12-03T11:53:06+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Thai mall shooting: gunman kills pregnant woman, injures boy",
       "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376771/thai-mall-shooting-gunman-kills-pregnant-woman-injures-boy",
       "source": "SCMP",
@@ -792,6 +726,22 @@
           "url": "https://www.straitstimes.com/asia/se-asia/gunman-kills-pregnant-woman-wounds-child-in-thai-mall-shooting",
           "title": "Gunman kills pregnant woman, wounds child in Thai mall shooting",
           "published": "2026-12-03T12:00:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "UK to ban schools, hospitals from paying ransomware demands",
+      "url": "https://www.channelnewsasia.com/world/uk-ban-schools-hospitals-pay-ransomware-6602531",
+      "source": "CNA",
+      "published": "2026-12-03T12:55:01+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/03/world/uk-ban-schools-hospitals-ransomware/",
+          "title": "U.K. to ban schools and hospitals from paying ransomware demands",
+          "published": "2026-12-03T11:29:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -925,6 +875,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Nvidia chief accused of ‘willful blindness’ after U.S. Congress grilling",
+      "url": "https://www.thehindu.com/news/international/nvidia-chief-accused-of-willful-blindness-after-us-congress-grilling/article71767697.ece",
+      "source": "The Hindu",
+      "published": "2026-12-02T08:02:05+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/business/nvidia-jensen-huang-accused-willful-blindness-us-congress-6597131",
+          "title": "Nvidia's Jensen Huang accused of 'willful blindness' after US Congress grilling",
+          "published": "2026-12-02T03:35:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Watch: How Warren Buffett became a billionaire through investing",
       "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -1019,39 +985,48 @@
         }
       ],
       "consensus": 1.5
+    },
+    {
+      "title": "Sudan welcomes UAE exit from group seeking to end country's civil war",
+      "url": "https://www.rfi.fr/en/africa/20261203-sudan-welcomes-uae-exit-from-group-seeking-to-end-country-s-civil-war",
+      "source": "RFI English",
+      "published": "2026-12-03T15:58:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7376.9,
+      "price": 7388.98,
       "currency": "USD",
-      "change": -24.36,
-      "change_percent": -0.33,
+      "change": -12.28,
+      "change_percent": -0.17,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 141.76,
+      "price": 141.8,
       "currency": "GBP",
-      "change": 0.1,
-      "change_percent": 0.07,
+      "change": 0.14,
+      "change_percent": 0.1,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 24675.12,
+      "price": 24756.54,
       "currency": "USD",
-      "change": -13.89,
-      "change_percent": -0.06,
+      "change": 67.53,
+      "change_percent": 0.27,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10923.97,
+      "price": 10921.03,
       "currency": "GBP",
-      "change": -0.13,
-      "change_percent": 0.0,
+      "change": -3.07,
+      "change_percent": -0.03,
       "name": "FTSE 100"
     }
   ],
@@ -1059,34 +1034,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7376.9,
+        "price": 7388.98,
         "currency": "USD",
-        "change": -24.36,
-        "change_percent": -0.33,
+        "change": -12.28,
+        "change_percent": -0.17,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10923.97,
+        "price": 10921.03,
         "currency": "GBP",
-        "change": -0.13,
-        "change_percent": 0.0,
+        "change": -3.07,
+        "change_percent": -0.03,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 50951.68,
+        "price": 51004.27,
         "currency": "USD",
-        "change": -305.64,
-        "change_percent": -0.6,
+        "change": -253.05,
+        "change_percent": -0.49,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24675.12,
+        "price": 24756.54,
         "currency": "USD",
-        "change": -13.89,
-        "change_percent": -0.06,
+        "change": 67.53,
+        "change_percent": 0.27,
         "name": "NASDAQ Composite"
       },
       {
@@ -1099,44 +1074,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25743.86,
+        "price": 25792.32,
         "currency": "EUR",
-        "change": -57.38,
-        "change_percent": -0.22,
+        "change": -8.92,
+        "change_percent": -0.03,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8365.95,
+        "price": 8370.61,
         "currency": "EUR",
-        "change": 6.86,
-        "change_percent": 0.08,
+        "change": 11.52,
+        "change_percent": 0.14,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3789.5,
+        "price": 3785.6,
         "currency": "USD",
-        "change": 110.0,
-        "change_percent": 2.99,
+        "change": 106.1,
+        "change_percent": 2.88,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 46.54,
+        "price": 46.51,
         "currency": "USD",
-        "change": 1.81,
-        "change_percent": 4.06,
+        "change": 1.78,
+        "change_percent": 3.98,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 90.48,
+        "price": 90.57,
         "currency": "USD",
-        "change": -2.18,
-        "change_percent": -2.35,
+        "change": -2.09,
+        "change_percent": -2.26,
         "name": "Brent Crude"
       },
       {
@@ -1144,7 +1119,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.22,
+        "change_percent": -0.16,
         "name": "EUR/USD"
       },
       {
@@ -1152,7 +1127,7 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.27,
+        "change_percent": -0.29,
         "name": "GBP/USD"
       },
       {
@@ -1165,52 +1140,52 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 53807.57,
+        "price": 54491.05,
         "currency": "USD",
-        "change": -5060.72,
-        "change_percent": -8.6,
+        "change": -4377.24,
+        "change_percent": -7.44,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 466.61,
+        "price": 467.05,
         "currency": "USD",
-        "change": -9.94,
-        "change_percent": -2.08,
+        "change": -9.49,
+        "change_percent": -1.99,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 346.12,
+        "price": 344.87,
         "currency": "USD",
-        "change": -4.83,
-        "change_percent": -1.38,
+        "change": -6.08,
+        "change_percent": -1.73,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 148.92,
+        "price": 151.03,
         "currency": "USD",
-        "change": -2.8,
-        "change_percent": -1.85,
+        "change": -0.69,
+        "change_percent": -0.45,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 291.02,
+        "price": 291.18,
         "currency": "USD",
-        "change": -0.61,
-        "change_percent": -0.21,
+        "change": -0.45,
+        "change_percent": -0.16,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 257.74,
+        "price": 258.5,
         "currency": "USD",
-        "change": -4.73,
-        "change_percent": -1.8,
+        "change": -3.97,
+        "change_percent": -1.51,
         "name": "Amazon"
       },
       {
@@ -1223,10 +1198,10 @@
       },
       {
         "symbol": "META",
-        "price": 628.76,
+        "price": 634.1,
         "currency": "USD",
-        "change": -17.54,
-        "change_percent": -2.71,
+        "change": -12.2,
+        "change_percent": -1.89,
         "name": "Meta"
       }
     ]
@@ -1263,22 +1238,22 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "The Slightest Touch: a ‘warm yet unsparing’ documentary",
+          "url": "https://theweek.com/culture-life/film/the-slightest-touch-a-warm-yet-unsparing-documentary",
+          "published": "2026-12-03T15:52:22+00:00",
+          "snippet": "A ‘touching’ portrait of Emma Fogarty’s life with a rare genetic disorder, and her friendship with actor Colin Farrell"
+        },
+        {
+          "title": "My Fair Lady: ‘one of the great musicals of its age’",
+          "url": "https://theweek.com/culture-life/theatre/my-fair-lady-one-of-the-great-musicals-of-its-age",
+          "published": "2026-12-03T15:52:06+00:00",
+          "snippet": "This ‘superb revival’ embraces the show’s ‘crowd-pleasing familiarity’"
+        },
+        {
           "title": "Magazine solutions - Dec. 11, 2026",
           "url": "https://theweek.com/puzzles/magazine-solutions-dec-11-2026",
           "published": "2026-12-03T15:04:40+00:00",
           "snippet": "Magazine solutions - Dec. 11, 2026"
-        },
-        {
-          "title": "Magazine printables - Dec. 11, 2026",
-          "url": "https://theweek.com/puzzles/magazine-printables-dec-11-2026",
-          "published": "2026-12-03T15:03:08+00:00",
-          "snippet": "Magazine printables - Dec. 11, 2026"
-        },
-        {
-          "title": "Is Kemi Badenoch’s ‘purity test’ going to help or hinder the Tories?",
-          "url": "https://theweek.com/politics/will-kemi-badenochs-purity-test-help-or-hinder-the-tories",
-          "published": "2026-12-03T14:31:10+00:00",
-          "snippet": "Leader’s ‘candidates’ covenant’ aims to anchor the party around a set of core beliefs but it could backfire at the next election"
         }
       ]
     },
@@ -1339,22 +1314,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Nick Train’s investment trust delivers worst annual performance in 26 years",
+          "url": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
+          "published": "2026-12-03T15:42:45+00:00",
+          "snippet": "UK fund manager admits his ‘patience has been tested’"
+        },
+        {
+          "title": "Extreme weather to cost European regions €300bn in 2030, study shows",
+          "url": "https://www.ft.com/content/c1003542-ebfb-47f9-a304-e72ff5a1dae0?syn-25a6b1a6=1",
+          "published": "2026-12-03T15:37:20+00:00",
+          "snippet": "First comprehensive research on long-term effects reveals the cost of a single intense weather season mounts for years afterwards"
+        },
+        {
           "title": "Tech firms and US warn of urgent encryption threat",
           "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
           "published": "2026-12-03T15:20:32+00:00",
           "snippet": "National Security Agency says discoveries by AI companies show ‘significant’ risk to cryptographic systems"
-        },
-        {
-          "title": "Delayed Leeds tram project estimated to cost up to £5.1bn",
-          "url": "https://www.ft.com/content/584f685f-59b6-4023-be1c-fd1cebae8554?syn-25a6b1a6=1",
-          "published": "2026-12-03T14:34:19+00:00",
-          "snippet": "Government report raises serious concerns about the way the project is being run at mayoral level"
-        },
-        {
-          "title": "Head of Britain’s electricity system operator quits after grid strains",
-          "url": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9?syn-25a6b1a6=1",
-          "published": "2026-12-03T14:23:30+00:00",
-          "snippet": "Fintan Slye’s resignation comes as energy minister admits reserves may have been below required levels during June heatwave"
         }
       ]
     },
@@ -1364,22 +1339,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Warren Buffett Was the Last of His Kind",
+          "url": "https://www.theatlantic.com/ideas/2026/12/warren-buffet-othmer-reflection/689649/?utm_source=feed",
+          "published": "2026-12-03T15:41:00+00:00",
+          "snippet": "He was a remnant of a world where people could get rich by investing, saving, and sacrificing."
+        },
+        {
+          "title": "A Bright View of Saturn",
+          "url": "https://www.theatlantic.com/photography/2026/12/day-3-2026-space-telescope-advent-calendar-bright-view-saturn/689626/?utm_source=feed",
+          "published": "2026-12-03T15:38:28+00:00",
+          "snippet": "Day 3 of the 2026 Space Telescope Advent Calendar"
+        },
+        {
           "title": "Imagine If Aaron Rodgers Were Your Co-Worker",
           "url": "https://www.theatlantic.com/culture/2026/12/aaron-rodgers-mike-mccarthy/689648/?utm_source=feed",
           "published": "2026-12-03T15:00:00+00:00",
           "snippet": "In publicly criticizing the Pittsburgh Steelers’ head coach, the once-great quarterback exposed himself as an office backstabber."
-        },
-        {
-          "title": "The<em> Atlantic</em> 10",
-          "url": "https://www.theatlantic.com/books/2026/12/best-books-2026-emma-cline-marlon-james/689457/?utm_source=feed",
-          "published": "2026-12-03T12:00:00+00:00",
-          "snippet": "The books from 2026 that made us think the most"
-        },
-        {
-          "title": "The End of the Netanyahu Era?",
-          "url": "https://www.theatlantic.com/podcasts/2026/12/israel-government-netanyahu-eisenkot/689636/?utm_source=feed",
-          "published": "2026-12-03T11:00:00+00:00",
-          "snippet": "A new government could be taking shape in Israel without its longtime leader."
         }
       ]
     },
@@ -1470,9 +1445,16 @@
         "published": "2026-12-03T15:23:49.645000+00:00"
       },
       {
+        "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+        "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+        "score": 78,
+        "source": "Hacker News",
+        "published": "2026-12-03T14:52:13+00:00"
+      },
+      {
         "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
         "url": "https://www.grilled.media/feed-a-bee/",
-        "score": 79,
+        "score": 132,
         "source": "Hacker News",
         "published": "2026-12-03T14:43:06+00:00"
       },
@@ -1480,14 +1462,14 @@
         "title": "An email, calendar, and contacts all-in-one engine is exciting, actually",
         "url": "https://ergaster.org/thoughts/pimalaya-first-stable-release/",
         "comments_url": "https://lobste.rs/s/2uwktl/email_calendar_contacts_all_one_engine_is",
-        "score": 2,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-03T14:40:39.130000+00:00"
       },
       {
         "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
         "url": "https://github.com/giovantenne/nixorium",
-        "score": 5,
+        "score": 13,
         "source": "Hacker News",
         "published": "2026-12-03T14:15:12+00:00"
       },
@@ -1495,30 +1477,30 @@
         "title": "1.1.1.1 is a palindrome",
         "url": "https://cachebag.sh/journal/palindrome/",
         "comments_url": "https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome",
-        "score": 5,
+        "score": 10,
         "source": "Lobste.rs",
         "published": "2026-12-03T13:56:27.925000+00:00"
       },
       {
-        "title": "What formal verification is in reality",
-        "url": "https://formalverification.fail/",
-        "score": 22,
-        "source": "Hacker News",
-        "published": "2026-12-03T13:43:58+00:00"
-      },
-      {
         "title": "Workers' share of economic pie has slid to less than 50%",
         "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
-        "score": 172,
+        "score": 214,
         "source": "Hacker News",
         "published": "2026-12-03T13:25:18+00:00"
       },
       {
         "title": "Transferring Human Thoughts into Qwen",
         "url": "https://ruxytrace.com/research/thought-transfer/",
-        "score": 56,
+        "score": 73,
         "source": "Hacker News",
         "published": "2026-12-03T13:20:42+00:00"
+      },
+      {
+        "title": "All Software Sucks",
+        "url": "https://harmful.cat-v.org/software/",
+        "score": 94,
+        "source": "Hacker News",
+        "published": "2026-12-03T13:16:56+00:00"
       },
       {
         "title": "I realized that Mitos looks like an appealing successor to Helix",
@@ -1529,23 +1511,16 @@
         "published": "2026-12-03T13:05:37.302000+00:00"
       },
       {
-        "title": "Stop It. Just Stop It",
+        "title": "I wish we’d stop talking about how we’re going to cure cancer",
         "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-        "score": 789,
+        "score": 908,
         "source": "Hacker News",
         "published": "2026-12-03T12:40:15+00:00"
       },
       {
-        "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
-        "url": "https://github.com/hyscaler/HyScribe",
-        "score": 61,
-        "source": "Hacker News",
-        "published": "2026-12-03T12:28:00+00:00"
-      },
-      {
         "title": "Cloudflare will be fully post-quantum in 2027",
         "url": "https://blog.cloudflare.com/project-quantum-leap/",
-        "score": 335,
+        "score": 381,
         "source": "Hacker News",
         "published": "2026-12-03T12:26:38+00:00"
       },
@@ -1569,7 +1544,7 @@
         "title": "NixOS 26.11 released",
         "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
         "comments_url": "https://lobste.rs/s/pqbxd3/nixos_26_11_released",
-        "score": 39,
+        "score": 42,
         "source": "Lobste.rs",
         "published": "2026-12-03T10:40:52.680000+00:00"
       }

@@ -1,166 +1,160 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-03T00:30:54.988982+00:00",
+  "last_updated": "2026-12-03T01:01:11.995397+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 341
+      "ms": 259
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 328
+      "ms": 240
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 186
+      "ms": 39
     },
     "BBC News": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 160
+      "ms": 96
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 222
+      "ms": 116
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 182
+      "ms": 117
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 347
+      "ms": 170
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 140
+      "ms": 401
     },
     "Euronews": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 199
+      "ms": 78
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 187
+      "ms": 59
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 485
+      "ms": 282
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 321
+      "ms": 284
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 278
+      "ms": 104
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 112
+      "ms": 76
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 207
+      "ms": 221
     },
     "RNZ": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 397
+      "ms": 341
     },
     "SCMP": {
-      "ok": true,
-      "count": 50,
-      "error": null,
-      "ms": 724
+      "ok": false,
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
+      "ms": 3168
     },
     "Semafor": {
       "ok": true,
       "count": 230,
       "error": null,
-      "ms": 593
+      "ms": 439
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 525
+      "ms": 361
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 251
+      "ms": 108
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3216
+      "ms": 3128
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 226
+      "ms": 270
     },
     "The Independent": {
       "ok": true,
       "count": 87,
       "error": null,
-      "ms": 150
+      "ms": 169
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 275
+      "ms": 181
     }
   },
   "breaking": [
     {
-      "title": "Fort Hood gunman Nidal Hasan’s execution can proceed, US appeal court rules",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules",
-      "source": "SCMP",
-      "published": "2026-12-02T23:01:15+00:00",
-      "score": 6,
+      "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+      "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+      "source": "The Hindu",
+      "published": "2026-12-02T22:58:45+00:00",
+      "score": 5,
       "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
-          "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
-          "published": "2026-12-02T22:58:45+00:00"
-        },
         {
           "source": "CNA",
           "url": "https://www.channelnewsasia.com/world/us-appeals-court-allows-execution-fort-hood-shooter-proceed-6600501",
@@ -186,7 +180,7 @@
           "published": "2026-12-02T11:22:20+00:00"
         }
       ],
-      "consensus": 7.5
+      "consensus": 6.5
     },
     {
       "title": "North Korean leader Kim visits Tianjin in China, KCNA reports",
@@ -223,26 +217,20 @@
       "consensus": 6.0
     },
     {
-      "title": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
-      "url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714",
-      "source": "ABC Australia",
-      "published": "2026-12-02T21:32:14+00:00",
-      "score": 3,
+      "title": "Paraguay’s former first lady charged with money laundering",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-03T00:36:27+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference",
-          "title": "Nvidia CEO Jensen Huang makes surprise appearance at Washington conference",
-          "published": "2026-12-02T18:21:06+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/02/2026/huang-makes-surprise-appearance-at-gtc",
-          "title": "Huang makes surprise appearance at GTC",
-          "published": "2026-12-02T17:59:25+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+          "published": "2026-12-02T17:17:36+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 2.5
     },
     {
       "title": "Rubio warns Ukraine war risks spreading into other countries",
@@ -293,26 +281,26 @@
       "consensus": 2.5
     },
     {
-      "title": "Paraguay charges former first lady with laundering $350,000 in cash used to furnish summer home",
-      "url": "https://www.thehindu.com/news/international/paraguay-charges-former-first-lady-with-laundering-350000-in-cash-used-to-furnish-summer-home/article71770979.ece",
-      "source": "The Hindu",
-      "published": "2026-12-03T00:26:38+00:00",
+      "title": "Eisenkot’s path to ousting Netanyahu narrows as coalition ally sets new demand",
+      "url": "https://www.japantimes.co.jp/news/2026/12/03/world/politics/eisenkot-netanyahu-coalition-ally/",
+      "source": "Japan Times",
+      "published": "2026-12-03T00:50:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3376632/paraguay-charges-ex-first-lady-laundering-us350000-used-furnish-summer-home",
-          "title": "Paraguay charges ex-first lady with laundering US$350,000 used to furnish summer home",
-          "published": "2026-12-02T20:47:33+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece",
+          "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
+          "published": "2026-12-03T00:37:39+00:00"
         }
       ],
       "consensus": 2.0
     },
     {
-      "title": "Most students witnessed cyberbullying, study finds, with AI having huge effect",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3376622/most-students-witnessed-cyberbullying-study-finds-ai-having-huge-effect",
-      "source": "SCMP",
-      "published": "2026-12-03T00:30:08+00:00",
+      "title": "Morocco’s Hakimi named African Player of the Year",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moroccos-hakimi-named-african-player-of-the-year?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-03T00:36:14+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -382,6 +370,28 @@
       "consensus": 5.0
     },
     {
+      "title": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
+      "url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714",
+      "source": "ABC Australia",
+      "published": "2026-12-02T21:32:14+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference",
+          "title": "Nvidia CEO Jensen Huang makes surprise appearance at Washington conference",
+          "published": "2026-12-02T18:21:06+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/02/2026/huang-makes-surprise-appearance-at-gtc",
+          "title": "Huang makes surprise appearance at GTC",
+          "published": "2026-12-02T17:59:25+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
       "title": "Heavy rain floods tents and hospitals in war-battered Gaza",
       "url": "https://www.abc.net.au/news/2026-12-03/gaza-palestine-floods-displacement-camps-hospital-tents/107454798",
       "source": "ABC Australia",
@@ -399,28 +409,6 @@
           "url": "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
           "title": "Heavy rain floods tents of displaced Palestinian families in Gaza Strip",
           "published": "2026-12-02T16:19:25+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "King Charles speaks out against Israeli settler attacks on churches",
-      "url": "https://www.aljazeera.com/news/2026/12/2/king-charles-speaks-out-against-israeli-settler-attacks-on-churches?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-02T19:03:13+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944?cmp=rss",
-          "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
-          "published": "2026-12-02T17:53:24+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
-          "title": "Pope slams ‘racist’ attacks on churches in West Bank",
-          "published": "2026-12-02T10:33:12+00:00"
         }
       ],
       "consensus": 4.0
@@ -448,28 +436,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
-      "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-02T20:15:09+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
-          "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
-          "published": "2026-12-02T20:09:48+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huang-capitol-hill-lawmakers-6599601",
-          "title": "Nvidia CEO back on Capitol Hill as company's top lawyer is grilled by lawmakers",
-          "published": "2026-12-02T14:17:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown",
       "url": "https://www.channelnewsasia.com/world/israel-settler-outposts-west-bank-palestine-6600171",
       "source": "CNA",
@@ -492,23 +458,23 @@
       "consensus": 3.5
     },
     {
-      "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
-      "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
-      "source": "The Hindu",
-      "published": "2026-12-02T19:06:41+00:00",
+      "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
+      "url": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-02T17:53:24+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/senate-epstein-files-bill-passes-trump-b3095622.html",
-          "title": "Epstein files bill heads to Trump’s desk after passing in the Senate",
-          "published": "2026-12-02T17:50:41+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+          "title": "Pope slams ‘racist’ attacks on churches in West Bank",
+          "published": "2026-12-02T10:33:12+00:00"
         },
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376627/epstein-bill-heads-trumps-desk-after-unanimous-approval-us-senate",
-          "title": "Epstein bill heads to Trump’s desk after unanimous approval by US Senate",
-          "published": "2026-12-02T17:20:29+00:00"
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/",
+          "title": "Israeli settler attacks on West Bank churches spark outcry",
+          "published": "2026-12-02T05:49:00+00:00"
         }
       ],
       "consensus": 3.5
@@ -558,28 +524,6 @@
       "consensus": 3.5
     },
     {
-      "title": "PLA mounts East China Sea air patrols in response to Japanese ‘provocations’",
-      "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
-      "source": "SCMP",
-      "published": "2026-12-02T14:28:20+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/patrols-east-china-sea/",
-          "title": "China holds air patrols in East China Sea in response to Japan",
-          "published": "2026-12-02T11:58:00+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/chinas-military-says-it-conducted-combat-readiness-air-patrols-over-east-china-sea",
-          "title": "China’s military says it conducted combat readiness air patrols over East China Sea",
-          "published": "2026-12-02T11:27:52+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
       "title": "US Congress passes a new Epstein files bill. What would it do?",
       "url": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
       "source": "Al Jazeera",
@@ -596,17 +540,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump threatens to block ‘unfair’ John Wayne Airport name change",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-airport-name-removed-1971-comments-b3095712.html",
-      "source": "The Independent",
-      "published": "2026-12-02T20:07:04+00:00",
+      "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
+      "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-02T20:15:09+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/entertainment/john-wayne-airport-name-controversy-9.7443384?cmp=rss",
-          "title": "Orange County drops John Wayne from airport name",
-          "published": "2026-12-01T22:52:25+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huang-capitol-hill-lawmakers-6599601",
+          "title": "Nvidia CEO back on Capitol Hill as company's top lawyer is grilled by lawmakers",
+          "published": "2026-12-02T14:17:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -628,17 +572,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
-      "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-02T19:10:02+00:00",
+      "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
+      "url": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
+      "source": "The Hindu",
+      "published": "2026-12-02T19:06:41+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-          "published": "2026-12-02T17:17:36+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/senate-epstein-files-bill-passes-trump-b3095622.html",
+          "title": "Epstein files bill heads to Trump’s desk after passing in the Senate",
+          "published": "2026-12-02T17:50:41+00:00"
         }
       ],
       "consensus": 2.5
@@ -820,22 +764,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Nvidia CEO faces US Congress grilling over national security risks of affair",
-      "url": "http://www.africanews.com/2026/12/01/nvidia-ceo-faces-grilling-by-us-congress-over-national-security-risks-of-affair/",
-      "source": "Africanews",
-      "published": "2026-12-01T15:21:29+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
-          "title": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
-          "published": "2026-12-01T01:37:18+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Trump 'committed' to Gaza peace plan after Board of Peace talks",
       "url": "https://www.euronews.com/2026/12/01/trump-committed-to-gaza-peace-plan-after-board-of-peace-talks",
       "source": "Euronews",
@@ -964,17 +892,17 @@
       "consensus": 2.0
     },
     {
-      "title": "Rubio warns of growing threat of Russia-Ukraine war spilling over",
-      "url": "https://www.channelnewsasia.com/world/rubio-warn-russia-ukraine-war-widen-risks-6599431",
-      "source": "CNA",
-      "published": "2026-12-02T12:46:03+00:00",
+      "title": "China holds air patrols in East China Sea in response to Japan",
+      "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/patrols-east-china-sea/",
+      "source": "Japan Times",
+      "published": "2026-12-02T11:58:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376598/rubio-warns-growing-risk-ukraine-war-spilling-over-nato-soil",
-          "title": "Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
-          "published": "2026-12-02T10:31:53+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/chinas-military-says-it-conducted-combat-readiness-air-patrols-over-east-china-sea",
+          "title": "China’s military says it conducted combat readiness air patrols over East China Sea",
+          "published": "2026-12-02T11:27:52+00:00"
         }
       ],
       "consensus": 2.0
@@ -991,22 +919,6 @@
           "url": "https://www.independent.co.uk/news/uk/politics/russia-rassvet-starlink-uk-sanctions-b3095153.html",
           "title": "UK targets Russia’s answer to Starlink satellite system with new sanctions",
           "published": "2026-12-02T08:17:08+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Malaysia’s king orders Anthony Loke to resume transport minister duties",
-      "url": "https://www.scmp.com/week-asia/politics/article/3376575/malaysias-king-orders-anthony-loke-resume-transport-minister-duties",
-      "source": "SCMP",
-      "published": "2026-12-02T10:00:15+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/malaysias-king-orders-anthony-loke-to-resume-duties-as-transport-minister-says-pm-anwar",
-          "title": "Malaysia’s King orders Anthony Loke to resume duties as transport minister, says PM Anwar",
-          "published": "2026-12-02T06:40:56+00:00"
         }
       ],
       "consensus": 2.0
@@ -1039,6 +951,70 @@
           "url": "https://www.straitstimes.com/asia/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid",
           "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
           "published": "2026-12-02T02:22:42+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Japan enacts law allowing police to remotely access criminal groups’ devices",
+      "url": "https://www.japantimes.co.jp/news/2026/12/02/japan/crime-legal/japan-police-remote-analysis/",
+      "source": "Japan Times",
+      "published": "2026-12-02T07:23:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-enacts-law-allowing-police-to-remotely-access-crime-rings-phones",
+          "title": "Japan enacts law allowing police to remotely access crime rings’ phones",
+          "published": "2026-12-02T04:53:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "North Korea’s Kim tells Xi ties with China are ‘first strategic task’",
+      "url": "https://www.thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece",
+      "source": "The Hindu",
+      "published": "2026-12-02T07:05:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna-says",
+          "title": "Kim tells China’s Xi North Korea’s primary strategic task is boosting their ties, KCNA says",
+          "published": "2026-12-01T22:42:51+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Watch: How Warren Buffett became a billionaire through investing",
+      "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-02T04:49:26+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96",
+          "title": "Investing legend and billionaire philanthropist Warren Buffett dies at age 96",
+          "published": "2026-12-02T04:06:01+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Buffett’s big bet on Japan trading companies helped launch world-beating Nikkei rally",
+      "url": "https://www.straitstimes.com/asia/east-asia/buffetts-big-bet-on-japan-trading-companies-helped-launch-world-beating-nikkei-rally",
+      "source": "Straits Times",
+      "published": "2026-12-02T04:07:44+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/business/buffett-big-bet-japan-trading-companies-nikkei-rally-6597881",
+          "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
+          "published": "2026-12-02T01:44:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -1114,10 +1090,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60862.34,
+        "price": 60916.77,
         "currency": "JPY",
-        "change": 229.61,
-        "change_percent": 0.38,
+        "change": 284.04,
+        "change_percent": 0.47,
         "name": "Nikkei 225"
       },
       {
@@ -1140,26 +1116,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3671.6,
+        "price": 3671.7,
         "currency": "USD",
-        "change": -7.9,
+        "change": -7.8,
         "change_percent": -0.21,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 44.52,
+        "price": 44.45,
         "currency": "USD",
-        "change": -0.2,
-        "change_percent": -0.46,
+        "change": -0.27,
+        "change_percent": -0.6,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 92.85,
+        "price": 92.77,
         "currency": "USD",
-        "change": 0.19,
-        "change_percent": 0.21,
+        "change": 0.11,
+        "change_percent": 0.12,
         "name": "Brent Crude"
       },
       {
@@ -1167,7 +1143,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.03,
+        "change_percent": -0.09,
         "name": "EUR/USD"
       },
       {
@@ -1175,23 +1151,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.04,
+        "change_percent": -0.08,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.8,
+        "price": 160.85,
         "currency": "JPY",
-        "change": 0.04,
-        "change_percent": 0.02,
+        "change": 0.09,
+        "change_percent": 0.06,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 59162.12,
+        "price": 59169.36,
         "currency": "USD",
-        "change": 293.83,
-        "change_percent": 0.5,
+        "change": 301.07,
+        "change_percent": 0.51,
         "name": "Bitcoin"
       }
     ],
@@ -1496,7 +1472,7 @@
         "title": "NixOS specialisations",
         "url": "https://nobe4.fr/posts/nixos-specialisations/",
         "comments_url": "https://lobste.rs/s/7d5wao/nixos_specialisations",
-        "score": 1,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-02T22:38:34.633000+00:00"
       },
@@ -1504,28 +1480,28 @@
         "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
         "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
         "comments_url": "https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2",
-        "score": 15,
+        "score": 17,
         "source": "Lobste.rs",
         "published": "2026-12-02T22:25:01.657000+00:00"
       },
       {
         "title": "After a year of tinkering, my factory is finally running smoothly",
         "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-        "score": 43,
+        "score": 54,
         "source": "Hacker News",
         "published": "2026-12-02T21:52:43+00:00"
       },
       {
         "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
         "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-        "score": 370,
+        "score": 404,
         "source": "Hacker News",
         "published": "2026-12-02T21:26:00+00:00"
       },
       {
         "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
         "url": "https://guitarist.tools",
-        "score": 59,
+        "score": 64,
         "source": "Hacker News",
         "published": "2026-12-02T20:40:38+00:00"
       },
@@ -1540,14 +1516,14 @@
       {
         "title": "Anthropic and OpenAI should release their secret internal models",
         "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-        "score": 465,
+        "score": 495,
         "source": "Hacker News",
         "published": "2026-12-02T20:28:54+00:00"
       },
       {
         "title": "What to Make of the NSA Advisory",
         "url": "https://words.filippo.io/nsa-advisory/",
-        "score": 477,
+        "score": 505,
         "source": "Hacker News",
         "published": "2026-12-02T19:24:41+00:00"
       },
@@ -1562,21 +1538,21 @@
       {
         "title": "Truss: A programming language optimized for agent-written software",
         "url": "https://github.com/finiteloop/truss",
-        "score": 94,
+        "score": 96,
         "source": "Hacker News",
         "published": "2026-12-02T18:51:35+00:00"
       },
       {
         "title": "Zig gets improved float parser/formatter",
         "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-        "score": 151,
+        "score": 156,
         "source": "Hacker News",
         "published": "2026-12-02T18:42:21+00:00"
       },
       {
         "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
         "url": "https://8e9f.github.io/amber_eye/",
-        "score": 166,
+        "score": 171,
         "source": "Hacker News",
         "published": "2026-12-02T18:38:35+00:00"
       },
@@ -1589,11 +1565,12 @@
         "published": "2026-12-02T18:31:50.681000+00:00"
       },
       {
-        "title": "AI adoption is an org design problem",
-        "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-        "score": 115,
-        "source": "Hacker News",
-        "published": "2026-12-02T18:22:32+00:00"
+        "title": "Manually Creating a ZFS Pool From Mismatched Drives",
+        "url": "https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/",
+        "comments_url": "https://lobste.rs/s/kctig0/manually_creating_zfs_pool_from",
+        "score": 4,
+        "source": "Lobste.rs",
+        "published": "2026-12-02T18:19:34.496000+00:00"
       }
     ],
     "reddit": [

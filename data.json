@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-03T06:01:09.567165+00:00",
+  "last_updated": "2026-12-03T06:30:58.047473+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 320
+      "ms": 238
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 102
+      "ms": 266
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 115
+      "ms": 220
     },
     "BBC News": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 107
+      "ms": 136
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 248
+      "ms": 339
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 263
+      "ms": 178
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 555
+      "ms": 253
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 435
+      "ms": 400
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3149
+      "ok": true,
+      "count": 44,
+      "error": null,
+      "ms": 88
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 115
+      "ms": 70
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 550
+      "ms": 324
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 264
+      "ms": 256
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 90
+      "ms": 313
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 174
+      "ms": 215
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 84
+      "ms": 228
     },
     "RNZ": {
       "ok": true,
-      "count": 44,
+      "count": 43,
       "error": null,
-      "ms": 412
+      "ms": 297
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 736
+      "ms": 566
     },
     "Semafor": {
       "ok": true,
       "count": 230,
       "error": null,
-      "ms": 323
+      "ms": 496
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 814
+      "ms": 821
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 515
+      "ms": 341
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3100
+      "ms": 3094
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 136
+      "ms": 244
     },
     "The Independent": {
       "ok": true,
-      "count": 84,
+      "count": 83,
       "error": null,
-      "ms": 379
+      "ms": 171
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 215
+      "ms": 262
     }
   },
   "breaking": [
@@ -153,16 +153,50 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-03T04:31:51+00:00",
-      "score": 2,
+      "score": 4,
       "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
+          "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
+          "published": "2026-12-03T04:12:37+00:00"
+        },
         {
           "source": "Deutsche Welle",
           "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-xml-mrss",
           "title": "US Congress seeks further 'Epstein files' release",
           "published": "2026-12-02T19:43:00+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece",
+          "title": "U.S. House approves Bill to force release of more Epstein files",
+          "published": "2026-12-02T06:18:09+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 5.0
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+      "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+      "source": "The Hindu",
+      "published": "2026-12-03T06:13:42+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/nvidia-ceo-jensen-huang-makes-surprise-appearance-at-washington-conference",
+          "title": "Nvidia CEO Jensen Huang makes surprise appearance at Washington conference",
+          "published": "2026-12-02T18:21:06+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/02/2026/huang-makes-surprise-appearance-at-gtc",
+          "title": "Huang makes surprise appearance at GTC",
+          "published": "2026-12-02T17:59:25+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "China has not accepted North as nuclear weapons state, South Korea official says",
@@ -197,8 +231,8 @@
       "consensus": 2.0
     },
     {
-      "title": "Nepal death toll jumps to 5,366 in August flood: Disaster authority",
-      "url": "https://www.straitstimes.com/asia/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority",
+      "title": "Nepal death toll jumps to 3,915 in August flood: Disaster authority",
+      "url": "https://www.straitstimes.com/asia/south-asia/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority",
       "source": "Straits Times",
       "published": "2026-12-03T04:50:00+00:00",
       "score": 2,
@@ -213,37 +247,28 @@
       "consensus": 2.0
     },
     {
-      "title": "EU and US revive China talks with roles reversed under Trump",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376678/eu-and-us-revive-china-talks-roles-reversed-under-trump",
+      "title": "Hong Kong rises to No 2 destination globally for mainland Chinese investment: report",
+      "url": "https://www.scmp.com/business/china-business/article/3376686/hong-kong-rises-no-2-destination-globally-mainland-chinese-investment-report",
       "source": "SCMP",
-      "published": "2026-12-03T06:00:12+00:00",
+      "published": "2026-12-03T06:14:02+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "SafeWork inspects concrete plant after tank incident kills worker",
-      "url": "https://www.abc.net.au/news/2026-12-03/workplace-death-industrial-accident-northern-nsw/107457094",
+      "title": "Neighbours should be sensitive to surge in Israeli nationals: Malaysia minister",
+      "url": "https://www.straitstimes.com/asia/se-asia/neighbours-should-be-sensitive-to-surge-in-israeli-nationals-malaysia-minister",
+      "source": "Straits Times",
+      "published": "2026-12-03T06:12:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Woman in hospital after car and passenger train collide",
+      "url": "https://www.abc.net.au/news/2026-12-03/narrandera-train-car-crash/107455614",
       "source": "ABC Australia",
-      "published": "2026-12-03T05:56:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Wellington City Council votes not to sell off social housing stock",
-      "url": "https://www.rnz.co.nz/news/regional/2982891/wellington-city-council-votes-not-to-sell-off-social-housing-stock",
-      "source": "RNZ",
-      "published": "2026-12-03T05:45:05+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "16-year-old student among 7 arrested over HK$12m Rolex robbery at knifepoint",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376681/16-year-old-student-among-7-arrested-over-hk12m-rolex-robbery-knifepoint",
-      "source": "SCMP",
-      "published": "2026-12-03T05:42:06+00:00",
+      "published": "2026-12-03T06:11:54+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -283,40 +308,6 @@
         }
       ],
       "consensus": 6.5
-    },
-    {
-      "title": "North Korean leader Kim tours Tianjin before heading home from China state visit",
-      "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-visits-tianjin-in-china-kcna-reports",
-      "source": "Straits Times",
-      "published": "2026-12-02T22:08:56+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
-          "title": "North Korean leader Kim tours Tianjin on final stop of China state visit",
-          "published": "2026-12-02T17:32:17+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/xi-jinping-south-korea-chinese-kim-jong-un-russia-b3095530.html",
-          "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
-          "published": "2026-12-02T15:06:12+00:00"
-        },
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
-          "title": "Kim Jong Un arrives in Beijing for first state visit to China",
-          "published": "2026-12-01T16:05:35+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
-          "title": "North Korea's Kim Jong-un arrives in Beijing for his first state visit to China",
-          "published": "2026-12-01T11:00:41+00:00"
-        }
-      ],
-      "consensus": 6.0
     },
     {
       "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
@@ -375,6 +366,62 @@
       "consensus": 5.0
     },
     {
+      "title": "North Korean leader Kim tours Tianjin before heading home from China state visit",
+      "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-visits-tianjin-in-china-kcna-reports",
+      "source": "Straits Times",
+      "published": "2026-12-02T22:08:56+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
+          "title": "North Korean leader Kim tours Tianjin on final stop of China state visit",
+          "published": "2026-12-02T17:32:17+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/xi-jinping-south-korea-chinese-kim-jong-un-russia-b3095530.html",
+          "title": "What to know about North Korean leader Kim's summit with Chinese President Xi",
+          "published": "2026-12-02T15:06:12+00:00"
+        },
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/01/kim-jong-un-arrives-in-beijing-for-first-state-visit-to-china/",
+          "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+          "published": "2026-12-01T16:05:35+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
+      "title": "UN accuses Israel of war crimes and possible crimes against humanity in Lebanon",
+      "url": "https://www.rfi.fr/en/international/20261201-un-accuses-israel-of-war-crimes-and-possible-crimes-against-humanity-in-lebanon",
+      "source": "RFI English",
+      "published": "2026-12-01T17:23:47+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/article71764813.ece",
+          "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+          "published": "2026-12-01T13:54:24+00:00"
+        },
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "published": "2026-12-01T10:38:36+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/un-accuses-israel-of-likely-crimes-against-humanity-in-lebanon",
+          "title": "UN accuses Israel of likely 'crimes against humanity' in Lebanon",
+          "published": "2026-12-01T10:27:37+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
       "title": "US Army sets new date for firing squad execution of Fort Hood mass shooter",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3376636/fort-hood-gunman-nidal-hasans-execution-can-proceed-us-appeal-court-rules",
       "source": "SCMP",
@@ -419,28 +466,6 @@
       "consensus": 4.0
     },
     {
-      "title": "UN accuses Israel of war crimes and possible crimes against humanity in Lebanon",
-      "url": "https://www.rfi.fr/en/international/20261201-un-accuses-israel-of-war-crimes-and-possible-crimes-against-humanity-in-lebanon",
-      "source": "RFI English",
-      "published": "2026-12-01T17:23:47+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/article71764813.ece",
-          "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
-          "published": "2026-12-01T13:54:24+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-          "published": "2026-12-01T10:38:36+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
       "title": "Appeals court clears way for Fort Hood shooter’s execution by firing squad",
       "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
       "source": "France24",
@@ -480,6 +505,28 @@
           "url": "http://www.africanews.com/2026/12/02/more-than-100-feared-dead-on-migrant-boat-off-mauritania/",
           "title": "More than 100 feared dead on migrant boat off Mauritania",
           "published": "2026-12-02T18:41:09+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown",
+      "url": "https://www.channelnewsasia.com/world/israel-settler-outposts-west-bank-palestine-6600171",
+      "source": "CNA",
+      "published": "2026-12-02T19:31:02+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/israel-palestine-west-bank-settler-violence-b3095278.html",
+          "title": "Israeli forces destroy six West Bank settler outposts in rare crackdown",
+          "published": "2026-12-02T10:53:51+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/02/israel-dismantles-six-west-bank-settler-outposts-after-wave-of-attacks-military-says",
+          "title": "Israel dismantles six West Bank settler outposts after wave of attacks, military says",
+          "published": "2026-12-02T08:53:13+00:00"
         }
       ],
       "consensus": 3.5
@@ -631,22 +678,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown",
-      "url": "https://www.channelnewsasia.com/world/israel-settler-outposts-west-bank-palestine-6600171",
-      "source": "CNA",
-      "published": "2026-12-02T19:31:02+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/israel-palestine-west-bank-settler-violence-b3095278.html",
-          "title": "Israeli forces destroy six West Bank settler outposts in rare crackdown",
-          "published": "2026-12-02T10:53:51+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
       "url": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944?cmp=rss",
       "source": "CBC World",
@@ -658,6 +689,22 @@
           "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
           "title": "Pope slams ‘racist’ attacks on churches in West Bank",
           "published": "2026-12-02T10:33:12+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+      "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece",
+      "source": "The Hindu",
+      "published": "2026-12-02T17:22:19+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
+          "title": "Heavy rain floods tents of displaced Palestinian families in Gaza Strip",
+          "published": "2026-12-02T16:19:25+00:00"
         }
       ],
       "consensus": 2.5
@@ -711,17 +758,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Jeffrey Epstein files bill passes 419-4 as House Republicans join Democrats to release ‘3 million’ records",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/house-passes-jeffrey-epstein-records-massie-b3095280.html",
-      "source": "The Independent",
-      "published": "2026-12-02T10:36:36+00:00",
+      "title": "China and North Korea draw closer as leaders pledge deeper cooperation",
+      "url": "https://www.euronews.com/2026/12/02/china-and-north-korea-draw-closer-as-leaders-pledge-deeper-cooperation",
+      "source": "Euronews",
+      "published": "2026-12-02T11:50:10+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece",
-          "title": "U.S. House approves Bill to force release of more Epstein files",
-          "published": "2026-12-02T06:18:09+00:00"
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "published": "2026-12-02T10:22:26+00:00"
         }
       ],
       "consensus": 2.5
@@ -738,6 +785,22 @@
           "url": "https://english.elpais.com/economy-and-business/2026-12-02/warren-buffett-the-oracle-of-omaha-dies-at-96.html",
           "title": "Warren Buffett, the ‘Oracle of Omaha’, dies at 96",
           "published": "2026-12-02T08:12:47+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Iranian drone that killed six soldiers in Kuwait evaded US defences, Army inquiry says",
+      "url": "https://www.euronews.com/2026/12/02/iranian-drone-that-killed-six-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says",
+      "source": "Euronews",
+      "published": "2026-12-02T10:22:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says/article71768004.ece",
+          "title": "Iranian drone that killed 6 soldiers in Kuwait evaded U.S. defences, Army inquiry says",
+          "published": "2026-12-02T05:59:13+00:00"
         }
       ],
       "consensus": 2.5
@@ -786,6 +849,22 @@
           "url": "https://www.themoscowtimes.com/2026/12/01/russian-drone-and-missile-strikes-kill-4-in-kyiv-a812419",
           "title": "Russian Drone and Missile Strikes Kill 4 in Kyiv",
           "published": "2026-12-01T13:30:39+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "North Korea's leader Kim Jong-un arrives in Beijing for historic state visit",
+      "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
+      "source": "Euronews",
+      "published": "2026-12-01T11:31:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
+          "title": "North Korea's Kim Jong-un arrives in Beijing for his first state visit to China",
+          "published": "2026-12-01T11:00:41+00:00"
         }
       ],
       "consensus": 2.5
@@ -887,6 +966,22 @@
       "consensus": 2.0
     },
     {
+      "title": "World's largest wildlife crossing opens in California",
+      "url": "https://www.euronews.com/2026/12/02/worlds-largest-wildlife-crossing-opens-in-california",
+      "source": "Euronews",
+      "published": "2026-12-02T21:00:38+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/wildlife-crossing-los-angeles-mountain-lions-wallis-annenberg-b3095424.html",
+          "title": "World’s largest wildlife crossing opens today - here is its purpose",
+          "published": "2026-12-02T17:27:08+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "More than 500 prisoners accused of nearly 15,000 crimes face mass trial in El Salvador in anti-gang crackdown",
       "url": "https://www.independent.co.uk/news/world/americas/el-salvador-gang-mass-trial-b3095601.html",
       "source": "The Independent",
@@ -933,63 +1028,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Warren Buffet:The billionaire investor has died at the age of 96",
-      "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
-      "source": "France24",
-      "published": "2026-12-02T16:10:59+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-dies-berkshire-hathaway-b3095023.html",
-          "title": "Warren Buffett, billionaire and legendary investor, dies at age 96",
-          "published": "2026-12-02T08:28:03+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-      "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-02T11:20:30+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/uk/politics/russia-rassvet-starlink-uk-sanctions-b3095153.html",
-          "title": "UK targets Russia’s answer to Starlink satellite system with new sanctions",
-          "published": "2026-12-02T08:17:08+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "China tested new space weapon in orbit in October",
-      "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
-      "source": "Japan Times",
-      "published": "2026-12-02T08:07:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
-          "title": "China tested new space weapon in orbit in October: report",
-          "published": "2026-12-02T08:05:49+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Long driving licence test wait times cost man his plumbing apprenticeship",
-      "url": "https://www.rnz.co.nz/news/education/2980975/long-driving-licence-test-wait-times-cost-man-his-plumbing-apprenticeship",
-      "source": "RNZ",
-      "published": "2026-12-03T05:41:24+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "tickers": [
@@ -1062,10 +1100,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 61634.55,
+        "price": 61471.51,
         "currency": "JPY",
-        "change": 1001.82,
-        "change_percent": 1.65,
+        "change": 838.78,
+        "change_percent": 1.38,
         "name": "Nikkei 225"
       },
       {
@@ -1088,26 +1126,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3679.0,
+        "price": 3686.1,
         "currency": "USD",
-        "change": -0.5,
-        "change_percent": -0.01,
+        "change": 6.6,
+        "change_percent": 0.18,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 45.67,
+        "price": 45.77,
         "currency": "USD",
-        "change": 0.95,
-        "change_percent": 2.11,
+        "change": 1.04,
+        "change_percent": 2.33,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 91.85,
+        "price": 92.16,
         "currency": "USD",
-        "change": -0.81,
-        "change_percent": -0.87,
+        "change": -0.5,
+        "change_percent": -0.54,
         "name": "Brent Crude"
       },
       {
@@ -1115,7 +1153,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.19,
+        "change_percent": -0.21,
         "name": "EUR/USD"
       },
       {
@@ -1123,23 +1161,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": -0.01,
-        "change_percent": -0.39,
+        "change_percent": -0.4,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.93,
+        "price": 161.02,
         "currency": "JPY",
-        "change": 0.16,
-        "change_percent": 0.1,
+        "change": 0.26,
+        "change_percent": 0.16,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 56659.49,
+        "price": 57268.62,
         "currency": "USD",
-        "change": -2208.8,
-        "change_percent": -3.75,
+        "change": -1599.67,
+        "change_percent": -2.72,
         "name": "Bitcoin"
       }
     ],
@@ -1310,22 +1348,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Russia’s daytime strikes threaten to become a grim new normal in Kyiv",
+          "url": "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c?syn-25a6b1a6=1",
+          "published": "2026-12-03T06:00:05+00:00",
+          "snippet": "Also in this newsletter: Estonia criticises Brussels’ proposed social media ban for children"
+        },
+        {
+          "title": "Compare international economic statistics at your peril",
+          "url": "https://www.ft.com/content/e76e1a7e-42e3-486a-8f61-50f588765264?syn-25a6b1a6=1",
+          "published": "2026-12-03T06:00:05+00:00",
+          "snippet": "A deep dive down the telecom productivity rabbit hole"
+        },
+        {
           "title": "FirstFT: Arm CEO clinches pay deal worth hundreds of millions of dollars",
           "url": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
           "published": "2026-12-03T05:31:32+00:00",
           "snippet": "Also in today’s newsletter: Buffett’s philanthropy and ‘Made in Europe’ subsidies"
-        },
-        {
-          "title": "Most EVs sold in EU would not get ‘Made in Europe’ subsidies, study says",
-          "url": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
-          "published": "2026-12-03T05:00:24+00:00",
-          "snippet": "Trade body for European carmakers says companies must be given more time to comply with bloc’s flagship rules"
-        },
-        {
-          "title": "Buffett was king of Wall Street. What’s next?",
-          "url": "https://www.ft.com/content/695c0d9c-55bc-4349-86e4-2df21cafbc1b?syn-25a6b1a6=1",
-          "published": "2026-12-03T05:00:24+00:00",
-          "snippet": "Much of today’s finance industry stands on the ‘Oracle of Omaha’s’ shoulders"
         }
       ]
     },
@@ -1451,28 +1489,21 @@
       {
         "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
         "url": "https://github.com/dellarb/registreasy",
-        "score": 5,
+        "score": 8,
         "source": "Hacker News",
         "published": "2026-12-03T04:53:34+00:00"
       },
       {
-        "title": "Jeff Dean's startup raises $1.2B Seed Round",
-        "url": "https://www.discoveryloop.com/blog/our-seed-round/",
-        "score": 17,
-        "source": "Hacker News",
-        "published": "2026-12-03T04:29:02+00:00"
-      },
-      {
         "title": "Joint statement on transition to post-quantum cryptography",
         "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-        "score": 156,
+        "score": 201,
         "source": "Hacker News",
         "published": "2026-12-03T03:58:00+00:00"
       },
       {
         "title": "Agent harnesses need their eBPF",
         "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-        "score": 56,
+        "score": 68,
         "source": "Hacker News",
         "published": "2026-12-03T03:55:54+00:00"
       },
@@ -1496,7 +1527,7 @@
         "title": "A Collision for 38-Step SHA-256",
         "url": "https://eprint.iacr.org/2026/2913",
         "comments_url": "https://lobste.rs/s/ltlc5f/collision_for_38_step_sha_256",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-03T01:33:01.648000+00:00"
       },
@@ -1504,7 +1535,7 @@
         "title": "NixOS specialisations",
         "url": "https://nobe4.fr/posts/nixos-specialisations/",
         "comments_url": "https://lobste.rs/s/7d5wao/nixos_specialisations",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-02T22:38:34.633000+00:00"
       },
@@ -1519,14 +1550,14 @@
       {
         "title": "After a year of tinkering, my factory is finally running smoothly",
         "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-        "score": 156,
+        "score": 163,
         "source": "Hacker News",
         "published": "2026-12-02T21:52:43+00:00"
       },
       {
         "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
         "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-        "score": 624,
+        "score": 647,
         "source": "Hacker News",
         "published": "2026-12-02T21:26:00+00:00"
       },
@@ -1541,9 +1572,17 @@
       {
         "title": "What to Make of the NSA Advisory",
         "url": "https://words.filippo.io/nsa-advisory/",
-        "score": 735,
+        "score": 754,
         "source": "Hacker News",
         "published": "2026-12-02T19:24:41+00:00"
+      },
+      {
+        "title": "NPM crossed 1T monthly downloads in September",
+        "url": "https://jonchurch.com/npm-global-trend/",
+        "comments_url": "https://lobste.rs/s/miqjpe/npm_crossed_1t_monthly_downloads",
+        "score": 5,
+        "source": "Lobste.rs",
+        "published": "2026-12-02T18:56:24.528000+00:00"
       }
     ],
     "reddit": [

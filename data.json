@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-04T16:01:23.570226+00:00",
+  "last_updated": "2026-12-04T16:31:35.720428+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 278
+      "ms": 309
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 276
+      "ms": 449
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 179
+      "ms": 288
     },
     "BBC News": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 154
+      "ms": 222
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 386
+      "ms": 162
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 293
+      "ms": 1581
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 74
+      "ms": 309
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 401
+      "ms": 635
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 46
+      "ms": 158
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 93
+      "ms": 177
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 309
+      "ms": 412
     },
     "MercoPress": {
-      "ok": true,
-      "count": 10,
-      "error": null,
-      "ms": 306
+      "ok": false,
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='en.mercopress.com', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutE",
+      "ms": 34546
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 120
+      "ms": 199
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 146
+      "ms": 313
     },
     "RFI English": {
       "ok": true,
-      "count": 22,
+      "count": 21,
       "error": null,
-      "ms": 97
+      "ms": 189
     },
     "RNZ": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 289
+      "ms": 429
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 548
+      "ms": 715
     },
     "Semafor": {
       "ok": true,
-      "count": 229,
+      "count": 230,
       "error": null,
-      "ms": 435
+      "ms": 742
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 567
+      "ms": 1129
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 232
+      "ms": 357
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3099
+      "ms": 3092
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 147
+      "ms": 346
     },
     "The Independent": {
       "ok": true,
-      "count": 68,
+      "count": 65,
       "error": null,
-      "ms": 189
+      "ms": 298
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 191
+      "ms": 255
     }
   },
   "breaking": [
@@ -175,6 +175,22 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T16:09:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
+          "title": "Trump defends Jensen Huang after Senate grilling",
+          "published": "2026-12-04T15:44:36+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
@@ -247,28 +263,19 @@
       "consensus": 2.0
     },
     {
-      "title": "Le Pen and Meloni to meet in Rome despite a ‘dividing line’ over Russia",
-      "url": "https://www.rfi.fr/en/international/20261204-le-pen-and-meloni-to-meet-in-rome-despite-a-dividing-line-over-russia",
-      "source": "RFI English",
-      "published": "2026-12-04T16:00:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Lutnick’s staff became so concerned about stonewalled Nvidia investigation they tipped off the FBI: report",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-nvidia-fbi-investigation-b3096910.html",
+      "title": "Burnham and Macron ‘vehemently’ deny Russia phone call in joint statement",
+      "url": "https://www.independent.co.uk/news/uk/politics/burnham-macron-russia-fake-call-b3097008.html",
       "source": "The Independent",
-      "published": "2026-12-04T15:51:51+00:00",
+      "published": "2026-12-04T16:26:14+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Australia: Sydney marks Hanukkah with moving tribute to Bondi attack victims",
-      "url": "https://www.euronews.com/video/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims",
-      "source": "Euronews",
-      "published": "2026-12-04T15:50:55+00:00",
+      "title": "Don Jr-linked firm reportedly didn’t meet requirement for government contract. It got $35 million",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-jr-government-contract-b3096904.html",
+      "source": "The Independent",
+      "published": "2026-12-04T16:23:55+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -440,22 +447,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
-      "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region",
-      "source": "France24",
-      "published": "2026-12-04T10:55:02+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
-          "title": "At least 62 killed in riots in Indonesia's Papua region",
-          "published": "2026-12-04T06:45:56+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Former NASA contractor pleads guilty to stealing a $40,000 lunar rover wheel listed for $2,000 on Facebook",
       "url": "https://www.independent.co.uk/news/world/americas/crime/nasa-air-force-louisiana-houston-b3096716.html",
       "source": "The Independent",
@@ -536,22 +527,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-04T04:22:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
-          "published": "2026-12-03T23:52:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Strongest El Nino ever recorded set to peak December-January: UN",
       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
       "source": "The Hindu",
@@ -568,17 +543,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
-      "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "published": "2026-12-03T23:56:00+00:00",
+      "title": "Police raid South Korean man's home over threats against Anthropic made to AI chatbot",
+      "url": "https://www.euronews.com/2026/12/03/police-raid-south-korean-mans-home-over-threats-against-anthropic-made-to-ai-chatbot",
+      "source": "Euronews",
+      "published": "2026-12-03T10:08:19+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
-          "published": "2026-12-03T14:57:00+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/police-raid-south-korean-mans-home-over-threat-to-claude-ai-chatbot",
+          "title": "Police raid South Korean man’s home over threat to Claude AI chatbot",
+          "published": "2026-12-03T08:50:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -904,28 +879,46 @@
       "consensus": 1.5
     },
     {
-      "title": "The Spinoff latest media company to be hit by cybersecurity breach",
-      "url": "https://www.rnz.co.nz/news/science-and-technology/3020237/the-spinoff-latest-media-company-to-be-hit-by-cybersecurity-breach",
-      "source": "RNZ",
-      "published": "2026-12-04T15:50:27+00:00",
+      "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+      "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
+      "source": "Semafor",
+      "published": "2026-12-04T16:21:54+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Labour's post-mortem needs to look beyond its navel",
-      "url": "https://www.rnz.co.nz/news/politics_election-2026/3020236/labour-s-post-mortem-needs-to-look-beyond-its-navel",
-      "source": "RNZ",
-      "published": "2026-12-04T15:50:27+00:00",
+      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+      "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+      "source": "NPR World",
+      "published": "2026-12-04T16:21:45+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Iranian president says Iran is ready for dialogue with US",
-      "url": "https://www.straitstimes.com/asia/iranian-president-says-iran-is-ready-for-dialogue-with-us",
-      "source": "Straits Times",
-      "published": "2026-12-04T15:46:00+00:00",
+      "title": "Cuban government denounces unexplained military jet flying low near capital",
+      "url": "https://www.independent.co.uk/news/world/americas/cuba-embassy-low-flying-jet-military-b3096986.html",
+      "source": "The Independent",
+      "published": "2026-12-04T16:15:36+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests",
+      "url": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
+      "source": "France24",
+      "published": "2026-12-04T16:13:15+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Justice Ministry Designates Free Russia Founder Natalia Arno as ‘Foreign Agent’",
+      "url": "https://www.themoscowtimes.com/2026/12/04/justice-ministry-designates-free-russia-founder-natalia-arno-as-foreign-agent-a812456",
+      "source": "The Moscow Times",
+      "published": "2026-12-04T16:10:31+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -934,34 +927,34 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7312.61,
+      "price": 7325.8,
       "currency": "USD",
-      "change": -93.37,
-      "change_percent": -1.26,
+      "change": -80.18,
+      "change_percent": -1.08,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 140.78,
+      "price": 140.66,
       "currency": "GBP",
-      "change": -1.64,
-      "change_percent": -1.15,
+      "change": -1.76,
+      "change_percent": -1.24,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 24177.55,
+      "price": 24273.04,
       "currency": "USD",
-      "change": -595.47,
-      "change_percent": -2.4,
+      "change": -499.98,
+      "change_percent": -2.02,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 11014.12,
+      "price": 10998.89,
       "currency": "GBP",
-      "change": 87.6,
-      "change_percent": 0.8,
+      "change": 72.37,
+      "change_percent": 0.66,
       "name": "FTSE 100"
     }
   ],
@@ -969,34 +962,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7312.61,
+        "price": 7325.8,
         "currency": "USD",
-        "change": -93.37,
-        "change_percent": -1.26,
+        "change": -80.18,
+        "change_percent": -1.08,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 11014.12,
+        "price": 10998.89,
         "currency": "GBP",
-        "change": 87.6,
-        "change_percent": 0.8,
+        "change": 72.37,
+        "change_percent": 0.66,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 51151.38,
+        "price": 51112.81,
         "currency": "USD",
-        "change": -5.49,
-        "change_percent": -0.01,
+        "change": -44.06,
+        "change_percent": -0.09,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24177.55,
+        "price": 24273.04,
         "currency": "USD",
-        "change": -595.47,
-        "change_percent": -2.4,
+        "change": -499.98,
+        "change_percent": -2.02,
         "name": "NASDAQ Composite"
       },
       {
@@ -1009,44 +1002,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25966.73,
+        "price": 25928.38,
         "currency": "EUR",
-        "change": 154.05,
-        "change_percent": 0.6,
+        "change": 115.7,
+        "change_percent": 0.45,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8375.66,
+        "price": 8356.23,
         "currency": "EUR",
-        "change": 10.07,
-        "change_percent": 0.12,
+        "change": -9.36,
+        "change_percent": -0.11,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3762.0,
+        "price": 3783.5,
         "currency": "USD",
-        "change": -8.9,
-        "change_percent": -0.24,
+        "change": 12.6,
+        "change_percent": 0.33,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 45.61,
+        "price": 46.03,
         "currency": "USD",
-        "change": -0.77,
-        "change_percent": -1.67,
+        "change": -0.35,
+        "change_percent": -0.76,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.75,
+        "price": 88.14,
         "currency": "USD",
-        "change": -2.52,
-        "change_percent": -2.79,
+        "change": -2.13,
+        "change_percent": -2.36,
         "name": "Brent Crude"
       },
       {
@@ -1054,7 +1047,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.23,
+        "change_percent": 0.16,
         "name": "EUR/USD"
       },
       {
@@ -1062,81 +1055,81 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.22,
+        "change_percent": 0.18,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.5,
+        "price": 160.64,
         "currency": "JPY",
-        "change": -0.32,
-        "change_percent": -0.2,
+        "change": -0.19,
+        "change_percent": -0.12,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 51020.36,
+        "price": 50852.37,
         "currency": "USD",
-        "change": -1740.96,
-        "change_percent": -3.3,
+        "change": -1908.95,
+        "change_percent": -3.62,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 452.01,
+        "price": 452.99,
         "currency": "USD",
-        "change": -15.1,
-        "change_percent": -3.23,
+        "change": -14.12,
+        "change_percent": -3.02,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 347.15,
+        "price": 347.54,
         "currency": "USD",
-        "change": 0.3,
-        "change_percent": 0.09,
+        "change": 0.69,
+        "change_percent": 0.2,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 137.16,
+        "price": 138.44,
         "currency": "USD",
-        "change": -13.41,
-        "change_percent": -8.91,
+        "change": -12.13,
+        "change_percent": -8.05,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 286.36,
+        "price": 287.35,
         "currency": "USD",
-        "change": -5.35,
-        "change_percent": -1.84,
+        "change": -4.36,
+        "change_percent": -1.49,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 252.84,
+        "price": 254.74,
         "currency": "USD",
-        "change": -5.94,
-        "change_percent": -2.29,
+        "change": -4.04,
+        "change_percent": -1.56,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 411.37,
+        "price": 413.55,
         "currency": "USD",
-        "change": -13.39,
-        "change_percent": -3.15,
+        "change": -11.21,
+        "change_percent": -2.64,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 630.6,
+        "price": 635.28,
         "currency": "USD",
-        "change": 3.09,
-        "change_percent": 0.49,
+        "change": 7.77,
+        "change_percent": 1.24,
         "name": "Meta"
       }
     ]
@@ -1249,6 +1242,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "‘Ocean pulses’ spread from El Niño as November global warming hits record 2C",
+          "url": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
+          "published": "2026-12-04T16:26:31+00:00",
+          "snippet": "Pacific Ocean heat fuels extreme events across coastal cities"
+        },
+        {
           "title": "Wall Street stocks fall after new AI fears spook investors",
           "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
           "published": "2026-12-04T15:22:14+00:00",
@@ -1259,12 +1258,6 @@
           "url": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
           "published": "2026-12-04T15:04:07+00:00",
           "snippet": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points"
-        },
-        {
-          "title": "US economy unexpectedly loses 6,000 jobs in November",
-          "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
-          "published": "2026-12-04T14:51:36+00:00",
-          "snippet": "Report comes ahead of Federal Reserve meeting next week"
         }
       ]
     },
@@ -1372,37 +1365,58 @@
   "web": {
     "tech": [
       {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "score": 35,
+        "source": "Hacker News",
+        "published": "2026-12-04T16:00:11+00:00"
+      },
+      {
+        "title": "HN Jobs Trends",
+        "url": "https://hnjobs.mathieularose.com/",
+        "score": 6,
+        "source": "Hacker News",
+        "published": "2026-12-04T15:57:57+00:00"
+      },
+      {
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "url": "https://cleanyour.tv",
+        "score": 20,
+        "source": "Hacker News",
+        "published": "2026-12-04T15:44:29+00:00"
+      },
+      {
         "title": "Wax: A User-Friendly Syntax for WebAssembly",
         "url": "https://tarides.com/blog/2026-11-26-wax/",
-        "score": 9,
+        "score": 39,
         "source": "Hacker News",
         "published": "2026-12-04T15:12:21+00:00"
       },
       {
         "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
         "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-        "score": 139,
+        "score": 209,
         "source": "Hacker News",
         "published": "2026-12-04T14:37:23+00:00"
       },
       {
         "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
         "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-        "score": 76,
+        "score": 101,
         "source": "Hacker News",
         "published": "2026-12-04T13:52:04+00:00"
       },
       {
         "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
         "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-        "score": 272,
+        "score": 321,
         "source": "Hacker News",
         "published": "2026-12-04T13:35:38+00:00"
       },
       {
         "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
         "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-        "score": 217,
+        "score": 277,
         "source": "Hacker News",
         "published": "2026-12-04T12:37:52+00:00"
       },
@@ -1410,21 +1424,21 @@
         "title": "An OS with no threads - The Actor Model",
         "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
         "comments_url": "https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model",
-        "score": 14,
+        "score": 15,
         "source": "Lobste.rs",
         "published": "2026-12-04T12:13:36.724000+00:00"
       },
       {
         "title": "Got PQC?",
         "url": "https://www.gotpqc.com",
-        "score": 142,
+        "score": 174,
         "source": "Hacker News",
         "published": "2026-12-04T11:50:20+00:00"
       },
       {
         "title": "An OS with no threads: The Actor Model",
         "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-        "score": 192,
+        "score": 215,
         "source": "Hacker News",
         "published": "2026-12-04T09:34:13+00:00"
       },
@@ -1439,46 +1453,23 @@
       {
         "title": "How I almost found the eMudhra d=4 Private Key",
         "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-        "score": 261,
+        "score": 278,
         "source": "Hacker News",
         "published": "2026-12-04T09:15:31+00:00"
       },
       {
         "title": "Avoiding embarrassment is getting expensive",
         "url": "https://tornikeo.com/avoiding-embarrassment/",
-        "score": 291,
+        "score": 315,
         "source": "Hacker News",
         "published": "2026-12-04T07:29:18+00:00"
       },
       {
         "title": "Keeping HTTPS Connections Safe in Chrome",
         "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-        "score": 407,
+        "score": 422,
         "source": "Hacker News",
         "published": "2026-12-04T05:16:56+00:00"
-      },
-      {
-        "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-        "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
-        "comments_url": "https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir",
-        "score": 9,
-        "source": "Lobste.rs",
-        "published": "2026-12-04T04:33:51.569000+00:00"
-      },
-      {
-        "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-        "score": 133,
-        "source": "Hacker News",
-        "published": "2026-12-04T04:17:06+00:00"
-      },
-      {
-        "title": "from paper to screen: HarfBuzz and the shaping of digital text",
-        "url": "https://behdad.org/doc/from-paper-to-screen.pdf",
-        "comments_url": "https://lobste.rs/s/bvav1e/from_paper_screen_harfbuzz_shaping",
-        "score": 9,
-        "source": "Lobste.rs",
-        "published": "2026-12-04T03:32:54.330000+00:00"
       }
     ],
     "reddit": [

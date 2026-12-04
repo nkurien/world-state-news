@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-04T16:31:35.720428+00:00",
+  "last_updated": "2026-12-04T17:01:11.258280+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 309
+      "ms": 318
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 449
+      "ms": 328
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 288
+      "ms": 208
     },
     "BBC News": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 222
+      "ms": 178
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 162
+      "ms": 243
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1581
+      "ms": 215
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 309
+      "ms": 233
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 635
+      "ms": 321
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 158
+      "ms": 160
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 177
+      "ms": 135
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 412
+      "ms": 872
     },
     "MercoPress": {
-      "ok": false,
-      "count": 0,
-      "error": "HTTPSConnectionPool(host='en.mercopress.com', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutE",
-      "ms": 34546
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "ms": 372
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 199
+      "ms": 216
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 313
+      "ms": 236
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 189
+      "ms": 200
     },
     "RNZ": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 429
+      "ms": 272
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 715
+      "ms": 629
     },
     "Semafor": {
       "ok": true,
       "count": 230,
       "error": null,
-      "ms": 742
+      "ms": 454
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1129
+      "ms": 517
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 357
+      "ms": 215
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3092
+      "ms": 3132
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 346
+      "ms": 218
     },
     "The Independent": {
       "ok": true,
-      "count": 65,
+      "count": 62,
       "error": null,
-      "ms": 298
+      "ms": 199
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 255
+      "ms": 208
     }
   },
   "breaking": [
@@ -177,6 +177,38 @@
       "consensus": 5.0
     },
     {
+      "title": "Kremlin says it is hard to imagine negotiating with Europeans as 'transcript' dispute escalates with U.K. and France",
+      "url": "https://www.thehindu.com/news/international/kremlin-says-it-is-hard-to-imagine-negotiating-with-europeans-as-transcript-dispute-escalates-with-uk-and-france/article71778462.ece",
+      "source": "The Hindu",
+      "published": "2026-12-04T16:35:17+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
+          "title": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
+          "published": "2026-12-04T16:25:01+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded as fake",
+      "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake",
+      "source": "France24",
+      "published": "2026-12-04T16:30:03+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
+          "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
+          "published": "2026-12-03T19:21:22+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -193,17 +225,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
+      "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-04T15:41:38+00:00",
+      "published": "2026-12-04T16:00:32+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
-          "title": "Five dead in incident at Russian nuclear centre, authorities say",
-          "published": "2026-12-04T09:29:49+00:00"
+          "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
+          "title": "At least 62 killed in riots in Indonesia's Papua region",
+          "published": "2026-12-04T06:45:56+00:00"
         }
       ],
       "consensus": 2.5
@@ -231,54 +263,36 @@
       "consensus": 2.5
     },
     {
-      "title": "Putin not expected to attend G20 talks in Florida: Trump",
-      "url": "https://www.channelnewsasia.com/world/putin-trump-g20-talks-florida-6605391",
-      "source": "CNA",
-      "published": "2026-12-04T14:29:00+00:00",
+      "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-04T15:30:01+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/trump-putin-g20-summit-miami-b3096905.html",
-          "title": "Trump issues verdict on whether Putin is expected to attend G20 summit in Miami",
-          "published": "2026-12-04T14:21:04+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+          "title": "US economy sheds 6,000 jobs in November, missing expectations",
+          "published": "2026-12-04T14:20:47+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Why is Russia digging in over 'fake' Burnham-Macron call transcript?",
-      "url": "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript",
-      "source": "France24",
-      "published": "2026-12-04T15:10:59+00:00",
+      "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-04T15:11:15+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-          "published": "2026-12-03T18:48:17+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376902/thousands-myanmar-protest-against-rohingya-genocide-ruling",
+          "title": "Thousands in Myanmar protest against Rohingya genocide ruling",
+          "published": "2026-12-04T11:15:07+00:00"
         }
       ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Burnham and Macron ‘vehemently’ deny Russia phone call in joint statement",
-      "url": "https://www.independent.co.uk/news/uk/politics/burnham-macron-russia-fake-call-b3097008.html",
-      "source": "The Independent",
-      "published": "2026-12-04T16:26:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Don Jr-linked firm reportedly didn’t meet requirement for government contract. It got $35 million",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-jr-government-contract-b3096904.html",
-      "source": "The Independent",
-      "published": "2026-12-04T16:23:55+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "consensus": 2.5
     }
   ],
   "world": [
@@ -309,28 +323,6 @@
         }
       ],
       "consensus": 5.5
-    },
-    {
-      "title": "Fort Hood shooter appeals to Supreme Court ahead of planned firing squad execution",
-      "url": "https://www.france24.com/en/video/20261204-fort-hood-shooter-appeals-to-supreme-court-ahead-of-planned-firing-squad-execution",
-      "source": "France24",
-      "published": "2026-12-04T11:01:29+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
-          "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
-          "published": "2026-12-02T22:58:45+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/fort-hood-shooter-nidal-hasan-appeals-court-9.7445631?cmp=rss",
-          "title": "Fort Hood shooter asks U.S. Supreme Court to halt execution",
-          "published": "2026-12-02T22:43:48+00:00"
-        }
-      ],
-      "consensus": 4.0
     },
     {
       "title": "Edmundo González Urrutia returns to Venezuela from exile in Spain",
@@ -399,17 +391,33 @@
       "consensus": 3.5
     },
     {
-      "title": "US general says 500 troops could deploy to Gaza within 60 days",
-      "url": "https://www.france24.com/en/video/20261204-us-general-says-500-troops-could-deploy-to-gaza-within-60-days",
-      "source": "France24",
-      "published": "2026-12-04T12:40:46+00:00",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T15:41:38+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/international-force-for-gaza-says-aims-to-deploy-up-to-500-troops-in-next-60-days/article71774230.ece",
-          "title": "International force for Gaza says aims to deploy up to 500 troops in 'next 60 days'",
-          "published": "2026-12-03T16:46:44+00:00"
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
+          "title": "Five dead in incident at Russian nuclear centre, authorities say",
+          "published": "2026-12-04T09:29:49+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Putin not expected to attend G20 talks in Florida: Trump",
+      "url": "https://www.channelnewsasia.com/world/putin-trump-g20-talks-florida-6605391",
+      "source": "CNA",
+      "published": "2026-12-04T14:29:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/trump-putin-g20-summit-miami-b3096905.html",
+          "title": "Trump issues verdict on whether Putin is expected to attend G20 summit in Miami",
+          "published": "2026-12-04T14:21:04+00:00"
         }
       ],
       "consensus": 2.5
@@ -463,22 +471,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
-      "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T09:39:19+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/philippine-vice-president-duterte-set-to-take-the-stand-at-impeachment-trial1",
-          "title": "Philippine V-P Sara Duterte decries impeachment trial as ploy to end presidential bid",
-          "published": "2026-12-04T02:39:53+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Australia’s ‘largest’ hack breaches Woolworths’ database of 14 million shoppers",
       "url": "https://www.independent.co.uk/news/world/australasia/australia-supermarket-woolworths-database-hack-b3096656.html",
       "source": "The Independent",
@@ -527,6 +519,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T04:22:31+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/03/edmundo-gonzalez-returns-to-venezuela-after-27-months-in-exile-with-arrest-warrant-still-in-place?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "title": "Edmundo González returns to Venezuela after 27 months in exile, with arrest warrant still in place",
+          "published": "2026-12-03T23:52:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Strongest El Nino ever recorded set to peak December-January: UN",
       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
       "source": "The Hindu",
@@ -538,6 +546,22 @@
           "url": "https://www.rfi.fr/en/international/20261203-el-nino-warming-spell-is-strongest-ever-recorded-un",
           "title": "El Nino warming spell is strongest ever recorded, UN warns",
           "published": "2026-12-03T12:39:42+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+      "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "MercoPress",
+      "published": "2026-12-03T23:56:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+          "published": "2026-12-03T14:57:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -575,6 +599,22 @@
       "consensus": 2.5
     },
     {
+      "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+      "url": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+      "source": "The Hindu",
+      "published": "2026-12-02T22:58:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/fort-hood-shooter-nidal-hasan-appeals-court-9.7445631?cmp=rss",
+          "title": "Fort Hood shooter asks U.S. Supreme Court to halt execution",
+          "published": "2026-12-02T22:43:48+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
       "url": "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece",
       "source": "The Hindu",
@@ -605,6 +645,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Why is Russia digging in over 'fake' Burnham-Macron call transcript?",
+      "url": "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript",
+      "source": "France24",
+      "published": "2026-12-04T15:10:59+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "published": "2026-12-03T18:48:17+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Indonesian riots linked to Papua independence kill 64, displace thousands",
@@ -666,6 +722,22 @@
           "url": "https://www.straitstimes.com/asia/australianz/thousands-of-lights-illuminate-bondi-beach-attack-site-for-first-anniversary",
           "title": "Thousands of lights illuminate Bondi Beach attack site for first anniversary",
           "published": "2026-12-04T09:35:15+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Nvidia's Jensen Huang faces mounting legal, investor risks after bruising US Senate hearing: Experts",
+      "url": "https://www.channelnewsasia.com/world/nvidia-ceo-jensen-huang-senate-hearing-analysts-reaction-6604731",
+      "source": "CNA",
+      "published": "2026-12-04T10:37:23+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+          "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+          "published": "2026-12-03T06:13:42+00:00"
         }
       ],
       "consensus": 2.0
@@ -783,6 +855,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Australia: Sydney marks Hanukkah with moving tribute to Bondi attack victims",
+      "url": "http://www.africanews.com/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims/",
+      "source": "Africanews",
+      "published": "2026-12-04T15:51:02+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims",
+          "title": "Australia: Sydney marks Hanukkah with moving tribute to Bondi attack victims",
+          "published": "2026-12-04T15:50:55+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
       "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
       "url": "http://www.africanews.com/2026/12/04/west-bank-christian-village-lights-christmas-tree-in-taybeh-days-after-church-arson-attack/",
       "source": "Africanews",
@@ -863,62 +951,10 @@
       "consensus": 1.5
     },
     {
-      "title": "Italy: Chaotic scenes as 50 vehicles collide on highway near Verona",
-      "url": "http://www.africanews.com/2026/12/03/italy-chaotic-scenes-as-50-vehicles-collide-on-highway-near-verona/",
-      "source": "Africanews",
-      "published": "2026-12-03T17:34:41+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/03/italy-chaotic-scenes-as-50-vehicles-collide-on-highway-near-verona",
-          "title": "Italy: Chaotic scenes as 50 vehicles collide on highway near Verona",
-          "published": "2026-12-03T17:34:33+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
-      "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
-      "source": "Semafor",
-      "published": "2026-12-04T16:21:54+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-      "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-      "source": "NPR World",
-      "published": "2026-12-04T16:21:45+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Cuban government denounces unexplained military jet flying low near capital",
-      "url": "https://www.independent.co.uk/news/world/americas/cuba-embassy-low-flying-jet-military-b3096986.html",
-      "source": "The Independent",
-      "published": "2026-12-04T16:15:36+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests",
-      "url": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
-      "source": "France24",
-      "published": "2026-12-04T16:13:15+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Justice Ministry Designates Free Russia Founder Natalia Arno as ‘Foreign Agent’",
-      "url": "https://www.themoscowtimes.com/2026/12/04/justice-ministry-designates-free-russia-founder-natalia-arno-as-foreign-agent-a812456",
+      "title": "Burger King Russia’s Viral Kino Collaboration Has Fans Worldwide Scrambling for the Merch",
+      "url": "https://www.themoscowtimes.com/2026/12/04/burger-king-russia-s-viral-kino-collaboration-has-fans-worldwide-scrambling-for-a812457",
       "source": "The Moscow Times",
-      "published": "2026-12-04T16:10:31+00:00",
+      "published": "2026-12-04T16:59:48+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -927,34 +963,34 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7325.8,
+      "price": 7336.13,
       "currency": "USD",
-      "change": -80.18,
-      "change_percent": -1.08,
+      "change": -69.85,
+      "change_percent": -0.94,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 140.66,
+      "price": 140.82,
       "currency": "GBP",
-      "change": -1.76,
-      "change_percent": -1.24,
+      "change": -1.6,
+      "change_percent": -1.12,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 24273.04,
+      "price": 24330.81,
       "currency": "USD",
-      "change": -499.98,
-      "change_percent": -2.02,
+      "change": -442.22,
+      "change_percent": -1.79,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10998.89,
+      "price": 10976.26,
       "currency": "GBP",
-      "change": 72.37,
-      "change_percent": 0.66,
+      "change": 49.74,
+      "change_percent": 0.46,
       "name": "FTSE 100"
     }
   ],
@@ -962,34 +998,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7325.8,
+        "price": 7336.13,
         "currency": "USD",
-        "change": -80.18,
-        "change_percent": -1.08,
+        "change": -69.85,
+        "change_percent": -0.94,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10998.89,
+        "price": 10976.26,
         "currency": "GBP",
-        "change": 72.37,
-        "change_percent": 0.66,
+        "change": 49.74,
+        "change_percent": 0.46,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 51112.81,
+        "price": 51111.23,
         "currency": "USD",
-        "change": -44.06,
+        "change": -45.64,
         "change_percent": -0.09,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24273.04,
+        "price": 24330.81,
         "currency": "USD",
-        "change": -499.98,
-        "change_percent": -2.02,
+        "change": -442.22,
+        "change_percent": -1.79,
         "name": "NASDAQ Composite"
       },
       {
@@ -1002,44 +1038,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25928.38,
+        "price": 25917.05,
         "currency": "EUR",
-        "change": 115.7,
-        "change_percent": 0.45,
+        "change": 104.37,
+        "change_percent": 0.4,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8356.23,
+        "price": 8347.4,
         "currency": "EUR",
-        "change": -9.36,
-        "change_percent": -0.11,
+        "change": -18.19,
+        "change_percent": -0.22,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3783.5,
+        "price": 3785.6,
         "currency": "USD",
-        "change": 12.6,
-        "change_percent": 0.33,
+        "change": 14.7,
+        "change_percent": 0.39,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 46.03,
+        "price": 46.24,
         "currency": "USD",
-        "change": -0.35,
-        "change_percent": -0.76,
+        "change": -0.14,
+        "change_percent": -0.31,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.14,
+        "price": 91.7,
         "currency": "USD",
-        "change": -2.13,
-        "change_percent": -2.36,
+        "change": -1.24,
+        "change_percent": -1.33,
         "name": "Brent Crude"
       },
       {
@@ -1047,7 +1083,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.16,
+        "change_percent": 0.21,
         "name": "EUR/USD"
       },
       {
@@ -1055,81 +1091,81 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.18,
+        "change_percent": 0.25,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.64,
+        "price": 160.58,
         "currency": "JPY",
-        "change": -0.19,
-        "change_percent": -0.12,
+        "change": -0.24,
+        "change_percent": -0.15,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 50852.37,
+        "price": 50673.92,
         "currency": "USD",
-        "change": -1908.95,
-        "change_percent": -3.62,
+        "change": -2087.4,
+        "change_percent": -3.96,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 452.99,
+        "price": 452.68,
         "currency": "USD",
-        "change": -14.12,
-        "change_percent": -3.02,
+        "change": -14.44,
+        "change_percent": -3.09,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 347.54,
+        "price": 348.42,
         "currency": "USD",
-        "change": 0.69,
-        "change_percent": 0.2,
+        "change": 1.56,
+        "change_percent": 0.45,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 138.44,
+        "price": 139.43,
         "currency": "USD",
-        "change": -12.13,
-        "change_percent": -8.05,
+        "change": -11.14,
+        "change_percent": -7.4,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 287.35,
+        "price": 288.35,
         "currency": "USD",
-        "change": -4.36,
-        "change_percent": -1.49,
+        "change": -3.36,
+        "change_percent": -1.15,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 254.74,
+        "price": 254.24,
         "currency": "USD",
-        "change": -4.04,
-        "change_percent": -1.56,
+        "change": -4.54,
+        "change_percent": -1.75,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 413.55,
+        "price": 415.47,
         "currency": "USD",
-        "change": -11.21,
-        "change_percent": -2.64,
+        "change": -9.29,
+        "change_percent": -2.19,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 635.28,
+        "price": 634.16,
         "currency": "USD",
-        "change": 7.77,
-        "change_percent": 1.24,
+        "change": 6.65,
+        "change_percent": 1.06,
         "name": "Meta"
       }
     ]
@@ -1242,22 +1278,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Treading water",
+          "url": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
+          "published": "2026-12-04T16:44:29+00:00",
+          "snippet": "This week’s data will not deter the Fed and ECB from delivering well-signposted rate rises at their December meetings"
+        },
+        {
+          "title": "Nato simulates massive co-ordinated cyber attack on Europe",
+          "url": "https://www.ft.com/content/e3c959c0-9501-4404-b3a4-473e6b1c2826?syn-25a6b1a6=1",
+          "published": "2026-12-04T16:44:18+00:00",
+          "snippet": "Alliance staged record cyber exercise in Estonia to prepare for potential destructive hacks"
+        },
+        {
           "title": "‘Ocean pulses’ spread from El Niño as November global warming hits record 2C",
           "url": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48?syn-25a6b1a6=1",
           "published": "2026-12-04T16:26:31+00:00",
           "snippet": "Pacific Ocean heat fuels extreme events across coastal cities"
-        },
-        {
-          "title": "Wall Street stocks fall after new AI fears spook investors",
-          "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-          "published": "2026-12-04T15:22:14+00:00",
-          "snippet": "Nasdaq 100 drops 2.3% as chip companies Nvidia and AMD slide"
-        },
-        {
-          "title": "BA owner braced for ruling in £500mn Avios tax case",
-          "url": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
-          "published": "2026-12-04T15:04:07+00:00",
-          "snippet": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points"
         }
       ]
     },
@@ -1279,7 +1315,7 @@
           "snippet": "The quarterback misread everyone, especially the fraternity of former players."
         },
         {
-          "title": "When City Planning Goes Too Far",
+          "title": "Brasília, Where City Planning Went Too Far",
           "url": "https://www.theatlantic.com/ideas/2026/12/urban-planning-cities-brasilia/689663/?utm_source=feed",
           "published": "2026-12-04T14:35:13+00:00",
           "snippet": "The joy and excitement of urban life requires an element of surprise."
@@ -1365,58 +1401,65 @@
   "web": {
     "tech": [
       {
+        "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+        "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+        "score": 7,
+        "source": "Hacker News",
+        "published": "2026-12-04T16:47:29+00:00"
+      },
+      {
         "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
         "url": "https://an.dywa.ng/ecc.html",
-        "score": 35,
+        "score": 138,
         "source": "Hacker News",
         "published": "2026-12-04T16:00:11+00:00"
       },
       {
         "title": "HN Jobs Trends",
         "url": "https://hnjobs.mathieularose.com/",
-        "score": 6,
+        "score": 60,
         "source": "Hacker News",
         "published": "2026-12-04T15:57:57+00:00"
       },
       {
         "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
         "url": "https://cleanyour.tv",
-        "score": 20,
+        "score": 57,
         "source": "Hacker News",
         "published": "2026-12-04T15:44:29+00:00"
       },
       {
         "title": "Wax: A User-Friendly Syntax for WebAssembly",
         "url": "https://tarides.com/blog/2026-11-26-wax/",
-        "score": 39,
+        "score": 54,
         "source": "Hacker News",
         "published": "2026-12-04T15:12:21+00:00"
       },
       {
         "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
         "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-        "score": 209,
+        "score": 259,
         "source": "Hacker News",
         "published": "2026-12-04T14:37:23+00:00"
       },
       {
         "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
         "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-        "score": 101,
+        "score": 121,
         "source": "Hacker News",
         "published": "2026-12-04T13:52:04+00:00"
       },
       {
         "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
         "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-        "score": 321,
+        "score": 354,
         "source": "Hacker News",
         "published": "2026-12-04T13:35:38+00:00"
       },
       {
         "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
         "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-        "score": 277,
+        "score": 312,
         "source": "Hacker News",
         "published": "2026-12-04T12:37:52+00:00"
       },
@@ -1424,21 +1467,21 @@
         "title": "An OS with no threads - The Actor Model",
         "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
         "comments_url": "https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model",
-        "score": 15,
+        "score": 18,
         "source": "Lobste.rs",
         "published": "2026-12-04T12:13:36.724000+00:00"
       },
       {
         "title": "Got PQC?",
         "url": "https://www.gotpqc.com",
-        "score": 174,
+        "score": 195,
         "source": "Hacker News",
         "published": "2026-12-04T11:50:20+00:00"
       },
       {
         "title": "An OS with no threads: The Actor Model",
         "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-        "score": 215,
+        "score": 219,
         "source": "Hacker News",
         "published": "2026-12-04T09:34:13+00:00"
       },
@@ -1446,30 +1489,23 @@
         "title": "Odin Just Broke Its ABI (On Purpose)",
         "url": "https://youtu.be/OC0j7A2hn3A",
         "comments_url": "https://lobste.rs/s/wqttkg/odin_just_broke_its_abi_on_purpose",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-04T09:24:24.453000+00:00"
       },
       {
         "title": "How I almost found the eMudhra d=4 Private Key",
         "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-        "score": 278,
+        "score": 283,
         "source": "Hacker News",
         "published": "2026-12-04T09:15:31+00:00"
       },
       {
         "title": "Avoiding embarrassment is getting expensive",
         "url": "https://tornikeo.com/avoiding-embarrassment/",
-        "score": 315,
+        "score": 326,
         "source": "Hacker News",
         "published": "2026-12-04T07:29:18+00:00"
-      },
-      {
-        "title": "Keeping HTTPS Connections Safe in Chrome",
-        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-        "score": 422,
-        "source": "Hacker News",
-        "published": "2026-12-04T05:16:56+00:00"
       }
     ],
     "reddit": [

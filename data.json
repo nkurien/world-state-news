@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-04T23:01:13.433832+00:00",
+  "last_updated": "2026-12-04T23:30:54.668034+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 169
+      "ms": 420
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 283
+      "ms": 468
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 78
+      "ms": 236
     },
     "BBC News": {
       "ok": true,
       "count": 37,
       "error": null,
-      "ms": 44
+      "ms": 265
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 151
+      "ms": 171
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 109
+      "ms": 242
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 70
+      "ms": 588
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 404
+      "ms": 649
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 47
+      "ms": 163
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 74
+      "ms": 100
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 356
+      "ms": 218
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 228
+      "ms": 447
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 66
+      "ms": 341
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 158
+      "ms": 85
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 112
+      "ms": 237
     },
     "RNZ": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 371
+      "ms": 466
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed/",
-      "ms": 3870
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 701
     },
     "Semafor": {
       "ok": true,
       "count": 230,
       "error": null,
-      "ms": 380
+      "ms": 767
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 341
+      "ms": 1129
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 172
+      "ms": 314
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3103
+      "ms": 3097
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 245
+      "ms": 213
     },
     "The Independent": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 141
+      "ms": 241
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 239
+      "ms": 250
     }
   },
   "breaking": [
@@ -153,7 +153,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-04T22:26:29+00:00",
-      "score": 7,
+      "score": 8,
       "other_sources": [
         {
           "source": "Al Jazeera",
@@ -180,6 +180,12 @@
           "published": "2026-12-04T19:06:00+00:00"
         },
         {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
+          "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
+          "published": "2026-12-04T19:05:44+00:00"
+        },
+        {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss",
           "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
@@ -192,7 +198,29 @@
           "published": "2026-12-04T10:12:59+00:00"
         }
       ],
-      "consensus": 9.0
+      "consensus": 10.0
+    },
+    {
+      "title": "US Supreme Court clears way for Fort Hood shooter's execution",
+      "url": "https://www.channelnewsasia.com/world/us-supreme-court-clears-way-fort-hood-shooters-execution-6605931",
+      "source": "CNA",
+      "published": "2026-12-04T23:04:25+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "published": "2026-12-04T21:00:52+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss",
+          "title": "U.S. Supreme Court declines to halt execution of Fort Hood shooter",
+          "published": "2026-12-04T20:00:52+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "US Supreme Court refuses to halt execution of military base shooter",
@@ -208,13 +236,29 @@
           "published": "2026-12-04T20:07:57+00:00"
         },
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss",
-          "title": "U.S. Supreme Court declines to halt execution of Fort Hood shooter",
-          "published": "2026-12-04T20:00:52+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
+          "title": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
+          "published": "2026-12-04T19:37:46+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 3.5
+    },
+    {
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-04T23:02:12+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece",
+          "title": "At least 23 African migrants die after boat sinks off Tunisia",
+          "published": "2026-12-04T21:05:16+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "King Charles and tech giants agree to principles for human-centred AI",
@@ -228,6 +272,22 @@
           "url": "https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
           "title": "Big Tech sets new AI ‘principles’ with King Charles III",
           "published": "2026-12-04T13:08:50+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
+      "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana",
+      "source": "France24",
+      "published": "2026-12-04T21:16:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
+          "title": "Plane drops ‘independence’ leaflets – and mashed potato – over Cuba",
+          "published": "2026-12-04T17:46:23+00:00"
         }
       ],
       "consensus": 2.5
@@ -263,47 +323,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-04T21:55:57+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-pardons-billie-holiday-jazz-narcotics-b3097161.html",
-          "title": "Donald Trump pardons jazz legend Billie Holiday for 1947 narcotics conviction",
-          "published": "2026-12-04T21:46:37+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Comedian Urzila Carlson reveals she has cancer",
-      "url": "https://www.abc.net.au/news/2026-12-05/comedian-urzila-carlson-reveals-she-has-cancer/107465160",
-      "source": "ABC Australia",
-      "published": "2026-12-04T21:08:21+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/life/people/celebrity/comedian-urzila-carlson-has-cancer",
-          "title": "Comedian Urzila Carlson reveals she has cancer",
-          "published": "2026-12-04T01:52:27+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Man on hunger strike in Auckland prison",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3027014/man-on-hunger-strike-in-auckland-prison",
-      "source": "RNZ",
-      "published": "2026-12-04T22:58:28+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -358,6 +377,28 @@
       "consensus": 4.0
     },
     {
+      "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
+      "url": "https://www.channelnewsasia.com/world/russia-nuclear-facility-explosion-five-dead-6605751",
+      "source": "CNA",
+      "published": "2026-12-04T17:59:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+          "title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+          "published": "2026-12-04T11:04:00+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
+          "title": "5 dead after fire at Russian nuclear arms research centre",
+          "published": "2026-12-04T10:02:02+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
       "title": "US Democrats reach 260 House seats after midterm elections",
       "url": "https://www.channelnewsasia.com/world/us-democrats-midterms-elections-house-seats-6605841",
       "source": "CNA",
@@ -374,17 +415,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
-      "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-04T18:00:30+00:00",
+      "title": "Christine Lagarde elected as next World Economic Forum chair",
+      "url": "https://www.scmp.com/news/world/europe/article/3376936/christine-lagarde-elected-next-world-economic-forum-chair",
+      "source": "SCMP",
+      "published": "2026-12-04T18:50:35+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ed-miliband-moscow-paris-b3096901.html",
-          "title": "European diplomats vow a tougher clampdown on Russia’s shadow fleet",
-          "published": "2026-12-04T14:06:17+00:00"
+          "url": "https://www.independent.co.uk/news/world/europe/christine-lagarde-world-economic-forum-european-central-bank-geneva-klaus-schwab-b3097065.html",
+          "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+          "published": "2026-12-04T17:49:27+00:00"
         }
       ],
       "consensus": 2.5
@@ -662,17 +703,33 @@
       "consensus": 2.5
     },
     {
-      "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
-      "url": "https://www.channelnewsasia.com/world/russia-nuclear-facility-explosion-five-dead-6605751",
-      "source": "CNA",
-      "published": "2026-12-04T17:59:00+00:00",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T21:55:57+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
-          "title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
-          "published": "2026-12-04T11:04:00+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-pardons-billie-holiday-jazz-narcotics-b3097161.html",
+          "title": "Donald Trump pardons jazz legend Billie Holiday for 1947 narcotics conviction",
+          "published": "2026-12-04T21:46:37+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Comedian Urzila Carlson reveals she has cancer",
+      "url": "https://www.abc.net.au/news/2026-12-05/comedian-urzila-carlson-reveals-she-has-cancer/107465160",
+      "source": "ABC Australia",
+      "published": "2026-12-04T21:08:21+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/life/people/celebrity/comedian-urzila-carlson-has-cancer",
+          "title": "Comedian Urzila Carlson reveals she has cancer",
+          "published": "2026-12-04T01:52:27+00:00"
         }
       ],
       "consensus": 2.0
@@ -742,6 +799,38 @@
       "consensus": 2.0
     },
     {
+      "title": "South Korea cuts ex-president Yoon’s jail term for drone flights to North",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3376877/south-korea-cuts-ex-president-yoons-jail-term-drone-flights-north",
+      "source": "SCMP",
+      "published": "2026-12-04T09:45:06+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-court-reduces-yoons-jail-sentence-in-north-korea-drone-case-to-23-years-yonhap-reports",
+          "title": "South Korea court reduces Yoon’s jail sentence in North Korea drone case to 23 years",
+          "published": "2026-12-04T07:44:47+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Hong Kong activist Joshua Wong appeals against 10-year sentence for collusion",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376845/hong-kong-activist-joshua-wong-appeals-against-10-year-collusion-sentence",
+      "source": "SCMP",
+      "published": "2026-12-04T07:34:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/hong-kong-activist-joshua-wong-appeals-against-collusion-sentence",
+          "title": "Hong Kong activist Joshua Wong appeals against collusion sentence",
+          "published": "2026-12-04T04:14:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Japan aims for ‘swift dissolution’ of loss-making Cool Japan Fund",
       "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/politics/cool-japan-scrap/",
       "source": "Japan Times",
@@ -769,22 +858,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says",
           "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
           "published": "2026-12-04T03:10:14+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "US military sets new off-base rules after Okinawa murder case",
-      "url": "https://www.straitstimes.com/asia/east-asia/us-military-brings-in-new-off-base-rules-after-okinawa-murder-case",
-      "source": "Straits Times",
-      "published": "2026-12-04T06:05:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/us-military-new-rules-japan-okinawa-murder-6604201",
-          "title": "US military brings in new off-base rules after Okinawa murder case",
-          "published": "2026-12-04T05:02:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -886,46 +959,19 @@
       "consensus": 1.5
     },
     {
-      "title": "Top Rubio aide Dan Holler becomes latest senior official to leave U.S. State Department",
-      "url": "https://www.thehindu.com/news/international/top-rubio-aide-dan-holler-becomes-latest-senior-official-to-leave-us-state-department/article71778962.ece",
-      "source": "The Hindu",
-      "published": "2026-12-04T22:53:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Nvidia delays quarterly filing and signals expanded Wachtell probe",
-      "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
-      "source": "Semafor",
-      "published": "2026-12-04T22:39:45+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Mount Maunganui landslide: Deaths, delayed investigations and the debate around reopening",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3027043/mount-maunganui-landslide-deaths-delayed-investigations-and-the-debate-around-reopening",
-      "source": "RNZ",
-      "published": "2026-12-04T22:35:17+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Former Homeland Security Secretary Kristi Noem’s divorce from husband of 34 years is finalized",
-      "url": "https://www.independent.co.uk/news/world/americas/kristi-noem-donald-trump-sioux-falls-corey-lewandowski-associated-press-b3097179.html",
-      "source": "The Independent",
-      "published": "2026-12-04T22:33:40+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Disney Princess purge that exploded into a classroom culture war",
-      "url": "https://www.abc.net.au/news/2026-12-05/alarm-bells-nt-minister-cuts-womens-studies-course/107459224",
+      "title": "Woolworths warns customers to brace for scams after data breach",
+      "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300",
       "source": "ABC Australia",
-      "published": "2026-12-04T22:32:40+00:00",
+      "published": "2026-12-04T23:23:10+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Milei breaks the gavel as he takes over Mercosur presidency: \"I loved it!\"",
+      "url": "https://en.mercopress.com/2026/12/04/milei-breaks-the-gavel-as-he-takes-over-mercosur-presidency-i-loved-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "MercoPress",
+      "published": "2026-12-04T23:22:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1075,10 +1121,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 45823.16,
+        "price": 44797.94,
         "currency": "USD",
-        "change": -6938.16,
-        "change_percent": -13.15,
+        "change": -7963.38,
+        "change_percent": -15.09,
         "name": "Bitcoin"
       }
     ],
@@ -1249,10 +1295,10 @@
       "column": "global",
       "entries": [
         {
-          "title": "Nvidia finds ‘material weakness’ in controls over financial reporting",
+          "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
           "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-          "published": "2026-12-04T22:28:41+00:00",
-          "snippet": "Chip group says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens"
+          "published": "2026-12-04T23:08:10+00:00",
+          "snippet": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens"
         },
         {
           "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
@@ -1372,17 +1418,17 @@
   "web": {
     "tech": [
       {
-        "title": "Post-Quantum Cryptography, Explained",
-        "url": "https://pqc101.com/",
-        "comments_url": "https://lobste.rs/s/fxm22a/post_quantum_cryptography_explained",
-        "score": 0,
+        "title": "ZX Spectrum Next: why the Speccy still has a future",
+        "url": "https://www.spritefountain.com/zx-spectrum-next/",
+        "comments_url": "https://lobste.rs/s/cujf0y/zx_spectrum_next_why_speccy_still_has",
+        "score": 1,
         "source": "Lobste.rs",
-        "published": "2026-12-04T22:40:05.232000+00:00"
+        "published": "2026-12-04T23:18:19.852000+00:00"
       },
       {
         "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
         "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-        "score": 13,
+        "score": 28,
         "source": "Hacker News",
         "published": "2026-12-04T22:28:51+00:00"
       },
@@ -1406,9 +1452,16 @@
         "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
         "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
         "comments_url": "https://lobste.rs/s/3uef4o/easy_anti_cheat_for_linux_v2_brings",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-04T21:30:04.423000+00:00"
+      },
+      {
+        "title": "I just heard from a reliable source that ECC P-256 was broken",
+        "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+        "score": 169,
+        "source": "Hacker News",
+        "published": "2026-12-04T21:25:29+00:00"
       },
       {
         "title": "luaj, an implementation of Lua for JVM/J2ME",
@@ -1422,7 +1475,7 @@
         "title": "Post-Quantum GitHub SSH",
         "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
         "comments_url": "https://lobste.rs/s/xibh7v/post_quantum_github_ssh",
-        "score": 27,
+        "score": 34,
         "source": "Lobste.rs",
         "published": "2026-12-04T20:34:00.609000+00:00"
       },
@@ -1437,21 +1490,21 @@
       {
         "title": "C64 3D first person game written in assembly by an LLM",
         "url": "https://github.com/needlestack/lest-c64",
-        "score": 82,
+        "score": 88,
         "source": "Hacker News",
         "published": "2026-12-04T19:33:25+00:00"
       },
       {
         "title": "Measuring model capabilities for pacing the frontier",
         "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-        "score": 97,
+        "score": 104,
         "source": "Hacker News",
         "published": "2026-12-04T19:32:35+00:00"
       },
       {
         "title": "Our next chapter: Thunderbird Technologies Corporation",
         "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-        "score": 134,
+        "score": 139,
         "source": "Hacker News",
         "published": "2026-12-04T18:12:51+00:00"
       },
@@ -1466,23 +1519,16 @@
       {
         "title": "Claude still falls for old jailbreak exploits",
         "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "score": 241,
+        "score": 252,
         "source": "Hacker News",
         "published": "2026-12-04T18:03:19+00:00"
       },
       {
         "title": "Open Source Volumetric Capture",
         "url": "https://ritmps.github.io/chumps/",
-        "score": 86,
+        "score": 98,
         "source": "Hacker News",
         "published": "2026-12-04T18:01:59+00:00"
-      },
-      {
-        "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-        "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-        "score": 173,
-        "source": "Hacker News",
-        "published": "2026-12-04T17:56:12+00:00"
       }
     ],
     "reddit": [

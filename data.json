@@ -1,120 +1,120 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-04T01:14:31.519669+00:00",
+  "last_updated": "2026-12-04T01:30:54.981943+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 461
+      "ms": 190
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 534
+      "ms": 167
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 185
+      "ms": 246
     },
     "BBC News": {
       "ok": true,
       "count": 38,
       "error": null,
-      "ms": 230
+      "ms": 186
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 434
+      "ms": 205
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 294
+      "ms": 194
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 94
+      "ms": 516
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 470
+      "ms": 416
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 206
+      "ms": 97
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 83
+      "ms": 370
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 806
+      "ms": 434
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 417
+      "ms": 361
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 115
+      "ms": 194
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 109
+      "ms": 142
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 235
+      "ms": 338
     },
     "RNZ": {
       "ok": true,
       "count": 46,
       "error": null,
-      "ms": 571
+      "ms": 306
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 838
+      "ms": 799
     },
     "Semafor": {
       "ok": true,
       "count": 226,
       "error": null,
-      "ms": 861
+      "ms": 1030
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 984
+      "ms": 799
     },
     "Straits Times": {
       "ok": true,
@@ -126,25 +126,25 @@
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3273
+      "ms": 3108
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 393
+      "ms": 201
     },
     "The Independent": {
       "ok": true,
-      "count": 72,
+      "count": 73,
       "error": null,
-      "ms": 224
+      "ms": 286
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 322
+      "ms": 230
     }
   },
   "breaking": [
@@ -175,6 +175,22 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-04T00:22:08+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396",
+          "title": "Woolworths misled customers with fake discounts, court finds",
+          "published": "2026-12-03T23:38:27+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires",
@@ -209,46 +225,37 @@
       "consensus": 2.0
     },
     {
-      "title": "Western Australia rejects data centre after local pushback",
-      "url": "https://www.straitstimes.com/asia/australianz/western-australia-rejects-data-centre-after-local-pushback",
+      "title": "Hong Kong can build on its trade in used mobiles to attract business",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376565/hong-kong-can-build-its-trade-used-mobiles-attract-business",
+      "source": "SCMP",
+      "published": "2026-12-04T01:30:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Japan’s Lawson tests robot-cooked ramen at 3 convenience stores",
+      "url": "https://www.straitstimes.com/asia/east-asia/japans-lawson-tests-robot-cooked-ramen-at-3-convenience-stores",
       "source": "Straits Times",
-      "published": "2026-12-04T01:10:00+00:00",
+      "published": "2026-12-04T01:25:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Nvidia director urged Huang to resign",
-      "url": "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
-      "source": "Semafor",
-      "published": "2026-12-04T01:07:36+00:00",
+      "title": "Chicago restaurant that kicked out right-wing influencer sees ‘skyrocketing’ tips",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/nick-fuentes-chicago-restaurant-kicked-out-tips-b3096548.html",
+      "source": "The Independent",
+      "published": "2026-12-04T01:23:05+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Sydney swelters as Australia's first major bushfire-season heatwave takes hold",
-      "url": "https://www.straitstimes.com/asia/sydney-swelters-as-australias-first-major-bushfire-season-heatwave-takes-hold",
-      "source": "Straits Times",
-      "published": "2026-12-04T01:06:05+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Nvidia CEO said he was not 'in love' with Alice Huang during affair",
-      "url": "https://www.channelnewsasia.com/world/nvidia-ceo-not-in-love-alice-huang-affair-6603186",
-      "source": "CNA",
-      "published": "2026-12-04T01:02:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Longer rugby careers linked with increased risk of neurodegenerative issues - study",
-      "url": "https://www.rnz.co.nz/news/sport/2996882/longer-rugby-careers-linked-with-increased-risk-of-neurodegenerative-issues-study",
-      "source": "RNZ",
-      "published": "2026-12-04T01:00:23+00:00",
+      "title": "After 11 years, Josh Addo-Carr returns to Wests Tigers",
+      "url": "https://www.abc.net.au/news/2026-12-04/josh-addo-carr-signs-with-wests-tigers/107461540",
+      "source": "ABC Australia",
+      "published": "2026-12-04T01:17:46+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1032,10 +1039,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 62069.79,
+        "price": 62081.23,
         "currency": "JPY",
-        "change": 459.89,
-        "change_percent": 0.75,
+        "change": 471.33,
+        "change_percent": 0.77,
         "name": "Nikkei 225"
       },
       {
@@ -1058,26 +1065,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3775.3,
+        "price": 3760.1,
         "currency": "USD",
-        "change": 4.4,
-        "change_percent": 0.12,
+        "change": -10.8,
+        "change_percent": -0.29,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 46.15,
+        "price": 45.98,
         "currency": "USD",
-        "change": -0.23,
-        "change_percent": -0.5,
+        "change": -0.4,
+        "change_percent": -0.87,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 90.33,
+        "price": 90.36,
         "currency": "USD",
-        "change": 0.06,
-        "change_percent": 0.07,
+        "change": 0.09,
+        "change_percent": 0.1,
         "name": "Brent Crude"
       },
       {
@@ -1085,7 +1092,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.1,
+        "change_percent": -0.07,
         "name": "EUR/USD"
       },
       {
@@ -1093,23 +1100,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.11,
+        "change_percent": -0.08,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.94,
+        "price": 160.99,
         "currency": "JPY",
-        "change": 0.12,
-        "change_percent": 0.07,
+        "change": 0.16,
+        "change_percent": 0.1,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 53260.56,
+        "price": 52956.63,
         "currency": "USD",
-        "change": 499.24,
-        "change_percent": 0.95,
+        "change": 195.31,
+        "change_percent": 0.37,
         "name": "Bitcoin"
       }
     ],
@@ -1403,23 +1410,9 @@
   "web": {
     "tech": [
       {
-        "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-        "url": "https://drawsolve.com/blog/building-with-ai",
-        "score": 13,
-        "source": "Hacker News",
-        "published": "2026-12-04T00:55:48+00:00"
-      },
-      {
-        "title": "The post-quantum right answers for December 2026",
-        "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-        "score": 6,
-        "source": "Hacker News",
-        "published": "2026-12-04T00:33:40+00:00"
-      },
-      {
         "title": "Personal Finance in Claude",
         "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-        "score": 37,
+        "score": 43,
         "source": "Hacker News",
         "published": "2026-12-04T00:23:05+00:00"
       },
@@ -1442,7 +1435,7 @@
       {
         "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
         "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-        "score": 204,
+        "score": 210,
         "source": "Hacker News",
         "published": "2026-12-03T21:41:18+00:00"
       },
@@ -1457,7 +1450,7 @@
       {
         "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
         "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-        "score": 169,
+        "score": 178,
         "source": "Hacker News",
         "published": "2026-12-03T20:30:54+00:00"
       },
@@ -1471,7 +1464,7 @@
       {
         "title": "NixOS 26.11",
         "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-        "score": 356,
+        "score": 371,
         "source": "Hacker News",
         "published": "2026-12-03T19:24:34+00:00"
       },
@@ -1487,7 +1480,7 @@
         "title": "An interactive reading of the leaked Windows XP source code",
         "url": "https://lr0.org/blog/p/winxp/",
         "comments_url": "https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp",
-        "score": 20,
+        "score": 21,
         "source": "Lobste.rs",
         "published": "2026-12-03T19:04:00.414000+00:00"
       },
@@ -1503,16 +1496,31 @@
         "title": "Rex is now available to everyone",
         "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
         "comments_url": "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone",
-        "score": 41,
+        "score": 42,
         "source": "Lobste.rs",
         "published": "2026-12-03T18:37:43.094000+00:00"
       },
       {
         "title": "Post-quantum key exchange in Tailscale v1.106",
         "url": "https://tailscale.com/blog/pqc-key-exchange",
-        "score": 286,
+        "score": 295,
         "source": "Hacker News",
         "published": "2026-12-03T18:29:02+00:00"
+      },
+      {
+        "title": "WebGPU - Futhark on your GPU in your browser",
+        "url": "https://futhark-lang.org/blog/2026-12-04-webgpu.html",
+        "comments_url": "https://lobste.rs/s/bjeq2x/webgpu_futhark_on_your_gpu_your_browser",
+        "score": 6,
+        "source": "Lobste.rs",
+        "published": "2026-12-03T17:57:20.504000+00:00"
+      },
+      {
+        "title": "Prelude 9B open European model",
+        "url": "https://openeurollm.eu/blog/prelude-announcement",
+        "score": 807,
+        "source": "Hacker News",
+        "published": "2026-12-03T17:32:51+00:00"
       }
     ],
     "reddit": [

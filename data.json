@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-05T13:31:00.949055+00:00",
+  "last_updated": "2026-12-05T14:01:03.809522+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 223
+      "ms": 443
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 298
+      "ms": 264
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 83
+      "ms": 246
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 184
+      "ms": 48
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 104
+      "ms": 152
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 180
+      "ms": 191
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 96
+      "ms": 405
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 400
+      "ms": 596
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 48
+      "ms": 92
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 109
+      "ms": 263
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 464
+      "ms": 656
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 226
+      "ms": 382
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 113
+      "ms": 151
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 78
+      "ms": 207
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 150
+      "ms": 217
     },
     "RNZ": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 58
+      "ms": 2185
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 439
+      "ms": 701
     },
     "Semafor": {
       "ok": true,
       "count": 228,
       "error": null,
-      "ms": 455
+      "ms": 801
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 591
+      "ms": 2533
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 215
+      "ms": 139
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3100
+      "ms": 3070
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 227
+      "ms": 246
     },
     "The Independent": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 148
+      "ms": 131
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 273
+      "ms": 240
     }
   },
   "breaking": [
@@ -299,6 +299,50 @@
       "consensus": 5.5
     },
     {
+      "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
+      "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-05T13:14:06+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports",
+          "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+          "published": "2026-12-05T06:10:05+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "published": "2026-12-05T06:05:38+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "published": "2026-12-05T04:20:38+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
+      "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T13:24:16+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece",
+          "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for federal drug conviction",
+          "published": "2026-12-05T02:34:14+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "ICE officer shoots man in Texas in latest crackdown on immigration",
       "url": "https://www.france24.com/en/ice-officer-shoots-man-in-texas-in-latest-crackdown-on-immigration",
       "source": "France24",
@@ -345,38 +389,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-      "source": "NPR World",
-      "published": "2026-12-05T10:43:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage",
-          "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
-          "published": "2026-12-05T08:42:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
-      "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
-      "source": "The Hindu",
-      "published": "2026-12-05T12:20:46+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
-          "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
-          "published": "2026-12-05T12:11:43+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
@@ -475,6 +487,22 @@
       "consensus": 3.5
     },
     {
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "source": "NPR World",
+      "published": "2026-12-05T10:43:08+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage",
+          "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
+          "published": "2026-12-05T08:42:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "UK and France accuse Russia of stooping to 'new low' over fake transcript",
       "url": "https://www.france24.com/en/uk-and-france-accuse-russia-of-stooping-to-new-low-over-fake-transcript",
       "source": "France24",
@@ -524,22 +552,6 @@
           "url": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848",
           "title": "At least two Australians among hostages taken in attack at Pakistan mine",
           "published": "2026-12-05T04:37:47+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
-      "url": "https://www.straitstimes.com/asia/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports",
-      "source": "Straits Times",
-      "published": "2026-12-05T06:10:05+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-          "title": "Highway tunnel fire in China kills 26, state media reports",
-          "published": "2026-12-05T06:05:38+00:00"
         }
       ],
       "consensus": 2.5
@@ -719,6 +731,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
+      "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
+      "source": "The Hindu",
+      "published": "2026-12-05T12:20:46+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+          "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+          "published": "2026-12-05T12:11:43+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
@@ -961,55 +989,46 @@
       "consensus": 1.5
     },
     {
-      "title": "MI6 chief warns of ‘catastrophic risk’ of AI speeding up development of chemical weapons",
-      "url": "https://www.independent.co.uk/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html",
-      "source": "The Independent",
-      "published": "2026-12-05T13:24:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China’s Tianwen-2 probe collects first samples from near-Earth asteroid 2016 HO3",
-      "url": "https://www.scmp.com/news/china/science/article/3376984/chinas-tianwen-2-probe-collects-first-samples-near-earth-asteroid-2016-ho3",
+      "title": "China’s interest in trimaran warships deepens as satellite spots new vessel",
+      "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
       "source": "SCMP",
-      "published": "2026-12-05T13:21:48+00:00",
+      "published": "2026-12-05T14:00:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Gunmen kill at least 50 in central Nigerian villages",
-      "url": "https://www.thehindu.com/news/international/gunmen-kill-at-least-50-in-central-nigerian-villages/article71780911.ece",
-      "source": "The Hindu",
-      "published": "2026-12-05T13:19:22+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Who pays when French politicians misbehave?",
-      "url": "https://www.france24.com/en/france/20261205-who-pays-when-french-politicians-misbehave",
-      "source": "France24",
-      "published": "2026-12-05T13:18:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Uzbekistan’s ruling party adopts new name, leadership and programme",
-      "url": "https://www.euronews.com/2026/12/05/uzbekistans-ruling-party-adopts-new-name-leadership-and-programme",
+      "title": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
+      "url": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties",
       "source": "Euronews",
-      "published": "2026-12-05T13:09:30+00:00",
+      "published": "2026-12-05T13:49:23+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Chef’s New York subway murder sparks widespread grief and anger on Chinese social media",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376979/chefs-new-york-subway-murder-sparks-widespread-grief-and-anger-chinese-social-media",
-      "source": "SCMP",
-      "published": "2026-12-05T13:00:10+00:00",
+      "title": "Inside one community’s David and Goliath battle against Trump’s $7.5bn Big Bend border wall",
+      "url": "https://www.independent.co.uk/news/world/americas/trump-border-wall-big-bend-protest-b3081940.html",
+      "source": "The Independent",
+      "published": "2026-12-05T13:46:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "'Act now' on AI weapons threat, warns UK spy chief",
+      "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-05T13:45:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+      "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia",
+      "source": "France24",
+      "published": "2026-12-05T13:29:29+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1159,10 +1178,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 41764.43,
+        "price": 42169.7,
         "currency": "USD",
-        "change": -3654.98,
-        "change_percent": -8.05,
+        "change": -3249.71,
+        "change_percent": -7.15,
         "name": "Bitcoin"
       }
     ],
@@ -1333,22 +1352,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "US pilot rescued after F-16 fighter jet downed near Iran",
-          "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
-          "published": "2026-12-05T11:40:06+00:00",
-          "snippet": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down"
+          "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+          "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+          "published": "2026-12-05T13:51:56+00:00",
+          "snippet": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power"
         },
         {
-          "title": "US gun sales surge after Democratic sweep of midterm elections",
-          "url": "https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f",
-          "published": "2026-12-05T11:00:08+00:00",
-          "snippet": "Firearms industry benefits from fears of tighter gun laws as Trump administration eases decades-old restrictions"
+          "title": "At least 5 killed in separatist attack on Pakistan copper mine",
+          "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
+          "published": "2026-12-05T12:42:45+00:00",
+          "snippet": "Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick"
         },
         {
-          "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
-          "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
-          "published": "2026-12-05T09:50:43+00:00",
-          "snippet": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says"
+          "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+          "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+          "published": "2026-12-05T12:00:09+00:00",
+          "snippet": "The identity of the Midwestern city has for years been tightly bound with its most famous resident"
         }
       ]
     },
@@ -1370,10 +1389,10 @@
           "snippet": "What I learned when I decided to opt out of exchanges"
         },
         {
-          "title": "The First Waltz",
+          "title": "Paul Thomas Anderson Announces the Arrival of a New Rock Star",
           "url": "https://www.theatlantic.com/magazine/2027/01/paul-thomas-anderson-cameron-winter-carnegie-hall/689408/?utm_source=feed",
           "published": "2026-12-05T13:00:00+00:00",
-          "snippet": "Paul Thomas Anderson’s new concert film announces the arrival of a rock star."
+          "snippet": "His new concert film, on Cameron Winter’s residency at Carnegie Hall, spotlights a new virtuoso."
         }
       ]
     },
@@ -1456,30 +1475,45 @@
   "web": {
     "tech": [
       {
+        "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+        "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+        "comments_url": "https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-05T13:59:52.498000+00:00"
+      },
+      {
         "title": "Why not rewrite ESLint in Rust?",
         "url": "https://github.com/eslint/eslint/discussions/21626",
-        "score": 9,
+        "score": 39,
         "source": "Hacker News",
         "published": "2026-12-05T13:19:55+00:00"
       },
       {
-        "title": "EmuStudio 0.50 – write and debug code on vintage computers",
-        "url": "https://www.emustudio.net/",
-        "score": 5,
+        "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+        "url": "https://github.com/microtun/microtun-boot",
+        "score": 6,
         "source": "Hacker News",
-        "published": "2026-12-05T13:07:21+00:00"
+        "published": "2026-12-05T12:50:49+00:00"
+      },
+      {
+        "title": "I'm Done Playing with My Python",
+        "url": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+        "score": 9,
+        "source": "Hacker News",
+        "published": "2026-12-05T11:21:20+00:00"
       },
       {
         "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
         "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-        "score": 119,
+        "score": 132,
         "source": "Hacker News",
         "published": "2026-12-05T10:43:18+00:00"
       },
       {
         "title": "Attention Costs $100k",
         "url": "https://tornikeo.com/your-attention-costs-100k/",
-        "score": 330,
+        "score": 385,
         "source": "Hacker News",
         "published": "2026-12-05T10:41:53+00:00"
       },
@@ -1487,14 +1521,14 @@
         "title": "Rust, Post-Quantum Cryptography, and You",
         "url": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
         "comments_url": "https://lobste.rs/s/k9tob0/rust_post_quantum_cryptography_you",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-05T08:24:22.484000+00:00"
       },
       {
         "title": "California to require businesses to provide customers with human support",
         "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-        "score": 186,
+        "score": 216,
         "source": "Hacker News",
         "published": "2026-12-05T08:00:58+00:00"
       },
@@ -1502,7 +1536,7 @@
         "title": "Software purpose built for Nix",
         "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
         "comments_url": "https://lobste.rs/s/9brqxl/software_purpose_built_for_nix",
-        "score": 15,
+        "score": 16,
         "source": "Lobste.rs",
         "published": "2026-12-05T07:57:55.355000+00:00"
       },
@@ -1510,59 +1544,44 @@
         "title": "Snapshot tests in Gleam: smarter testing, less work",
         "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
         "comments_url": "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing",
-        "score": 11,
+        "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-05T07:20:33.117000+00:00"
       },
       {
         "title": "Google Play Integrity locks out alternative operating systems",
         "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-        "score": 391,
+        "score": 414,
         "source": "Hacker News",
         "published": "2026-12-05T06:44:19+00:00"
       },
       {
         "title": "NSA, NIST, and post-quantum cryptography",
         "url": "https://blog.cr.yp.to/20220805-nsa.html",
-        "score": 138,
+        "score": 145,
         "source": "Hacker News",
         "published": "2026-12-05T06:29:36+00:00"
       },
       {
         "title": "FreeHand",
         "url": "https://microsoft.github.io/FreeHand/",
-        "score": 129,
+        "score": 138,
         "source": "Hacker News",
         "published": "2026-12-05T05:29:40+00:00"
       },
       {
         "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
         "url": "https://bspicesim.com/",
-        "score": 157,
+        "score": 165,
         "source": "Hacker News",
         "published": "2026-12-05T04:52:49+00:00"
       },
       {
         "title": "What broke when I enabled PQC for Git and SSH",
         "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-        "score": 150,
+        "score": 156,
         "source": "Hacker News",
         "published": "2026-12-05T04:34:53+00:00"
-      },
-      {
-        "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
-        "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
-        "comments_url": "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd",
-        "score": 12,
-        "source": "Lobste.rs",
-        "published": "2026-12-05T02:27:35.209000+00:00"
-      },
-      {
-        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-        "url": "https://andonlabs.com/evals/mmm-bench",
-        "score": 179,
-        "source": "Hacker News",
-        "published": "2026-12-05T01:02:50+00:00"
       }
     ],
     "reddit": [

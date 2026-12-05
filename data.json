@@ -1,159 +1,337 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-05T15:31:02.236636+00:00",
+  "last_updated": "2026-12-05T16:01:03.603930+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 241
+      "ms": 369
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 113
+      "ms": 355
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 68
+      "ms": 216
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 64
+      "ms": 173
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 86
+      "ms": 241
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 101
+      "ms": 166
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 105
+      "ms": 636
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 148
+      "ms": 378
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 35
+      "ms": 151
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 79
+      "ms": 163
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 231
+      "ms": 381
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 208
+      "ms": 284
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 64
+      "ms": 289
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 118
+      "ms": 110
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 237
+      "ms": 447
     },
     "RNZ": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 54
+      "ms": 248
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
-      "ms": 3120
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 836
     },
     "Semafor": {
       "ok": true,
       "count": 228,
       "error": null,
-      "ms": 485
+      "ms": 549
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 348
+      "ms": 514
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 111
+      "ms": 280
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3052
+      "ms": 3118
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 117
+      "ms": 201
     },
     "The Independent": {
       "ok": true,
       "count": 55,
       "error": null,
-      "ms": 151
+      "ms": 140
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 116
+      "ms": 199
     }
   },
   "breaking": [
+    {
+      "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+      "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+      "source": "France24",
+      "published": "2026-12-05T14:34:00+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+          "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+          "published": "2026-12-05T09:19:46+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/f16-pilot-rescue-strait-of-hormuz-b3097228.html",
+          "title": "Pilot rescued using sea drones after US F-16 fighter jet ‘shot down’ in Strait of Hormuz",
+          "published": "2026-12-05T07:10:54+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+          "published": "2026-12-05T00:33:00+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
+          "title": "Trump says pilot rescued after F-16 lost near Iran",
+          "published": "2026-12-05T00:10:00+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
+    {
+      "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
+      "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-05T13:14:06+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports",
+          "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+          "published": "2026-12-05T06:10:05+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "published": "2026-12-05T06:05:38+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "published": "2026-12-05T04:20:38+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
+      "title": "Gambians vote for president, incumbent Barrow seeks 3rd term",
+      "url": "https://www.scmp.com/news/world/africa/article/3376986/gambians-vote-president-incumbent-barrow-seeks-3rd-term",
+      "source": "SCMP",
+      "published": "2026-12-05T14:11:36+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/africa/20261205-incumbent-barrow-seeks-third-term-as-gambia-votes-for-president",
+          "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+          "published": "2026-12-05T09:07:55+00:00"
+        },
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/05/gambians-vote-for-next-president-with-incumbent-seeking-a-third-term/",
+          "title": "Gambians vote for next president with incumbent seeking a third term",
+          "published": "2026-12-05T08:06:55+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Iran says US fighter jet downed by friendly fire near Strait of Hormuz",
+      "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
+      "source": "ABC Australia",
+      "published": "2026-12-05T15:02:10+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
+          "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+          "published": "2026-12-05T14:37:16+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "published": "2026-12-05T12:28:39+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T15:01:59+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "'Act now' on AI weapons threat, warns UK spy chief",
+          "published": "2026-12-05T13:45:00+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261205-uk-spy-chief-urges-collective-action-over-ai-peril",
+          "title": "UK spy chief urges collective action over AI 'peril'",
+          "published": "2026-12-05T12:17:37+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-05T15:39:33+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
+          "title": "Foreigners among hostages seized in militant attack on Pakistan mine",
+          "published": "2026-12-05T03:53:11+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump renames national forest after John Wayne in response to airport name change",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-forest-airport-name-change-b3097315.html",
+      "source": "The Independent",
+      "published": "2026-12-05T15:34:33+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376952/trump-renames-california-forest-after-john-wayne-following-airport-removal",
+          "title": "Trump renames California forest after John Wayne following airport removal",
+          "published": "2026-12-05T03:15:48+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Kremlin Says It Wants Europeans to Clarify Position on Ukraine Talks",
+      "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
+      "source": "The Moscow Times",
+      "published": "2026-12-05T15:15:02+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report/article71781226.ece",
+          "title": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report",
+          "published": "2026-12-05T14:34:53+00:00"
+        }
+      ],
+      "consensus": 2.5
+    }
+  ],
+  "world": [
     {
       "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
       "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386?cmp=rss",
       "source": "CBC World",
       "published": "2026-12-05T12:53:45+00:00",
-      "score": 9,
+      "score": 10,
       "other_sources": [
         {
           "source": "France24",
@@ -198,176 +376,26 @@
           "published": "2026-12-05T05:20:51+00:00"
         },
         {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary",
+          "title": "Trump picks UN envoy Mike Waltz as his new White House press secretary",
+          "published": "2026-12-05T05:17:26+00:00"
+        },
+        {
           "source": "Japan Times",
           "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
           "title": "Trump names U.N. Ambassador Mike Waltz as White House press secretary",
           "published": "2026-12-05T04:35:00+00:00"
         }
       ],
-      "consensus": 10.0
+      "consensus": 11.0
     },
-    {
-      "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
-      "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
-      "source": "France24",
-      "published": "2026-12-05T14:34:00+00:00",
-      "score": 6,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "published": "2026-12-05T12:28:39+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
-          "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
-          "published": "2026-12-05T09:19:46+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/f16-pilot-rescue-strait-of-hormuz-b3097228.html",
-          "title": "Pilot rescued using sea drones after US F-16 fighter jet ‘shot down’ in Strait of Hormuz",
-          "published": "2026-12-05T07:10:54+00:00"
-        },
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "US F-16 fighter jet goes down near Strait of Hormuz",
-          "published": "2026-12-05T00:33:00+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/05/world/us-f-16-fighter-jet-down-iran/",
-          "title": "Trump says pilot rescued after F-16 lost near Iran",
-          "published": "2026-12-05T00:10:00+00:00"
-        }
-      ],
-      "consensus": 6.5
-    },
-    {
-      "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
-      "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-05T13:14:06+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports",
-          "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
-          "published": "2026-12-05T06:10:05+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-          "title": "Highway tunnel fire in China kills 26, state media reports",
-          "published": "2026-12-05T06:05:38+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
-          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-          "published": "2026-12-05T04:20:38+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
-      "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T15:01:59+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "'Act now' on AI weapons threat, warns UK spy chief",
-          "published": "2026-12-05T13:45:00+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261205-uk-spy-chief-urges-collective-action-over-ai-peril",
-          "title": "UK spy chief urges collective action over AI 'peril'",
-          "published": "2026-12-05T12:17:37+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Kremlin Says It Wants Europeans to Clarify Position on Ukraine Talks",
-      "url": "https://www.themoscowtimes.com/2026/12/05/kremlin-says-it-wants-europeans-to-clarify-position-on-ukraine-talks-a812460",
-      "source": "The Moscow Times",
-      "published": "2026-12-05T15:15:02+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report/article71781226.ece",
-          "title": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report",
-          "published": "2026-12-05T14:34:53+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Iran says US fighter jet downed by friendly fire near Strait of Hormuz",
-      "url": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
-      "source": "ABC Australia",
-      "published": "2026-12-05T15:02:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz",
-          "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
-          "published": "2026-12-05T14:37:16+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-05T14:54:37+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
-          "title": "Foreigners among hostages seized in militant attack on Pakistan mine",
-          "published": "2026-12-05T03:53:11+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T13:24:16+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece",
-          "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for federal drug conviction",
-          "published": "2026-12-05T02:34:14+00:00"
-        }
-      ],
-      "consensus": 2.5
-    }
-  ],
-  "world": [
     {
       "title": "Donald Trump's former security advisor John Bolton sentenced to six months in prison",
       "url": "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
       "source": "France24",
       "published": "2026-12-05T11:56:56+00:00",
-      "score": 6,
+      "score": 7,
       "other_sources": [
         {
           "source": "Euronews",
@@ -394,13 +422,19 @@
           "published": "2026-12-04T19:06:00+00:00"
         },
         {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
+          "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
+          "published": "2026-12-04T19:05:44+00:00"
+        },
+        {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss",
           "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
           "published": "2026-12-04T18:45:10+00:00"
         }
       ],
-      "consensus": 7.0
+      "consensus": 8.0
     },
     {
       "title": "Trump says he does not want to 'lose' Nvidia CEO Jensen Huang",
@@ -453,6 +487,66 @@
       "consensus": 4.0
     },
     {
+      "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+      "url": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351",
+      "source": "CNA",
+      "published": "2026-12-05T01:32:09+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3376936/christine-lagarde-elected-next-world-economic-forum-chair",
+          "title": "Christine Lagarde elected as next World Economic Forum chair",
+          "published": "2026-12-04T18:50:35+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/christine-lagarde-world-economic-forum-european-central-bank-geneva-klaus-schwab-b3097065.html",
+          "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+          "published": "2026-12-04T17:49:27+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "US Supreme Court refuses to halt execution of military base shooter",
+      "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
+      "source": "Euronews",
+      "published": "2026-12-04T21:30:28+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece",
+          "title": "U.S. Supreme Court refuses to halt firing squad execution of Fort Hood shooter",
+          "published": "2026-12-04T20:07:57+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
+          "title": "US Supreme Court refuses to halt execution of Fort Hood shooter Nidal Hasan",
+          "published": "2026-12-04T19:37:46+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T13:24:16+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-federal-drug-conviction/article71779860.ece",
+          "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for federal drug conviction",
+          "published": "2026-12-05T02:34:14+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "ICE officer shoots man in Texas in latest crackdown on immigration",
       "url": "https://www.france24.com/en/ice-officer-shoots-man-in-texas-in-latest-crackdown-on-immigration",
       "source": "France24",
@@ -501,22 +595,6 @@
       "consensus": 2.5
     },
     {
-      "title": "UK and France accuse Russia of stooping to 'new low' over fake transcript",
-      "url": "https://www.france24.com/en/uk-and-france-accuse-russia-of-stooping-to-new-low-over-fake-transcript",
-      "source": "France24",
-      "published": "2026-12-05T10:14:11+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/france-britain-accuse-russia-stooping-new-low-over-fake-transcript-6606011",
-          "title": "France, Britain accuse Russia of stooping to 'new low' over 'fake' transcript",
-          "published": "2026-12-04T20:58:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
       "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -549,22 +627,6 @@
       "consensus": 2.5
     },
     {
-      "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
-      "url": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351",
-      "source": "CNA",
-      "published": "2026-12-05T01:32:09+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/christine-lagarde-world-economic-forum-european-central-bank-geneva-klaus-schwab-b3097065.html",
-          "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
-          "published": "2026-12-04T17:49:27+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Nvidia delays quarterly filing as board probes CEO Huang and export-control practices",
       "url": "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
       "source": "Japan Times",
@@ -592,22 +654,6 @@
           "url": "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss",
           "title": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
           "published": "2026-12-04T20:00:52+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "US Supreme Court refuses to halt execution of military base shooter",
-      "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
-      "source": "Euronews",
-      "published": "2026-12-04T21:30:28+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-supreme-court-refuses-to-halt-firing-squad-execution-of-fort-hood-shooter/article71778811.ece",
-          "title": "U.S. Supreme Court refuses to halt firing squad execution of Fort Hood shooter",
-          "published": "2026-12-04T20:07:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -677,6 +723,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
+      "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
+      "source": "The Hindu",
+      "published": "2026-12-05T12:20:46+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+          "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+          "published": "2026-12-05T12:11:43+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Australia's southeast faces high bushfire risk in heatwave",
       "url": "https://www.channelnewsasia.com/world/australia-heatwave-sydney-bushfire-risk-6606596",
       "source": "CNA",
@@ -688,6 +750,22 @@
           "url": "https://www.straitstimes.com/asia/australianz/australias-southeast-faces-high-bushfire-risk-in-heatwave",
           "title": "Australia’s south-east faces high bushfire risk in heatwave",
           "published": "2026-12-05T02:42:40+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "US immigration agent shoots man in Texas, leaving him in critical surgery",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376965/us-immigration-agent-shoots-man-texas-leaving-him-critical-surgery",
+      "source": "SCMP",
+      "published": "2026-12-05T06:08:20+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/05/world/crime-legal/ice-agent-shoots-man-texas/",
+          "title": "ICE agent shoots man in Texas, leaving him hospitalized",
+          "published": "2026-12-05T04:22:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -720,6 +798,22 @@
           "url": "https://www.straitstimes.com/asia/east-asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
           "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
           "published": "2026-12-04T17:00:48+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Putin set to skip Trump-hosted G20 summit in Florida",
+      "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/",
+      "source": "Japan Times",
+      "published": "2026-12-04T23:15:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida",
+          "title": "Putin set to skip Trump-hosted G20 summit in Florida",
+          "published": "2026-12-04T20:44:14+00:00"
         }
       ],
       "consensus": 2.0
@@ -885,91 +979,55 @@
       "consensus": 1.5
     },
     {
-      "title": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
-      "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
-      "source": "France24",
-      "published": "2026-12-05T15:27:36+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-      "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T15:20:01+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
-      "url": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T15:19:25+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ukraine-Russia war latest: Zelensky takes swipe at Trump for friendship with Putin after baby injured in attack",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-uk-france-nato-nuclear-accident-b3097245.html",
-      "source": "The Independent",
-      "published": "2026-12-05T15:18:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Philippines says China twice fired water cannon at ship in latest territorial row",
-      "url": "https://www.straitstimes.com/asia/se-asia/philippines-says-china-twice-fired-water-cannon-at-ship-in-latest-territorial-row",
-      "source": "Straits Times",
-      "published": "2026-12-05T15:14:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump sparks confusion after touting ‘our great election’ in which Democrats regained Congress",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-midterm-election-results-democrats-b3097302.html",
-      "source": "The Independent",
-      "published": "2026-12-05T15:12:49+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-05T15:11:37+00:00",
+      "published": "2026-12-05T15:55:50+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "All (well, some) of the things Trump and his team are still blaming Biden for",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-blames-biden-nvidia-measles-b3097125.html",
+      "title": "Sheepskin-wearing devils descend on medieval village in unique Christmas tradition",
+      "url": "https://www.independent.co.uk/news/world/europe/czech-republic-christmas-parade-lidecko-b3097069.html",
       "source": "The Independent",
-      "published": "2026-12-05T15:07:08+00:00",
+      "published": "2026-12-05T15:49:02+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Israel welcomed Andrey X as a Jewish migrant. Now it wants to strip him of his passport",
-      "url": "https://www.independent.co.uk/news/world/middle-east/andrey-x-israel-passport-revoked-west-bank-settler-violence-b3095430.html",
-      "source": "The Independent",
-      "published": "2026-12-05T15:04:57+00:00",
+      "title": "In Nigeria, the economic crisis is forcing corporate workers to turn to street trading",
+      "url": "https://www.france24.com/en/in-nigeria-the-economic-crisis-is-forcing-corporate-workers-to-turn-to-street-trading",
+      "source": "France24",
+      "published": "2026-12-05T15:36:37+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Maine community’s handling of millions of dollars in donations after mass shooting in question",
-      "url": "https://www.independent.co.uk/news/world/americas/donations-maine-mass-shooting-b3096521.html",
+      "title": "Why are Niger’s Arab communities being forced out of the country?",
+      "url": "https://www.france24.com/en/why-are-niger-s-arab-communities-being-forced-out-of-the-country",
+      "source": "France24",
+      "published": "2026-12-05T15:35:47+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Elderly woman and son mauled to death by pack of dogs in ‘kill mode’",
+      "url": "https://www.independent.co.uk/news/world/americas/virginia-dog-attack-cane-corso-b3097317.html",
       "source": "The Independent",
-      "published": "2026-12-05T15:04:53+00:00",
+      "published": "2026-12-05T15:35:12+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T15:33:49+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1119,10 +1177,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 42916.03,
+        "price": 42266.3,
         "currency": "USD",
-        "change": -2503.38,
-        "change_percent": -5.51,
+        "change": -3153.11,
+        "change_percent": -6.94,
         "name": "Bitcoin"
       }
     ],
@@ -1318,6 +1376,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "The Great Estrogen Squeeze",
+          "url": "https://www.theatlantic.com/health/2026/12/great-estrogen-squeeze/689689/?utm_source=feed",
+          "published": "2026-12-05T15:44:04+00:00",
+          "snippet": "More women want menopause treatment, and drugmakers can’t keep up."
+        },
+        {
           "title": "An Active Spiral Galaxy",
           "url": "https://www.theatlantic.com/photography/2026/12/day-5-2026-space-telescope-advent-calendar-active-spiral-galaxy/689628/?utm_source=feed",
           "published": "2026-12-05T15:28:31+00:00",
@@ -1328,12 +1392,6 @@
           "url": "https://www.theatlantic.com/national/2026/12/huang-hearing-washington-week/689688/?utm_source=feed",
           "published": "2026-12-05T15:09:09+00:00",
           "snippet": "Panelists on Washington Week With The Atlantic joined to discuss the Senate hearing in which lawmakers from both parties questioned the recently reinstated..."
-        },
-        {
-          "title": "The Wizard Behind Modern Fantasy Fiction",
-          "url": "https://www.theatlantic.com/books/2026/12/wizard-behind-modern-fantasy-fiction/689653/?utm_source=feed",
-          "published": "2026-12-05T14:00:00+00:00",
-          "snippet": "Ursula K. Le Guin reshaped the rules of a literary genre in ways that continue to define it today."
         }
       ]
     },
@@ -1416,66 +1474,81 @@
   "web": {
     "tech": [
       {
+        "title": "Steam, WebKit and the Road to Mac OS 9",
+        "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
+        "comments_url": "https://lobste.rs/s/wqbkt0/steam_webkit_road_mac_os_9",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-05T15:55:08.992000+00:00"
+      },
+      {
+        "title": "Pond – A Linux Operating System",
+        "url": "https://www.butterfly.so/pond",
+        "score": 8,
+        "source": "Hacker News",
+        "published": "2026-12-05T15:08:20+00:00"
+      },
+      {
         "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
         "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
         "comments_url": "https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with",
-        "score": 15,
+        "score": 18,
         "source": "Lobste.rs",
         "published": "2026-12-05T13:59:52.498000+00:00"
       },
       {
         "title": "Website where an animated cat generates your password",
         "url": "https://www.catpassword.com",
-        "score": 53,
+        "score": 77,
         "source": "Hacker News",
         "published": "2026-12-05T13:49:49+00:00"
       },
       {
         "title": "Why not rewrite ESLint in Rust?",
         "url": "https://github.com/eslint/eslint/discussions/21626",
-        "score": 84,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-05T13:19:55+00:00"
       },
       {
         "title": "OpenAI mcpfs: MCP Filesystem Tools",
         "url": "https://github.com/openai/mcpfs",
-        "score": 15,
+        "score": 28,
         "source": "Hacker News",
         "published": "2026-12-05T13:06:08+00:00"
       },
       {
         "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
         "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-        "score": 120,
+        "score": 163,
         "source": "Hacker News",
         "published": "2026-12-05T12:51:07+00:00"
       },
       {
         "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
         "url": "https://github.com/microtun/microtun-boot",
-        "score": 23,
+        "score": 27,
         "source": "Hacker News",
         "published": "2026-12-05T12:50:49+00:00"
       },
       {
         "title": "OpenEMR Electronic Health Record Platform Under Siege",
         "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-        "score": 31,
+        "score": 48,
         "source": "Hacker News",
         "published": "2026-12-05T12:37:21+00:00"
       },
       {
         "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
         "url": "https://github.com/jiaminres/drop-the-ffn",
-        "score": 14,
+        "score": 16,
         "source": "Hacker News",
         "published": "2026-12-05T12:25:26+00:00"
       },
       {
         "title": "Attention Costs $100k",
         "url": "https://tornikeo.com/your-attention-costs-100k/",
-        "score": 587,
+        "score": 657,
         "source": "Hacker News",
         "published": "2026-12-05T10:41:53+00:00"
       },
@@ -1483,14 +1556,14 @@
         "title": "Rust, Post-Quantum Cryptography, and You",
         "url": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
         "comments_url": "https://lobste.rs/s/k9tob0/rust_post_quantum_cryptography_you",
-        "score": 11,
+        "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-05T08:24:22.484000+00:00"
       },
       {
         "title": "California to require businesses to provide customers with human support",
         "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-        "score": 330,
+        "score": 368,
         "source": "Hacker News",
         "published": "2026-12-05T08:00:58+00:00"
       },
@@ -1498,7 +1571,7 @@
         "title": "Software purpose built for Nix",
         "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
         "comments_url": "https://lobste.rs/s/9brqxl/software_purpose_built_for_nix",
-        "score": 20,
+        "score": 19,
         "source": "Lobste.rs",
         "published": "2026-12-05T07:57:55.355000+00:00"
       },
@@ -1506,23 +1579,9 @@
         "title": "Snapshot tests in Gleam: smarter testing, less work",
         "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
         "comments_url": "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing",
-        "score": 14,
+        "score": 16,
         "source": "Lobste.rs",
         "published": "2026-12-05T07:20:33.117000+00:00"
-      },
-      {
-        "title": "Google Play Integrity locks out alternative operating systems",
-        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-        "score": 490,
-        "source": "Hacker News",
-        "published": "2026-12-05T06:44:19+00:00"
-      },
-      {
-        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-        "url": "https://bspicesim.com/",
-        "score": 182,
-        "source": "Hacker News",
-        "published": "2026-12-05T04:52:49+00:00"
       }
     ],
     "reddit": [

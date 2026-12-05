@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-05T19:30:52.381080+00:00",
+  "last_updated": "2026-12-05T20:01:06.188650+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 263
+      "ms": 270
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 202
+      "ms": 137
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 137
+      "ms": 209
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 242
+      "ms": 265
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 220
+      "ms": 348
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 515
+      "ms": 231
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 600
+      "ms": 704
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 360
+      "ms": 185
     },
     "Euronews": {
-      "ok": true,
-      "count": 42,
-      "error": null,
-      "ms": 150
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3164
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 174
+      "ms": 108
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 690
+      "ms": 249
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 239
+      "ms": 243
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 234
+      "ms": 174
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 90
+      "ms": 141
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 517
+      "ms": 242
     },
     "RNZ": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 378
+      "ms": 275
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 564
+      "ms": 683
     },
     "Semafor": {
       "ok": true,
       "count": 228,
       "error": null,
-      "ms": 479
+      "ms": 334
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 564
+      "ms": 749
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 352
+      "ms": 376
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3223
+      "ms": 3279
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 160
+      "ms": 143
     },
     "The Independent": {
       "ok": true,
-      "count": 53,
+      "count": 51,
       "error": null,
-      "ms": 211
+      "ms": 168
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 125
+      "ms": 172
     }
   },
   "breaking": [
@@ -207,6 +207,52 @@
       "consensus": 10.5
     },
     {
+      "title": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
+      "source": "SCMP",
+      "published": "2026-12-05T19:53:05+00:00",
+      "score": 7,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "published": "2026-12-05T19:42:19+00:00"
+        },
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-06/foot-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866",
+          "title": "Breaking: Fort Hood shooter Nidal Hasan executed by firing squad",
+          "published": "2026-12-05T19:38:53+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+          "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
+          "published": "2026-12-05T19:24:53+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/nidal-hasan-execution-fort-hood-firing-squad-b3097380.html",
+          "title": "Fort Hood shooter Nidal Hasan dies in first execution by military firing squad since 1945",
+          "published": "2026-12-05T19:23:24+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss",
+          "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
+          "published": "2026-12-05T18:33:26+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+          "title": "US Army firing squad executes Nidal Hasan, 17 years after Fort Hood massacre",
+          "published": "2026-12-05T16:04:23+00:00"
+        }
+      ],
+      "consensus": 9.0
+    },
+    {
       "title": "Gambians vote in presidential poll as incumbent Barrow seeks third term",
       "url": "https://www.thehindu.com/news/international/gambians-vote-in-presidential-poll-as-incumbent-barrow-seeks-third-term/article71781858.ece",
       "source": "The Hindu",
@@ -241,54 +287,20 @@
       "consensus": 6.5
     },
     {
-      "title": "Trump renames California forest after film star John Wayne",
-      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-05T16:59:38+00:00",
-      "score": 4,
+      "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
+      "source": "SCMP",
+      "published": "2026-12-05T19:40:59+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-forest-airport-name-change-b3097315.html",
-          "title": "Trump renames national forest after John Wayne in response to airport name change",
-          "published": "2026-12-05T15:54:55+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece",
-          "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
-          "published": "2026-12-05T05:57:59+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376952/trump-renames-california-forest-after-john-wayne-following-airport-removal",
-          "title": "Trump renames California forest after John Wayne following airport removal",
-          "published": "2026-12-05T03:15:48+00:00"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+          "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+          "published": "2026-12-05T19:35:28+00:00"
         }
       ],
-      "consensus": 4.5
-    },
-    {
-      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T16:35:31+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/03/pakistan-two-rare-white-lion-cubs-steal-the-show-at-peshawar-zoo/",
-          "title": "Pakistan: Two rare white lion cubs steal the show at Peshawar Zoo",
-          "published": "2026-12-03T13:38:10+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/03/pakistan-two-rare-white-lion-cubs-steal-the-show-at-peshawar-zoo",
-          "title": "Pakistan: Two rare white lion cubs steal the show at Peshawar Zoo",
-          "published": "2026-12-03T13:38:01+00:00"
-        }
-      ],
-      "consensus": 3.0
+      "consensus": 2.5
     },
     {
       "title": "Convoy of Venezuelan opposition leader Machado targeted with stones, bottles",
@@ -307,26 +319,42 @@
       "consensus": 2.5
     },
     {
-      "title": "US Army firing squad to execute convicted military base shooter",
-      "url": "https://www.channelnewsasia.com/world/us-nidal-hasan-execution-fort-hood-6606986",
-      "source": "CNA",
-      "published": "2026-12-05T18:07:58+00:00",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-05T18:08:07+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-          "title": "US Army firing squad set to execute Fort Hood shooter Nidal Hasan",
-          "published": "2026-12-05T16:04:23+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage",
+          "title": "One Australian, two South Africans among eight killed in Pakistan gold mine attack",
+          "published": "2026-12-05T08:42:00+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Pakistan says all attackers are dead in mining camp attack;  eight hostages dead",
+      "title": "Hezbollah chief vows more protests against Lebanese government",
+      "url": "https://www.channelnewsasia.com/world/hezbollah-lebanon-protest-vow-6607076",
+      "source": "CNA",
+      "published": "2026-12-05T19:51:41+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
+          "title": "Hezbollah leader vows more protests against Lebanese government",
+          "published": "2026-12-05T17:04:58+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Pakistan says all attackers are dead in mining camp attack;  eight hostages killed",
       "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
       "source": "The Hindu",
-      "published": "2026-12-05T17:55:50+00:00",
+      "published": "2026-12-05T18:37:50+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -337,15 +365,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Carjacking suspect accused of going on DC crime spree ‘said he was GTA character’",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/gta-character-carjacking-crime-dc-b3097374.html",
-      "source": "The Independent",
-      "published": "2026-12-05T19:17:44+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -354,7 +373,7 @@
       "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386?cmp=rss",
       "source": "CBC World",
       "published": "2026-12-05T12:53:45+00:00",
-      "score": 10,
+      "score": 9,
       "other_sources": [
         {
           "source": "France24",
@@ -373,12 +392,6 @@
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-mike-waltz-white-house-press-secretary-b3097235.html",
           "title": "Trump names UN ambassador Mike Waltz as next White House press secretary",
           "published": "2026-12-05T10:01:36+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
-          "title": "Trump names Mike Waltz as new White House press secretary",
-          "published": "2026-12-05T09:49:54+00:00"
         },
         {
           "source": "Deutsche Welle",
@@ -411,27 +424,43 @@
           "published": "2026-12-05T04:35:00+00:00"
         }
       ],
-      "consensus": 11.0
+      "consensus": 10.0
     },
     {
-      "title": "Donald Trump's former security advisor John Bolton sentenced to six months in prison",
-      "url": "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison",
-      "source": "France24",
-      "published": "2026-12-05T11:56:56+00:00",
-      "score": 7,
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-05T16:59:38+00:00",
+      "score": 4,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison",
-          "title": "Former US security adviser Bolton sentenced to six months in prison",
-          "published": "2026-12-05T07:30:28+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-john-wayne-forest-airport-name-change-b3097315.html",
+          "title": "Trump renames national forest after John Wayne in response to airport name change",
+          "published": "2026-12-05T15:54:55+00:00"
         },
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece",
-          "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
-          "published": "2026-12-05T04:30:52+00:00"
+          "url": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece",
+          "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
+          "published": "2026-12-05T05:57:59+00:00"
         },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376952/trump-renames-california-forest-after-john-wayne-following-airport-removal",
+          "title": "Trump renames California forest after John Wayne following airport removal",
+          "published": "2026-12-05T03:15:48+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
+      "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+      "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece",
+      "source": "The Hindu",
+      "published": "2026-12-05T04:30:52+00:00",
+      "score": 4,
+      "other_sources": [
         {
           "source": "Japan Times",
           "url": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/john-bolton-prison-classified/",
@@ -445,69 +474,13 @@
           "published": "2026-12-04T19:06:00+00:00"
         },
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
-          "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
-          "published": "2026-12-04T19:05:44+00:00"
-        },
-        {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss",
           "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
           "published": "2026-12-04T18:45:10+00:00"
         }
       ],
-      "consensus": 8.0
-    },
-    {
-      "title": "China tunnel fire kills 26, world’s deadliest in years",
-      "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
-      "source": "The Hindu",
-      "published": "2026-12-05T16:15:48+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
-          "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-          "published": "2026-12-05T11:33:51+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports",
-          "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
-          "published": "2026-12-05T06:10:05+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-          "title": "Highway tunnel fire in China kills 26, state media reports",
-          "published": "2026-12-05T06:05:38+00:00"
-        }
-      ],
       "consensus": 4.5
-    },
-    {
-      "title": "Trump says he does not want to 'lose' Nvidia CEO Jensen Huang",
-      "url": "https://www.euronews.com/2026/12/04/trump-says-he-does-not-want-to-lose-nvidia-ceo-jensen-huang",
-      "source": "Euronews",
-      "published": "2026-12-04T14:52:25+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
-          "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
-          "published": "2026-12-04T07:35:59+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/03/2026/nvidia-ceo-jensen-huang-faces-us-senators-in-public-grilling",
-          "title": "Nvidia CEO Jensen Huang faces US senators in public grilling",
-          "published": "2026-12-03T11:31:12+00:00"
-        }
-      ],
-      "consensus": 4.0
     },
     {
       "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
@@ -532,23 +505,23 @@
       "consensus": 4.0
     },
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-05T19:27:04+00:00",
+      "title": "China tunnel fire kills 26, world’s deadliest in years",
+      "url": "https://www.thehindu.com/news/international/fire-breaks-out-in-china-traffic-tunnel-killing-several/article71779877.ece",
+      "source": "The Hindu",
+      "published": "2026-12-05T16:15:48+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/nidal-hasan-execution-fort-hood-firing-squad-b3097380.html",
-          "title": "Fort Hood shooter Nidal Hasan dies in first execution by military firing squad since 1945",
-          "published": "2026-12-05T19:23:24+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports",
+          "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+          "published": "2026-12-05T06:10:05+00:00"
         },
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss",
-          "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
-          "published": "2026-12-05T18:33:26+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "published": "2026-12-05T06:05:38+00:00"
         }
       ],
       "consensus": 3.5
@@ -576,10 +549,10 @@
       "consensus": 3.5
     },
     {
-      "title": "US Supreme Court refuses to halt execution of military base shooter",
-      "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
-      "source": "Euronews",
-      "published": "2026-12-04T21:30:28+00:00",
+      "title": "US Supreme Court clears way for Fort Hood shooter's execution",
+      "url": "https://www.channelnewsasia.com/world/us-supreme-court-clears-way-fort-hood-shooters-execution-6605931",
+      "source": "CNA",
+      "published": "2026-12-04T23:04:25+00:00",
       "score": 3,
       "other_sources": [
         {
@@ -589,26 +562,26 @@
           "published": "2026-12-04T20:07:57+00:00"
         },
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
-          "title": "US Supreme Court refuses to halt execution of Fort Hood shooter Nidal Hasan",
-          "published": "2026-12-04T19:37:46+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss",
+          "title": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
+          "published": "2026-12-04T20:00:52+00:00"
         }
       ],
       "consensus": 3.5
     },
     {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-05T18:08:07+00:00",
+      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T16:35:31+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage",
-          "title": "One Australian, two South Africans among eight killed in Pakistan gold mine attack",
-          "published": "2026-12-05T08:42:00+00:00"
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/03/pakistan-two-rare-white-lion-cubs-steal-the-show-at-peshawar-zoo/",
+          "title": "Pakistan: Two rare white lion cubs steal the show at Peshawar Zoo",
+          "published": "2026-12-03T13:38:10+00:00"
         }
       ],
       "consensus": 2.5
@@ -726,38 +699,6 @@
       "consensus": 2.5
     },
     {
-      "title": "US Supreme Court clears way for Fort Hood shooter's execution",
-      "url": "https://www.channelnewsasia.com/world/us-supreme-court-clears-way-fort-hood-shooters-execution-6605931",
-      "source": "CNA",
-      "published": "2026-12-04T23:04:25+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss",
-          "title": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
-          "published": "2026-12-04T20:00:52+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Eisenkot promises new Israel government next week, rejecting Netanyahu",
-      "url": "https://www.channelnewsasia.com/world/eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu-6605641",
-      "source": "CNA",
-      "published": "2026-12-04T17:01:15+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
-          "title": "Eisenkot promises new Israel government next week without Netanyahu",
-          "published": "2026-12-04T16:47:59+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Ex-husband and former in-laws of Hong Kong influencer Abby Choi found guilty of murder",
       "url": "https://www.cbc.ca/news/world/abby-choi-trial-guilty-former-in-laws-9.7447686?cmp=rss",
       "source": "CBC World",
@@ -769,6 +710,22 @@
           "url": "https://www.straitstimes.com/asia/east-asia/ex-husband-and-former-in-laws-of-hong-kong-socialite-abby-choi-found-guilty-of-murder",
           "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
           "published": "2026-12-04T04:29:23+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+      "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+      "source": "The Hindu",
+      "published": "2026-12-04T07:35:59+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/03/2026/nvidia-ceo-jensen-huang-faces-us-senators-in-public-grilling",
+          "title": "Nvidia CEO Jensen Huang faces US senators in public grilling",
+          "published": "2026-12-03T11:31:12+00:00"
         }
       ],
       "consensus": 2.5
@@ -902,106 +859,91 @@
       "consensus": 2.0
     },
     {
-      "title": "Sweden: Nobel Week Lights festival transforms Stockholm with 19 installations",
-      "url": "http://www.africanews.com/2026/12/05/sweden-nobel-week-lights-festival-transforms-stockholm-with-19-installations/",
-      "source": "Africanews",
-      "published": "2026-12-05T08:15:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/05/sweden-nobel-week-lights-festival-transforms-stockholm-with-19-installations",
-          "title": "Sweden: Nobel Week Lights festival transforms Stockholm with 19 installations",
-          "published": "2026-12-05T08:15:03+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Czech Republic: Devils and Grim Reapers join St Nicholas in ancient tradition",
-      "url": "http://www.africanews.com/2026/12/05/czech-republic-devils-and-grim-reapers-join-st-nicholas-in-ancient-tradition/",
-      "source": "Africanews",
-      "published": "2026-12-05T07:34:55+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/05/czech-republic-devils-and-grim-reapers-join-st-nicholas-in-ancient-tradition",
-          "title": "Czech Republic: Devils and Grim Reapers join St Nicholas in ancient tradition",
-          "published": "2026-12-05T07:34:48+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Australia: Sydney marks Hanukkah with moving tribute to Bondi attack victims",
-      "url": "http://www.africanews.com/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims/",
-      "source": "Africanews",
-      "published": "2026-12-04T15:51:02+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims",
-          "title": "Australia: Sydney marks Hanukkah with moving tribute to Bondi attack victims",
-          "published": "2026-12-04T15:50:55+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
-      "url": "http://www.africanews.com/2026/12/04/west-bank-christian-village-lights-christmas-tree-in-taybeh-days-after-church-arson-attack/",
-      "source": "Africanews",
-      "published": "2026-12-04T10:31:21+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/04/west-bank-christian-village-lights-christmas-tree-in-taybeh-days-after-church-arson-attack",
-          "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
-          "published": "2026-12-04T10:31:15+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
-      "url": "http://www.africanews.com/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile/",
-      "source": "Africanews",
-      "published": "2026-12-04T10:20:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/04/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile",
-          "title": "Venezuela: Crowds welcome Edmundo González home after two years in exile",
-          "published": "2026-12-04T10:20:17+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "US: Humanoid robot dances and takes selfies with New Yorkers",
-      "url": "http://www.africanews.com/2026/12/04/us-humanoid-robot-dances-and-takes-selfies-with-new-yorkers/",
-      "source": "Africanews",
-      "published": "2026-12-04T08:10:19+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/04/us-humanoid-robot-dances-and-takes-selfies-with-new-yorkers",
-          "title": "US: Humanoid robot dances and takes selfies with New Yorkers",
-          "published": "2026-12-04T08:10:12+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Nine killed in Baloch separatist attack on Pakistan mine",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+      "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-05T19:17:39+00:00",
+      "published": "2026-12-05T19:42:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+      "url": "https://www.independent.co.uk/news/world/americas/hispanic-honduras-texas-san-antonio-donald-trump-b3097392.html",
+      "source": "The Independent",
+      "published": "2026-12-05T19:42:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T19:40:40+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
+      "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+      "source": "France24",
+      "published": "2026-12-05T19:40:17+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Doha Forum 2026: Can global trust be rebuilt?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-05T19:34:10+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Top takeaways from the historic Victorian election",
+      "url": "https://www.abc.net.au/news/2026-12-06/top-takeaways-from-historic-victorian-election/107461682",
+      "source": "ABC Australia",
+      "published": "2026-12-05T19:33:22+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "'The New Zealand death': A reminder of high drowning toll in NZ",
+      "url": "https://www.rnz.co.nz/news/environment/3037899/the-new-zealand-death-a-reminder-of-high-drowning-toll-in-nz",
+      "source": "RNZ",
+      "published": "2026-12-05T19:30:54+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine-Russia war latest: Zelensky slams Putin for ‘vile’ Christmas tree attack injuring baby and child",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-uk-france-nato-nuclear-accident-b3097245.html",
+      "source": "The Independent",
+      "published": "2026-12-05T19:27:40+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Food fighters & the French feast police",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
+      "source": "France24",
+      "published": "2026-12-05T19:27:20+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Carjacking suspect accused of going on DC crime spree ‘said he was GTA character’",
+      "url": "https://www.independent.co.uk/news/world/americas/crime/gta-character-carjacking-crime-dc-b3097374.html",
+      "source": "The Independent",
+      "published": "2026-12-05T19:17:44+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1029,15 +971,6 @@
       "url": "https://www.independent.co.uk/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html",
       "source": "The Independent",
       "published": "2026-12-05T19:09:20+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Massive fire engulfs two warehouses in St Louis",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-05T19:06:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1205,10 +1138,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 43210.9,
+        "price": 43248.23,
         "currency": "USD",
-        "change": -2208.51,
-        "change_percent": -4.86,
+        "change": -2171.18,
+        "change_percent": -4.78,
         "name": "Bitcoin"
       }
     ],
@@ -1504,7 +1437,7 @@
       {
         "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
         "url": "https://dreamstation.systems/personal/dkimdebian.html",
-        "score": 8,
+        "score": 42,
         "source": "Hacker News",
         "published": "2026-12-05T19:12:56+00:00"
       },
@@ -1517,9 +1450,16 @@
         "published": "2026-12-05T17:50:49.901000+00:00"
       },
       {
+        "title": "Yes, P-256 is probably cooked",
+        "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+        "score": 24,
+        "source": "Hacker News",
+        "published": "2026-12-05T17:37:21+00:00"
+      },
+      {
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "score": 357,
+        "score": 434,
         "source": "Hacker News",
         "published": "2026-12-05T17:22:31+00:00"
       },
@@ -1527,35 +1467,35 @@
         "title": "Capitulation Address: Realise Software for Social Need",
         "url": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
         "comments_url": "https://lobste.rs/s/0ltzfu/capitulation_address_realise_software",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-05T17:09:10.371000+00:00"
       },
       {
         "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
         "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-        "score": 77,
+        "score": 100,
         "source": "Hacker News",
         "published": "2026-12-05T17:09:04+00:00"
       },
       {
         "title": "Mistral Vibe: The coding agent for chonky codebases",
         "url": "https://mistral.ai/products/vibe/",
-        "score": 159,
+        "score": 185,
         "source": "Hacker News",
         "published": "2026-12-05T15:38:36+00:00"
       },
       {
         "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
         "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-        "score": 62,
+        "score": 70,
         "source": "Hacker News",
         "published": "2026-12-05T14:23:49+00:00"
       },
       {
         "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
         "url": "https://rlvrbook.com/",
-        "score": 65,
+        "score": 75,
         "source": "Hacker News",
         "published": "2026-12-05T14:18:04+00:00"
       },
@@ -1563,51 +1503,44 @@
         "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
         "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
         "comments_url": "https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with",
-        "score": 43,
+        "score": 48,
         "source": "Lobste.rs",
         "published": "2026-12-05T13:59:52.498000+00:00"
       },
       {
         "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
         "url": "https://kidger.site/thoughts/just-know-stuff/",
-        "score": 44,
+        "score": 53,
         "source": "Hacker News",
         "published": "2026-12-05T13:36:57+00:00"
       },
       {
         "title": "Why not rewrite ESLint in Rust?",
         "url": "https://github.com/eslint/eslint/discussions/21626",
-        "score": 158,
+        "score": 167,
         "source": "Hacker News",
         "published": "2026-12-05T13:19:55+00:00"
       },
       {
         "title": "OpenAI mcpfs: MCP Filesystem Tools",
         "url": "https://github.com/openai/mcpfs",
-        "score": 83,
+        "score": 88,
         "source": "Hacker News",
         "published": "2026-12-05T13:06:08+00:00"
       },
       {
         "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
         "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-        "score": 409,
+        "score": 430,
         "source": "Hacker News",
         "published": "2026-12-05T12:51:07+00:00"
       },
       {
         "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
         "url": "https://github.com/microtun/microtun-boot",
-        "score": 62,
+        "score": 68,
         "source": "Hacker News",
         "published": "2026-12-05T12:50:49+00:00"
-      },
-      {
-        "title": "OpenEMR Electronic Health Record Platform Under Siege",
-        "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-        "score": 97,
-        "source": "Hacker News",
-        "published": "2026-12-05T12:37:21+00:00"
       }
     ],
     "reddit": [

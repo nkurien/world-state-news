@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-06T21:00:59.016497+00:00",
+  "last_updated": "2026-12-06T21:30:50.520137+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 269
+      "ms": 193
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 242
+      "ms": 186
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 293
+      "ms": 256
     },
     "BBC News": {
       "ok": true,
       "count": 34,
       "error": null,
-      "ms": 162
+      "ms": 175
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 320
+      "ms": 313
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 207
+      "ms": 266
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 190
+      "ms": 75
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 350
+      "ms": 344
     },
     "Euronews": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 153
+      "ms": 157
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 144
+      "ms": 156
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 344
+      "ms": 853
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 3140
+      "ms": 256
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 444
+      "ms": 320
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 133
+      "ms": 136
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 123
+      "ms": 373
     },
     "RNZ": {
       "ok": true,
-      "count": 42,
+      "count": 44,
       "error": null,
-      "ms": 247
+      "ms": 207
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 591
+      "ms": 639
     },
     "Semafor": {
       "ok": true,
       "count": 187,
       "error": null,
-      "ms": 432
+      "ms": 353
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 523
+      "ms": 700
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 303
+      "ms": 334
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3137
+      "ms": 3279
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 206
+      "ms": 99
     },
     "The Independent": {
       "ok": true,
       "count": 35,
       "error": null,
-      "ms": 180
+      "ms": 364
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 190
+      "ms": 109
     }
   },
   "breaking": [
@@ -183,10 +183,44 @@
       "consensus": 6.5
     },
     {
+      "title": "Eisenkot announces new government in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T21:05:56+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
+          "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+          "published": "2026-12-06T20:01:43+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
+          "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+          "published": "2026-12-06T19:35:00+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+          "title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+          "published": "2026-12-06T19:28:32+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
+          "title": "Eisenkot promises new Israel government next week without Netanyahu",
+          "published": "2026-12-04T16:47:59+00:00"
+        }
+      ],
+      "consensus": 6.0
+    },
+    {
       "title": "US fighter jet was shot down by friendly fire near Strait of Hormuz, US military says",
       "url": "https://www.independent.co.uk/news/world/middle-east/strait-of-hormuz-us-fighter-jet-shot-down-b3097514.html",
       "source": "The Independent",
-      "published": "2026-12-06T20:46:16+00:00",
+      "published": "2026-12-06T20:49:48+00:00",
       "score": 5,
       "other_sources": [
         {
@@ -217,39 +251,99 @@
       "consensus": 6.0
     },
     {
-      "title": "Israel’s Eisenkot says he has formed a government for parliament approval in bid to unseat Netanyahu",
-      "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-israel-government-formation-netanyahu-b3097647.html",
+      "title": "What now for the Palestinians as Eisenkot tells Israel’s president he is ready to form a new government",
+      "url": "https://www.independent.co.uk/news/world/middle-east/israel-palestine-gaza-election-eisenkot-netanyahu-b3097657.html",
       "source": "The Independent",
-      "published": "2026-12-06T20:08:54+00:00",
-      "score": 5,
+      "published": "2026-12-06T20:37:19+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+          "title": "Israel’s Eisenkot claims to form new government for parliament nod",
+          "published": "2026-12-06T20:23:04+00:00"
+        },
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730",
+          "title": "Eisenkot says he can form new Israeli government",
+          "published": "2026-12-06T19:33:53+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+          "title": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
+          "published": "2026-12-06T14:29:20+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
+      "title": "F-16 jet went down after 'incorrect targeting' by another U.S. aircraft, military says",
+      "url": "https://www.cbc.ca/news/world/us-f16-targeted-emergency-ejection-9.7450370?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-06T21:22:22+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/f-16-jet-went-down-after-incorrect-targeting-friendly-aircraft-us-military-says-6608216",
+          "title": "F-16 jet went down after 'incorrect targeting' by friendly aircraft, US military says",
+          "published": "2026-12-06T21:15:46+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T21:07:38+00:00",
+      "score": 2,
       "other_sources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
-          "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
-          "published": "2026-12-06T20:01:43+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
-          "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
-          "published": "2026-12-06T19:55:45+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
-          "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
-          "published": "2026-12-06T19:35:00+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
-          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
-          "published": "2026-12-06T19:27:16+00:00"
+          "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
+          "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
+          "published": "2026-12-06T18:14:26+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 2.5
     },
+    {
+      "title": "Manchester City officials misled inquiry into club finances, commission says",
+      "url": "https://www.scmp.com/sport/football/article/3377042/manchester-city-officials-misled-inquiry-club-finances-commission-says",
+      "source": "SCMP",
+      "published": "2026-12-06T19:10:10+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+          "title": "Commission says Manchester City officials misled inquiry into club finances",
+          "published": "2026-12-06T16:43:23+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
+      "source": "France24",
+      "published": "2026-12-06T20:03:35+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Politico EU",
+          "url": "https://www.politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "title": "Giorgia Meloni and Marine Le Pen lock arms in Rome",
+          "published": "2026-12-06T17:38:34+00:00"
+        }
+      ],
+      "consensus": 2.0
+    }
+  ],
+  "world": [
     {
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
@@ -283,124 +377,6 @@
         }
       ],
       "consensus": 6.0
-    },
-    {
-      "title": "Houthis strike skyscraper in centre of Saudi capital",
-      "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086",
-      "source": "CNA",
-      "published": "2026-12-06T18:19:27+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "published": "2026-12-06T17:13:38+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
-          "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
-          "published": "2026-12-06T16:47:55+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Manchester City officials misled inquiry into club finances, commission says",
-      "url": "https://www.scmp.com/sport/football/article/3377042/manchester-city-officials-misled-inquiry-club-finances-commission-says",
-      "source": "SCMP",
-      "published": "2026-12-06T19:10:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-          "title": "Commission says Manchester City officials misled inquiry into club finances",
-          "published": "2026-12-06T16:43:23+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Marine Le Pen & Giorgia Meloni: Who gains from the reunion?",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion",
-      "source": "France24",
-      "published": "2026-12-06T20:03:35+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Politico EU",
-          "url": "https://www.politico.eu/article/giorgia-meloni-marine-le-pen-lock-arms-rome/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "title": "Giorgia Meloni and Marine Le Pen lock arms in Rome",
-          "published": "2026-12-06T17:38:34+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Zelenskyy in UK for visit aimed at 'strengthening' cooperation",
-      "url": "https://www.channelnewsasia.com/world/volodymyr-zelenskyy-vist-uk-andy-burnham-6608131",
-      "source": "CNA",
-      "published": "2026-12-06T19:19:44+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation",
-          "title": "Ukraine’s Zelensky in UK for surprise visit aimed at ‘strengthening’ cooperation",
-          "published": "2026-12-06T16:38:27+00:00"
-        }
-      ],
-      "consensus": 2.0
-    }
-  ],
-  "world": [
-    {
-      "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
-      "url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-      "source": "France24",
-      "published": "2026-12-06T15:37:26+00:00",
-      "score": 7,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
-          "title": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
-          "published": "2026-12-06T02:49:30+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/nidal-hasan-execution-fort-hood-firing-squad-b3097380.html",
-          "title": "Fort Hood shooter Nidal Hasan dies in first execution by military firing squad since 1945",
-          "published": "2026-12-05T21:14:40+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
-          "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
-          "published": "2026-12-05T20:40:07+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
-          "title": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
-          "published": "2026-12-05T19:53:05+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss",
-          "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
-          "published": "2026-12-05T18:33:26+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/us-nidal-hasan-execution-fort-hood-6606986",
-          "title": "US Army firing squad executes convicted military base shooter",
-          "published": "2026-12-05T18:07:00+00:00"
-        }
-      ],
-      "consensus": 8.0
     },
     {
       "title": "Israeli strike kills Hamas military chief in Gaza",
@@ -437,29 +413,29 @@
       "consensus": 6.0
     },
     {
-      "title": "What now for the Palestinians as Eisenkot tells Israel’s president he is ready to form a new government",
-      "url": "https://www.independent.co.uk/news/world/middle-east/israel-palestine-gaza-election-eisenkot-netanyahu-b3097657.html",
-      "source": "The Independent",
-      "published": "2026-12-06T20:37:19+00:00",
+      "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+      "url": "https://www.france24.com/en/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+      "source": "France24",
+      "published": "2026-12-06T15:37:26+00:00",
       "score": 4,
       "other_sources": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
-          "title": "Israel’s Eisenkot claims to form new government for parliament nod",
-          "published": "2026-12-06T20:23:04+00:00"
+          "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+          "title": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+          "published": "2026-12-06T02:49:30+00:00"
         },
         {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-07/gadi-eisenkot-says-he-can-form-israeli-government/107467730",
-          "title": "Breaking: Eisenkot says he can form new Israeli government",
-          "published": "2026-12-06T19:33:53+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss",
+          "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
+          "published": "2026-12-05T18:33:26+00:00"
         },
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
-          "title": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
-          "published": "2026-12-06T14:29:20+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-nidal-hasan-execution-fort-hood-6606986",
+          "title": "US Army firing squad executes convicted military base shooter",
+          "published": "2026-12-05T18:07:00+00:00"
         }
       ],
       "consensus": 5.0
@@ -571,26 +547,48 @@
       "consensus": 4.0
     },
     {
-      "title": "Former US security adviser Bolton sentenced to six months in prison",
-      "url": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison",
-      "source": "Euronews",
-      "published": "2026-12-05T07:30:28+00:00",
+      "title": "Israel’s Eisenkot says he has formed a government for parliament approval in bid to unseat Netanyahu",
+      "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-israel-government-formation-netanyahu-b3097647.html",
+      "source": "The Independent",
+      "published": "2026-12-06T21:01:31+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece",
-          "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
-          "published": "2026-12-05T04:30:52+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+          "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+          "published": "2026-12-06T19:55:45+00:00"
         },
         {
           "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss",
-          "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
-          "published": "2026-12-04T18:45:10+00:00"
+          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
+          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+          "published": "2026-12-06T19:27:16+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 3.5
+    },
+    {
+      "title": "Houthis strike skyscraper in centre of Saudi capital",
+      "url": "https://www.channelnewsasia.com/world/saudi-arabia-houthi-strike-skyscraper-riyadh-6608086",
+      "source": "CNA",
+      "published": "2026-12-06T18:19:27+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "published": "2026-12-06T17:13:38+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
+          "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+          "published": "2026-12-06T16:47:55+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Families say search for missing MH370 plane resumes",
@@ -632,28 +630,6 @@
           "url": "https://www.rfi.fr/en/international/20261205-uk-spy-chief-urges-collective-action-over-ai-peril",
           "title": "UK spy chief urges collective action over AI 'peril'",
           "published": "2026-12-05T12:17:37+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-06T03:21:21+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage",
-          "title": "One Australian, two South Africans among eight killed in Pakistan gold mine attack",
-          "published": "2026-12-05T08:42:00+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/asia/pakistan-mine-attack-hostages-australia-6606631",
-          "title": "Eight civilians killed in Pakistan mine attack, including three foreigners",
-          "published": "2026-12-05T08:18:00+00:00"
         }
       ],
       "consensus": 3.5
@@ -779,22 +755,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Le Pen to meet Meloni: Can Europe’s far right unite?",
-      "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-06T13:56:54+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/meloni-le-pen-ties-europe-electoral-gains/",
-          "title": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains",
-          "published": "2026-12-06T08:54:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Surfer dies in shark attack in eastern Australia",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -854,6 +814,22 @@
           "url": "https://www.straitstimes.com/asia/australianz/new-zealand-acting-prime-minister-luxon-to-be-acting-finance-minister",
           "title": "New Zealand acting PM Luxon to be acting finance minister",
           "published": "2026-12-06T03:45:37+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-06T03:21:21+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/pakistan-mine-attack-hostages-australia-6606631",
+          "title": "Eight civilians killed in Pakistan mine attack, including three foreigners",
+          "published": "2026-12-05T08:18:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -923,6 +899,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Former US security adviser Bolton sentenced to six months in prison",
+      "url": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison",
+      "source": "Euronews",
+      "published": "2026-12-05T07:30:28+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece",
+          "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+          "published": "2026-12-05T04:30:52+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "US Supreme Court refuses to halt execution of military base shooter",
       "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
       "source": "Euronews",
@@ -969,6 +961,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Zelenskyy in UK for visit aimed at 'strengthening' cooperation",
+      "url": "https://www.channelnewsasia.com/world/volodymyr-zelenskyy-vist-uk-andy-burnham-6608131",
+      "source": "CNA",
+      "published": "2026-12-06T19:19:44+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3377037/ukraines-zelensky-uk-surprise-visit-aimed-strengthening-cooperation",
+          "title": "Ukraine’s Zelensky in UK for surprise visit aimed at ‘strengthening’ cooperation",
+          "published": "2026-12-06T16:38:27+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "French teens demand right to vote at 16",
@@ -1110,38 +1118,6 @@
           "url": "https://www.straitstimes.com/asia/south-asia/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown",
           "title": "Sri Lanka arrests 120 in Chinese-backed scam crackdown",
           "published": "2026-12-06T05:13:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
-      "url": "https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece",
-      "source": "The Hindu",
-      "published": "2026-12-06T05:45:21+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
-          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
-          "published": "2026-12-06T02:27:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "China fires water cannon at Philippine vessel in South China Sea",
-      "url": "https://www.thehindu.com/news/international/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/article71783055.ece",
-      "source": "The Hindu",
-      "published": "2026-12-06T03:42:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea",
-          "title": "China says it used water cannon against Philippine vessel in South China Sea",
-          "published": "2026-12-05T17:27:15+00:00"
         }
       ],
       "consensus": 2.0
@@ -1291,10 +1267,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 46717.42,
+        "price": 46604.97,
         "currency": "USD",
-        "change": 3697.75,
-        "change_percent": 8.6,
+        "change": 3585.3,
+        "change_percent": 8.33,
         "name": "Bitcoin"
       }
     ],
@@ -1467,20 +1443,20 @@
         {
           "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
           "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
-          "published": "2026-12-06T20:23:17+00:00",
+          "published": "2026-12-06T21:30:14+00:00",
           "snippet": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader"
         },
         {
-          "title": "Washington the focus with Fed rate decision and shutdown threat",
-          "url": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
-          "published": "2026-12-06T18:15:09+00:00",
-          "snippet": "US government shutdown threat, Nobel Prizes awarded, GDP updates"
+          "title": "US F-16 downed near Iran was involved in friendly fire incident",
+          "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+          "published": "2026-12-06T21:28:58+00:00",
+          "snippet": "Military says pilot is in good condition after aircraft was mistakenly targeted by another American plane over Strait of Hormuz"
         },
         {
-          "title": "Houthi drone attack hits Al Faisaliah Tower in Riyadh’s central business district",
-          "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1",
-          "published": "2026-12-06T17:57:45+00:00",
-          "snippet": "Weapon fired by Iran-backed group strikes first skyscraper built in Saudi Arabian capital"
+          "title": "Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence",
+          "url": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1",
+          "published": "2026-12-06T21:13:47+00:00",
+          "snippet": "Justices affirm coup-related law that could shave years off prison terms of former president and his supporters"
         }
       ]
     },
@@ -1598,14 +1574,14 @@
       {
         "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
         "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-        "score": 51,
+        "score": 118,
         "source": "Hacker News",
         "published": "2026-12-06T20:21:36+00:00"
       },
       {
         "title": "Learnings from running an LLM honeypot network",
         "url": "https://vectoral.com/blog/llm-honeypot-network",
-        "score": 11,
+        "score": 21,
         "source": "Hacker News",
         "published": "2026-12-06T20:02:17+00:00"
       },
@@ -1613,28 +1589,28 @@
         "title": "What are the filter / map / reduce of error handling?",
         "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
         "comments_url": "https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-06T18:51:47.684000+00:00"
       },
       {
         "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
         "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-        "score": 20,
+        "score": 23,
         "source": "Hacker News",
         "published": "2026-12-06T18:38:33+00:00"
       },
       {
         "title": "How fast can you break an elliptic curve?",
         "url": "https://ecdlp.live/",
-        "score": 138,
+        "score": 155,
         "source": "Hacker News",
         "published": "2026-12-06T17:44:04+00:00"
       },
       {
         "title": "Mid-conversation system instructions in the Gemini API",
         "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-        "score": 65,
+        "score": 69,
         "source": "Hacker News",
         "published": "2026-12-06T17:08:35+00:00"
       },
@@ -1649,28 +1625,21 @@
       {
         "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
         "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-        "score": 57,
+        "score": 62,
         "source": "Hacker News",
         "published": "2026-12-06T16:38:31+00:00"
       },
       {
-        "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
-        "url": "https://cactuscompute.com/blog/mirage",
-        "score": 43,
-        "source": "Hacker News",
-        "published": "2026-12-06T16:35:19+00:00"
-      },
-      {
         "title": "Cracking the cryptogram in a Zürich law firm's window",
         "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-        "score": 279,
+        "score": 305,
         "source": "Hacker News",
         "published": "2026-12-06T16:20:37+00:00"
       },
       {
-        "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+        "title": "Making open-source models reliable research assistants for mathematicians",
         "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-        "score": 621,
+        "score": 642,
         "source": "Hacker News",
         "published": "2026-12-06T16:04:41+00:00"
       },
@@ -1685,7 +1654,7 @@
       {
         "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
         "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-        "score": 182,
+        "score": 192,
         "source": "Hacker News",
         "published": "2026-12-06T14:28:54+00:00"
       },
@@ -1696,6 +1665,13 @@
         "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-06T14:27:51.969000+00:00"
+      },
+      {
+        "title": "LLM UI Smells and How to Avoid Them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "score": 504,
+        "source": "Hacker News",
+        "published": "2026-12-06T13:36:11+00:00"
       }
     ],
     "reddit": [

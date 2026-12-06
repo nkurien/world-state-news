@@ -1,153 +1,169 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-06T06:00:58.276495+00:00",
+  "last_updated": "2026-12-06T06:30:51.552569+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 379
+      "ms": 176
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 443
+      "ms": 149
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 83
+      "ms": 417
     },
     "BBC News": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 177
+      "ms": 328
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 158
+      "ms": 206
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 381
+      "ms": 285
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 205
+      "ms": 481
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 622
+      "ms": 330
     },
     "Euronews": {
       "ok": true,
-      "count": 42,
+      "count": 41,
       "error": null,
-      "ms": 127
+      "ms": 81
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 110
+      "ms": 131
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 537
+      "ms": 356
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 307
+      "ms": 263
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 316
+      "ms": 97
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 823
+      "ms": 266
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 263
+      "ms": 342
     },
     "RNZ": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 216
+      "ms": 315
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 749
+      "ms": 668
     },
     "Semafor": {
       "ok": true,
       "count": 228,
       "error": null,
-      "ms": 645
+      "ms": 476
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 479
+      "ms": 412
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 248
+      "ms": 324
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3055
+      "ms": 3125
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 203
+      "ms": 116
     },
     "The Independent": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 516
+      "ms": 119
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 259
+      "ms": 153
     }
   },
   "breaking": [
+    {
+      "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-06T06:17:58+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+          "title": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+          "published": "2026-12-06T06:15:29+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
     {
       "title": "Christopher Luxon becomes acting Finance Minister",
       "url": "https://www.rnz.co.nz/news/political/3039813/christopher-luxon-becomes-acting-finance-minister",
@@ -165,85 +181,69 @@
       "consensus": 2.5
     },
     {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-06T03:04:45+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/surfer-killed-in-shark-attack-in-australias-new-south-wales",
-          "title": "Surfer killed in shark attack in Australia's New South Wales",
-          "published": "2026-12-06T02:20:16+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Sri Lanka arrests 120 in Chinese-backed scam crackdown",
-      "url": "https://www.thehindu.com/news/international/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown/article71783132.ece",
+      "title": "Man arrested at Bondi beach ahead of event marking shooting anniversary: police",
+      "url": "https://www.thehindu.com/news/international/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police/article71783180.ece",
       "source": "The Hindu",
-      "published": "2026-12-06T05:31:57+00:00",
+      "published": "2026-12-06T06:05:55+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown",
-          "title": "Sri Lanka arrests 120 in Chinese-backed scam crackdown",
-          "published": "2026-12-06T05:13:00+00:00"
+          "url": "https://www.straitstimes.com/asia/australianz/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police",
+          "title": "Man arrested at Bondi beach ahead of event marking shooting anniversary: Police",
+          "published": "2026-12-06T05:53:00+00:00"
         }
       ],
       "consensus": 2.0
     },
     {
-      "title": "Market building collapses in Indonesia’s East Java, leaving three dead and others feared trapped",
-      "url": "https://www.thehindu.com/news/international/market-building-collapses-in-indonesia-east-java-leaving-several-dead-december-6-2026/article71783131.ece",
+      "title": "CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+      "url": "https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece",
       "source": "The Hindu",
-      "published": "2026-12-06T05:27:29+00:00",
+      "published": "2026-12-06T05:45:21+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/market-building-collapses-in-indonesias-east-java-leaving-3-dead",
-          "title": "Market building collapses in Indonesia’s East Java, leaving 3 dead",
-          "published": "2026-12-06T04:59:00+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+          "published": "2026-12-06T02:27:00+00:00"
         }
       ],
       "consensus": 2.0
     },
     {
-      "title": "Manulife latest victim in AI-driven cyberattacks as 300 institutions seek scans",
-      "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
-      "source": "SCMP",
-      "published": "2026-12-06T06:00:35+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Pannacotta may be a bit cautious, but she’s ready to warm up to the right person",
-      "url": "https://www.japantimes.co.jp/community/2026/12/06/pannacotta-adopt-cat/",
-      "source": "Japan Times",
-      "published": "2026-12-06T05:58:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Barrow seeking third term in Gambia's presidential election",
-      "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-06T05:56:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Man arrested at Bondi beach ahead of event marking shooting anniversary: Police",
-      "url": "https://www.straitstimes.com/asia/australianz/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police",
+      "title": "Search for missing MH370 plane resumes, families say",
+      "url": "https://www.straitstimes.com/asia/search-for-missing-mh370-plane-resumes-families-say",
       "source": "Straits Times",
-      "published": "2026-12-06T05:53:00+00:00",
+      "published": "2026-12-06T06:28:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "2 HSBC clients in Hong Kong report losing money through UK ATM withdrawals",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377008/2-hsbc-clients-hong-kong-report-losing-money-through-uk-atm-withdrawals",
+      "source": "SCMP",
+      "published": "2026-12-06T06:23:29+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+      "url": "https://www.straitstimes.com/asia/australianz/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year",
+      "source": "Straits Times",
+      "published": "2026-12-06T06:12:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Germany is desperately seeking its fighter jet of the future",
+      "url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-06T06:10:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -313,14 +313,8 @@
       "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386?cmp=rss",
       "source": "CBC World",
       "published": "2026-12-05T12:53:45+00:00",
-      "score": 7,
+      "score": 6,
       "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal",
-          "title": "Trump picks Waltz as press secretary despite Signal chat scandal",
-          "published": "2026-12-05T11:59:54+00:00"
-        },
         {
           "source": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-mike-waltz-white-house-press-secretary-b3097235.html",
@@ -352,7 +346,7 @@
           "published": "2026-12-05T04:35:00+00:00"
         }
       ],
-      "consensus": 8.0
+      "consensus": 7.0
     },
     {
       "title": "China tunnel fire kills 26, world’s deadliest in years",
@@ -611,6 +605,22 @@
       "consensus": 3.5
     },
     {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-06T03:04:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/surfer-killed-in-shark-attack-in-australias-new-south-wales",
+          "title": "Surfer killed in shark attack in Australia's New South Wales",
+          "published": "2026-12-06T02:20:16+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
       "source": "Al Jazeera",
@@ -755,6 +765,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Sri Lanka arrests 120 in Chinese-backed scam crackdown",
+      "url": "https://www.thehindu.com/news/international/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown/article71783132.ece",
+      "source": "The Hindu",
+      "published": "2026-12-06T05:31:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown",
+          "title": "Sri Lanka arrests 120 in Chinese-backed scam crackdown",
+          "published": "2026-12-06T05:13:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Market building collapses in Indonesia’s East Java, leaving three dead and others feared trapped",
+      "url": "https://www.thehindu.com/news/international/market-building-collapses-in-indonesia-east-java-leaving-several-dead-december-6-2026/article71783131.ece",
+      "source": "The Hindu",
+      "published": "2026-12-06T05:27:29+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/market-building-collapses-in-indonesias-east-java-leaving-3-dead",
+          "title": "Market building collapses in Indonesia’s East Java, leaving 3 dead",
+          "published": "2026-12-06T04:59:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "China fires water cannon at Philippine vessel in South China Sea",
       "url": "https://www.thehindu.com/news/international/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/article71783055.ece",
       "source": "The Hindu",
@@ -766,38 +808,6 @@
           "url": "https://www.straitstimes.com/asia/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea",
           "title": "China says it used water cannon against Philippine vessel in South China Sea",
           "published": "2026-12-05T17:27:15+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
-      "url": "https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece",
-      "source": "The Hindu",
-      "published": "2026-12-06T03:01:05+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
-          "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
-          "published": "2026-12-05T19:40:59+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
-      "url": "https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece",
-      "source": "The Hindu",
-      "published": "2026-12-06T02:59:22+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
-          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
-          "published": "2026-12-06T02:27:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -995,37 +1005,28 @@
       "consensus": 1.5
     },
     {
-      "title": "China backs Africa’s call for greater influence on UN Security Council",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377006/china-backs-africas-call-greater-influence-un-security-council",
-      "source": "SCMP",
-      "published": "2026-12-06T05:44:29+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Malaysia opens 626m elevated walkway connecting KL’s historic landmarks",
-      "url": "https://www.straitstimes.com/asia/se-asia/malaysia-opens-626m-elevated-walkway-connecting-kls-historic-landmarks",
-      "source": "Straits Times",
-      "published": "2026-12-06T05:43:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "More checks on union-related leave planned after  skiving civil servants exposed",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377005/more-checks-union-related-leave-planned-after-skiving-civil-servants-exposed",
-      "source": "SCMP",
-      "published": "2026-12-06T05:41:46+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Invercargill tenant has tenancy terminated following ongoing volatile behaviour",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3043393/invercargill-tenant-has-tenancy-terminated-following-ongoing-volatile-behaviour",
+      "title": "Annie Crummer taken to hospital after serious fall at Auckland show",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3042882/annie-crummer-taken-to-hospital-after-serious-fall-at-auckland-show",
       "source": "RNZ",
-      "published": "2026-12-06T05:33:39+00:00",
+      "published": "2026-12-06T06:07:11+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Aussies claim bronze at first Women's Wheelchair Rugby World Championship",
+      "url": "https://www.abc.net.au/news/2026-12-06/australia-bronze-first-wheelchair-rugby-womens-world-champs/107467462",
+      "source": "ABC Australia",
+      "published": "2026-12-06T06:05:02+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Manulife latest victim in AI-driven cyberattacks as 300 institutions seek scans",
+      "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
+      "source": "SCMP",
+      "published": "2026-12-06T06:00:35+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1175,10 +1176,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 43883.08,
+        "price": 43899.5,
         "currency": "USD",
-        "change": 863.41,
-        "change_percent": 2.01,
+        "change": 879.83,
+        "change_percent": 2.05,
         "name": "Bitcoin"
       }
     ],
@@ -1472,58 +1473,73 @@
   "web": {
     "tech": [
       {
-        "title": "Pioneer Head Unit Animations",
-        "url": "https://github.com/youxufkhan/carozerra",
-        "score": 4,
+        "title": "Aseprite Model Maker 3D",
+        "url": "https://puszke.itch.io/asepritemodelmaker",
+        "comments_url": "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-06T06:13:39.075000+00:00"
+      },
+      {
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "score": 20,
         "source": "Hacker News",
-        "published": "2026-12-06T05:08:43+00:00"
+        "published": "2026-12-06T05:37:18+00:00"
       },
       {
         "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
         "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-        "score": 92,
+        "score": 121,
         "source": "Hacker News",
         "published": "2026-12-06T04:03:56+00:00"
       },
       {
+        "title": "Practical Quantum Safe Bitcoin",
+        "url": "https://github.com/EspressoSystems/PQSB",
+        "score": 26,
+        "source": "Hacker News",
+        "published": "2026-12-06T03:01:19+00:00"
+      },
+      {
         "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
         "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-        "score": 45,
+        "score": 48,
         "source": "Hacker News",
         "published": "2026-12-06T02:30:00+00:00"
       },
       {
         "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
         "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-        "score": 68,
+        "score": 81,
         "source": "Hacker News",
         "published": "2026-12-06T02:14:12+00:00"
       },
       {
         "title": "Open Music Theory",
         "url": "https://viva.pressbooks.pub/openmusictheory/",
-        "score": 90,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-06T02:03:12+00:00"
       },
       {
         "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
         "url": "https://github.com/ActionRetro/nugget-linux",
-        "score": 99,
+        "score": 103,
         "source": "Hacker News",
         "published": "2026-12-06T00:37:45+00:00"
       },
       {
         "title": "The bitter lesson for agent memory",
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "score": 219,
+        "score": 235,
         "source": "Hacker News",
         "published": "2026-12-06T00:06:28+00:00"
       },
       {
         "title": "I gave Claude a $100 drone and some instructions",
         "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "score": 125,
+        "score": 132,
         "source": "Hacker News",
         "published": "2026-12-05T23:13:03+00:00"
       },
@@ -1547,14 +1563,14 @@
         "title": "Minisign 2 is here",
         "url": "https://00f.net/2026/12/04/minisign2/",
         "comments_url": "https://lobste.rs/s/iczq80/minisign_2_is_here",
-        "score": 34,
+        "score": 35,
         "source": "Lobste.rs",
         "published": "2026-12-05T21:49:17.145000+00:00"
       },
       {
         "title": "OpenBridge, a modern standard for industrial UIs",
         "url": "https://www.openbridge.no",
-        "score": 251,
+        "score": 260,
         "source": "Hacker News",
         "published": "2026-12-05T21:31:51+00:00"
       },
@@ -1562,24 +1578,9 @@
         "title": "addEventListener discards duplicates",
         "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
         "comments_url": "https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates",
-        "score": 11,
+        "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-05T20:14:36.297000+00:00"
-      },
-      {
-        "title": "The need for at least a third mobile OS option",
-        "url": "https://blog.ovalerio.net/archives/3359",
-        "score": 195,
-        "source": "Hacker News",
-        "published": "2026-12-05T19:30:07+00:00"
-      },
-      {
-        "title": "Metronomes in JavaScript (2019)",
-        "url": "https://meowni.ca/posts/metronomes/",
-        "comments_url": "https://lobste.rs/s/kywhgy/metronomes_javascript_2019",
-        "score": 5,
-        "source": "Lobste.rs",
-        "published": "2026-12-05T17:50:49.901000+00:00"
       }
     ],
     "reddit": [

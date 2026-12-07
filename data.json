@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-07T16:23:43.425629+00:00",
+  "last_updated": "2026-12-07T16:31:00.558802+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 434
+      "ms": 329
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 439
+      "ms": 183
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 223
+      "ms": 279
     },
     "BBC News": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 277
+      "ms": 276
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 461
+      "ms": 483
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 296
+      "ms": 334
     },
     "Deutsche Welle": {
       "ok": true,
-      "count": 12,
+      "count": 11,
       "error": null,
-      "ms": 518
+      "ms": 594
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 631
+      "ms": 381
     },
     "Euronews": {
-      "ok": true,
-      "count": 43,
-      "error": null,
-      "ms": 224
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3273
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 258
+      "ms": 1284
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 451
+      "ms": 387
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 297
+      "ms": 338
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 69
+      "ms": 500
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 157
+      "ms": 315
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 130
+      "ms": 500
     },
     "RNZ": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 441
+      "ms": 589
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 861
+      "ms": 744
     },
     "Semafor": {
       "ok": true,
       "count": 205,
       "error": null,
-      "ms": 672
+      "ms": 644
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 603
+      "ms": 714
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 370
+      "ms": 390
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3203
+      "ms": 3336
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 278
+      "ms": 283
     },
     "The Independent": {
       "ok": true,
       "count": 49,
       "error": null,
-      "ms": 208
+      "ms": 220
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 290
+      "ms": 263
     }
   },
   "breaking": [
@@ -215,6 +215,22 @@
       "consensus": 3.5
     },
     {
+      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
+      "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-07T16:22:49+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/07/nigeria-declares-ebola-free-status-after-42-days-with-no-new-infections/",
+          "title": "Nigeria declares Ebola-free status after 42 days with no new infections",
+          "published": "2026-12-07T14:55:04+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Elon Musk's SpaceX and Tesla abruptly abandon mega-merger talks",
       "url": "https://www.abc.net.au/news/2026-12-08/spacex-tesla-abandon-merger-elon-musk/107472462",
       "source": "ABC Australia",
@@ -269,88 +285,16 @@
       "consensus": 2.0
     },
     {
-      "title": "Hezbollah supporters block Beirut roads for sixth consecutive day amid rising tensions",
-      "url": "https://www.euronews.com/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions",
-      "source": "Euronews",
-      "published": "2026-12-07T13:32:21+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261207-lebanon-hezbollah-supporters-block-beirut-airport-road",
-          "title": "Lebanon: Hezbollah supporters block Beirut airport road",
-          "published": "2026-12-07T11:37:55+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Trump still putting his name to Kennedy Center despite court order",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-kennedy-center-name-court-order-b3098153.html",
-      "source": "The Independent",
-      "published": "2026-12-07T16:21:06+00:00",
+      "title": "Le Pen-Meloni ou les limites d’un rapprochement",
+      "url": "https://www.politico.eu/podcast/playbook-paris-podcast/le-pen-meloni-ou-les-limites-dun-rapprochement/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-07T16:24:58+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
-    {
-      "title": "Search for missing Malaysia Airlines flight MH370 resumes",
-      "url": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
-      "source": "ABC Australia",
-      "published": "2026-12-07T12:50:55+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years",
-          "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
-          "published": "2026-12-07T11:47:41+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed",
-          "title": "Malaysia says search for missing flight MH370 that went down with 239 on board has resumed",
-          "published": "2026-12-07T07:28:27+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/malaysia-confirms-search-for-missing-flight-mh370-under-way",
-          "title": "Malaysia says search for missing flight MH370 has resumed",
-          "published": "2026-12-07T06:45:00+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-      "url": "https://www.channelnewsasia.com/world/american-f16-jet-brought-down-strait-hormuz-6608216",
-      "source": "CNA",
-      "published": "2026-12-06T21:15:00+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/strait-of-hormuz-us-fighter-jet-shot-down-b3097514.html",
-          "title": "US fighter jet was shot down by friendly fire near Strait of Hormuz, US military says",
-          "published": "2026-12-06T20:49:48+00:00"
-        },
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
-          "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
-          "published": "2026-12-05T17:02:04+00:00"
-        },
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "US F-16 fighter jet goes down near Strait of Hormuz",
-          "published": "2026-12-05T00:33:00+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
     {
       "title": "Israeli strike kills Hamas military chief in Gaza",
       "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
@@ -378,6 +322,28 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Search for missing Malaysia Airlines flight MH370 resumes",
+      "url": "https://www.abc.net.au/news/2026-12-07/search-for-missing-mh370-plane-resumes-families-say/107472304",
+      "source": "ABC Australia",
+      "published": "2026-12-07T12:50:55+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years",
+          "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+          "published": "2026-12-07T11:47:41+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/malaysia-confirms-search-for-missing-flight-mh370-under-way",
+          "title": "Malaysia says search for missing flight MH370 has resumed",
+          "published": "2026-12-07T06:45:00+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
@@ -424,45 +390,45 @@
       "consensus": 4.0
     },
     {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-07T10:49:32+00:00",
+      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+      "url": "https://www.channelnewsasia.com/world/american-f16-jet-brought-down-strait-hormuz-6608216",
+      "source": "CNA",
+      "published": "2026-12-06T21:15:00+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
-          "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
-          "published": "2026-12-07T04:38:25+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/strait-of-hormuz-us-fighter-jet-shot-down-b3097514.html",
+          "title": "US fighter jet was shot down by friendly fire near Strait of Hormuz, US military says",
+          "published": "2026-12-06T20:49:48+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece",
-          "title": "U.S. military probes friendly fire in jet downed near Iran, media reports say",
-          "published": "2026-12-06T17:32:36+00:00"
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+          "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
+          "published": "2026-12-05T17:02:04+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 4.0
     },
     {
-      "title": "Who is Gadi Eisenkot and how does he compare to Netanyahu?",
-      "url": "https://www.independent.co.uk/news/world/middle-east/gadi-eisenkot-who-israel-election-results-netanyahu-b3097653.html",
-      "source": "The Independent",
-      "published": "2026-12-07T09:55:03+00:00",
+      "title": "Israel's Gadi Eisenkot announces formation of government",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "source": "NPR World",
+      "published": "2026-12-06T22:49:07+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
-          "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
-          "published": "2026-12-06T19:55:45+00:00"
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/06/2026/eisenkot-announces-new-government",
+          "title": "Eisenkot announces new government in Israel",
+          "published": "2026-12-06T22:42:43+00:00"
         },
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
-          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
-          "published": "2026-12-06T19:27:16+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
+          "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+          "published": "2026-12-06T19:35:00+00:00"
         }
       ],
       "consensus": 3.5
@@ -485,50 +451,6 @@
           "url": "https://www.rfi.fr/en/international/20261205-uk-spy-chief-urges-collective-action-over-ai-peril",
           "title": "UK spy chief urges collective action over AI 'peril'",
           "published": "2026-12-05T12:17:37+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
-      "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
-      "source": "Euronews",
-      "published": "2026-12-05T20:24:09+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/hezbollah-lebanon-protest-vow-6607076",
-          "title": "Hezbollah chief vows more protests against Lebanese government",
-          "published": "2026-12-05T19:51:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
-          "title": "Hezbollah leader vows more protests against Lebanese government",
-          "published": "2026-12-05T17:04:58+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
-      "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-05T12:53:45+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary",
-          "title": "Trump names Mike Waltz as new White House press secretary",
-          "published": "2026-12-05T09:49:54+00:00"
-        },
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
-          "published": "2026-12-05T06:25:00+00:00"
         }
       ],
       "consensus": 3.5
@@ -598,17 +520,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Israel's Gadi Eisenkot looks to broaden coalition after announcing minority government",
-      "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
-      "source": "Euronews",
-      "published": "2026-12-07T10:27:23+00:00",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-07T10:49:32+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-          "title": "Israel's Gadi Eisenkot announces formation of government",
-          "published": "2026-12-06T22:49:07+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece",
+          "title": "U.S. military probes friendly fire in jet downed near Iran, media reports say",
+          "published": "2026-12-06T17:32:36+00:00"
         }
       ],
       "consensus": 2.5
@@ -630,17 +552,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Beijing urges US to ‘severely’ punish killers of Chinese chef Jacky Liang",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377144/beijing-urges-us-severely-punish-killers-chinese-chef-jacky-liang",
-      "source": "SCMP",
-      "published": "2026-12-07T09:38:51+00:00",
+      "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+      "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+      "source": "The Hindu",
+      "published": "2026-12-07T07:35:14+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/chinese-consulate-urges-us-to-strictly-punish-killers-of-immigrant-chef-state-media-says",
-          "title": "Chinese consulate urges US to 'strictly punish' killers of immigrant chef, state media says",
-          "published": "2026-12-07T06:48:40+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
+          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+          "published": "2026-12-06T19:27:16+00:00"
         }
       ],
       "consensus": 2.5
@@ -694,17 +616,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Eisenkot announces new government in Israel",
-      "url": "https://www.semafor.com/article/12/06/2026/eisenkot-announces-new-government",
-      "source": "Semafor",
-      "published": "2026-12-06T22:42:43+00:00",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-06T22:51:59+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
-          "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
-          "published": "2026-12-06T19:35:00+00:00"
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+          "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
+          "published": "2026-12-06T20:46:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -721,38 +643,6 @@
           "url": "https://www.independent.co.uk/news/world/europe/manchester-city-premier-league-roberto-mancini-ferran-soriano-khaldoon-al-mubarak-b3097635.html",
           "title": "Premier League releases full ruling in Man City scandal that implicates key leaders at club",
           "published": "2026-12-06T18:30:08+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "US military carries out execution of Fort Hood attacker by firing squad",
-      "url": "https://www.euronews.com/2026/12/06/us-military-carries-out-execution-of-fort-hood-attacker-by-firing-squad",
-      "source": "Euronews",
-      "published": "2026-12-06T06:51:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss",
-          "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
-          "published": "2026-12-05T18:33:26+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
-      "url": "https://www.thehindu.com/news/international/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/article71781750.ece",
-      "source": "The Hindu",
-      "published": "2026-12-05T16:25:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459",
-          "title": "12 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
-          "published": "2026-12-05T12:37:51+00:00"
         }
       ],
       "consensus": 2.5
@@ -785,6 +675,22 @@
           "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
           "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
           "published": "2026-12-05T09:19:46+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
+      "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-05T12:53:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+          "published": "2026-12-05T06:25:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -870,116 +776,29 @@
       "consensus": 2.0
     },
     {
-      "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
-      "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
-      "source": "Euronews",
-      "published": "2026-12-06T16:20:22+00:00",
+      "title": "Hezbollah chief vows more protests against Lebanese government",
+      "url": "https://www.channelnewsasia.com/world/hezbollah-lebanon-protest-vow-6607076",
+      "source": "CNA",
+      "published": "2026-12-05T19:51:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "published": "2026-12-06T14:08:35+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
+          "title": "Hezbollah leader vows more protests against Lebanese government",
+          "published": "2026-12-05T17:04:58+00:00"
         }
       ],
       "consensus": 2.0
     },
     {
-      "title": "Israel says killed Hamas military commander in Gaza",
-      "url": "https://www.rfi.fr/en/international/20261206-israel-says-killed-hamas-military-commander-in-gaza",
-      "source": "RFI English",
-      "published": "2026-12-06T08:47:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
-          "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
-          "published": "2026-12-06T07:39:22+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Ukraine: Facial prostheses help soldiers and civilians rebuild their lives",
-      "url": "http://www.africanews.com/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives/",
-      "source": "Africanews",
-      "published": "2026-12-07T11:03:43+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/07/ukraine-facial-prostheses-help-soldiers-and-civilians-rebuild-their-lives",
-          "title": "Ukraine: Facial prostheses help soldiers and civilians rebuild their lives",
-          "published": "2026-12-07T11:03:37+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Brazil: Rio de Janeiro unveils giant 80-metre Christmas tree on Botafogo Beach",
-      "url": "http://www.africanews.com/2026/12/07/brazil-rio-de-janeiro-unveils-giant-80-metre-christmas-tree-on-botafogo-beach/",
-      "source": "Africanews",
-      "published": "2026-12-07T10:08:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/07/brazil-rio-de-janeiro-unveils-giant-80-metre-christmas-tree-on-botafogo-beach",
-          "title": "Brazil: Rio de Janeiro unveils giant 80-metre Christmas tree on Botafogo Beach",
-          "published": "2026-12-07T07:45:14+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast",
-      "url": "http://www.africanews.com/2026/12/07/ecuador-deadly-floods-leave-hundreds-of-homes-damaged-on-pacific-coast/",
-      "source": "Africanews",
-      "published": "2026-12-07T10:04:58+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/07/ecuador-deadly-floods-leave-hundreds-of-homes-damaged-on-pacific-coast",
-          "title": "Ecuador: Deadly floods leave hundreds of homes damaged on Pacific coast",
-          "published": "2026-12-07T10:04:52+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
-      "url": "http://www.africanews.com/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul/",
-      "source": "Africanews",
-      "published": "2026-12-07T08:59:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul",
-          "title": "The Gambia: Thousands celebrate Barrow's election victory in Banjul",
-          "published": "2026-12-07T08:59:33+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "UK: 13,000 Santas take to Liverpool's streets for annual Christmas run",
-      "url": "http://www.africanews.com/2026/12/06/uk-13000-santas-take-to-liverpools-streets-for-annual-christmas-run/",
-      "source": "Africanews",
-      "published": "2026-12-06T22:49:40+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/06/uk-13000-santas-take-to-liverpools-streets-for-annual-christmas-run",
-          "title": "UK: 13,000 Santas take to Liverpool's streets for annual Christmas run",
-          "published": "2026-12-06T22:49:31+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Trump still putting his name to Kennedy Center despite court order",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-kennedy-center-name-court-order-b3098153.html",
+      "source": "The Independent",
+      "published": "2026-12-07T16:21:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "Qatari political analyst hits back at Doha Forum critics",
@@ -998,39 +817,120 @@
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
+    },
+    {
+      "title": "Trump offers to send National Guard after NYC chef is stomped to death and GoFundMe nears $5M",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-national-guard-nyc-subway-attack-b3098162.html",
+      "source": "The Independent",
+      "published": "2026-12-07T16:14:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-07T16:12:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "MAGA diehard in the Senate warns Trump ally Howard Lutnick to expect a grilling over Nvidia scandal",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/tom-cotton-howard-lutnick-nvidia-scandal-b3098134.html",
+      "source": "The Independent",
+      "published": "2026-12-07T16:10:52+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
+      "url": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud",
+      "source": "France24",
+      "published": "2026-12-07T16:10:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Nouvelle Vague's date with Depeche Mode",
+      "url": "https://www.france24.com/en/tv-shows/arts24/20261207-nouvelle-vague-s-date-with-depeche-mode",
+      "source": "France24",
+      "published": "2026-12-07T16:10:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Wellington ratepayers could face 11 percent rates hike",
+      "url": "https://www.rnz.co.nz/news/regions_wellington/3075805/wellington-ratepayers-could-face-11-percent-rates-hike",
+      "source": "RNZ",
+      "published": "2026-12-07T16:07:52+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Sheinbaum maintains 68% approval rating despite Morena’s decline",
+      "url": "https://english.elpais.com/international/2026-12-07/sheinbaum-maintains-68-approval-rating-despite-morenas-decline.html",
+      "source": "El País",
+      "published": "2026-12-07T16:06:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "The next generational business opportunity: man-made media",
+      "url": "https://www.semafor.com/article/12/07/2026/the-next-generational-business-opportunity-man-made-media",
+      "source": "Semafor",
+      "published": "2026-12-07T16:05:01+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Malaysia’s Democratic Action Party agrees for Anthony Loke to resume Transport Minister duties",
+      "url": "https://www.straitstimes.com/asia/se-asia/malaysias-democratic-action-party-agrees-for-anthony-loke-to-resume-transport-minister-duties",
+      "source": "Straits Times",
+      "published": "2026-12-07T16:05:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7222.56,
+      "price": 7214.8,
       "currency": "USD",
-      "change": -74.51,
-      "change_percent": -1.02,
+      "change": -82.27,
+      "change_percent": -1.13,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 139.18,
+      "price": 139.22,
       "currency": "GBP",
-      "change": -1.64,
-      "change_percent": -1.16,
+      "change": -1.6,
+      "change_percent": -1.14,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 23825.94,
+      "price": 23783.96,
       "currency": "USD",
-      "change": -360.83,
-      "change_percent": -1.49,
+      "change": -402.82,
+      "change_percent": -1.67,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10989.09,
+      "price": 10987.74,
       "currency": "GBP",
-      "change": 12.83,
-      "change_percent": 0.12,
+      "change": 11.48,
+      "change_percent": 0.1,
       "name": "FTSE 100"
     }
   ],
@@ -1038,34 +938,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7222.56,
+        "price": 7214.8,
         "currency": "USD",
-        "change": -74.51,
-        "change_percent": -1.02,
+        "change": -82.27,
+        "change_percent": -1.13,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10989.09,
+        "price": 10987.74,
         "currency": "GBP",
-        "change": 12.83,
-        "change_percent": 0.12,
+        "change": 11.48,
+        "change_percent": 0.1,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 50508.47,
+        "price": 50463.6,
         "currency": "USD",
-        "change": -252.32,
-        "change_percent": -0.5,
+        "change": -297.19,
+        "change_percent": -0.59,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23825.94,
+        "price": 23783.96,
         "currency": "USD",
-        "change": -360.83,
-        "change_percent": -1.49,
+        "change": -402.82,
+        "change_percent": -1.67,
         "name": "NASDAQ Composite"
       },
       {
@@ -1078,44 +978,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25810.36,
+        "price": 25807.72,
         "currency": "EUR",
-        "change": -106.69,
-        "change_percent": -0.41,
+        "change": -109.33,
+        "change_percent": -0.42,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8355.11,
+        "price": 8353.39,
         "currency": "EUR",
-        "change": 7.71,
-        "change_percent": 0.09,
+        "change": 5.99,
+        "change_percent": 0.07,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3780.4,
+        "price": 3782.8,
         "currency": "USD",
-        "change": -2.9,
-        "change_percent": -0.08,
+        "change": -0.5,
+        "change_percent": -0.01,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 45.01,
+        "price": 45.02,
         "currency": "USD",
-        "change": -1.11,
-        "change_percent": -2.41,
+        "change": -1.1,
+        "change_percent": -2.38,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 91.5,
+        "price": 91.45,
         "currency": "USD",
-        "change": -0.13,
-        "change_percent": -0.14,
+        "change": -0.18,
+        "change_percent": -0.2,
         "name": "Brent Crude"
       },
       {
@@ -1123,7 +1023,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.39,
+        "change_percent": 0.38,
         "name": "EUR/USD"
       },
       {
@@ -1136,76 +1036,76 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 160.3,
+        "price": 160.26,
         "currency": "JPY",
-        "change": -0.4,
-        "change_percent": -0.25,
+        "change": -0.44,
+        "change_percent": -0.28,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 47750.27,
+        "price": 47360.7,
         "currency": "USD",
-        "change": 1355.62,
-        "change_percent": 2.92,
+        "change": 966.06,
+        "change_percent": 2.08,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 453.88,
+        "price": 453.6,
         "currency": "USD",
-        "change": 3.88,
-        "change_percent": 0.86,
+        "change": 3.6,
+        "change_percent": 0.8,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 347.31,
+        "price": 346.79,
         "currency": "USD",
-        "change": 1.44,
-        "change_percent": 0.42,
+        "change": 0.92,
+        "change_percent": 0.26,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 131.18,
+        "price": 130.43,
         "currency": "USD",
-        "change": -7.63,
-        "change_percent": -5.5,
+        "change": -8.38,
+        "change_percent": -6.04,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 289.49,
+        "price": 288.81,
         "currency": "USD",
-        "change": 4.32,
-        "change_percent": 1.51,
+        "change": 3.64,
+        "change_percent": 1.28,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 255.84,
+        "price": 255.35,
         "currency": "USD",
-        "change": 1.32,
-        "change_percent": 0.52,
+        "change": 0.83,
+        "change_percent": 0.33,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 367.5,
+        "price": 367.44,
         "currency": "USD",
-        "change": -43.15,
-        "change_percent": -10.51,
+        "change": -43.21,
+        "change_percent": -10.52,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 655.89,
+        "price": 652.64,
         "currency": "USD",
-        "change": 30.19,
-        "change_percent": 4.82,
+        "change": 26.94,
+        "change_percent": 4.31,
         "name": "Meta"
       }
     ]
@@ -1318,6 +1218,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+          "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+          "published": "2026-12-07T16:20:11+00:00",
+          "snippet": "Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments."
+        },
+        {
           "title": "Mexico raises minimum wage by double digits for ninth time",
           "url": "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1",
           "published": "2026-12-07T16:06:58+00:00",
@@ -1328,12 +1234,6 @@
           "url": "https://www.ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1",
           "published": "2026-12-07T16:02:54+00:00",
           "snippet": "Support comes as supplies of US-made Patriot missiles dwindle and Russia intensifies its bombardment of Kyiv and other cities"
-        },
-        {
-          "title": "Nvidia shares fall 5% after delay to quarterly report",
-          "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-          "published": "2026-12-07T16:00:23+00:00",
-          "snippet": "Chipmaker’s decline puts pressure on tech stocks in early trading"
         }
       ]
     },
@@ -1441,6 +1341,14 @@
   "web": {
     "tech": [
       {
+        "title": "Security incident follow-up",
+        "url": "https://hex.pm/blog/security-incident-follow-up",
+        "comments_url": "https://lobste.rs/s/kyajp0/security_incident_follow_up",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-07T16:25:49.042000+00:00"
+      },
+      {
         "title": "Missed in PostgreSQL 19 : Add support for altering CHECK constraint enforceability",
         "url": "https://www.depesz.com/2026/12/06/missed-in-postgresql-19-add-support-for-altering-check-constraint-enforceability/",
         "comments_url": "https://lobste.rs/s/kwdqug/missed_postgresql_19_add_support_for",
@@ -1459,21 +1367,21 @@
       {
         "title": "Bento: Take Software Apart",
         "url": "https://takeitapart.app/",
-        "score": 43,
+        "score": 45,
         "source": "Hacker News",
         "published": "2026-12-07T15:30:00+00:00"
       },
       {
         "title": "Lawmakers Probe Data Security at ID Verification Firms",
         "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-        "score": 10,
+        "score": 18,
         "source": "Hacker News",
         "published": "2026-12-07T15:19:41+00:00"
       },
       {
         "title": "Materia-UI: A Final Fantasy VII UI component library",
         "url": "https://www.materia-ui.com/",
-        "score": 285,
+        "score": 307,
         "source": "Hacker News",
         "published": "2026-12-07T14:32:15+00:00"
       },
@@ -1496,7 +1404,7 @@
       {
         "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
         "url": "https://news.ycombinator.com/item?id=50795410",
-        "score": 244,
+        "score": 255,
         "source": "Hacker News",
         "published": "2026-12-07T14:06:55+00:00"
       },
@@ -1511,7 +1419,7 @@
       {
         "title": "The Flattening of Culture Enters the A.I. Era",
         "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-        "score": 80,
+        "score": 82,
         "source": "Hacker News",
         "published": "2026-12-07T13:37:15+00:00"
       },
@@ -1519,7 +1427,7 @@
         "title": "Sans AI reads fine to AI. It doesn't read at all to me",
         "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
         "comments_url": "https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all",
-        "score": 22,
+        "score": 23,
         "source": "Lobste.rs",
         "published": "2026-12-07T13:32:28.079000+00:00"
       },
@@ -1542,17 +1450,9 @@
       {
         "title": "Tesla and SpaceX end talks over blockbuster merger",
         "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-        "score": 87,
+        "score": 95,
         "source": "Hacker News",
         "published": "2026-12-07T12:12:10+00:00"
-      },
-      {
-        "title": "How I Found an RCE on www.google.com",
-        "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
-        "comments_url": "https://lobste.rs/s/nfuztb/how_i_found_rce_on_www_google_com",
-        "score": 7,
-        "source": "Lobste.rs",
-        "published": "2026-12-07T11:58:00.687000+00:00"
       }
     ],
     "reddit": [

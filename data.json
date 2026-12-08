@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-08T00:01:10.163034+00:00",
+  "last_updated": "2026-12-08T00:30:54.034102+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 373
+      "ms": 180
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 449
+      "ms": 168
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 187
+      "ms": 233
     },
     "BBC News": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 211
+      "ms": 176
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 230
+      "ms": 373
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 207
+      "ms": 294
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 731
+      "ms": 454
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 567
+      "ms": 268
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3084
+      "ok": true,
+      "count": 43,
+      "error": null,
+      "ms": 109
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 329
+      "ms": 189
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 467
+      "ms": 253
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 3066
+      "ms": 354
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 52
+      "ms": 335
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 80
+      "ms": 159
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 229
+      "ms": 411
     },
     "RNZ": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 213
+      "ms": 331
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 640
+      "ms": 647
     },
     "Semafor": {
       "ok": true,
       "count": 213,
       "error": null,
-      "ms": 681
+      "ms": 338
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1033
+      "ms": 580
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 198
+      "ms": 272
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3049
+      "ms": 3138
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 257
+      "ms": 167
     },
     "The Independent": {
       "ok": true,
       "count": 63,
       "error": null,
-      "ms": 196
+      "ms": 142
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 241
+      "ms": 117
     }
   },
   "breaking": [
@@ -160,12 +160,6 @@
           "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york",
           "title": "Three teens indicted over killing of Chinese chef in New York",
           "published": "2026-12-07T21:19:43+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/liang-jie-cai-indicted-murder-charge-teen-b3098381.html",
-          "title": "17-year-old indicted for murder after Chinese chef beaten to death on subway",
-          "published": "2026-12-07T21:09:55+00:00"
         },
         {
           "source": "BBC News",
@@ -184,6 +178,12 @@
           "url": "https://www.channelnewsasia.com/world/liang-jiecai-chinese-chef-killing-new-york-beijing-6617936",
           "title": "Killing of Chinese chef sparks anger in New York and Beijing",
           "published": "2026-12-07T13:55:00+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/justice-for-jacky-protests-after-chinese-chef-dies-in-new-york-subway-attack",
+          "title": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
+          "published": "2026-12-07T13:48:04+00:00"
         }
       ],
       "consensus": 6.5
@@ -193,13 +193,35 @@
       "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
       "source": "Japan Times",
       "published": "2026-12-07T23:23:00+00:00",
-      "score": 2,
+      "score": 3,
       "other_sources": [
         {
           "source": "El País",
           "url": "https://english.elpais.com/usa/2026-12-07/trump-threatens-to-pull-troops-from-around-the-world-and-halt-aid-to-ukraine-if-democrats-force-government-shutdown.html",
           "title": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
           "published": "2026-12-07T21:12:32+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
+          "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
+          "published": "2026-12-07T20:39:01+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "A 17 year old indicted on murder charges in the Chinese chef’s NYC subway beating death case",
+      "url": "https://www.thehindu.com/news/international/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death/article71789600.ece",
+      "source": "The Hindu",
+      "published": "2026-12-08T00:21:26+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/liang-jie-cai-indicted-murder-charge-teen-b3098381.html",
+          "title": "17-year-old indicted for murder after Chinese chef beaten to death on subway",
+          "published": "2026-12-07T21:09:55+00:00"
         }
       ],
       "consensus": 2.5
@@ -269,19 +291,10 @@
       "consensus": 2.0
     },
     {
-      "title": "New Banksy graffiti pays tribute to Michael Caine",
-      "url": "https://www.abc.net.au/news/2026-12-08/bansky-unveils-michael-caine-tribute/107473418",
+      "title": "Home approval spike near Olympic sites could push out low-income locals",
+      "url": "https://www.abc.net.au/news/2026-12-08/housing-ahead-of-olympics-brisbane-2032/107471750",
       "source": "ABC Australia",
-      "published": "2026-12-07T23:57:49+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "How a 'small Canberra health service' is informing global drug regulations",
-      "url": "https://www.abc.net.au/news/2026-12-08/canberra-drug-checking-turning-people-away/107472866",
-      "source": "ABC Australia",
-      "published": "2026-12-07T23:52:22+00:00",
+      "published": "2026-12-08T00:01:27+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -298,7 +311,7 @@
         {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/belgian-woman-prison-escape-swap-daughter-9.7451336?cmp=rss",
-          "title": "Convicted killer allegedly swaps places with teenage daughter to escape Belgian prison",
+          "title": "Search underway for killer who switched places with teenage daughter to escape Belgian prison",
           "published": "2026-12-07T19:40:50+00:00"
         },
         {
@@ -349,13 +362,19 @@
       "url": "http://www.africanews.com/2026/12/07/iran-mocks-us-after-f-16-fighter-jet-is-downed-by-american-friendly-fire-near-strait-of-ho/",
       "source": "Africanews",
       "published": "2026-12-07T20:59:07+00:00",
-      "score": 3,
+      "score": 4,
       "other_sources": [
         {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
           "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
           "published": "2026-12-07T10:49:32+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+          "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
+          "published": "2026-12-07T04:38:25+00:00"
         },
         {
           "source": "CNA",
@@ -433,23 +452,23 @@
       "consensus": 3.5
     },
     {
-      "title": "Israel's Gadi Eisenkot announces formation of government",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-      "source": "NPR World",
-      "published": "2026-12-06T22:49:07+00:00",
+      "title": "Who is Gadi Eisenkot and how does he compare to Netanyahu?",
+      "url": "https://www.independent.co.uk/news/world/middle-east/gadi-eisenkot-who-israel-election-results-netanyahu-b3097653.html",
+      "source": "The Independent",
+      "published": "2026-12-07T09:55:03+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/06/2026/eisenkot-announces-new-government",
-          "title": "Eisenkot announces new government in Israel",
-          "published": "2026-12-06T22:42:43+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+          "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+          "published": "2026-12-06T19:55:45+00:00"
         },
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
-          "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
-          "published": "2026-12-06T19:35:00+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
+          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+          "published": "2026-12-06T19:27:16+00:00"
         }
       ],
       "consensus": 3.5
@@ -589,6 +608,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-07T11:11:22+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
+          "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+          "published": "2026-12-06T08:53:14+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Israel's Gadi Eisenkot looks to broaden coalition after announcing minority government",
+      "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
+      "source": "Euronews",
+      "published": "2026-12-07T10:27:23+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+          "title": "Israel's Gadi Eisenkot announces formation of government",
+          "published": "2026-12-06T22:49:07+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Gambians await vote results as incumbent Barrow seeks third term",
       "url": "http://www.africanews.com/2026/12/06/gambians-await-vote-results-as-incumbent-barrow-seeks-third-term/",
       "source": "Africanews",
@@ -621,17 +672,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
-      "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
-      "source": "The Hindu",
-      "published": "2026-12-07T07:35:14+00:00",
+      "title": "Malaysia says search for missing flight MH370 that went down with 239 on board has resumed",
+      "url": "https://www.euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed",
+      "source": "Euronews",
+      "published": "2026-12-07T07:28:27+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
-          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
-          "published": "2026-12-06T19:27:16+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/malaysia-confirms-search-for-missing-flight-mh370-under-way",
+          "title": "Malaysia says search for missing flight MH370 has resumed",
+          "published": "2026-12-07T06:45:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -680,6 +731,54 @@
           "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
           "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
           "published": "2026-12-06T17:13:38+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Eisenkot announces new government in Israel",
+      "url": "https://www.semafor.com/article/12/06/2026/eisenkot-announces-new-government",
+      "source": "Semafor",
+      "published": "2026-12-06T22:42:43+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
+          "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+          "published": "2026-12-06T19:35:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+      "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
+      "source": "Euronews",
+      "published": "2026-12-05T20:24:09+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
+          "title": "Hezbollah leader vows more protests against Lebanese government",
+          "published": "2026-12-05T17:04:58+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
+      "url": "https://www.thehindu.com/news/international/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/article71781750.ece",
+      "source": "The Hindu",
+      "published": "2026-12-05T16:25:31+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459",
+          "title": "12 Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+          "published": "2026-12-05T12:37:51+00:00"
         }
       ],
       "consensus": 2.5
@@ -819,6 +918,47 @@
       "consensus": 2.0
     },
     {
+      "title": "Israel says killed Hamas military commander in Gaza",
+      "url": "https://www.rfi.fr/en/international/20261206-israel-says-killed-hamas-military-commander-in-gaza",
+      "source": "RFI English",
+      "published": "2026-12-06T08:47:13+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
+          "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
+          "published": "2026-12-06T07:39:22+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Vatican lights up Christmas tree and unveils Nativity scene in St Peter's Square",
+      "url": "http://www.africanews.com/2026/12/07/vatican-lights-up-christmas-tree-and-unveils-nativity-scene-in-st-peters-square/",
+      "source": "Africanews",
+      "published": "2026-12-07T22:26:18+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/07/vatican-lights-up-christmas-tree-and-unveils-nativity-scene-in-st-peters-square",
+          "title": "Vatican lights up Christmas tree and unveils Nativity scene in St Peter's Square",
+          "published": "2026-12-07T22:26:10+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "How sesame-sized speck of blood snared Abby Choi’s killers before evidence was lost",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377191/how-sesame-sized-speck-blood-snared-abby-chois-killers-evidence-was-lost",
+      "source": "SCMP",
+      "published": "2026-12-08T00:30:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Philippines eyes South Korean model for its defence production industry. Can it succeed?",
       "url": "https://www.scmp.com/week-asia/politics/article/3377185/philippines-eyes-south-korean-model-its-defence-production-industry-can-it-succeed",
       "source": "SCMP",
@@ -828,91 +968,19 @@
       "consensus": 1.0
     },
     {
-      "title": "Tom Cruise plans Golden Globes return 5 years after his ethics protest",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377205/tom-cruise-plans-golden-globes-return-5-years-after-his-ethics-protest",
-      "source": "SCMP",
-      "published": "2026-12-07T23:55:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ukraine-Russia war latest: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of ‘critical’ weeks",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-b3097731.html",
-      "source": "The Independent",
-      "published": "2026-12-07T23:47:20+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "New York City teens charged with murder on subway, China protests killing",
-      "url": "https://www.straitstimes.com/asia/new-york-city-teens-charged-with-murder-on-subway-china-protests-killing",
-      "source": "Straits Times",
-      "published": "2026-12-07T23:41:53+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Wellington food festivals a bright spot for hospitality",
-      "url": "https://www.rnz.co.nz/news/business/3085932/wellington-food-festivals-a-bright-spot-for-hospitality",
-      "source": "RNZ",
-      "published": "2026-12-07T23:41:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Samoa's civic space downgraded from 'open' to 'narrowed' in global report",
-      "url": "https://www.rnz.co.nz/news/pacific/3085361/samoa-s-civic-space-downgraded-from-open-to-narrowed-in-global-report",
-      "source": "RNZ",
-      "published": "2026-12-07T23:34:32+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Community fights cost of living with subsidised groceries and cheap coffee",
-      "url": "https://www.abc.net.au/news/2026-12-08/padstow-community-care-helps-cost-of-living-cheap-groceries/107469714",
-      "source": "ABC Australia",
-      "published": "2026-12-07T23:33:15+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Democrat turncoat Haley Stevens to meet with Trump this week, becomes pals with a one-time MAGA diehard",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/haley-stevens-trump-meeting-lauren-boebert-podcast-b3098433.html",
-      "source": "The Independent",
-      "published": "2026-12-07T23:33:09+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Chinese firms delay AI releases over cyber security concerns: Media",
-      "url": "https://www.straitstimes.com/asia/east-asia/chinese-firms-delay-ai-releases-over-cyber-security-concerns-media",
-      "source": "Straits Times",
-      "published": "2026-12-07T23:33:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Breaking: Racism inquiry calls for national truth-telling process",
-      "url": "https://www.abc.net.au/news/2026-12-08/racism-inquiry-calls-for-national-truth-telling-process/107473246",
-      "source": "ABC Australia",
-      "published": "2026-12-07T23:32:44+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-      "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+      "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-07T23:28:56+00:00",
+      "published": "2026-12-08T00:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "New Banksy graffiti pays tribute to Michael Caine",
+      "url": "https://www.abc.net.au/news/2026-12-08/bansky-unveils-michael-caine-tribute/107473418",
+      "source": "ABC Australia",
+      "published": "2026-12-07T23:57:49+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -988,10 +1056,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 59623.36,
+        "price": 58962.79,
         "currency": "JPY",
-        "change": -321.37,
-        "change_percent": -0.54,
+        "change": -660.57,
+        "change_percent": -1.11,
         "name": "Nikkei 225"
       },
       {
@@ -1014,18 +1082,18 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3803.1,
+        "price": 3806.9,
         "currency": "USD",
-        "change": 18.3,
-        "change_percent": 0.48,
+        "change": 22.1,
+        "change_percent": 0.58,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 45.52,
+        "price": 45.61,
         "currency": "USD",
-        "change": 0.46,
-        "change_percent": 1.02,
+        "change": 0.55,
+        "change_percent": 1.22,
         "name": "Silver"
       },
       {
@@ -1041,7 +1109,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.42,
+        "change_percent": 0.06,
         "name": "EUR/USD"
       },
       {
@@ -1049,23 +1117,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.08,
+        "change_percent": 0.02,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.25,
+        "price": 160.19,
         "currency": "JPY",
-        "change": -0.46,
-        "change_percent": -0.28,
+        "change": -0.12,
+        "change_percent": -0.08,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 47417.05,
+        "price": 47077.57,
         "currency": "USD",
-        "change": 1022.41,
-        "change_percent": 2.2,
+        "change": -324.16,
+        "change_percent": -0.68,
         "name": "Bitcoin"
       }
     ],
@@ -1160,6 +1228,12 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "The innovative ways airlines are trying to save fuel",
+          "url": "https://theweek.com/transport/the-innovative-ways-airlines-are-trying-to-save-fuel",
+          "published": "2026-12-08T00:11:58+00:00",
+          "snippet": "As fuel prices skyrocket, carriers are trying new ways to trim their fuel bill and carbon footprint"
+        },
+        {
           "title": "Experts say regional conflicts risk becoming ‘global war’",
           "url": "https://theweek.com/politics/is-the-metastisizing-war-in-ukraine-about-to-spin-out-of-control",
           "published": "2026-12-07T20:46:59+00:00",
@@ -1170,12 +1244,6 @@
           "url": "https://theweek.com/politics/kushner-the-u-s-s-clueless-emissary",
           "published": "2026-12-07T20:04:57+00:00",
           "snippet": "Does the president’s son-in-law understand the Russia-Ukraine conflict?"
-        },
-        {
-          "title": "AI toys face trouble this holiday season",
-          "url": "https://theweek.com/culture-life/personal-technology/ai-toys-are-facing-trouble-this-holiday-season",
-          "published": "2026-12-07T19:11:33+00:00",
-          "snippet": "Retailers and governors are cracking down on AI-enhanced plushies and robots"
         }
       ]
     },
@@ -1236,6 +1304,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Embryo research limit should be extended to 30 days, says UK bioethics body",
+          "url": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986?syn-25a6b1a6=1",
+          "published": "2026-12-08T00:01:05+00:00",
+          "snippet": "Nuffield Council argues that scientific and medical benefits could follow if 14-day rule is relaxed"
+        },
+        {
           "title": "MPs back legislation to overhaul Brexit and align UK with some EU rules",
           "url": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d?syn-25a6b1a6=1",
           "published": "2026-12-07T22:58:55+00:00",
@@ -1246,12 +1320,6 @@
           "url": "https://www.ft.com/content/b1292c0a-b98a-477c-b8b7-45fbc74c1cfa?syn-25a6b1a6=1",
           "published": "2026-12-07T22:30:05+00:00",
           "snippet": "Age checks using passport or bank details will be required after weak enforcement undermined proscription in Australia"
-        },
-        {
-          "title": "Japanese trading house buys Gen Z wellness brand Kitsch",
-          "url": "https://www.ft.com/content/b4581536-da25-4b4d-aef3-615679100f40?syn-25a6b1a6=1",
-          "published": "2026-12-07T22:01:05+00:00",
-          "snippet": "Berkshire Hathaway-backed Marubeni to pay about $650mn for 85% stake"
         }
       ]
     },
@@ -1359,6 +1427,36 @@
   "web": {
     "tech": [
       {
+        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+        "comments_url": "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-08T00:14:13.754000+00:00"
+      },
+      {
+        "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+        "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+        "comments_url": "https://lobste.rs/s/biy6xo/understanding_is_compression_problem",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-08T00:11:48.153000+00:00"
+      },
+      {
+        "title": "AI circular financing, mapped: is there an AI bubble?",
+        "url": "https://ai-circular-economy.com/",
+        "score": 17,
+        "source": "Hacker News",
+        "published": "2026-12-08T00:08:07+00:00"
+      },
+      {
+        "title": "Beyond the Theorem Economy",
+        "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+        "score": 19,
+        "source": "Hacker News",
+        "published": "2026-12-07T23:56:19+00:00"
+      },
+      {
         "title": "Is 256-bit ECC broken? A running timeline with notes and commentary",
         "url": "https://christophetd.fr/cryptopocalypse/",
         "comments_url": "https://lobste.rs/s/1byfgo/is_256_bit_ecc_broken_running_timeline",
@@ -1378,7 +1476,7 @@
         "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
         "url": "https://agus.red/writeups/tcp-port-hijack/",
         "comments_url": "https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-07T22:03:33.565000+00:00"
       },
@@ -1393,14 +1491,14 @@
       {
         "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
         "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "score": 113,
+        "score": 122,
         "source": "Hacker News",
         "published": "2026-12-07T21:20:41+00:00"
       },
       {
         "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-        "score": 315,
+        "score": 335,
         "source": "Hacker News",
         "published": "2026-12-07T21:06:26+00:00"
       },
@@ -1423,7 +1521,7 @@
       {
         "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
         "url": "https://cohere.com/blog/transcribe-2",
-        "score": 203,
+        "score": 213,
         "source": "Hacker News",
         "published": "2026-12-07T19:49:54+00:00"
       },
@@ -1431,46 +1529,16 @@
         "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
         "url": "https://www.int08h.com/post/p-256-obituary/",
         "comments_url": "https://lobste.rs/s/hpqjkc/p_256_workhorse_elliptic_curve_dies_at_29",
-        "score": 10,
+        "score": 11,
         "source": "Lobste.rs",
         "published": "2026-12-07T19:41:41.371000+00:00"
       },
       {
-        "title": "Thank You HN: Six Years of Mathematics",
-        "url": "https://news.ycombinator.com/item?id=50798828",
-        "score": 558,
+        "title": "Disruption with GitHub Actions",
+        "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+        "score": 92,
         "source": "Hacker News",
-        "published": "2026-12-07T18:46:09+00:00"
-      },
-      {
-        "title": "More progress on the book",
-        "url": "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/",
-        "comments_url": "https://lobste.rs/s/5bvl2n/more_progress_on_book",
-        "score": 3,
-        "source": "Lobste.rs",
-        "published": "2026-12-07T18:40:33.814000+00:00"
-      },
-      {
-        "title": "Ask HN: Is Learning a Waste of Time?",
-        "url": "https://news.ycombinator.com/item?id=50797973",
-        "score": 244,
-        "source": "Hacker News",
-        "published": "2026-12-07T17:37:36+00:00"
-      },
-      {
-        "title": "GitHub needs collective moderation primitives",
-        "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-        "comments_url": "https://lobste.rs/s/xjqjem/github_needs_collective_moderation",
-        "score": 10,
-        "source": "Lobste.rs",
-        "published": "2026-12-07T17:28:30.984000+00:00"
-      },
-      {
-        "title": "They are vibecoding in the field",
-        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-        "score": 402,
-        "source": "Hacker News",
-        "published": "2026-12-07T17:00:54+00:00"
+        "published": "2026-12-07T19:30:37+00:00"
       }
     ],
     "reddit": [

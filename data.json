@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-08T02:01:17.484114+00:00",
+  "last_updated": "2026-12-08T02:30:52.849839+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 152
+      "ms": 209
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 58
+      "ms": 483
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 345
+      "ms": 215
     },
     "BBC News": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 474
+      "ms": 177
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 223
+      "ms": 400
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 138
+      "ms": 319
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 220
+      "ms": 469
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 245
+      "ms": 359
     },
     "Euronews": {
-      "ok": true,
-      "count": 43,
-      "error": null,
-      "ms": 46
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3368
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 101
+      "ms": 201
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 359
+      "ms": 350
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 201
+      "ms": 290
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 64
+      "ms": 236
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 91
+      "ms": 162
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 116
+      "ms": 204
     },
     "RNZ": {
       "ok": true,
-      "count": 44,
+      "count": 45,
       "error": null,
-      "ms": 74
+      "ms": 242
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 422
+      "ms": 704
     },
     "Semafor": {
       "ok": true,
-      "count": 213,
+      "count": 214,
       "error": null,
-      "ms": 856
+      "ms": 471
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 673
+      "ms": 776
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 113
+      "ms": 330
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3106
+      "ms": 3257
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 76
+      "ms": 175
     },
     "The Independent": {
       "ok": true,
       "count": 63,
       "error": null,
-      "ms": 168
+      "ms": 265
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 75
+      "ms": 201
     }
   },
   "breaking": [
@@ -189,6 +189,34 @@
       "consensus": 8.0
     },
     {
+      "title": "The universe, supersized: Nasa releases first images from new Roman Space Telescope",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377212/universe-supersized-nasa-releases-first-images-new-roman-space-telescope",
+      "source": "SCMP",
+      "published": "2026-12-08T02:09:42+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+          "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+          "published": "2026-12-08T00:26:24+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
+          "title": "NASA’s Roman Space Telescope reveals the universe in first images",
+          "published": "2026-12-07T22:38:52+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/science/nancy-grace-roman-first-images-9.7450875?cmp=rss",
+          "title": "NASA's Nancy Grace Roman Space Telescope reveals its first stunning images of our universe",
+          "published": "2026-12-07T21:57:31+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
+    {
       "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
       "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
       "source": "The Hindu",
@@ -223,48 +251,42 @@
       "consensus": 5.5
     },
     {
-      "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-      "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T00:26:24+00:00",
+      "title": "Police arrest Australian man in Sydney accused of spying for China",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3377213/police-arrest-australian-man-sydney-accused-spying-china",
+      "source": "SCMP",
+      "published": "2026-12-08T02:17:51+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
-          "title": "NASA’s Roman Space Telescope reveals the universe in first images",
-          "published": "2026-12-07T22:38:52+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/man-arrested-australia-accused-spying-china-6618846",
+          "title": "Man arrested in Australia accused of spying for China",
+          "published": "2026-12-08T02:12:00+00:00"
         },
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/science/nancy-grace-roman-first-images-9.7450875?cmp=rss",
-          "title": "NASA's Nancy Grace Roman Space Telescope reveals its first stunning images of our universe",
-          "published": "2026-12-07T21:57:31+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/man-arrested-in-australia-accused-of-spying-for-china",
+          "title": "Man arrested in Australia accused of spying for China",
+          "published": "2026-12-08T01:44:24+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 3.0
     },
     {
-      "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
-      "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
-      "source": "Japan Times",
-      "published": "2026-12-08T01:31:00+00:00",
-      "score": 3,
+      "title": "New York Times acquires Letterboxd for US$330 million",
+      "url": "https://www.channelnewsasia.com/world/new-york-times-acquires-letterboxd-6619346",
+      "source": "CNA",
+      "published": "2026-12-08T02:09:00+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "El País",
-          "url": "https://english.elpais.com/usa/2026-12-07/trump-threatens-to-pull-troops-from-around-the-world-and-halt-aid-to-ukraine-if-democrats-force-government-shutdown.html",
-          "title": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
-          "published": "2026-12-07T21:12:32+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
-          "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
-          "published": "2026-12-07T20:39:01+00:00"
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/news/business/3076147/new-york-times-buys-kiwi-founded-social-media-site-letterboxd-for-610-million",
+          "title": "New York Times buys Kiwi-founded social media site Letterboxd for $610 million",
+          "published": "2026-12-07T18:53:43+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 2.5
     },
     {
       "title": "A 17-year-old indicted on murder charges over Chinese chef’s death by assault in NYC subway",
@@ -278,6 +300,22 @@
           "url": "https://www.independent.co.uk/news/world/americas/crime/liang-jie-cai-indicted-murder-charge-teen-b3098381.html",
           "title": "17-year-old indicted for murder after Chinese chef beaten to death on subway",
           "published": "2026-12-07T21:09:55+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
+      "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+      "source": "Japan Times",
+      "published": "2026-12-08T01:31:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/usa/2026-12-07/trump-threatens-to-pull-troops-from-around-the-world-and-halt-aid-to-ukraine-if-democrats-force-government-shutdown.html",
+          "title": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
+          "published": "2026-12-07T21:12:32+00:00"
         }
       ],
       "consensus": 2.5
@@ -297,87 +335,21 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "UK social media ban for children under 16 set to come into force in May",
-      "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may",
-      "source": "SCMP",
-      "published": "2026-12-07T23:01:58+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Politico EU",
-          "url": "https://www.politico.eu/article/the-uk-social-media-ban-kicks-in-on-may-26-heres-what-to-expect/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "title": "The UK social media ban kicks in on May 26. Here’s what to expect.",
-          "published": "2026-12-07T22:30:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
-      "url": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
-      "source": "France24",
-      "published": "2026-12-08T01:52:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-chinese-china-jd-vance-b3098414.html",
-          "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-          "published": "2026-12-07T22:39:38+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
-    {
-      "title": "Israeli strike kills Hamas military chief in Gaza",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-      "source": "NPR World",
-      "published": "2026-12-06T14:55:35+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss",
-          "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
-          "published": "2026-12-06T13:23:45+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
-          "title": "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
-          "published": "2026-12-06T13:06:05+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/israel-hamas-chief-killed-gaza-strike-6607651",
-          "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-          "published": "2026-12-06T08:48:00+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
     {
       "title": "Iran mocks US after F-16 fighter jet Is downed by American friendly fire near Strait of Hormuz",
       "url": "http://www.africanews.com/2026/12/07/iran-mocks-us-after-f-16-fighter-jet-is-downed-by-american-friendly-fire-near-strait-of-ho/",
       "source": "Africanews",
       "published": "2026-12-07T20:59:07+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
         {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
           "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
           "published": "2026-12-07T10:49:32+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
-          "title": "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says",
-          "published": "2026-12-07T04:38:25+00:00"
         },
         {
           "source": "CNA",
@@ -433,23 +405,45 @@
       "consensus": 3.5
     },
     {
-      "title": "Who is Gadi Eisenkot and how does he compare to Netanyahu?",
-      "url": "https://www.independent.co.uk/news/world/middle-east/gadi-eisenkot-who-israel-election-results-netanyahu-b3097653.html",
-      "source": "The Independent",
-      "published": "2026-12-07T09:55:03+00:00",
+      "title": "Israel's Gadi Eisenkot announces formation of government",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "source": "NPR World",
+      "published": "2026-12-06T22:49:07+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
-          "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
-          "published": "2026-12-06T19:55:45+00:00"
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/06/2026/eisenkot-announces-new-government",
+          "title": "Eisenkot announces new government in Israel",
+          "published": "2026-12-06T22:42:43+00:00"
         },
         {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
+          "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+          "published": "2026-12-06T19:35:00+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "source": "NPR World",
+      "published": "2026-12-06T14:55:35+00:00",
+      "score": 3,
+      "other_sources": [
+        {
           "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
-          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
-          "published": "2026-12-06T19:27:16+00:00"
+          "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984?cmp=rss",
+          "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
+          "published": "2026-12-06T13:23:45+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
+          "title": "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
+          "published": "2026-12-06T13:06:05+00:00"
         }
       ],
       "consensus": 3.5
@@ -477,17 +471,17 @@
       "consensus": 3.5
     },
     {
-      "title": "Accenture fires Americas CEO John Walsh over undisclosed relationship with employee",
-      "url": "https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece",
-      "source": "The Hindu",
-      "published": "2026-12-08T01:30:45+00:00",
+      "title": "UK social media ban for children under 16 set to come into force in May",
+      "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may",
+      "source": "SCMP",
+      "published": "2026-12-07T23:01:58+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship?traffic_source=rss",
-          "title": "Accenture fires Americas CEO over undisclosed employee relationship",
-          "published": "2026-12-07T18:31:56+00:00"
+          "source": "Politico EU",
+          "url": "https://www.politico.eu/article/the-uk-social-media-ban-kicks-in-on-may-26-heres-what-to-expect/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "title": "The UK social media ban kicks in on May 26. Here’s what to expect.",
+          "published": "2026-12-07T22:30:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -637,22 +631,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Israel's Gadi Eisenkot looks to broaden coalition after announcing minority government",
-      "url": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
-      "source": "Euronews",
-      "published": "2026-12-07T10:27:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-          "title": "Israel's Gadi Eisenkot announces formation of government",
-          "published": "2026-12-06T22:49:07+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Gambians await vote results as incumbent Barrow seeks third term",
       "url": "http://www.africanews.com/2026/12/06/gambians-await-vote-results-as-incumbent-barrow-seeks-third-term/",
       "source": "Africanews",
@@ -685,17 +663,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Malaysia says search for missing flight MH370 that went down with 239 on board has resumed",
-      "url": "https://www.euronews.com/2026/12/07/malaysia-says-search-for-missing-flight-mh370-that-went-down-with-239-on-board-has-resumed",
-      "source": "Euronews",
-      "published": "2026-12-07T07:28:27+00:00",
+      "title": "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
+      "url": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
+      "source": "The Hindu",
+      "published": "2026-12-07T07:35:14+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/malaysia-confirms-search-for-missing-flight-mh370-under-way",
-          "title": "Malaysia says search for missing flight MH370 has resumed",
-          "published": "2026-12-07T06:45:00+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
+          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+          "published": "2026-12-06T19:27:16+00:00"
         }
       ],
       "consensus": 2.5
@@ -765,20 +743,20 @@
       "consensus": 2.5
     },
     {
-      "title": "Eisenkot announces new government in Israel",
-      "url": "https://www.semafor.com/article/12/06/2026/eisenkot-announces-new-government",
-      "source": "Semafor",
-      "published": "2026-12-06T22:42:43+00:00",
+      "title": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
+      "url": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
+      "source": "France24",
+      "published": "2026-12-08T01:52:27+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/gadi-eisonkot-new-government-unseat-netanyahu-6608166",
-          "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
-          "published": "2026-12-06T19:35:00+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-chinese-china-jd-vance-b3098414.html",
+          "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+          "published": "2026-12-07T22:39:38+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 2.0
     },
     {
       "title": "Americans observe 85th anniversary of Pearl Harbour attack that thrust the US into WWII",
@@ -835,38 +813,6 @@
       "consensus": 2.0
     },
     {
-      "title": "China picks Vice-Premier Zhang Guoqing to replace Shanghai chief Chen Jining",
-      "url": "https://www.straitstimes.com/asia/east-asia/china-picks-vice-premier-zhang-guoqing-to-replace-shanghai-chief-chen-jining-under-probe",
-      "source": "Straits Times",
-      "published": "2026-12-07T11:53:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief",
-          "title": "Vice-Premier Zhang Guoqing replaces ousted Shanghai party chief",
-          "published": "2026-12-07T10:09:38+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "China showcases stealth fighters and drones at biggest air show as U.S. officers look on",
-      "url": "https://www.japantimes.co.jp/news/2026/12/07/asia-pacific/china-fighters-drones-us-officers/",
-      "source": "Japan Times",
-      "published": "2026-12-07T05:12:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/china-showcases-stealth-fighters-drones-at-biggest-air-show-as-us-officers-look-on",
-          "title": "China touts new era of military capability at air show as US officers look on",
-          "published": "2026-12-07T03:10:48+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Australian supermarket chain Woolworths says customer data sample published online after cyberattack",
       "url": "https://www.straitstimes.com/asia/australianz/australian-supermarket-chain-woolworths-says-customer-data-sample-published-online-after-cyberattack",
       "source": "Straits Times",
@@ -883,68 +829,76 @@
       "consensus": 2.0
     },
     {
-      "title": "Iran says women can have motorbike licences, must wear hijabs",
-      "url": "https://www.channelnewsasia.com/world/iran-women-motorbike-licence-hijab-legal-6608001",
-      "source": "CNA",
-      "published": "2026-12-06T16:22:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece",
-          "title": "Iran says women can have motorbike licences, must wear hijabs",
-          "published": "2026-12-06T14:48:04+00:00"
-        }
-      ],
-      "consensus": 2.0
+      "title": "Nvidia races to meet earnings report deadline as directors mull further delay",
+      "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay",
+      "source": "Semafor",
+      "published": "2026-12-08T02:22:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Israel says killed Hamas military commander in Gaza",
-      "url": "https://www.rfi.fr/en/international/20261206-israel-says-killed-hamas-military-commander-in-gaza",
-      "source": "RFI English",
-      "published": "2026-12-06T08:47:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza",
-          "title": "Israel says its forces killed head of Hamas' military wing in Gaza",
-          "published": "2026-12-06T07:39:22+00:00"
-        }
-      ],
-      "consensus": 2.0
+      "title": "Driver charged over fatal crash into Launceston food court",
+      "url": "https://www.abc.net.au/news/2026-12-08/christopher-broadhurst-wayne-mortys-food-court-fatal-crash-bail/107473994",
+      "source": "ABC Australia",
+      "published": "2026-12-08T02:21:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Vatican lights up Christmas tree and unveils Nativity scene in St Peter's Square",
-      "url": "http://www.africanews.com/2026/12/07/vatican-lights-up-christmas-tree-and-unveils-nativity-scene-in-st-peters-square/",
-      "source": "Africanews",
-      "published": "2026-12-07T22:26:18+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/07/vatican-lights-up-christmas-tree-and-unveils-nativity-scene-in-st-peters-square",
-          "title": "Vatican lights up Christmas tree and unveils Nativity scene in St Peter's Square",
-          "published": "2026-12-07T22:26:10+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Japan’s trillion-dollar homecoming trade unravels in six weeks",
+      "url": "https://www.japantimes.co.jp/business/2026/12/08/economy/japan-repatriation-bond-trade-derail/",
+      "source": "Japan Times",
+      "published": "2026-12-08T02:13:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
-      "url": "http://www.africanews.com/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans/",
-      "source": "Africanews",
-      "published": "2026-12-07T17:32:20+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans",
-          "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
-          "published": "2026-12-07T17:32:14+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Nobel chemistry laureate Kenso Soai cheers young researchers on",
+      "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/science-health/nobel-soai-encouragement-young-researchers/",
+      "source": "Japan Times",
+      "published": "2026-12-08T02:11:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "How to watch and follow Test cricket this summer with all the start times",
+      "url": "https://www.abc.net.au/news/2026-12-08/australia-new-zealand-cricket-test-start-time-how-to-watch/107473932",
+      "source": "ABC Australia",
+      "published": "2026-12-08T02:10:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Oldest tara iti/NZ fairy tern becomes a dad again",
+      "url": "https://www.rnz.co.nz/news/environment/3090767/oldest-tara-iti-nz-fairy-tern-becomes-a-dad-again",
+      "source": "RNZ",
+      "published": "2026-12-08T02:07:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Hefei Kuxin Microelectronics share price climbs in best first-day performance this quarter",
+      "url": "https://www.scmp.com/business/banking-finance/article/3377211/hefei-kuxin-microelectronics-share-price-climbs-best-first-day-performance-quarter",
+      "source": "SCMP",
+      "published": "2026-12-08T02:03:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "I'm learning that healing from cancer is a journey in itself",
+      "url": "https://www.abc.net.au/news/2026-12-08/perspective-being-cancer-free/107390422",
+      "source": "ABC Australia",
+      "published": "2026-12-08T02:00:29+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
@@ -956,7 +910,7 @@
       "consensus": 1.0
     },
     {
-      "title": "Central Tokyo logs highest annual rainfall since 1875",
+      "title": "Central Tokyo logs record annual rainfall: Japan weather agency",
       "url": "https://www.straitstimes.com/asia/east-asia/central-tokyo-logs-highest-annual-rainfall-since-1875",
       "source": "Straits Times",
       "published": "2026-12-08T02:00:00+00:00",
@@ -978,15 +932,6 @@
       "url": "https://www.abc.net.au/news/2026-12-08/takashi-murakami-when-the-mountain-is-high-the-moon-rises-higher/107472052",
       "source": "ABC Australia",
       "published": "2026-12-08T01:52:55+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
-      "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T01:44:35+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1062,10 +1007,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 58992.75,
+        "price": 59287.72,
         "currency": "JPY",
-        "change": -630.61,
-        "change_percent": -1.06,
+        "change": -335.64,
+        "change_percent": -0.56,
         "name": "Nikkei 225"
       },
       {
@@ -1088,26 +1033,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3807.9,
+        "price": 3807.5,
         "currency": "USD",
-        "change": 23.1,
-        "change_percent": 0.61,
+        "change": 22.7,
+        "change_percent": 0.6,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 45.76,
+        "price": 45.98,
         "currency": "USD",
-        "change": 0.69,
-        "change_percent": 1.54,
+        "change": 0.91,
+        "change_percent": 2.03,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 89.44,
+        "price": 89.51,
         "currency": "USD",
-        "change": -0.45,
-        "change_percent": -0.5,
+        "change": -0.38,
+        "change_percent": -0.42,
         "name": "Brent Crude"
       },
       {
@@ -1115,7 +1060,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.01,
+        "change_percent": -0.05,
         "name": "EUR/USD"
       },
       {
@@ -1123,23 +1068,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.04,
+        "change_percent": -0.07,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.27,
+        "price": 160.41,
         "currency": "JPY",
-        "change": -0.05,
-        "change_percent": -0.03,
+        "change": 0.1,
+        "change_percent": 0.06,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46899.9,
+        "price": 47330.77,
         "currency": "USD",
-        "change": -501.83,
-        "change_percent": -1.06,
+        "change": -70.96,
+        "change_percent": -0.15,
         "name": "Bitcoin"
       }
     ],
@@ -1310,22 +1255,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "Embryo research limit should be extended to 30 days, says UK bioethics body",
-          "url": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986?syn-25a6b1a6=1",
-          "published": "2026-12-08T00:01:05+00:00",
-          "snippet": "Nuffield Council argues that scientific and medical benefits could follow if 14-day rule is relaxed"
+          "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+          "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+          "published": "2026-12-08T01:50:45+00:00",
+          "snippet": "Tim Teter rejects the idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team"
         },
         {
-          "title": "MPs back legislation to overhaul Brexit and align UK with some EU rules",
-          "url": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d?syn-25a6b1a6=1",
-          "published": "2026-12-07T22:58:55+00:00",
-          "snippet": "Conservatives and Reform UK fail with attempt to block bill that enacts Andy Burnham’s deal to partially reset Britain’s relations with the bloc"
+          "title": "Walmart is reshaping its India business",
+          "url": "https://www.ft.com/content/49b61140-3351-4ace-b822-b15e1e1bf599?syn-25a6b1a6=1",
+          "published": "2026-12-08T01:30:06+00:00",
+          "snippet": "Also, will SpiceJet fly again?"
         },
         {
-          "title": "UK users face ID checks on social media sites to stop under-16s bypassing ban",
-          "url": "https://www.ft.com/content/b1292c0a-b98a-477c-b8b7-45fbc74c1cfa?syn-25a6b1a6=1",
-          "published": "2026-12-07T22:30:05+00:00",
-          "snippet": "Age checks using passport or bank details will be required after weak enforcement undermined proscription in Australia"
+          "title": "US state department hack shuts down payment system",
+          "url": "https://www.ft.com/content/381f2744-0869-4a33-9f81-0eb82ed26235?syn-25a6b1a6=1",
+          "published": "2026-12-08T00:53:40+00:00",
+          "snippet": "A series of American government networks have been breached in recent weeks"
         }
       ]
     },
@@ -1433,6 +1378,20 @@
   "web": {
     "tech": [
       {
+        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+        "url": "https://zhoujingyu.com/nedo/",
+        "score": 9,
+        "source": "Hacker News",
+        "published": "2026-12-08T02:03:23+00:00"
+      },
+      {
+        "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "score": 15,
+        "source": "Hacker News",
+        "published": "2026-12-08T01:43:08+00:00"
+      },
+      {
         "title": "Finding a zero-day RCE in Zoom's custom video codec",
         "url": "https://mrbruh.com/zoom/",
         "comments_url": "https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video",
@@ -1443,7 +1402,7 @@
       {
         "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
         "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-        "score": 21,
+        "score": 28,
         "source": "Hacker News",
         "published": "2026-12-08T00:30:19+00:00"
       },
@@ -1451,7 +1410,7 @@
         "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
         "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
         "comments_url": "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n",
-        "score": 2,
+        "score": 1,
         "source": "Lobste.rs",
         "published": "2026-12-08T00:14:13.754000+00:00"
       },
@@ -1466,7 +1425,7 @@
       {
         "title": "Beyond the Theorem Economy",
         "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-        "score": 42,
+        "score": 49,
         "source": "Hacker News",
         "published": "2026-12-07T23:56:19+00:00"
       },
@@ -1497,14 +1456,14 @@
       {
         "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
         "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "score": 155,
+        "score": 166,
         "source": "Hacker News",
         "published": "2026-12-07T21:20:41+00:00"
       },
       {
         "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-        "score": 386,
+        "score": 404,
         "source": "Hacker News",
         "published": "2026-12-07T21:06:26+00:00"
       },
@@ -1512,7 +1471,7 @@
         "title": "How to Stop Generic Type Explosion in Rust",
         "url": "https://edvong.com/stop-generic-type-explosion/",
         "comments_url": "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-07T20:28:11.811000+00:00"
       },
@@ -1520,30 +1479,16 @@
         "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
         "url": "https://kerkour.com/rust-fast-cryptography",
         "comments_url": "https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-07T20:22:45.978000+00:00"
       },
       {
         "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
         "url": "https://cohere.com/blog/transcribe-2",
-        "score": 253,
+        "score": 260,
         "source": "Hacker News",
         "published": "2026-12-07T19:49:54+00:00"
-      },
-      {
-        "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-        "url": "https://defyallchallenges.com/",
-        "score": 124,
-        "source": "Hacker News",
-        "published": "2026-12-07T19:11:24+00:00"
-      },
-      {
-        "title": "Thank You HN: Six Years of Mathematics",
-        "url": "https://news.ycombinator.com/item?id=50798828",
-        "score": 660,
-        "source": "Hacker News",
-        "published": "2026-12-07T18:46:09+00:00"
       }
     ],
     "reddit": [

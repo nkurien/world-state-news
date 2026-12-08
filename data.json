@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-08T09:31:06.764704+00:00",
+  "last_updated": "2026-12-08T10:01:10.376331+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 176
+      "ms": 214
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 93
+      "ms": 214
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 58
+      "ms": 153
     },
     "BBC News": {
       "ok": true,
-      "count": 23,
+      "count": 25,
       "error": null,
-      "ms": 54
+      "ms": 286
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 78
+      "ms": 590
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 111
+      "ms": 259
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 81
+      "ms": 733
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 221
+      "ms": 353
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 40
+      "ms": 129
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 91
+      "ms": 207
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 295
+      "ms": 362
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 220
+      "ms": 725
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 97
+      "ms": 141
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 199
+      "ms": 121
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 138
+      "ms": 187
     },
     "RNZ": {
       "ok": true,
       "count": 47,
       "error": null,
-      "ms": 113
+      "ms": 478
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
-      "ms": 3159
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 642
     },
     "Semafor": {
       "ok": true,
       "count": 214,
       "error": null,
-      "ms": 531
+      "ms": 465
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 266
+      "ms": 916
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 145
+      "ms": 312
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3045
+      "ms": 3184
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 174
+      "ms": 109
     },
     "The Independent": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 130
+      "ms": 234
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 124
+      "ms": 132
     }
   },
   "breaking": [
@@ -153,13 +153,19 @@
       "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
       "published": "2026-12-08T08:04:00+00:00",
-      "score": 5,
+      "score": 6,
       "other_sources": [
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
           "title": "UK to enforce under-16 social media ban from May 2027",
           "published": "2026-12-08T03:26:32+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3377202/uk-social-media-ban-children-under-16-set-come-force-may",
+          "title": "UK social media ban for under-16s to begin in May 2027",
+          "published": "2026-12-07T23:01:58+00:00"
         },
         {
           "source": "France24",
@@ -180,7 +186,7 @@
           "published": "2026-12-07T22:30:00+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 7.0
     },
     {
       "title": "Trump threatens troops and Ukraine aid cuts if government shuts down",
@@ -215,6 +221,66 @@
         }
       ],
       "consensus": 5.5
+    },
+    {
+      "title": "Space telescope offers a new window on the universe",
+      "url": "https://www.abc.net.au/news/science/2026-12-08/nasa-releases-first-images-from-roman-telescope/107470898",
+      "source": "ABC Australia",
+      "published": "2026-12-08T07:28:10+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377212/universe-supersized-nasa-releases-first-images-new-roman-space-telescope",
+          "title": "The universe, supersized: Nasa releases first images from new Roman Space Telescope",
+          "published": "2026-12-08T02:09:42+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "published": "2026-12-07T21:42:06+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Indonesia evacuates more than 3,600 from riot-hit Papua city, military says",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377276/indonesia-evacuates-more-3600-riot-hit-papua-city-military-says",
+      "source": "SCMP",
+      "published": "2026-12-08T08:50:12+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+          "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+          "published": "2026-12-08T07:51:31+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua-military-says",
+          "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua,  says military",
+          "published": "2026-12-08T03:03:39+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+      "source": "NPR World",
+      "published": "2026-12-08T09:43:55+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/07/uae-accused-of-training-colombian-mercenaries-and-rsf-to-fight-in-sudan-hrw/",
+          "title": "UAE accused of training Colombian mercenaries and RSF to fight in Sudan: HRW",
+          "published": "2026-12-07T13:25:35+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Escaped tiger prompts school closures in south India",
@@ -263,54 +329,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Forbes names world’s most powerful woman as EU’s Ursula von der Leyen loses top spot",
-      "url": "https://www.independent.co.uk/news/world/japan-sanae-takaichi-forbes-powerful-women-list-b3098498.html",
-      "source": "The Independent",
-      "published": "2026-12-08T07:52:40+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/politics/takaichi-forbes-most-powerful-woman/",
-          "title": "Takaichi named world’s most powerful woman by Forbes",
-          "published": "2026-12-08T03:15:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T07:51:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua-military-says",
-          "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
-          "published": "2026-12-08T03:03:39+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "How Australia’s investigation into an accountant accused of spying for China unfolded",
-      "url": "https://www.straitstimes.com/asia/australianz/how-australias-investigation-into-an-accountant-accused-of-spying-for-china-unfolded",
-      "source": "Straits Times",
-      "published": "2026-12-08T07:50:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/australasia/australia-arrest-sydney-man-china-spying-b3098500.html",
-          "title": "Australian accountant accused of spying for China and compiling dossier on Hong Kong activist",
-          "published": "2026-12-08T05:32:23+00:00"
-        }
-      ],
-      "consensus": 2.5
     }
   ],
   "world": [
@@ -319,13 +337,19 @@
       "url": "https://www.channelnewsasia.com/world/new-york-subway-chinese-chef-killing-teen-murder-charges-6618976",
       "source": "CNA",
       "published": "2026-12-08T02:31:00+00:00",
-      "score": 4,
+      "score": 6,
       "other_sources": [
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
           "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
           "published": "2026-12-08T01:36:51+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
+          "title": "Teens charged with murder in New York subway killing of Chinese chef Jacky Liang",
+          "published": "2026-12-07T21:59:29+00:00"
         },
         {
           "source": "France24",
@@ -338,16 +362,22 @@
           "url": "https://www.independent.co.uk/news/world/americas/crime/liang-jie-cai-indicted-murder-charge-teen-b3098381.html",
           "title": "17-year-old indicted for murder after Chinese chef beaten to death on subway",
           "published": "2026-12-07T21:09:55+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "published": "2026-12-07T20:04:54+00:00"
         }
       ],
-      "consensus": 4.5
+      "consensus": 6.5
     },
     {
       "title": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington",
       "url": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
       "source": "Euronews",
       "published": "2026-12-08T04:40:52+00:00",
-      "score": 3,
+      "score": 4,
       "other_sources": [
         {
           "source": "The Hindu",
@@ -356,10 +386,38 @@
           "published": "2026-12-08T02:03:49+00:00"
         },
         {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377199/white-house-taps-us300-million-tiktok-settlement-trumps-construction-projects",
+          "title": "Trump defends using TikTok settlement to fund triumphal arch",
+          "published": "2026-12-07T22:37:22+00:00"
+        },
+        {
           "source": "CNA",
           "url": "https://www.channelnewsasia.com/world/trump-tiktok-settlement-washington-arch-build-6618541",
           "title": "Trump plans to use money from TikTok settlement to fund giant arch",
           "published": "2026-12-07T20:03:00+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
+      "title": "Australian man arrested on suspicion of spying for China",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T06:37:18+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/australasia/article/3377213/police-arrest-australian-man-sydney-accused-spying-china",
+          "title": "Australian man charged over allegedly spying for China",
+          "published": "2026-12-08T02:17:51+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/man-arrested-in-australia-accused-of-spying-for-china",
+          "title": "Australian man accused of spying for China charged with foreign interference",
+          "published": "2026-12-08T01:44:24+00:00"
         }
       ],
       "consensus": 3.5
@@ -453,6 +511,38 @@
       "consensus": 3.5
     },
     {
+      "title": "Forbes names world’s most powerful woman as EU’s Ursula von der Leyen loses top spot",
+      "url": "https://www.independent.co.uk/news/world/japan-sanae-takaichi-forbes-powerful-women-list-b3098498.html",
+      "source": "The Independent",
+      "published": "2026-12-08T07:52:40+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/politics/takaichi-forbes-most-powerful-woman/",
+          "title": "Takaichi named world’s most powerful woman by Forbes",
+          "published": "2026-12-08T03:15:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "How Australia’s investigation into an accountant accused of spying for China unfolded",
+      "url": "https://www.straitstimes.com/asia/australianz/how-australias-investigation-into-an-accountant-accused-of-spying-for-china-unfolded",
+      "source": "Straits Times",
+      "published": "2026-12-08T07:50:42+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/australasia/australia-arrest-sydney-man-china-spying-b3098500.html",
+          "title": "Australian accountant accused of spying for China and compiling dossier on Hong Kong activist",
+          "published": "2026-12-08T05:32:23+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Woolworths shuts down online shopping after further cyber breaches",
       "url": "https://www.rnz.co.nz/news/business/3094889/woolworths-shuts-down-online-shopping-after-further-cyber-breaches",
       "source": "RNZ",
@@ -464,22 +554,6 @@
           "url": "https://www.straitstimes.com/asia/australianz/woolworths-shuts-online-shopping-after-second-cyberattack",
           "title": "Woolworths shuts online shopping after second cyberattack",
           "published": "2026-12-08T06:13:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Space telescope offers a new window on the universe",
-      "url": "https://www.abc.net.au/news/science/2026-12-08/nasa-releases-first-images-from-roman-telescope/107470898",
-      "source": "ABC Australia",
-      "published": "2026-12-08T07:28:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-          "title": "Nasa publishes first images of the Universe from new space telescope",
-          "published": "2026-12-07T21:42:06+00:00"
         }
       ],
       "consensus": 2.5
@@ -501,26 +575,10 @@
       "consensus": 2.5
     },
     {
-      "title": "Australian man arrested on suspicion of spying for China",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T06:37:18+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/man-arrested-in-australia-accused-of-spying-for-china",
-          "title": "Australian man accused of spying for China charged with foreign interference",
-          "published": "2026-12-08T01:44:24+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "‘Nothing short of magical’: NASA reveals first images from Roman telescope",
-      "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-08T00:26:24+00:00",
+      "title": "NASA's new Roman telescope reveals the vast beauty of the universe",
+      "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
+      "source": "France24",
+      "published": "2026-12-07T22:38:52+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -581,38 +639,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Wall Street opens 23-hour trading to give Asian investors greater access to US stocks",
-      "url": "https://www.independent.co.uk/news/world/asia/wall-street-asian-investors-us-stocks-nasdaq-b3097800.html",
-      "source": "The Independent",
-      "published": "2026-12-07T09:30:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/business/us-stocks-begin-23-hour-trading-6608686",
-          "title": "US stocks begin 23-hour trading in new era for Wall Street",
-          "published": "2026-12-07T02:41:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "French tycoon Bolloré to stand trial over alleged Togo port deal corruption",
-      "url": "http://www.africanews.com/2026/12/07/french-tycoon-bollore-to-stand-trial-over-alleged-togo-port-deal-corruption/",
-      "source": "Africanews",
-      "published": "2026-12-07T09:01:03+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/france/20261207-french-businessman-bollor%C3%A9-on-trial-over-alleged-bribery-of-togo-president",
-          "title": "French businessman Bolloré on trial over alleged bribery of Togo president",
-          "published": "2026-12-07T05:39:47+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "F-16 crashed in West Asia after ‘incorrect targeting’ by another U.S. aircraft, military says",
       "url": "https://www.thehindu.com/news/international/f-16-crashed-in-west-asia-after-incorrect-targeting-by-another-us-aircraft-military-says/article71784998.ece",
       "source": "The Hindu",
@@ -656,6 +682,22 @@
           "url": "https://www.independent.co.uk/sport/olympics/frehiwot-gesese-ethiopian-athlete-death-b3098508.html",
           "title": "‘Hugely promising’ Ethiopian athlete Frehiwot Gesese found dead aged 20",
           "published": "2026-12-08T08:55:24+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Pakistani air strike in Afghanistan kills 3 security personnel, officials say",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
+      "source": "SCMP",
+      "published": "2026-12-08T08:30:12+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/afghan-authorities-say-pakistani-airstrike-kills-3-security-personnel-6631821",
+          "title": "Afghan authorities say Pakistani airstrike kills 3 security personnel",
+          "published": "2026-12-08T07:52:40+00:00"
         }
       ],
       "consensus": 2.0
@@ -821,100 +863,107 @@
       "consensus": 1.5
     },
     {
+      "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
+      "url": "http://www.africanews.com/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans/",
+      "source": "Africanews",
+      "published": "2026-12-07T17:32:20+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans",
+          "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
+          "published": "2026-12-07T17:32:14+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "China park’s tree obituary moves netizens, spotlights dignity of nonhuman life, sparks debate",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377284/china-parks-tree-obituary-moves-netizens-spotlights-dignity-nonhuman-life-sparks-debate",
+      "source": "SCMP",
+      "published": "2026-12-08T10:00:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Defence-linked universities lead as China secures 75% of global drone patents",
+      "url": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+      "source": "SCMP",
+      "published": "2026-12-08T10:00:17+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Loke’s return as Malaysia’s Transport Minister: Bad for DAP’s image, but a pragmatic move",
+      "url": "https://www.straitstimes.com/asia/se-asia/lokes-return-as-malaysias-transport-minister-bad-for-daps-image-but-a-pragmatic-move",
+      "source": "Straits Times",
+      "published": "2026-12-08T09:50:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+      "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T09:43:52+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Cold case inquest hears of secret phone recording in Marilyn Wallman case",
+      "url": "https://www.abc.net.au/news/2026-12-08/marilyn-wallman-cold-case-inquest-hears-secret-phone-call/107475590",
+      "source": "ABC Australia",
+      "published": "2026-12-08T09:39:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Estonia Deports First Russian Since Closing Border Earlier This Month",
+      "url": "https://www.themoscowtimes.com/2026/12/08/estonia-deports-first-russian-since-closing-border-earlier-this-month-a812472",
+      "source": "The Moscow Times",
+      "published": "2026-12-08T09:38:41+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Donald Trump turns 2028 race into ‘The Apprentice’ with empty White House frame asking ‘Who will be next?’",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-white-house-walk-of-fame-apprentice-2028-b3098618.html",
+      "source": "The Independent",
+      "published": "2026-12-08T09:34:41+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-08T09:33:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Germany’s far right fails to win state government vote on first ballot",
+      "url": "https://www.politico.eu/article/germanys-far-right-fails-to-win-state-government-vote/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-08T09:31:48+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine",
       "url": "https://www.straitstimes.com/asia/it-was-like-doomsday-survivors-recount-deadly-attack-on-barricks-pakistan-mine",
       "source": "Straits Times",
       "published": "2026-12-08T09:27:33+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "France’s divided left risks propelling far-right Le Pen to presidency",
-      "url": "https://www.france24.com/en/france/20261208-france-divided-left-risks-propelling-far-right-le-pen-to-presidency",
-      "source": "France24",
-      "published": "2026-12-08T09:21:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "GSDF member dies covered in wounds after ‘private training,’ report says",
-      "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/crime-legal/sdf-death-private-training/",
-      "source": "Japan Times",
-      "published": "2026-12-08T09:21:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "How to protect yourself against large-scale data breaches like the Woolworths hack",
-      "url": "https://www.abc.net.au/news/2026-12-08/what-you-can-do-with-a-cyber-breach-like-woolworths/107475976",
-      "source": "ABC Australia",
-      "published": "2026-12-08T09:20:44+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Germany facing watershed as far-right AfD nears real power for first time",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-08T09:19:17+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Kyoto green-lights Japan’s first dual-pricing bus fares to tackle overtourism",
-      "url": "https://www.straitstimes.com/asia/east-asia/kyoto-green-lights-japans-first-dual-pricing-bus-fares-to-tackle-overtourism",
-      "source": "Straits Times",
-      "published": "2026-12-08T09:18:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Pattaya court examines witnesses in Thai teenager murder case against Australian",
-      "url": "https://www.straitstimes.com/asia/pattaya-court-examines-witnesses-in-thai-teenager-murder-case-against-australian",
-      "source": "Straits Times",
-      "published": "2026-12-08T09:16:36+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Syria president vows to rebuild country, two years after Assad's fall",
-      "url": "https://www.channelnewsasia.com/world/syria-president-vows-rebuild-country-two-years-after-assads-fall-6634986",
-      "source": "CNA",
-      "published": "2026-12-08T09:12:38+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "The hidden and deadly obstacle to Syria's recovery",
-      "url": "https://www.euronews.com/2026/12/08/the-hidden-and-deadly-obstacle-to-syrias-recovery",
-      "source": "Euronews",
-      "published": "2026-12-08T09:11:21+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Mystery US Justice Department plane lands in Moscow for second time in days—and the Kremlin won’t say why",
-      "url": "https://www.independent.co.uk/news/world/europe/us-government-plane-moscow-ratcliffe-b3098579.html",
-      "source": "The Independent",
-      "published": "2026-12-08T09:06:41+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it",
-      "url": "https://www.independent.co.uk/news/world/americas/zohran-mamdani-kathy-hochul-mayor-nyc-florida-b3098584.html",
-      "source": "The Independent",
-      "published": "2026-12-08T09:02:52+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -931,10 +980,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 140.0,
+      "price": 139.82,
       "currency": "GBP",
-      "change": 0.98,
-      "change_percent": 0.7,
+      "change": 0.8,
+      "change_percent": 0.58,
       "name": "FTSE All-World ETF"
     },
     {
@@ -947,10 +996,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 11006.25,
+      "price": 10994.45,
       "currency": "GBP",
-      "change": 29.32,
-      "change_percent": 0.27,
+      "change": 17.52,
+      "change_percent": 0.16,
       "name": "FTSE 100"
     }
   ],
@@ -966,10 +1015,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 11006.25,
+        "price": 10994.45,
         "currency": "GBP",
-        "change": 29.32,
-        "change_percent": 0.27,
+        "change": 17.52,
+        "change_percent": 0.16,
         "name": "FTSE 100"
       },
       {
@@ -998,44 +1047,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25936.12,
+        "price": 25893.05,
         "currency": "EUR",
-        "change": 136.76,
-        "change_percent": 0.53,
+        "change": 93.69,
+        "change_percent": 0.36,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8403.9,
+        "price": 8384.05,
         "currency": "EUR",
-        "change": 57.15,
-        "change_percent": 0.68,
+        "change": 37.3,
+        "change_percent": 0.45,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3805.2,
+        "price": 3806.0,
         "currency": "USD",
-        "change": 20.4,
-        "change_percent": 0.54,
+        "change": 21.2,
+        "change_percent": 0.56,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 45.91,
+        "price": 45.92,
         "currency": "USD",
-        "change": 0.85,
-        "change_percent": 1.89,
+        "change": 0.86,
+        "change_percent": 1.92,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 89.91,
+        "price": 90.03,
         "currency": "USD",
-        "change": 0.02,
-        "change_percent": 0.02,
+        "change": 0.14,
+        "change_percent": 0.16,
         "name": "Brent Crude"
       },
       {
@@ -1043,7 +1092,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.17,
+        "change_percent": -0.18,
         "name": "EUR/USD"
       },
       {
@@ -1051,23 +1100,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.03,
+        "change_percent": -0.04,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.6,
+        "price": 160.59,
         "currency": "JPY",
         "change": 0.28,
-        "change_percent": 0.18,
+        "change_percent": 0.17,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 47899.11,
+        "price": 47489.04,
         "currency": "USD",
-        "change": 497.38,
-        "change_percent": 1.05,
+        "change": 87.31,
+        "change_percent": 0.18,
         "name": "Bitcoin"
       }
     ],
@@ -1238,22 +1287,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "Chinese premier to visit UK as Burnham seeks to rebuild ties",
-          "url": "https://www.ft.com/content/fae95acd-2764-4342-b5bb-32ee9afa26ea?syn-25a6b1a6=1",
-          "published": "2026-12-08T09:02:29+00:00",
-          "snippet": "Li Qiang’s trip will be the most significant by a Chinese politician since President Xi Jinping’s 2015 state visit"
-        },
-        {
-          "title": "Australia arrests man over alleged spying for China",
-          "url": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e?syn-25a6b1a6=1",
-          "published": "2026-12-08T08:25:38+00:00",
-          "snippet": "Federal police say accountant will be charged with providing information to Ministry of State Security"
-        },
-        {
           "title": "New York Times sues SpaceX over alleged Grok copyright breaches",
           "url": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
-          "published": "2026-12-08T07:30:30+00:00",
+          "published": "2026-12-08T09:55:55+00:00",
           "snippet": "Lawsuit targeting Elon Musk’s company follows similar filing brought by publisher against OpenAI and Microsoft"
+        },
+        {
+          "title": "US tech stocks set to rise after Nvidia sparks sell-off",
+          "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+          "published": "2026-12-08T09:38:35+00:00",
+          "snippet": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade"
+        },
+        {
+          "title": "Griffith’s overture to City aims to unite a coalition around economics",
+          "url": "https://www.ft.com/content/6d27e449-0c6c-4a82-afbe-b588e50619bf?syn-25a6b1a6=1",
+          "published": "2026-12-08T09:30:06+00:00",
+          "snippet": "Shadow chancellor’s proposals move the Conservatives on to Labour’s ground, which could unsettle the government"
         }
       ]
     },
@@ -1369,6 +1418,13 @@
         "published": "2026-12-08T09:28:09.592000+00:00"
       },
       {
+        "title": "Ten years ago I asked HN for help",
+        "url": "https://news.ycombinator.com/item?id=50805617",
+        "score": 124,
+        "source": "Hacker News",
+        "published": "2026-12-08T08:17:34+00:00"
+      },
+      {
         "title": "Playing Whack-a-Mole with Syslinux",
         "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
         "comments_url": "https://lobste.rs/s/rmsuoi/playing_whack_mole_with_syslinux",
@@ -1380,7 +1436,7 @@
         "title": "Practical recommendations from the NSA cryptography advisory",
         "url": "https://hashman.ca/nsa-advisory/",
         "comments_url": "https://lobste.rs/s/htwgu1/practical_recommendations_from_nsa",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-08T04:37:20.069000+00:00"
       },
@@ -1388,28 +1444,28 @@
         "title": "Gödel’s letter to von Neumann",
         "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
         "comments_url": "https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann",
-        "score": 9,
+        "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-08T03:14:49.020000+00:00"
       },
       {
         "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
         "url": "https://zhoujingyu.com/nedo/",
-        "score": 114,
+        "score": 119,
         "source": "Hacker News",
         "published": "2026-12-08T02:03:23+00:00"
       },
       {
         "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
         "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-        "score": 250,
+        "score": 256,
         "source": "Hacker News",
         "published": "2026-12-08T01:43:08+00:00"
       },
       {
         "title": "Finding a zero-day RCE in Zoom's custom video codec",
         "url": "https://mrbruh.com/zoom/",
-        "score": 198,
+        "score": 208,
         "source": "Hacker News",
         "published": "2026-12-08T01:32:55+00:00"
       },
@@ -1417,7 +1473,7 @@
         "title": "Finding a zero-day RCE in Zoom's custom video codec",
         "url": "https://mrbruh.com/zoom/",
         "comments_url": "https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video",
-        "score": 14,
+        "score": 16,
         "source": "Lobste.rs",
         "published": "2026-12-08T01:29:41.116000+00:00"
       },
@@ -1425,14 +1481,14 @@
         "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
         "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
         "comments_url": "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-08T00:14:13.754000+00:00"
       },
       {
         "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
         "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-        "score": 255,
+        "score": 278,
         "source": "Hacker News",
         "published": "2026-12-07T23:34:06+00:00"
       },
@@ -1448,7 +1504,7 @@
         "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
         "url": "https://agus.red/writeups/tcp-port-hijack/",
         "comments_url": "https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve",
-        "score": 14,
+        "score": 15,
         "source": "Lobste.rs",
         "published": "2026-12-07T22:03:33.565000+00:00"
       },
@@ -1463,16 +1519,9 @@
       {
         "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
         "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "score": 271,
+        "score": 275,
         "source": "Hacker News",
         "published": "2026-12-07T21:20:41+00:00"
-      },
-      {
-        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-        "score": 613,
-        "source": "Hacker News",
-        "published": "2026-12-07T21:06:26+00:00"
       }
     ],
     "reddit": [

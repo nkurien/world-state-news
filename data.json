@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-08T01:30:52.275355+00:00",
+  "last_updated": "2026-12-08T02:01:17.484114+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 209
+      "ms": 152
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 146
+      "ms": 58
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 121
+      "ms": 345
     },
     "BBC News": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 78
+      "ms": 474
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 177
+      "ms": 223
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 250
+      "ms": 138
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 537
+      "ms": 220
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 291
+      "ms": 245
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 106
+      "ms": 46
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 166
+      "ms": 101
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 395
+      "ms": 359
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 221
+      "ms": 201
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 169
+      "ms": 64
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 414
+      "ms": 91
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 121
+      "ms": 116
     },
     "RNZ": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 516
+      "ms": 74
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 691
+      "ms": 422
     },
     "Semafor": {
       "ok": true,
       "count": 213,
       "error": null,
-      "ms": 376
+      "ms": 856
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 817
+      "ms": 673
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 348
+      "ms": 113
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3281
+      "ms": 3106
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 177
+      "ms": 76
     },
     "The Independent": {
       "ok": true,
       "count": 63,
       "error": null,
-      "ms": 398
+      "ms": 168
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 181
+      "ms": 75
     }
   },
   "breaking": [
@@ -189,6 +189,40 @@
       "consensus": 8.0
     },
     {
+      "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
+      "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
+      "source": "The Hindu",
+      "published": "2026-12-08T01:36:51+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
+          "title": "Teen indicted for murder in New York subway killing of Chinese chef Jacky Liang",
+          "published": "2026-12-07T21:59:29+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york",
+          "title": "Three teens indicted over killing of Chinese chef in New York",
+          "published": "2026-12-07T21:19:43+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "published": "2026-12-07T20:04:54+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/liang-jiecai-chinese-chef-killing-new-york-beijing-6617936",
+          "title": "Killing of Chinese chef sparks anger in New York and Beijing",
+          "published": "2026-12-07T13:55:00+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
+    {
       "title": "NASA reveals breathtaking first images from Roman Space Telescope",
       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
       "source": "Al Jazeera",
@@ -214,7 +248,7 @@
       "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
       "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
       "source": "Japan Times",
-      "published": "2026-12-07T23:23:00+00:00",
+      "published": "2026-12-08T01:31:00+00:00",
       "score": 3,
       "other_sources": [
         {
@@ -233,6 +267,22 @@
       "consensus": 3.5
     },
     {
+      "title": "A 17-year-old indicted on murder charges over Chinese chef’s death by assault in NYC subway",
+      "url": "https://www.thehindu.com/news/international/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death/article71789600.ece",
+      "source": "The Hindu",
+      "published": "2026-12-08T01:34:21+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/liang-jie-cai-indicted-murder-charge-teen-b3098381.html",
+          "title": "17-year-old indicted for murder after Chinese chef beaten to death on subway",
+          "published": "2026-12-07T21:09:55+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "More than 100 states sign declaration to uphold rules of war",
       "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/100-states-rules-war-global-violations/",
       "source": "Japan Times",
@@ -244,22 +294,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
           "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
           "published": "2026-12-07T23:28:56+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "A 17 year old indicted on murder charges in the Chinese chef’s NYC subway beating death case",
-      "url": "https://www.thehindu.com/news/international/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death/article71789600.ece",
-      "source": "The Hindu",
-      "published": "2026-12-08T00:21:26+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/liang-jie-cai-indicted-murder-charge-teen-b3098381.html",
-          "title": "17-year-old indicted for murder after Chinese chef beaten to death on subway",
-          "published": "2026-12-07T21:09:55+00:00"
         }
       ],
       "consensus": 2.5
@@ -281,72 +315,23 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump plans to use money from TikTok settlement to fund giant arch",
-      "url": "https://www.thehindu.com/news/international/trump-plans-to-use-money-from-tiktok-settlement-to-fund-giant-arch/article71789057.ece",
-      "source": "The Hindu",
-      "published": "2026-12-07T23:36:01+00:00",
+      "title": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
+      "url": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
+      "source": "France24",
+      "published": "2026-12-08T01:52:27+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-tiktok-settlement-washington-arch-build-6618541",
-          "title": "Trump plans to use money from TikTok settlement to fund giant arch",
-          "published": "2026-12-07T20:03:00+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-chinese-china-jd-vance-b3098414.html",
+          "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+          "published": "2026-12-07T22:39:38+00:00"
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Truck crane driver injured after vehicle tips over edge of hillside road, falls 10 metres",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377208/truck-crane-driver-injured-after-vehicle-tips-over-edge-hillside-road-falls-10-metres",
-      "source": "SCMP",
-      "published": "2026-12-08T01:30:35+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
-    {
-      "title": "Teen indicted for murder in New York subway killing of Chinese chef Jacky Liang",
-      "url": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
-      "source": "SCMP",
-      "published": "2026-12-07T21:59:29+00:00",
-      "score": 6,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york",
-          "title": "Three teens indicted over killing of Chinese chef in New York",
-          "published": "2026-12-07T21:19:43+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-          "title": "What we know about New York subway killing of chef Liang Jie Cai",
-          "published": "2026-12-07T20:04:54+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
-          "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
-          "published": "2026-12-07T17:44:36+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/liang-jiecai-chinese-chef-killing-new-york-beijing-6617936",
-          "title": "Killing of Chinese chef sparks anger in New York and Beijing",
-          "published": "2026-12-07T13:55:00+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/justice-for-jacky-protests-after-chinese-chef-dies-in-new-york-subway-attack",
-          "title": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
-          "published": "2026-12-07T13:48:04+00:00"
-        }
-      ],
-      "consensus": 6.5
-    },
     {
       "title": "Israeli strike kills Hamas military chief in Gaza",
       "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
@@ -399,28 +384,6 @@
           "url": "https://www.channelnewsasia.com/world/american-f16-jet-brought-down-strait-hormuz-6608216",
           "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
           "published": "2026-12-06T21:15:00+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "French billionaire Vincent Bolloré slapped as he arrives for high-profile corruption trial",
-      "url": "http://www.africanews.com/2026/12/07/french-billionaire-vincent-bollore-slapped-as-he-arrives-for-high-profile-corruption-trial/",
-      "source": "Africanews",
-      "published": "2026-12-07T17:53:28+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial",
-          "title": "French billionaire Vincent Bolloré slapped as he enters court for trial",
-          "published": "2026-12-07T14:21:48+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377175/man-slaps-french-billionaire-vincent-bollore-he-enters-court-trial",
-          "title": "Man slaps French billionaire Vincent Bollore as he enters court for trial",
-          "published": "2026-12-07T12:53:24+00:00"
         }
       ],
       "consensus": 4.0
@@ -512,6 +475,22 @@
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Accenture fires Americas CEO John Walsh over undisclosed relationship with employee",
+      "url": "https://www.thehindu.com/business/Industry/accenture-fires-americas-ceo-john-walsh-over-undisclosed-relationship-with-employee/article71789830.ece",
+      "source": "The Hindu",
+      "published": "2026-12-08T01:30:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship?traffic_source=rss",
+          "title": "Accenture fires Americas CEO over undisclosed employee relationship",
+          "published": "2026-12-07T18:31:56+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
@@ -802,22 +781,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
-      "url": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca",
-      "source": "Euronews",
-      "published": "2026-12-05T20:24:09+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
-          "title": "Hezbollah leader vows more protests against Lebanese government",
-          "published": "2026-12-05T17:04:58+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Americans observe 85th anniversary of Pearl Harbour attack that thrust the US into WWII",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3377196/americans-observe-85th-anniversary-pearl-harbour-attack-thrust-us-wwii",
       "source": "SCMP",
@@ -829,22 +792,6 @@
           "url": "https://www.thehindu.com/news/international/americans-observe-the-85th-anniversary-of-pearl-harbor-attack-that-thrust-the-us-into-wwii/article71785890.ece",
           "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the U.S. into WWII",
           "published": "2026-12-07T05:43:38+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
-      "url": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece",
-      "source": "The Hindu",
-      "published": "2026-12-07T17:48:14+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit",
-          "title": "UK to supply Ukraine with more long-range missiles, Burnham says during Zelensky visit",
-          "published": "2026-12-07T17:06:52+00:00"
         }
       ],
       "consensus": 2.0
@@ -984,28 +931,62 @@
       "consensus": 1.5
     },
     {
-      "title": "Is Hong Kong spending too much on hawker enforcement as street selling fades?",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377186/hong-kong-spending-too-much-hawker-enforcement-street-selling-fades",
+      "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
+      "url": "http://www.africanews.com/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans/",
+      "source": "Africanews",
+      "published": "2026-12-07T17:32:20+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans",
+          "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
+          "published": "2026-12-07T17:32:14+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption",
       "source": "SCMP",
-      "published": "2026-12-08T01:30:14+00:00",
+      "published": "2026-12-08T02:00:08+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Japan’s Takaichi defends US$36,000 image spending in political funds row",
-      "url": "https://www.scmp.com/week-asia/politics/article/3377163/japans-takaichi-defends-us36000-image-spending-political-funds-row",
-      "source": "SCMP",
-      "published": "2026-12-08T01:30:10+00:00",
+      "title": "Central Tokyo logs highest annual rainfall since 1875",
+      "url": "https://www.straitstimes.com/asia/east-asia/central-tokyo-logs-highest-annual-rainfall-since-1875",
+      "source": "Straits Times",
+      "published": "2026-12-08T02:00:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Man remanded in custody over alleged DV murder in Brisbane CBD",
-      "url": "https://www.abc.net.au/news/2026-12-08/qld-domestic-violence-murder-court/107473796",
+      "title": "Japan’s economic contraction confirmed on weak net exports",
+      "url": "https://www.japantimes.co.jp/business/2026/12/08/economy/japan-economic-contraction/",
+      "source": "Japan Times",
+      "published": "2026-12-08T01:54:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Takashi Murakami combines manga with traditional techniques in new show",
+      "url": "https://www.abc.net.au/news/2026-12-08/takashi-murakami-when-the-mountain-is-high-the-moon-rises-higher/107472052",
       "source": "ABC Australia",
-      "published": "2026-12-08T01:24:47+00:00",
+      "published": "2026-12-08T01:52:55+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-08T01:44:35+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1081,10 +1062,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 58958.38,
+        "price": 58992.75,
         "currency": "JPY",
-        "change": -664.98,
-        "change_percent": -1.12,
+        "change": -630.61,
+        "change_percent": -1.06,
         "name": "Nikkei 225"
       },
       {
@@ -1107,26 +1088,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3808.0,
+        "price": 3807.9,
         "currency": "USD",
-        "change": 23.2,
+        "change": 23.1,
         "change_percent": 0.61,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 45.65,
+        "price": 45.76,
         "currency": "USD",
-        "change": 0.58,
-        "change_percent": 1.29,
+        "change": 0.69,
+        "change_percent": 1.54,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 89.36,
+        "price": 89.44,
         "currency": "USD",
-        "change": -0.53,
-        "change_percent": -0.59,
+        "change": -0.45,
+        "change_percent": -0.5,
         "name": "Brent Crude"
       },
       {
@@ -1134,7 +1115,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.04,
+        "change_percent": 0.01,
         "name": "EUR/USD"
       },
       {
@@ -1142,23 +1123,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.01,
+        "change_percent": -0.04,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.36,
+        "price": 160.27,
         "currency": "JPY",
-        "change": 0.04,
-        "change_percent": 0.03,
+        "change": -0.05,
+        "change_percent": -0.03,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46890.88,
+        "price": 46899.9,
         "currency": "USD",
-        "change": -510.85,
-        "change_percent": -1.08,
+        "change": -501.83,
+        "change_percent": -1.06,
         "name": "Bitcoin"
       }
     ],
@@ -1354,6 +1335,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Trump Is Losing His Grip on MAGA Republicans",
+          "url": "https://www.theatlantic.com/podcasts/2026/12/ra-future-of-maga/689697/?utm_source=feed",
+          "published": "2026-12-08T01:40:00+00:00",
+          "snippet": "Subscribe here: Apple Podcasts | Spotify | YouTube | Overcast | Pocket CastsFor the past decade, President Trump has had near-complete control over the..."
+        },
+        {
           "title": "Chuck Schumer Heeds the Lessons of Joe Biden",
           "url": "https://www.theatlantic.com/newsletters/2026/12/chuck-schumer-retirement-lessons-joe-biden/689702/?utm_source=feed",
           "published": "2026-12-07T23:12:00+00:00",
@@ -1364,12 +1351,6 @@
           "url": "https://www.theatlantic.com/culture/2026/12/michael-caine-working-class-actor-death/689655/?utm_source=feed",
           "published": "2026-12-07T21:15:16+00:00",
           "snippet": "Michael Caine, who died last week, used his background to his advantage."
-        },
-        {
-          "title": "NASA’s New Space Photos Are a Triumph",
-          "url": "https://www.theatlantic.com/science/2026/12/roman-telescope-images/689696/?utm_source=feed",
-          "published": "2026-12-07T20:39:12+00:00",
-          "snippet": "The Nancy Grace Roman Telescope lets the earthbound experience the depths of space like never before."
         }
       ]
     },
@@ -1452,16 +1433,17 @@
   "web": {
     "tech": [
       {
-        "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
-        "url": "https://www.sidewalkarchive.com",
-        "score": 8,
-        "source": "Hacker News",
-        "published": "2026-12-08T00:42:03+00:00"
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "url": "https://mrbruh.com/zoom/",
+        "comments_url": "https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-08T01:29:41.116000+00:00"
       },
       {
         "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
         "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-        "score": 15,
+        "score": 21,
         "source": "Hacker News",
         "published": "2026-12-08T00:30:19+00:00"
       },
@@ -1484,7 +1466,7 @@
       {
         "title": "Beyond the Theorem Economy",
         "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-        "score": 36,
+        "score": 42,
         "source": "Hacker News",
         "published": "2026-12-07T23:56:19+00:00"
       },
@@ -1513,16 +1495,16 @@
         "published": "2026-12-07T21:41:47.942000+00:00"
       },
       {
-        "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+        "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
         "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "score": 144,
+        "score": 155,
         "source": "Hacker News",
         "published": "2026-12-07T21:20:41+00:00"
       },
       {
         "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-        "score": 364,
+        "score": 386,
         "source": "Hacker News",
         "published": "2026-12-07T21:06:26+00:00"
       },
@@ -1545,24 +1527,23 @@
       {
         "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
         "url": "https://cohere.com/blog/transcribe-2",
-        "score": 243,
+        "score": 253,
         "source": "Hacker News",
         "published": "2026-12-07T19:49:54+00:00"
       },
       {
-        "title": "Thank You HN: Six Years of Mathematics",
-        "url": "https://news.ycombinator.com/item?id=50798828",
-        "score": 643,
+        "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+        "url": "https://defyallchallenges.com/",
+        "score": 124,
         "source": "Hacker News",
-        "published": "2026-12-07T18:46:09+00:00"
+        "published": "2026-12-07T19:11:24+00:00"
       },
       {
-        "title": "More progress on the book",
-        "url": "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/",
-        "comments_url": "https://lobste.rs/s/5bvl2n/more_progress_on_book",
-        "score": 3,
-        "source": "Lobste.rs",
-        "published": "2026-12-07T18:40:33.814000+00:00"
+        "title": "Thank You HN: Six Years of Mathematics",
+        "url": "https://news.ycombinator.com/item?id=50798828",
+        "score": 660,
+        "source": "Hacker News",
+        "published": "2026-12-07T18:46:09+00:00"
       }
     ],
     "reddit": [

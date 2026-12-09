@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-09T19:01:15.427882+00:00",
+  "last_updated": "2026-12-09T19:31:18.620896+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 205
+      "ms": 292
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 246
+      "ms": 239
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 56
+      "ms": 348
     },
     "BBC News": {
       "ok": true,
       "count": 36,
       "error": null,
-      "ms": 69
+      "ms": 412
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 151
+      "ms": 313
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 268
+      "ms": 125
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 372
+      "ms": 168
     },
     "El País": {
       "ok": true,
       "count": 57,
       "error": null,
-      "ms": 291
+      "ms": 474
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3170
+      "ok": true,
+      "count": 44,
+      "error": null,
+      "ms": 90
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 424
+      "ms": 82
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 314
+      "ms": 372
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 282
+      "ms": 263
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 329
+      "ms": 83
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 192
+      "ms": 9009
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 72
+      "ms": 175
     },
     "RNZ": {
       "ok": true,
-      "count": 49,
+      "count": 48,
       "error": null,
-      "ms": 393
+      "ms": 253
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 678
+      "ms": 467
     },
     "Semafor": {
       "ok": true,
       "count": 280,
       "error": null,
-      "ms": 524
+      "ms": 529
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 800
+      "ms": 592
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 464
+      "ms": 228
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3169
+      "ms": 3099
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 257
+      "ms": 177
     },
     "The Independent": {
       "ok": true,
-      "count": 94,
+      "count": 93,
       "error": null,
-      "ms": 306
+      "ms": 172
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 474
+      "ms": 131
     }
   },
   "breaking": [
@@ -152,7 +152,7 @@
       "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
       "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-09T18:09:28+00:00",
+      "published": "2026-12-09T19:29:10+00:00",
       "score": 8,
       "other_sources": [
         {
@@ -201,6 +201,28 @@
       "consensus": 9.5
     },
     {
+      "title": "US Federal Reserve raises rates by quarter percentage point, sees multiple hikes in 2027",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
+      "source": "SCMP",
+      "published": "2026-12-09T19:26:48+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
+          "title": "Breaking: US Federal Reserve raises rates by a quarter of a percentage point",
+          "published": "2026-12-09T19:16:10+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+          "title": "US Federal Reserve raises interest rates in final meeting of the year",
+          "published": "2026-12-09T19:07:51+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
       "title": "Nvidia scandal: Megaspeed denies authorising Chinese businessman to act on its behalf",
       "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
       "source": "SCMP",
@@ -221,6 +243,22 @@
         }
       ],
       "consensus": 4.0
+    },
+    {
+      "title": "Influencer Andrew Tate faces 4 sexual offence charges involving 15-year-old",
+      "url": "https://www.cbc.ca/news/entertainment/andrew-tate-charges-15-year-old-9.7454400?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-09T19:00:35+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss",
+          "title": "Manosphere influencer Andrew Tate faces four new sex-offence charges",
+          "published": "2026-12-09T17:57:44+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "French parties to discuss change to presidential election dates",
@@ -255,78 +293,25 @@
       "consensus": 2.5
     },
     {
-      "title": "Andrew Tate charged in UK with 4 new counts of sexual activity with girl, 15",
-      "url": "https://www.scmp.com/news/world/europe/article/3377485/andrew-tate-charged-uk-4-new-counts-sexual-activity-girl-15",
-      "source": "SCMP",
-      "published": "2026-12-09T16:47:55+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
-          "title": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
-          "published": "2026-12-09T16:21:21+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "How Victoria's class of 2026 prepared for today's VCE results",
-      "url": "https://www.abc.net.au/news/2026-12-10/vce-2026-exam-student-results-school-students-atar/107476920",
+      "title": "Rubio rejects talk of State Department exit to prepare presidential run",
+      "url": "https://www.abc.net.au/news/2026-12-10/marco-rubio-year-end-press-conference/107482074",
       "source": "ABC Australia",
-      "published": "2026-12-09T18:56:19+00:00",
+      "published": "2026-12-09T19:27:43+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "$820,000 worth of gold found metres from major Wellington road",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3132722/820-000-worth-of-gold-found-metres-from-major-wellington-road",
-      "source": "RNZ",
-      "published": "2026-12-09T18:53:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-09T18:53:01+00:00",
+      "title": "$9m bailout for Australia's last grower-owned sugar mill",
+      "url": "https://www.abc.net.au/news/2026-12-10/qld-government-loan-secured-for-isis-central-sugar-mill/107475436",
+      "source": "ABC Australia",
+      "published": "2026-12-09T19:27:17+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
-    {
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-09T02:54:35+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/us-senate-ocasio-cortez-aoc-democrats-presidential-field-6642166",
-          "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
-          "published": "2026-12-09T00:51:09+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271?cmp=rss",
-          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
-          "published": "2026-12-08T14:01:37+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece",
-          "title": "Ocasio-Cortez says she will run for U.S. Senate in 2028",
-          "published": "2026-12-08T13:40:31+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
     {
       "title": "One year on from Australia’s social media ban for under-16s: ‘Our daughter told us how easy it was to lie about her age’",
       "url": "https://english.elpais.com/international/2026-12-09/one-year-on-from-australias-social-media-ban-for-under-16s-our-daughter-told-us-how-easy-it-was-to-lie-about-her-age.html",
@@ -384,6 +369,34 @@
       "consensus": 4.5
     },
     {
+      "title": "Riyadh’s landmark $1.2 billion Kingdom Tower damaged and 13 injured in Houthi strike",
+      "url": "https://www.independent.co.uk/news/world/middle-east/riyadh-kingdom-tower-attack-yemen-houthi-strike-b3099256.html",
+      "source": "The Independent",
+      "published": "2026-12-09T12:06:55+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/video-shows-damage-to-riyadhs-landmark-kingdom-tower-after-houthi-strike",
+          "title": "Video shows damage to Riyadh’s landmark Kingdom Tower after Houthi strike",
+          "published": "2026-12-09T08:30:17+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/",
+          "title": "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark",
+          "published": "2026-12-09T03:58:00+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056",
+          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+          "published": "2026-12-09T02:52:00+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
       "title": "North Korea fires multiple ballistic missiles towards East Sea, Seoul says",
       "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says",
       "source": "SCMP",
@@ -434,26 +447,42 @@
       "consensus": 3.5
     },
     {
-      "title": "Riyadh’s landmark $1.2 billion Kingdom Tower damaged and 13 injured in Houthi strike",
-      "url": "https://www.independent.co.uk/news/world/middle-east/riyadh-kingdom-tower-attack-yemen-houthi-strike-b3099256.html",
-      "source": "The Independent",
-      "published": "2026-12-09T12:06:55+00:00",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-09T02:54:35+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/",
-          "title": "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark",
-          "published": "2026-12-09T03:58:00+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-senate-ocasio-cortez-aoc-democrats-presidential-field-6642166",
+          "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+          "published": "2026-12-09T00:51:09+00:00"
         },
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/saudi-kingdom-tower-houthi-attack-riyadh-6642056",
-          "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
-          "published": "2026-12-09T02:52:00+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece",
+          "title": "Ocasio-Cortez says she will run for U.S. Senate in 2028",
+          "published": "2026-12-08T13:40:31+00:00"
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Andrew Tate charged in UK with 4 new counts of sexual activity with girl, 15",
+      "url": "https://www.scmp.com/news/world/europe/article/3377485/andrew-tate-charged-uk-4-new-counts-sexual-activity-girl-15",
+      "source": "SCMP",
+      "published": "2026-12-09T16:47:55+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+          "title": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+          "published": "2026-12-09T16:21:21+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Russia extends detention of Japanese journalist accused of espionage",
@@ -552,6 +581,22 @@
       "consensus": 2.5
     },
     {
+      "title": "South Korea says North Korea launched unidentified projectile toward sea",
+      "url": "https://www.thehindu.com/news/international/south-korea-says-north-korea-launched-unidentified-projectile-toward-sea/article71794791.ece",
+      "source": "The Hindu",
+      "published": "2026-12-09T09:57:59+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/north-korea-fires-at-least-one-unidentified-projectile-into-sea-of-japan-seoul-says",
+          "title": "North Korea fires at least one unidentified projectile into Sea of Japan, Seoul says",
+          "published": "2026-12-09T07:59:57+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "U.S. indictment alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
       "url": "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece",
       "source": "The Hindu",
@@ -584,17 +629,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-08T19:15:56+00:00",
+      "title": "Steven Cheung departs the White House",
+      "url": "https://www.semafor.com/article/12/08/2026/steven-cheung-departs-the-white-house",
+      "source": "Semafor",
+      "published": "2026-12-08T21:10:31+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/entertainment/frank-miller-dead-comic-book-9.7452875?cmp=rss",
-          "title": "Frank Miller, iconic comic book creator of Sin City and 300, dies at 69",
-          "published": "2026-12-08T18:40:00+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/trumps-communications-director-steven-cheung-leaving-white-house",
+          "title": "Trump's communications director Steven Cheung leaving White House",
+          "published": "2026-12-08T20:14:44+00:00"
         }
       ],
       "consensus": 2.5
@@ -643,6 +688,22 @@
           "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
           "title": "A far-right party will lead a German state for the first time since the Nazi era",
           "published": "2026-12-08T12:29:28+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington",
+      "url": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
+      "source": "Euronews",
+      "published": "2026-12-08T04:40:52+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-plans-to-use-money-from-tiktok-settlement-to-fund-giant-arch/article71789057.ece",
+          "title": "Trump plans to use money from TikTok settlement to fund giant arch",
+          "published": "2026-12-08T02:03:49+00:00"
         }
       ],
       "consensus": 2.5
@@ -792,6 +853,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Celebrations and uncertainty: Syria two years after Assad's fall",
+      "url": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
+      "source": "Euronews",
+      "published": "2026-12-08T21:08:18+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261208-syria-marks-two-years-since-assad-s-fall-as-sharaa-vows-to-rebuild",
+          "title": "Syria marks two years since Assad's fall as Sharaa vows to rebuild",
+          "published": "2026-12-08T14:33:11+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "NASA opens a window on the great enigmas of the universe: first images from the ‘Nancy Grace Roman’ telescope",
       "url": "https://english.elpais.com/science-tech/2026-12-08/nasa-opens-a-window-on-the-great-enigmas-of-the-universe-first-images-from-the-nancy-grace-roman-telescope.html",
       "source": "El País",
@@ -808,109 +885,115 @@
       "consensus": 2.0
     },
     {
-      "title": "Replit enters a new phase of AI coding",
-      "url": "https://www.semafor.com/article/12/09/2026/replit-enters-a-new-phase-of-ai-coding",
-      "source": "Semafor",
-      "published": "2026-12-09T18:50:45+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "France: Major fire ravages swimming complex on the outskirts of Paris",
+      "url": "http://www.africanews.com/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris/",
+      "source": "Africanews",
+      "published": "2026-12-09T18:12:40+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris",
+          "title": "France: Major fire ravages swimming complex on the outskirts of Paris",
+          "published": "2026-12-09T18:12:32+00:00"
+        }
+      ],
+      "consensus": 1.5
     },
     {
-      "title": "Why has the far-right won power in Germany?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-09T18:48:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "Protesters throw Molotov cocktails at police during anti-government protest in Albania",
+      "url": "http://www.africanews.com/2026/12/09/protesters-throw-molotov-cocktails-at-police-during-anti-government-protest-in-albania/",
+      "source": "Africanews",
+      "published": "2026-12-09T15:55:03+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/09/protesters-throw-molotov-cocktails-at-police-during-anti-government-protest-in-albania",
+          "title": "Protesters throw Molotov cocktails at police during anti-government protest in Albania",
+          "published": "2026-12-09T15:54:55+00:00"
+        }
+      ],
+      "consensus": 1.5
     },
     {
-      "title": "Jensen Huang confronts Washington's moat",
-      "url": "https://www.semafor.com/article/12/09/2026/jensen-huang-confronts-dcs-moat",
-      "source": "Semafor",
-      "published": "2026-12-09T18:40:11+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "Syria: Tens of thousands celebrate second anniversary of Assad's fall",
+      "url": "http://www.africanews.com/2026/12/09/syria-tens-of-thousands-celebrate-second-anniversary-of-assads-fall/",
+      "source": "Africanews",
+      "published": "2026-12-09T11:22:49+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/09/syria-tens-of-thousands-celebrate-second-anniversary-of-assads-fall",
+          "title": "Syria: Tens of thousands celebrate second anniversary of Assad's fall",
+          "published": "2026-12-09T11:22:42+00:00"
+        }
+      ],
+      "consensus": 1.5
     },
     {
-      "title": "How to beat the heat when your body and mind are hot and bothered",
-      "url": "https://www.rnz.co.nz/life/wellbeing/it-s-too-hot-taking-care-of-your-mind-and-body-when-you-re-hot-and-bothered",
-      "source": "RNZ",
-      "published": "2026-12-09T18:36:28+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
+      "url": "http://www.africanews.com/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes/",
+      "source": "Africanews",
+      "published": "2026-12-09T08:56:32+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes",
+          "title": "Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
+          "published": "2026-12-09T08:56:25+00:00"
+        }
+      ],
+      "consensus": 1.5
     },
     {
-      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022",
-      "url": "https://www.channelnewsasia.com/world/putin-russia-ukraine-regions-war-take-cia-6659816",
-      "source": "CNA",
-      "published": "2026-12-09T18:35:21+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins",
+      "url": "http://www.africanews.com/2026/12/09/ukraine-kyiv-lights-up-its-christmas-tree-as-fifth-winter-of-war-begins/",
+      "source": "Africanews",
+      "published": "2026-12-09T08:13:37+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/09/ukraine-kyiv-lights-up-its-christmas-tree-as-fifth-winter-of-war-begins",
+          "title": "Ukraine: Kyiv lights up its Christmas tree as fifth winter of war begins",
+          "published": "2026-12-09T08:13:31+00:00"
+        }
+      ],
+      "consensus": 1.5
     },
     {
-      "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-09T18:34:55+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "Winter floods swamp Gaza displacement camps, 1.4 million at risk",
+      "url": "http://www.africanews.com/2026/12/09/winter-floods-swamp-gaza-displacement-camps-14-million-at-risk/",
+      "source": "Africanews",
+      "published": "2026-12-09T07:42:18+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/09/winter-floods-swamp-gaza-displacement-camps-14-million-at-risk",
+          "title": "Winter floods swamp Gaza displacement camps, 1.4 million at risk",
+          "published": "2026-12-09T07:42:13+00:00"
+        }
+      ],
+      "consensus": 1.5
     },
     {
-      "title": "State Highway 3 blocked in Taranaki following crash",
-      "url": "https://www.rnz.co.nz/news/regions_taranaki/3132548/state-highway-3-blocked-in-taranaki-following-crash",
-      "source": "RNZ",
-      "published": "2026-12-09T18:34:51+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-09T18:32:24+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
-      "url": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece",
+      "title": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+      "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
       "source": "The Hindu",
-      "published": "2026-12-09T18:31:28+00:00",
+      "published": "2026-12-09T19:23:34+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "The 2027 AACTA Award nominations are out: Here's who made the list",
-      "url": "https://www.abc.net.au/news/2026-12-10/2027-aacta-award-nominations-tenzing-my-brilliant-career/107479414",
-      "source": "ABC Australia",
-      "published": "2026-12-09T18:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Music quiz: Test your knowledge of 2026 in music",
-      "url": "https://www.abc.net.au/news/2026-12-10/2026-music-quiz-olivia-rodrigo-dean-bad-bunny-tame-impala/107479504",
-      "source": "ABC Australia",
-      "published": "2026-12-09T18:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Questions remain over Meanjin's axing as literary journal returns home",
-      "url": "https://www.abc.net.au/news/2026-12-10/meanjin-literary-journal-relaunch-qut-brisbane/107455310",
-      "source": "ABC Australia",
-      "published": "2026-12-09T18:30:00+00:00",
+      "title": "U.S. Federal Reserve lifts key interest rate despite Trump's pressure",
+      "url": "https://www.cbc.ca/news/business/federal-reserve-december-trump-9.7454613?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-09T19:23:11+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -919,10 +1002,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7219.09,
+      "price": 7190.06,
       "currency": "USD",
-      "change": -37.99,
-      "change_percent": -0.52,
+      "change": -67.02,
+      "change_percent": -0.92,
       "name": "S&P 500"
     },
     {
@@ -935,10 +1018,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 23922.18,
+      "price": 23806.67,
       "currency": "USD",
-      "change": -103.92,
-      "change_percent": -0.43,
+      "change": -219.44,
+      "change_percent": -0.91,
       "name": "NASDAQ Composite"
     },
     {
@@ -954,10 +1037,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7219.09,
+        "price": 7190.06,
         "currency": "USD",
-        "change": -37.99,
-        "change_percent": -0.52,
+        "change": -67.02,
+        "change_percent": -0.92,
         "name": "S&P 500"
       },
       {
@@ -970,18 +1053,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 50469.05,
+        "price": 50304.53,
         "currency": "USD",
-        "change": -269.75,
-        "change_percent": -0.53,
+        "change": -434.27,
+        "change_percent": -0.86,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23922.18,
+        "price": 23806.67,
         "currency": "USD",
-        "change": -103.92,
-        "change_percent": -0.43,
+        "change": -219.44,
+        "change_percent": -0.91,
         "name": "NASDAQ Composite"
       },
       {
@@ -1012,34 +1095,34 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3804.5,
+        "price": 3754.8,
         "currency": "USD",
-        "change": 7.4,
-        "change_percent": 0.19,
+        "change": -42.3,
+        "change_percent": -1.11,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 46.01,
+        "price": 45.0,
         "currency": "USD",
-        "change": 0.66,
-        "change_percent": 1.45,
+        "change": -0.35,
+        "change_percent": -0.78,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.93,
+        "price": 87.94,
         "currency": "USD",
-        "change": -0.41,
-        "change_percent": -0.46,
+        "change": -0.4,
+        "change_percent": -0.45,
         "name": "Brent Crude"
       },
       {
         "symbol": "EURUSD=X",
-        "price": 1.09,
+        "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.12,
+        "change_percent": -0.34,
         "name": "EUR/USD"
       },
       {
@@ -1047,81 +1130,81 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.05,
+        "change_percent": -0.18,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.43,
+        "price": 161.55,
         "currency": "JPY",
-        "change": 0.72,
-        "change_percent": 0.45,
+        "change": 0.84,
+        "change_percent": 0.53,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 50548.91,
+        "price": 49597.36,
         "currency": "USD",
-        "change": 3254.53,
-        "change_percent": 6.88,
+        "change": 2302.98,
+        "change_percent": 4.87,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 457.37,
+        "price": 454.46,
         "currency": "USD",
-        "change": -19.51,
-        "change_percent": -4.09,
+        "change": -22.42,
+        "change_percent": -4.7,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 350.45,
+        "price": 348.57,
         "currency": "USD",
-        "change": -3.6,
-        "change_percent": -1.02,
+        "change": -5.48,
+        "change_percent": -1.55,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 131.68,
+        "price": 130.48,
         "currency": "USD",
-        "change": 1.81,
-        "change_percent": 1.4,
+        "change": 0.62,
+        "change_percent": 0.48,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 281.05,
+        "price": 279.54,
         "currency": "USD",
-        "change": -3.5,
-        "change_percent": -1.23,
+        "change": -5.01,
+        "change_percent": -1.76,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 256.56,
+        "price": 255.13,
         "currency": "USD",
-        "change": -2.87,
-        "change_percent": -1.1,
+        "change": -4.3,
+        "change_percent": -1.66,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 354.2,
+        "price": 352.3,
         "currency": "USD",
-        "change": -10.5,
-        "change_percent": -2.88,
+        "change": -12.4,
+        "change_percent": -3.4,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 647.6,
+        "price": 644.07,
         "currency": "USD",
-        "change": -13.02,
-        "change_percent": -1.97,
+        "change": -16.55,
+        "change_percent": -2.51,
         "name": "Meta"
       }
     ]
@@ -1259,6 +1342,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "The Year We Got Rid of the Phones",
+          "url": "https://www.theatlantic.com/technology/2026/12/2026-end-phone-based-childhood/689693/?utm_source=feed",
+          "published": "2026-12-09T19:03:58+00:00",
+          "snippet": "In 2026, the backlash against phones in schools and allowing kids on social media finally produced major changes. Now what?"
+        },
+        {
           "title": "The Coming AI Jobs Shock",
           "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-erik-brynjolfsson-ai-jobs-shock/689718/?utm_source=feed",
           "published": "2026-12-09T19:00:00+00:00",
@@ -1269,12 +1358,6 @@
           "url": "https://www.theatlantic.com/international/2026/12/eisenkot-israel-government/689716/?utm_source=feed",
           "published": "2026-12-09T16:17:08+00:00",
           "snippet": "Whether he can instate his government may be the first test."
-        },
-        {
-          "title": "Spirals in a Halo",
-          "url": "https://www.theatlantic.com/photography/2026/12/day-9-2026-space-telescope-advent-calendar-spirals-halo/689632/?utm_source=feed",
-          "published": "2026-12-09T15:57:43+00:00",
-          "snippet": "Day 9 of the 2026 Space Telescope Advent Calendar"
         }
       ]
     },
@@ -1357,10 +1440,17 @@
   "web": {
     "tech": [
       {
+        "title": "France bill would jail Monero and crypto-mixer users for five years",
+        "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+        "score": 43,
+        "source": "Hacker News",
+        "published": "2026-12-09T18:48:27+00:00"
+      },
+      {
         "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
         "url": "https://neovim.io/news/release-0.13/",
         "comments_url": "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim",
-        "score": 4,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-09T18:36:16.507000+00:00"
       },
@@ -1373,9 +1463,16 @@
         "published": "2026-12-09T18:32:59.370000+00:00"
       },
       {
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "score": 32,
+        "source": "Hacker News",
+        "published": "2026-12-09T18:24:12+00:00"
+      },
+      {
         "title": "Proofs for Free",
         "url": "https://elm-lang.org/news/proofs-for-free",
-        "score": 16,
+        "score": 37,
         "source": "Hacker News",
         "published": "2026-12-09T18:22:51+00:00"
       },
@@ -1383,23 +1480,16 @@
         "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
         "url": "https://arxiv.org/abs/2612.13694",
         "comments_url": "https://lobste.rs/s/qg0sap/quantum_attacks_on_elliptic_curve",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-09T18:17:21.848000+00:00"
       },
       {
-        "title": "The Internet Needs New Locks. Don't Let NSA Pick Them",
+        "title": "The internet needs new locks. Don't let NSA pick them",
         "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-        "score": 48,
+        "score": 114,
         "source": "Hacker News",
         "published": "2026-12-09T18:16:47+00:00"
-      },
-      {
-        "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-        "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-        "score": 284,
-        "source": "Hacker News",
-        "published": "2026-12-09T17:39:04+00:00"
       },
       {
         "title": "Solving the k8s-1m Problem",
@@ -1412,14 +1502,14 @@
       {
         "title": "Anthropic tries to block Claude from being used to crack security systems",
         "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "score": 110,
+        "score": 136,
         "source": "Hacker News",
         "published": "2026-12-09T17:06:21+00:00"
       },
       {
         "title": "HashiCorp has identified unauthorized access to HCP Terraform",
         "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-        "score": 80,
+        "score": 123,
         "source": "Hacker News",
         "published": "2026-12-09T17:01:47+00:00"
       },
@@ -1432,14 +1522,6 @@
         "published": "2026-12-09T16:40:28.388000+00:00"
       },
       {
-        "title": "Post-Quantum Cryptography for Engineers (RFC 9958)",
-        "url": "https://www.rfc-editor.org/rfc/rfc9958.html",
-        "comments_url": "https://lobste.rs/s/ycaufc/post_quantum_cryptography_for_engineers",
-        "score": 5,
-        "source": "Lobste.rs",
-        "published": "2026-12-09T16:15:47.328000+00:00"
-      },
-      {
         "title": "Deriving Transducers",
         "url": "https://jnkr.tech/blog/deriving-transducers",
         "comments_url": "https://lobste.rs/s/undly4/deriving_transducers",
@@ -1450,7 +1532,7 @@
       {
         "title": "Theta – A foundation model trained on neural network weights directly",
         "url": "https://weightspacelabs.ai/theta/",
-        "score": 333,
+        "score": 355,
         "source": "Hacker News",
         "published": "2026-12-09T14:59:58+00:00"
       },

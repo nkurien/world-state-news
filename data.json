@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-10T20:01:05.260116+00:00",
+  "last_updated": "2026-12-10T20:31:00.108634+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 249
+      "ms": 308
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 183
+      "ms": 396
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 144
+      "ms": 214
     },
     "BBC News": {
       "ok": true,
       "count": 35,
       "error": null,
-      "ms": 333
+      "ms": 186
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 477
+      "ms": 189
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 416
+      "ms": 276
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 489
+      "ms": 481
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 283
+      "ms": 631
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 132
+      "ms": 71
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 333
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+      "ms": 3562
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 497
+      "ms": 943
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 245
+      "ms": 352
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 223
+      "ms": 377
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 83
+      "ms": 750
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 274
+      "ms": 142
     },
     "RNZ": {
       "ok": true,
       "count": 48,
       "error": null,
-      "ms": 242
+      "ms": 254
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 647
+      "ms": 752
     },
     "Semafor": {
       "ok": true,
       "count": 284,
       "error": null,
-      "ms": 486
+      "ms": 771
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 538
+      "ms": 765
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 298
+      "ms": 448
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3083
+      "ms": 3078
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 166
+      "ms": 319
     },
     "The Independent": {
       "ok": true,
-      "count": 74,
+      "count": 78,
       "error": null,
-      "ms": 122
+      "ms": 170
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 124
+      "ms": 317
     }
   },
   "breaking": [
@@ -153,7 +153,7 @@
       "url": "http://www.africanews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/",
       "source": "Africanews",
       "published": "2026-12-10T17:36:34+00:00",
-      "score": 7,
+      "score": 5,
       "other_sources": [
         {
           "source": "Euronews",
@@ -174,44 +174,26 @@
           "published": "2026-12-10T15:46:38+00:00"
         },
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261210-replay-s-african-judge-navi-pillay-receives-nobel-peace-prize-in-oslo",
-          "title": "REPLAY: S. African judge Navi Pillay receives Nobel Peace Prize in Oslo",
-          "published": "2026-12-10T15:32:18+00:00"
-        },
-        {
           "source": "The Independent",
           "url": "https://www.independent.co.uk/news/world/europe/nobel-peace-prize-winner-navi-pillay-trump-b3100450.html",
           "title": "Nobel Peace winner Navi Pillay receives prize after claiming South Africa sees it as victory over Trump",
           "published": "2026-12-10T14:08:09+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions",
-          "title": "Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
-          "published": "2026-12-10T13:45:32+00:00"
         }
       ],
-      "consensus": 7.5
+      "consensus": 5.5
     },
     {
       "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
       "url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece",
       "source": "The Hindu",
       "published": "2026-12-10T17:46:44+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "CNA",
           "url": "https://www.channelnewsasia.com/world/dario-amodei-time-magazine-anthropic-person-year-ai-6708571",
           "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
           "published": "2026-12-10T17:40:52+00:00"
-        },
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216",
-          "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-          "published": "2026-12-10T15:44:45+00:00"
         },
         {
           "source": "The Independent",
@@ -226,7 +208,7 @@
           "published": "2026-11-30T22:25:36+00:00"
         }
       ],
-      "consensus": 6.5
+      "consensus": 5.0
     },
     {
       "title": "Trump says expects to extend China trade truce",
@@ -255,6 +237,22 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
+      "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-10T20:25:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-netanyahu-israel-election-b3095209.html",
+          "title": "Netanyahu ousted as Eisenkot becomes Israel’s new prime minister",
+          "published": "2026-12-10T20:19:14+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Storm kills at least 11 in Paraguay as Alliana declares emergency",
@@ -289,42 +287,19 @@
       "consensus": 2.5
     },
     {
-      "title": "New York murder case against Luigi Mangione can proceed: judge",
-      "url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-proceed-judge-appeal-6708566",
-      "source": "CNA",
-      "published": "2026-12-10T17:22:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-brian-thompson-murder-b3100252.html",
-          "title": "New York judge rules today on whether Luigi Mangione can be tried twice for CEO killing",
-          "published": "2026-12-10T10:37:02+00:00"
-        }
-      ],
-      "consensus": 2.5
+      "title": "5 takeaways from von der Leyen’s POLITICO 28 interview",
+      "url": "https://www.politico.eu/article/five-takeaways-from-ursula-von-der-leyen-politico-28-interview/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-10T20:26:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T17:09:07+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt",
-          "title": "REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt",
-          "published": "2026-12-10T16:55:42+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump lays low as Congress scrambles to avoid shutdown",
-      "url": "https://www.semafor.com/article/12/10/2026/trump-lays-low-as-congress-scrambles-to-avoid-shutdown",
-      "source": "Semafor",
-      "published": "2026-12-10T20:00:04+00:00",
+      "title": "Unlikely friendship forged in aftermath of Bondi terror attack",
+      "url": "https://www.abc.net.au/news/2026-12-11/nsw-unlikely-friendship-aftermath-bondi-terror-attack/107480840",
+      "source": "ABC Australia",
+      "published": "2026-12-10T20:25:54+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -336,14 +311,8 @@
       "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
       "source": "The Moscow Times",
       "published": "2026-12-10T16:40:08+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
-          "title": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
-          "published": "2026-12-10T16:11:58+00:00"
-        },
         {
           "source": "SCMP",
           "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end",
@@ -363,7 +332,7 @@
           "published": "2026-12-10T12:38:00+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 4.5
     },
     {
       "title": "TikTok becomes first company to be fined under Australia’s social media ban for teens",
@@ -394,23 +363,23 @@
       "consensus": 4.5
     },
     {
-      "title": "Luigi Mangione to face state murder trial as judge rejects ‘double jeopardy’ claim",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-trial-update-judge-ruling-b3100474.html",
-      "source": "The Independent",
-      "published": "2026-12-10T16:09:01+00:00",
+      "title": "New York murder case against Luigi Mangione can proceed: judge",
+      "url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-proceed-judge-appeal-6708566",
+      "source": "CNA",
+      "published": "2026-12-10T17:22:06+00:00",
       "score": 3,
       "other_sources": [
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-11/luigi-mangione-has-double-jeopardy-claim-dismissed/107487254",
-          "title": "Judge rejects Mangione's double jeopardy claims, allowing state murder trial",
-          "published": "2026-12-10T15:59:36+00:00"
-        },
         {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/luigi-mangione-murder-trial-double-jeopardy-claim-9.7455631?cmp=rss",
           "title": "Judge rejects Luigi Mangione's double jeopardy claims, allowing state murder case to proceed",
           "published": "2026-12-10T15:16:01+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-brian-thompson-murder-b3100252.html",
+          "title": "New York judge rules today on whether Luigi Mangione can be tried twice for CEO killing",
+          "published": "2026-12-10T10:37:02+00:00"
         }
       ],
       "consensus": 4.0
@@ -494,6 +463,28 @@
       "consensus": 3.5
     },
     {
+      "title": "Princess Diana’s iconic ‘revenge dress’ sells for record-breaking $5.8 million in New York",
+      "url": "https://www.independent.co.uk/news/uk/home-news/princess-diana-revenge-dress-auction-sold-sothebys-b3100124.html",
+      "source": "The Independent",
+      "published": "2026-12-10T07:42:48+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
+          "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+          "published": "2026-12-09T17:47:54+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+          "published": "2026-12-09T16:55:04+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
       "url": "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
       "source": "The Hindu",
@@ -505,54 +496,6 @@
           "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
           "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
           "published": "2026-12-10T14:30:51+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
-      "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece",
-      "source": "The Hindu",
-      "published": "2026-12-10T17:20:28+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
-          "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
-          "published": "2026-12-10T16:05:48+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Putin refuses to give timeline for ending Ukraine war",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T14:15:32+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/10/putin-refuses-to-give-timeline-for-end-of-ukraine-invasion/",
-          "title": "Putin refuses to give timeline for end of Ukraine invasion",
-          "published": "2026-12-10T13:22:34+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Israel: Who's who in Gadi Eisenkot's proposed government",
-      "url": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
-      "source": "France24",
-      "published": "2026-12-10T13:30:43+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/10/who-is-gadi-eisenkot-israels-potential-next-prime-minister/",
-          "title": "Who is Gadi Eisenkot, Israel's potential next prime minister?",
-          "published": "2026-12-10T11:14:43+00:00"
         }
       ],
       "consensus": 2.5
@@ -585,6 +528,22 @@
           "url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions",
           "title": "Nvidia CEO Jensen Huang faces US lawmakers again",
           "published": "2026-12-10T11:52:13+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips",
+      "url": "https://www.channelnewsasia.com/world/us-lawmakers-grill-nvidia-ceo-jensen-huang-briefing-6696116",
+      "source": "CNA",
+      "published": "2026-12-10T11:33:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/04/2026/lawmakers-scrutinize-huang-on-nvidias-china-ties",
+          "title": "Lawmakers scrutinize Huang on Nvidia's China ties",
+          "published": "2026-12-04T11:58:05+00:00"
         }
       ],
       "consensus": 2.5
@@ -718,22 +677,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Why Princess Diana’s black ‘revenge’ dress set a new world record price at auction",
-      "url": "https://www.independent.co.uk/news/world/americas/princess-diana-revenge-dress-auction-charles-affair-b3099916.html",
-      "source": "The Independent",
-      "published": "2026-12-09T20:19:29+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
-          "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-          "published": "2026-12-09T17:47:54+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "French parties to discuss change to presidential election dates",
       "url": "https://www.thehindu.com/news/international/french-parties-to-discuss-change-to-presidential-election-dates/article71796997.ece",
       "source": "The Hindu",
@@ -745,6 +688,22 @@
           "url": "https://www.rfi.fr/en/france/20261209-french-parties-to-discuss-change-to-presidential-election-dates",
           "title": "French parties to discuss change to presidential election dates",
           "published": "2026-12-09T11:29:40+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "South Korea says North Korea launched unidentified projectile toward sea",
+      "url": "https://www.thehindu.com/news/international/south-korea-says-north-korea-launched-unidentified-projectile-toward-sea/article71794791.ece",
+      "source": "The Hindu",
+      "published": "2026-12-09T09:57:59+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/north-korea-fires-at-least-one-unidentified-projectile-into-sea-of-japan-seoul-says",
+          "title": "North Korea fires at least one unidentified projectile into Sea of Japan, Seoul says",
+          "published": "2026-12-09T07:59:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -764,22 +723,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Princess Diana’s iconic ‘revenge dress’ sells for record-breaking $5.8 million in New York",
-      "url": "https://www.independent.co.uk/news/uk/home-news/princess-diana-revenge-dress-auction-sold-sothebys-b3100124.html",
-      "source": "The Independent",
-      "published": "2026-12-10T07:42:48+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-          "published": "2026-12-09T16:55:04+00:00"
-        }
-      ],
-      "consensus": 2.0
     },
     {
       "title": "What awaits Eisenkot if he ousts Netanyahu in Israel",
@@ -958,46 +901,64 @@
       "consensus": 1.5
     },
     {
-      "title": "Salman Rushdie’s attacker sentenced to 10 years in federal prison over author’s stabbing",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
+      "title": "China biotech curbs could hurt US patients, Republican lawmaker warns",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377652/china-biotech-curbs-could-hurt-us-patients-republican-lawmaker-warns",
       "source": "SCMP",
-      "published": "2026-12-10T19:53:36+00:00",
+      "published": "2026-12-10T20:25:27+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "'Return tomorrow': Rocchiccioli recalls meeting Test star Smith",
-      "url": "https://www.abc.net.au/news/2026-12-11/return-tomorrow-rocchiccioli-recalls-meeting-test-star-smith/107487380",
-      "source": "ABC Australia",
-      "published": "2026-12-10T19:51:24+00:00",
+      "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-10T20:21:05+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Breaking: Two dead, four injured in car crash near Wagga",
-      "url": "https://www.abc.net.au/news/2026-12-11/two-dead-four-injured-in-head-on-collision-near-wagga-wagga/107487368",
-      "source": "ABC Australia",
-      "published": "2026-12-10T19:51:16+00:00",
+      "title": "The upcoming meteor shower that's worth being late to work for",
+      "url": "https://www.rnz.co.nz/news/science-and-technology/3160353/the-upcoming-meteor-shower-that-s-worth-being-late-to-work-for",
+      "source": "RNZ",
+      "published": "2026-12-10T20:18:31+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
-      "url": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
-      "source": "France24",
-      "published": "2026-12-10T19:50:36+00:00",
+      "title": "Mother-of-two nurse killed by child-abusing murderer in notorious for-profit prison",
+      "url": "https://www.independent.co.uk/news/world/americas/crime/tennessee-prison-nurse-killed-by-inmate-corecivic-b3100653.html",
+      "source": "The Independent",
+      "published": "2026-12-10T20:15:27+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Breaking: Israeli parliament voting on new Eisenkot government to end Netanyahu rule",
-      "url": "https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112",
-      "source": "ABC Australia",
-      "published": "2026-12-10T19:45:34+00:00",
+      "title": "Mosquitoes prefer beer drinkers and people who share their bed",
+      "url": "https://english.elpais.com/health/2026-12-10/mosquitoes-prefer-beer-drinkers-and-people-who-share-their-bed.html",
+      "source": "El País",
+      "published": "2026-12-10T20:15:11+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Contact Energy smelter contract gets Electricity Authority approval",
+      "url": "https://www.rnz.co.nz/news/business/3160652/contact-energy-smelter-contract-gets-electricity-authority-approval",
+      "source": "RNZ",
+      "published": "2026-12-10T20:14:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Sightseeing helicopter collided with geese before crashing and killing all six aboard",
+      "url": "https://www.independent.co.uk/news/world/americas/helicopter-ntsb-new-york-hudson-crash-geese-b3100706.html",
+      "source": "The Independent",
+      "published": "2026-12-10T20:13:52+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1006,10 +967,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7063.97,
+      "price": 7066.35,
       "currency": "USD",
-      "change": -194.1,
-      "change_percent": -2.67,
+      "change": -191.72,
+      "change_percent": -2.64,
       "name": "S&P 500"
     },
     {
@@ -1022,10 +983,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 23383.33,
+      "price": 23413.48,
       "currency": "USD",
-      "change": -680.05,
-      "change_percent": -2.83,
+      "change": -649.9,
+      "change_percent": -2.7,
       "name": "NASDAQ Composite"
     },
     {
@@ -1041,10 +1002,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7063.97,
+        "price": 7066.35,
         "currency": "USD",
-        "change": -194.1,
-        "change_percent": -2.67,
+        "change": -191.72,
+        "change_percent": -2.64,
         "name": "S&P 500"
       },
       {
@@ -1057,18 +1018,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49297.19,
+        "price": 49270.17,
         "currency": "USD",
-        "change": -1437.98,
-        "change_percent": -2.83,
+        "change": -1465.0,
+        "change_percent": -2.89,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23383.33,
+        "price": 23413.48,
         "currency": "USD",
-        "change": -680.05,
-        "change_percent": -2.83,
+        "change": -649.9,
+        "change_percent": -2.7,
         "name": "NASDAQ Composite"
       },
       {
@@ -1099,26 +1060,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3725.8,
+        "price": 3722.1,
         "currency": "USD",
-        "change": -76.0,
-        "change_percent": -2.0,
+        "change": -79.7,
+        "change_percent": -2.1,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 44.01,
+        "price": 43.89,
         "currency": "USD",
-        "change": -1.88,
-        "change_percent": -4.1,
+        "change": -2.0,
+        "change_percent": -4.36,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 89.88,
+        "price": 89.98,
         "currency": "USD",
-        "change": 0.18,
-        "change_percent": 0.2,
+        "change": 0.28,
+        "change_percent": 0.31,
         "name": "Brent Crude"
       },
       {
@@ -1139,76 +1100,76 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 161.65,
+        "price": 161.72,
         "currency": "JPY",
-        "change": 0.64,
-        "change_percent": 0.4,
+        "change": 0.71,
+        "change_percent": 0.44,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 47486.04,
+        "price": 47468.31,
         "currency": "USD",
-        "change": -2940.21,
-        "change_percent": -5.83,
+        "change": -2957.94,
+        "change_percent": -5.87,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 441.75,
+        "price": 442.33,
         "currency": "USD",
-        "change": -16.14,
-        "change_percent": -3.52,
+        "change": -15.56,
+        "change_percent": -3.4,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 342.79,
+        "price": 341.9,
         "currency": "USD",
-        "change": -9.48,
-        "change_percent": -2.69,
+        "change": -10.37,
+        "change_percent": -2.94,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 126.19,
+        "price": 126.76,
         "currency": "USD",
-        "change": -6.63,
-        "change_percent": -4.99,
+        "change": -6.06,
+        "change_percent": -4.56,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 270.81,
+        "price": 271.15,
         "currency": "USD",
-        "change": -11.73,
-        "change_percent": -4.15,
+        "change": -11.39,
+        "change_percent": -4.03,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 249.46,
+        "price": 249.91,
         "currency": "USD",
-        "change": -8.09,
-        "change_percent": -3.14,
+        "change": -7.64,
+        "change_percent": -2.96,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 346.22,
+        "price": 346.88,
         "currency": "USD",
-        "change": -2.8,
-        "change_percent": -0.8,
+        "change": -2.14,
+        "change_percent": -0.61,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 645.25,
+        "price": 646.58,
         "currency": "USD",
-        "change": -5.91,
-        "change_percent": -0.91,
+        "change": -4.59,
+        "change_percent": -0.7,
         "name": "Meta"
       }
     ]
@@ -1321,22 +1282,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "Huang apologises for ‘poor judgment’ in intelligence committee testimony",
-          "url": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
-          "published": "2026-12-10T19:16:16+00:00",
-          "snippet": "Lawmakers are seeking answers from Nvidia boss after 15 hours of questioning last week"
-        },
-        {
-          "title": "Why Trump’s targeted tariffs are needed",
-          "url": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c",
-          "published": "2026-12-10T18:49:07+00:00",
-          "snippet": "China is not the only country running an industrial policy playbook that exacerbates distortions in the system"
+          "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
+          "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+          "published": "2026-12-10T20:16:17+00:00",
+          "snippet": "CEO Jensen Huang tells Congress mooted change to its business model would have avoided chip giant’s smuggling issues"
         },
         {
           "title": "Stocks slide and dollar surges after Fed signals further rate rises",
           "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-          "published": "2026-12-10T18:06:57+00:00",
+          "published": "2026-12-10T20:02:04+00:00",
           "snippet": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation"
+        },
+        {
+          "title": "Motorway-inspired performance art wins Turner Prize",
+          "url": "https://www.ft.com/content/e5fde6c6-60d0-4690-a7b9-54d264c64fc3?syn-25a6b1a6=1",
+          "published": "2026-12-10T19:50:19+00:00",
+          "snippet": "Huddersfield-born artist Simeon Barclay is awarded £25,000 for ‘The Ruin’ spoken word piece"
         }
       ]
     },
@@ -1444,24 +1405,45 @@
   "web": {
     "tech": [
       {
+        "title": "GitLab Pushes a Prompt Injection to Every Instance",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "score": 21,
+        "source": "Hacker News",
+        "published": "2026-12-10T20:13:06+00:00"
+      },
+      {
+        "title": "Attention (Really) Is All You Need",
+        "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+        "score": 24,
+        "source": "Hacker News",
+        "published": "2026-12-10T20:01:47+00:00"
+      },
+      {
         "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
         "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
         "comments_url": "https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global",
-        "score": 1,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-10T19:51:39.816000+00:00"
       },
       {
+        "title": "How to Build a Jet Engine from Scratch [video]",
+        "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+        "score": 10,
+        "source": "Hacker News",
+        "published": "2026-12-10T19:46:01+00:00"
+      },
+      {
         "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
         "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-        "score": 22,
+        "score": 63,
         "source": "Hacker News",
         "published": "2026-12-10T19:17:07+00:00"
       },
       {
         "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
         "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-        "score": 125,
+        "score": 199,
         "source": "Hacker News",
         "published": "2026-12-10T19:11:45+00:00"
       },
@@ -1476,16 +1458,9 @@
       {
         "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
         "url": "https://twitter.com/superalesha/status/2130956967006908910",
-        "score": 65,
+        "score": 118,
         "source": "Hacker News",
         "published": "2026-12-10T18:59:11+00:00"
-      },
-      {
-        "title": "CSS Wrapped 2026",
-        "url": "https://developer.chrome.com/blog/css-wrapped-2026",
-        "score": 21,
-        "source": "Hacker News",
-        "published": "2026-12-10T18:42:38+00:00"
       },
       {
         "title": "Load shedding: how we protect ingestion from one customer",
@@ -1499,7 +1474,7 @@
         "title": "The x86-64 levels do not match the hardware",
         "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
         "comments_url": "https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware",
-        "score": 17,
+        "score": 18,
         "source": "Lobste.rs",
         "published": "2026-12-10T17:56:27.024000+00:00"
       },
@@ -1507,14 +1482,14 @@
         "title": "nix quiz",
         "url": "https://figsoda.github.io/nix-quiz/",
         "comments_url": "https://lobste.rs/s/lcytmk/nix_quiz",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-10T17:21:09.598000+00:00"
       },
       {
         "title": "Gemini Transcribe 1",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-        "score": 254,
+        "score": 266,
         "source": "Hacker News",
         "published": "2026-12-10T17:17:34+00:00"
       },
@@ -1527,17 +1502,10 @@
         "published": "2026-12-10T16:48:06.490000+00:00"
       },
       {
-        "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-        "url": "https://news.ycombinator.com/item?id=50840628",
-        "score": 29,
-        "source": "Hacker News",
-        "published": "2026-12-10T16:47:56+00:00"
-      },
-      {
         "title": "CertCheck: Firefox extension to quickly identify websites using ECC P-256",
         "url": "https://addons.mozilla.org/en-US/firefox/addon/certchecker/",
         "comments_url": "https://lobste.rs/s/eed84d/certcheck_firefox_extension_quickly",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-10T16:16:55.954000+00:00"
       },
@@ -1545,17 +1513,9 @@
         "title": "A better description of lsm trees",
         "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
         "comments_url": "https://lobste.rs/s/v4zlpd/better_description_lsm_trees",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-10T15:52:39.870000+00:00"
-      },
-      {
-        "title": "What's the rush? Postgres 19.0 at PlanetScale",
-        "url": "https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale",
-        "comments_url": "https://lobste.rs/s/ms6c9d/what_s_rush_postgres_19_0_at_planetscale",
-        "score": 4,
-        "source": "Lobste.rs",
-        "published": "2026-12-10T15:31:49.102000+00:00"
       }
     ],
     "reddit": [

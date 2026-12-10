@@ -1,153 +1,215 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-10T11:30:59.118829+00:00",
+  "last_updated": "2026-12-10T12:01:08.439034+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 335
+      "ms": 467
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 267
+      "ms": 255
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 208
+      "ms": 240
     },
     "BBC News": {
       "ok": true,
       "count": 37,
       "error": null,
-      "ms": 156
+      "ms": 459
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 689
+      "ms": 219
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 228
+      "ms": 436
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 275
+      "ms": 389
     },
     "El País": {
       "ok": true,
       "count": 57,
       "error": null,
-      "ms": 351
+      "ms": 460
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 113
+      "ms": 415
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 217
+      "ms": 153
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 468
+      "ms": 503
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 260
+      "ms": 281
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 156
+      "ms": 123
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 108
+      "ms": 698
     },
     "RFI English": {
       "ok": true,
-      "count": 21,
+      "count": 22,
       "error": null,
-      "ms": 499
+      "ms": 338
     },
     "RNZ": {
       "ok": true,
       "count": 49,
       "error": null,
-      "ms": 372
+      "ms": 232
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 658
+      "ms": 947
     },
     "Semafor": {
       "ok": true,
-      "count": 287,
+      "count": 283,
       "error": null,
-      "ms": 499
+      "ms": 658
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 961
+      "ms": 507
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 341
+      "ms": 324
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3079
+      "ms": 3127
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 144
+      "ms": 257
     },
     "The Independent": {
       "ok": true,
-      "count": 90,
+      "count": 87,
       "error": null,
-      "ms": 211
+      "ms": 323
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 130
+      "ms": 246
     }
   },
   "breaking": [
+    {
+      "title": "North Korea fires ballistic missiles into sea for second straight day",
+      "url": "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece",
+      "source": "The Hindu",
+      "published": "2026-12-10T11:51:45+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/",
+          "title": "North Korea fires ballistic missiles for second straight day, Seoul says",
+          "published": "2026-12-10T10:03:00+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/north-korea-fires-short-range-ballistic-missiles-for-a-second-straight-day-seoul-says",
+          "title": "North Korea fires short-range ballistic missiles for a second straight day, Seoul says",
+          "published": "2026-12-10T09:49:29+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul",
+          "title": "North Korea fires ballistic missiles for second straight day: Seoul",
+          "published": "2026-12-10T09:27:22+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
+          "title": "North Korea spends second day launching ballistic missiles",
+          "published": "2026-12-10T09:20:20+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
+    {
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-10T11:20:41+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
+          "title": "US confirms FBI’s Patel made unannounced trip to Russia",
+          "published": "2026-12-10T11:15:49+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013",
+          "title": "Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013",
+          "published": "2026-12-10T09:20:07+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024?cmp=rss",
+          "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+          "published": "2026-12-09T23:09:54+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
     {
       "title": "UK social media ban: child protection or surveillance?",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-social-media-ban-child-protection-or-surveillance?traffic_source=rss",
@@ -177,36 +239,8 @@
       "consensus": 4.5
     },
     {
-      "title": "North Korea fires ballistic missiles for second straight day, Seoul says",
-      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/",
-      "source": "Japan Times",
-      "published": "2026-12-10T10:03:00+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/north-korea-fires-short-range-ballistic-missiles-for-a-second-straight-day-seoul-says",
-          "title": "North Korea fires short-range ballistic missiles for a second straight day, Seoul says",
-          "published": "2026-12-10T09:49:29+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul",
-          "title": "North Korea fires ballistic missiles for second straight day: Seoul",
-          "published": "2026-12-10T09:27:22+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
-          "title": "North Korea spends second day launching ballistic missiles",
-          "published": "2026-12-10T09:20:20+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
       "title": "South Korea parliament impeaches chief justice over martial law cases",
-      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/sk-chief-justice-impeach/",
+      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/",
       "source": "Japan Times",
       "published": "2026-12-10T10:38:00+00:00",
       "score": 4,
@@ -233,140 +267,10 @@
       "consensus": 4.0
     },
     {
-      "title": "What you need to know about the Women’s World Cup draw in Brazil",
-      "url": "https://www.aljazeera.com/sports/2026/12/10/fifa-womens-world-cup-brazil-2027-draw-pots-teams-format-livestreaming?traffic_source=rss",
+      "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-10T09:58:38+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/politics/land-acquisition-bill-explainer/",
-          "title": "What you need to know about the new land acquisitions bill",
-          "published": "2026-12-10T07:50:00+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/sports/soccer/the-buzzer-newsletter-womens-world-cup-draw-preview-9.7454836?cmp=rss",
-          "title": "What to know for the Women's World Cup draw",
-          "published": "2026-12-09T21:32:31+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "ICC is 'not going away', says Nobel Peace Prize winner Navi Pillay",
-      "url": "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/",
-      "source": "Africanews",
-      "published": "2026-12-10T08:58:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece",
-          "title": "Navanethem ‘Navi’ Pillay: 5 facts about 2026 Nobel Peace Prize winner",
-          "published": "2026-12-10T07:16:20+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-10T10:10:25+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties",
-          "title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
-          "published": "2026-12-10T00:17:28+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Huawei chip unit HiSilicon doubles smartphone market share, defying dip",
-      "url": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip",
-      "source": "SCMP",
-      "published": "2026-12-10T11:30:08+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Meghan Markle's father to appear in L.A. court on child porn charge",
-      "url": "https://www.straitstimes.com/asia/meghan-markles-father-to-appear-in-l-a-court-on-child-porn-charge",
-      "source": "Straits Times",
-      "published": "2026-12-10T11:25:13+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    }
-  ],
-  "world": [
-    {
-      "title": "Princess Diana’s iconic ‘revenge dress’ sells for record-breaking $5.8 million in New York",
-      "url": "https://www.independent.co.uk/news/uk/home-news/princess-diana-revenge-dress-auction-sold-sothebys-b3100124.html",
-      "source": "The Independent",
-      "published": "2026-12-10T07:42:48+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261209-diana-s-revenge-dress-sells-for-record-5-8-mn-at-new-york-auction",
-          "title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
-          "published": "2026-12-09T22:30:54+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-          "published": "2026-12-09T19:29:10+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
-          "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-          "published": "2026-12-09T17:47:54+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "TikTok becomes first company to be fined under Australia’s social media ban for teens",
-      "url": "https://www.independent.co.uk/news/world/australasia/tiktok-australia-under-16-social-media-ban-b3100050.html",
-      "source": "The Independent",
-      "published": "2026-12-10T06:25:18+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/society/australia-social-media-ban-teens-online/",
-          "title": "Australia’s social media ban turns one, but most teens are still online",
-          "published": "2026-12-10T02:50:00+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
-          "title": "Australia hits TikTok with first fine over social media ban",
-          "published": "2026-12-09T12:00:37+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/australia-fine-tiktok-social-media-ban-6653726",
-          "title": "Australia hits TikTok with first fine over social media ban",
-          "published": "2026-12-09T11:27:00+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "Nvidia chief Jensen Huang's salary slashed to $1",
-      "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-10T06:44:00+00:00",
+      "published": "2026-12-10T10:35:26+00:00",
       "score": 3,
       "other_sources": [
         {
@@ -376,10 +280,10 @@
           "published": "2026-12-10T04:21:00+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
-          "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-          "published": "2026-12-10T04:15:01+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties",
+          "title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+          "published": "2026-12-10T00:17:28+00:00"
         }
       ],
       "consensus": 4.0
@@ -407,6 +311,84 @@
       "consensus": 3.5
     },
     {
+      "title": "Nvidia CEO Jensen Huang faces US lawmakers again",
+      "url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions",
+      "source": "Semafor",
+      "published": "2026-12-10T11:52:13+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-jensen-huang-ai-poll-b3099558.html",
+          "title": "Americans sour on Nvidia CEO Jensen Huang as poll shows growing partisan divide over AI’s threat to humanity",
+          "published": "2026-12-09T12:21:25+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+      "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
+      "source": "The Hindu",
+      "published": "2026-12-10T11:32:47+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+          "published": "2026-12-10T06:44:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    }
+  ],
+  "world": [
+    {
+      "title": "What you need to know about the Women’s World Cup draw in Brazil",
+      "url": "https://www.aljazeera.com/sports/2026/12/10/fifa-womens-world-cup-brazil-2027-draw-pots-teams-format-livestreaming?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T09:58:38+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/politics/land-acquisition-bill-explainer/",
+          "title": "What you need to know about the new land acquisitions bill",
+          "published": "2026-12-10T07:50:00+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/sports/soccer/the-buzzer-newsletter-womens-world-cup-draw-preview-9.7454836?cmp=rss",
+          "title": "What to know for the Women's World Cup draw",
+          "published": "2026-12-09T21:32:31+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "TikTok becomes first company to be fined under Australia’s social media ban for teens",
+      "url": "https://www.independent.co.uk/news/world/australasia/tiktok-australia-under-16-social-media-ban-b3100050.html",
+      "source": "The Independent",
+      "published": "2026-12-10T06:25:18+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/society/australia-social-media-ban-teens-online/",
+          "title": "Australia’s social media ban turns one, but most teens are still online",
+          "published": "2026-12-10T02:50:00+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/australia-hits-tiktok-with-first-fine-over-social-media-ban",
+          "title": "Australia hits TikTok with first fine over social media ban",
+          "published": "2026-12-09T12:00:37+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
       "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -429,39 +411,39 @@
       "consensus": 3.5
     },
     {
-      "title": "UK prosecutors charge Andrew Tate with sexual acts with underage girl",
-      "url": "https://www.channelnewsasia.com/world/andrew-tate-brothers-uk-charge-sexual-offences-6660001",
-      "source": "CNA",
-      "published": "2026-12-09T20:40:00+00:00",
+      "title": "Princess Diana’s iconic ‘revenge dress’ sells for record-breaking $5.8 million in New York",
+      "url": "https://www.independent.co.uk/news/uk/home-news/princess-diana-revenge-dress-auction-sold-sothebys-b3100124.html",
+      "source": "The Independent",
+      "published": "2026-12-10T07:42:48+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
-          "title": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
-          "published": "2026-12-09T19:52:59+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261209-diana-s-revenge-dress-sells-for-record-5-8-mn-at-new-york-auction",
+          "title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
+          "published": "2026-12-09T22:30:54+00:00"
         },
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
-          "title": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
-          "published": "2026-12-09T16:21:21+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+          "published": "2026-12-09T16:55:04+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 3.0
     },
     {
-      "title": "US confirms FBI’s Patel made unannounced trip to Russia",
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T11:15:49+00:00",
+      "title": "ICC is 'not going away', says Nobel Peace Prize winner Navi Pillay",
+      "url": "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/",
+      "source": "Africanews",
+      "published": "2026-12-10T08:58:34+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013",
-          "title": "Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013",
-          "published": "2026-12-10T09:20:07+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece",
+          "title": "Navanethem ‘Navi’ Pillay: 5 facts about 2026 Nobel Peace Prize winner",
+          "published": "2026-12-10T07:16:20+00:00"
         }
       ],
       "consensus": 2.5
@@ -547,6 +529,38 @@
       "consensus": 2.5
     },
     {
+      "title": "UK prosecutors charge Andrew Tate with sexual acts with underage girl",
+      "url": "https://www.channelnewsasia.com/world/andrew-tate-brothers-uk-charge-sexual-offences-6660001",
+      "source": "CNA",
+      "published": "2026-12-09T20:40:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
+          "title": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
+          "published": "2026-12-09T19:52:59+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Why Princess Diana’s black ‘revenge’ dress set a new world record price at auction",
+      "url": "https://www.independent.co.uk/news/world/americas/princess-diana-revenge-dress-auction-charles-affair-b3099916.html",
+      "source": "The Independent",
+      "published": "2026-12-09T20:19:29+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
+          "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+          "published": "2026-12-09T17:47:54+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "French parties to discuss change to presidential election dates",
       "url": "https://www.thehindu.com/news/international/french-parties-to-discuss-change-to-presidential-election-dates/article71796997.ece",
       "source": "The Hindu",
@@ -558,38 +572,6 @@
           "url": "https://www.rfi.fr/en/france/20261209-french-parties-to-discuss-change-to-presidential-election-dates",
           "title": "French parties to discuss change to presidential election dates",
           "published": "2026-12-09T11:29:40+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Americans sour on Nvidia CEO Jensen Huang as poll shows growing partisan divide over AI’s threat to humanity",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-jensen-huang-ai-poll-b3099558.html",
-      "source": "The Independent",
-      "published": "2026-12-09T12:21:25+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/03/2026/nvidia-ceo-jensen-huang-faces-us-senators-in-public-grilling",
-          "title": "Nvidia CEO Jensen Huang faces US senators in public grilling",
-          "published": "2026-12-03T11:31:12+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "China executes former official following £250 million graft investigation",
-      "url": "https://www.independent.co.uk/news/world/asia/china-execution-former-official-death-penalty-b3099529.html",
-      "source": "The Independent",
-      "published": "2026-12-09T11:58:18+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/china-executes-former-official-after-rare-death-sentence-in-330-million-graft-case",
-          "title": "China executes former official after rare death sentence in $429 million graft case",
-          "published": "2026-12-09T10:53:07+00:00"
         }
       ],
       "consensus": 2.5
@@ -803,6 +785,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Riyadh’s landmark $1.2 billion Kingdom Tower damaged and 13 injured in Houthi strike",
+      "url": "https://www.independent.co.uk/news/world/middle-east/riyadh-kingdom-tower-attack-yemen-houthi-strike-b3099256.html",
+      "source": "The Independent",
+      "published": "2026-12-09T12:06:55+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/video-shows-damage-to-riyadhs-landmark-kingdom-tower-after-houthi-strike",
+          "title": "Video shows damage to Riyadh’s landmark Kingdom Tower after Houthi strike",
+          "published": "2026-12-09T08:30:17+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Celebrations and uncertainty: Syria two years after Assad's fall",
       "url": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
       "source": "Euronews",
@@ -817,6 +815,22 @@
         }
       ],
       "consensus": 2.0
+    },
+    {
+      "title": "Giant snow globe mocking Trump-Epstein ties unveiled in New York",
+      "url": "http://www.africanews.com/2026/12/10/giant-snow-globe-mocking-trump-epstein-ties-unveiled-in-new-york/",
+      "source": "Africanews",
+      "published": "2026-12-10T10:58:47+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/10/giant-snow-globe-mocking-trump-epstein-ties-unveiled-in-new-york",
+          "title": "Giant snow globe mocking Trump-Epstein ties unveiled in New York",
+          "published": "2026-12-10T10:58:41+00:00"
+        }
+      ],
+      "consensus": 1.5
     },
     {
       "title": "Gaza: Winter floods devastate camps as strawberry cultivation resumes",
@@ -883,78 +897,64 @@
       "consensus": 1.5
     },
     {
-      "title": "Syria: Tens of thousands celebrate second anniversary of Assad's fall",
-      "url": "http://www.africanews.com/2026/12/09/syria-tens-of-thousands-celebrate-second-anniversary-of-assads-fall/",
-      "source": "Africanews",
-      "published": "2026-12-09T11:22:49+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/09/syria-tens-of-thousands-celebrate-second-anniversary-of-assads-fall",
-          "title": "Syria: Tens of thousands celebrate second anniversary of Assad's fall",
-          "published": "2026-12-09T11:22:42+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
-      "url": "http://www.africanews.com/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes/",
-      "source": "Africanews",
-      "published": "2026-12-09T08:56:32+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes",
-          "title": "Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
-          "published": "2026-12-09T08:56:25+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Hong Kong to turn cool and wet with temperatures falling to 16 degrees Celsius",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377614/hong-kong-turn-cool-and-wet-temperatures-falling-16-degrees-celsius",
+      "title": "Jailed Hong Kong activists argue subversion rulings are ‘grave injustice’ at top court",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377617/jailed-hong-kong-activists-argue-subversion-rulings-are-grave-injustice-top-court",
       "source": "SCMP",
-      "published": "2026-12-10T11:15:44+00:00",
+      "published": "2026-12-10T11:57:03+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "News leaders call for empathy and fact-checking as AI and cyber threats hit trust",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377608/news-leaders-call-empathy-and-fact-checking-ai-and-cyber-threats-hit-trust",
-      "source": "SCMP",
-      "published": "2026-12-10T11:05:55+00:00",
+      "title": "Beyond the darkness: The story behind Iran's cherished tradition of Yalda",
+      "url": "https://www.rfi.fr/en/podcasts/mid-east-junction/20261210-beyond-the-darkness-the-story-behind-iran-s-cherished-tradition-of-yalda",
+      "source": "RFI English",
+      "published": "2026-12-10T11:56:10+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews",
-      "url": "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews",
-      "source": "Euronews",
-      "published": "2026-12-10T11:04:48+00:00",
+      "title": "Chinese AI firms fall further behind US rivals",
+      "url": "https://www.semafor.com/article/12/10/2026/chinese-ai-companies-prioritize-efficiency-and-cost-effectiveness-to-compete-with-us-firms",
+      "source": "Semafor",
+      "published": "2026-12-10T11:55:16+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Photographer says he documented over 900 killings in ex-Philippine president’s drug war",
-      "url": "https://www.straitstimes.com/asia/se-asia/photographer-says-he-documented-over-900-killings-in-ex-philippine-presidents-drug-war",
-      "source": "Straits Times",
-      "published": "2026-12-10T11:03:01+00:00",
+      "title": "US lawmakers move to curb Chinese tech",
+      "url": "https://www.semafor.com/article/12/10/2026/us-lawmakers-target-chinese-tech-with-multiple-bills-gaining-momentum",
+      "source": "Semafor",
+      "published": "2026-12-10T11:53:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "China draws European officials seeking trade deals and a voice ahead of G20",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377613/china-draws-european-officials-seeking-trade-deals-and-voice-ahead-g20",
-      "source": "SCMP",
-      "published": "2026-12-10T11:00:51+00:00",
+      "title": "Mayor from Rio de Janeiro region gunned down on morning walk",
+      "url": "https://www.thehindu.com/news/international/mayor-from-rio-de-janeiro-region-gunned-down-on-morning-walk/article71799444.ece",
+      "source": "The Hindu",
+      "published": "2026-12-10T11:52:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T11:49:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T11:48:51+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -971,10 +971,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 138.9,
+      "price": 138.76,
       "currency": "GBP",
-      "change": -0.5,
-      "change_percent": -0.36,
+      "change": -0.64,
+      "change_percent": -0.46,
       "name": "FTSE All-World ETF"
     },
     {
@@ -987,10 +987,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 10952.41,
+      "price": 10943.07,
       "currency": "GBP",
-      "change": -25.76,
-      "change_percent": -0.23,
+      "change": -35.1,
+      "change_percent": -0.32,
       "name": "FTSE 100"
     }
   ],
@@ -1006,10 +1006,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 10952.41,
+        "price": 10943.07,
         "currency": "GBP",
-        "change": -25.76,
-        "change_percent": -0.23,
+        "change": -35.1,
+        "change_percent": -0.32,
         "name": "FTSE 100"
       },
       {
@@ -1038,44 +1038,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25849.58,
+        "price": 25807.76,
         "currency": "EUR",
-        "change": -125.68,
-        "change_percent": -0.48,
+        "change": -167.5,
+        "change_percent": -0.64,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8345.33,
+        "price": 8336.14,
         "currency": "EUR",
-        "change": -30.45,
-        "change_percent": -0.36,
+        "change": -39.64,
+        "change_percent": -0.47,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3808.8,
+        "price": 3800.6,
         "currency": "USD",
-        "change": 7.0,
-        "change_percent": 0.18,
+        "change": -1.2,
+        "change_percent": -0.03,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 45.9,
+        "price": 45.6,
         "currency": "USD",
-        "change": 0.01,
-        "change_percent": 0.02,
+        "change": -0.29,
+        "change_percent": -0.63,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 90.0,
+        "price": 89.94,
         "currency": "USD",
-        "change": 0.3,
-        "change_percent": 0.33,
+        "change": 0.24,
+        "change_percent": 0.27,
         "name": "Brent Crude"
       },
       {
@@ -1083,7 +1083,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.26,
+        "change_percent": -0.29,
         "name": "EUR/USD"
       },
       {
@@ -1091,23 +1091,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.19,
+        "change_percent": -0.25,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.17,
+        "price": 161.18,
         "currency": "JPY",
-        "change": 0.16,
-        "change_percent": 0.1,
+        "change": 0.17,
+        "change_percent": 0.11,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48227.98,
+        "price": 48179.67,
         "currency": "USD",
-        "change": -2198.27,
-        "change_percent": -4.36,
+        "change": -2246.58,
+        "change_percent": -4.46,
         "name": "Bitcoin"
       }
     ],
@@ -1253,6 +1253,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "A surprising, welcome shift in China’s justice system",
+          "url": "https://www.economist.com/leaders/2026/12/10/a-surprising-welcome-shift-in-chinas-justice-system",
+          "published": "2026-12-10T11:19:03+00:00",
+          "snippet": "Courts are getting fairer, so long as they don’t threaten the party"
+        },
+        {
           "title": "How Putin’s war is wrecking Russia",
           "url": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia",
           "published": "2026-12-10T09:16:51+00:00",
@@ -1263,12 +1269,6 @@
           "url": "https://www.economist.com/leaders/2026/12/08/a-modest-proposal-for-an-immodest-president",
           "published": "2026-12-08T15:43:56+00:00",
           "snippet": "How to raise loads of money to beautify America"
-        },
-        {
-          "title": "If Europe does not treat startups better, it will lose more to America",
-          "url": "https://www.economist.com/leaders/2026/12/03/if-europe-does-not-treat-startups-better-it-will-lose-more-to-america",
-          "published": "2026-12-03T12:16:18+00:00",
-          "snippet": "Watering down wise reforms is an act of self-harm"
         }
       ]
     },
@@ -1278,22 +1278,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "FirstFT: Trump’s fury at the Fed",
-          "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
-          "published": "2026-12-10T11:20:36+00:00",
-          "snippet": "Also in today’s newsletter: Nvidia’s delayed filing and Eisenkot on the cusp of forming a government in Israel"
+          "title": "UK suspends all Eritrean visitor visas in first blanket ban",
+          "url": "https://www.ft.com/content/74dee426-cfcc-4953-8bed-0ad87d00bc6b?syn-25a6b1a6=1",
+          "published": "2026-12-10T11:48:06+00:00",
+          "snippet": "Home secretary Shabana Mahmood warns more countries could face similar action if they refuse to co-operate on returns"
         },
         {
-          "title": "Met forecasts 2027 to be hottest year by far",
-          "url": "https://www.ft.com/content/81de9c2d-f018-421b-bef2-82b256e54c60?syn-25a6b1a6=1",
-          "published": "2026-12-10T11:09:57+00:00",
-          "snippet": "Average global temperature rise next year could reach 1.7C above pre-industrial levels"
+          "title": "Labour minister’s wife holds £2mn stake in NHS tech contractor",
+          "url": "https://www.ft.com/content/c111aa34-4f44-46bf-baac-3940490e927c?syn-25a6b1a6=1",
+          "published": "2026-12-10T11:32:55+00:00",
+          "snippet": "Stephen Kinnock denies any involvement in the awarding of work to Palo Alto Networks, of which his partner Helle Thorning-Schmidt is a director"
         },
         {
-          "title": "US stocks set to fall as forecasts show more rate rises to come",
-          "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-          "published": "2026-12-10T11:02:27+00:00",
-          "snippet": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections"
+          "title": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
+          "url": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1",
+          "published": "2026-12-10T11:31:49+00:00",
+          "snippet": "Russian president issues veiled nuclear threat to European countries and brings up fake call between Andy Burnham and Emmanuel Macron"
         }
       ]
     },
@@ -1401,37 +1401,45 @@
   "web": {
     "tech": [
       {
+        "title": "Rebuild What, Exactly?",
+        "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+        "comments_url": "https://lobste.rs/s/d11dew/rebuild_what_exactly",
+        "score": 0,
+        "source": "Lobste.rs",
+        "published": "2026-12-10T11:42:37.238000+00:00"
+      },
+      {
         "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
         "url": "https://maccus.fr/en/theta-danish-social-network/",
-        "score": 12,
+        "score": 97,
         "source": "Hacker News",
         "published": "2026-12-10T11:14:54+00:00"
       },
       {
         "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
         "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-        "score": 216,
+        "score": 290,
         "source": "Hacker News",
         "published": "2026-12-10T10:10:33+00:00"
       },
       {
         "title": "Why Postgres synchronous replication doesn't have to cost 3x",
         "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-        "score": 9,
+        "score": 19,
         "source": "Hacker News",
         "published": "2026-12-10T10:04:07+00:00"
       },
       {
         "title": "Apple tests locking iPhone apps over missed device payments",
         "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-        "score": 38,
+        "score": 53,
         "source": "Hacker News",
         "published": "2026-12-10T10:00:28+00:00"
       },
       {
         "title": "Stolen ebike recovery, the FLIT way",
         "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-        "score": 32,
+        "score": 41,
         "source": "Hacker News",
         "published": "2026-12-10T09:37:38+00:00"
       },
@@ -1439,14 +1447,14 @@
         "title": "GPUI Has Its Own Repository",
         "url": "https://zed.dev/blog/gpui-own-repository",
         "comments_url": "https://lobste.rs/s/qk4vuv/gpui_has_its_own_repository",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-10T09:30:05.004000+00:00"
       },
       {
         "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
         "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-        "score": 36,
+        "score": 46,
         "source": "Hacker News",
         "published": "2026-12-10T08:34:00+00:00"
       },
@@ -1454,7 +1462,7 @@
         "title": "PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly",
         "url": "https://notatallshaw.dev/specifiers/",
         "comments_url": "https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-10T08:14:55.298000+00:00"
       },
@@ -1485,7 +1493,7 @@
       {
         "title": "Run iOS 27 as an App on Android",
         "url": "https://github.com/tiann/iDroid",
-        "score": 319,
+        "score": 326,
         "source": "Hacker News",
         "published": "2026-12-10T04:39:10+00:00"
       },
@@ -1500,16 +1508,9 @@
       {
         "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
         "url": "https://github.com/facebookresearch/universal-brain",
-        "score": 246,
+        "score": 253,
         "source": "Hacker News",
         "published": "2026-12-10T02:39:35+00:00"
-      },
-      {
-        "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-        "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-        "score": 187,
-        "source": "Hacker News",
-        "published": "2026-12-10T01:10:32+00:00"
       }
     ],
     "reddit": [

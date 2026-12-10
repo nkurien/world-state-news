@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-10T07:01:07.577504+00:00",
+  "last_updated": "2026-12-10T07:31:04.788044+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 373
+      "ms": 109
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 291
+      "ms": 94
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 269
+      "ms": 50
     },
     "BBC News": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 304
+      "ms": 38
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 273
+      "ms": 90
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 290
+      "ms": 143
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 606
+      "ms": 64
     },
     "El País": {
       "ok": true,
       "count": 57,
       "error": null,
-      "ms": 481
+      "ms": 203
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 127
+      "ms": 64
     },
     "France24": {
-      "ok": false,
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
-      "ms": 3538
+      "ok": true,
+      "count": 24,
+      "error": null,
+      "ms": 59
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 383
+      "ms": 363
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 294
+      "ms": 277
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 325
+      "ms": 134
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 184
+      "ms": 140
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 337
+      "ms": 80
     },
     "RNZ": {
       "ok": true,
       "count": 49,
       "error": null,
-      "ms": 604
+      "ms": 123
     },
     "SCMP": {
-      "ok": true,
-      "count": 50,
-      "error": null,
-      "ms": 668
+      "ok": false,
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed/",
+      "ms": 3833
     },
     "Semafor": {
       "ok": true,
       "count": 285,
       "error": null,
-      "ms": 689
+      "ms": 555
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 874
+      "ms": 295
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 561
+      "ms": 137
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3365
+      "ms": 3047
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 250
+      "ms": 128
     },
     "The Independent": {
       "ok": true,
       "count": 93,
       "error": null,
-      "ms": 249
+      "ms": 185
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 239
+      "ms": 134
     }
   },
   "breaking": [
@@ -174,12 +174,6 @@
           "published": "2026-12-10T03:59:52+00:00"
         },
         {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026",
-          "title": "Nvidia chief Jensen Huang cuts yearly pay to $1",
-          "published": "2026-12-10T03:04:21+00:00"
-        },
-        {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
           "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
@@ -190,28 +184,28 @@
           "url": "https://www.independent.co.uk/news/world/americas/nvidia-jensen-huang-salary-securities-filings-b3100027.html",
           "title": "Nvidia cuts Jensen Huang’s salary to $1 while acknowledging more probes and fines possible",
           "published": "2026-12-10T00:33:07+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties",
+          "title": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+          "published": "2026-12-10T00:17:28+00:00"
         }
       ],
-      "consensus": 9.0
+      "consensus": 8.5
     },
     {
       "title": "TikTok becomes first company to be fined under Australia’s social media ban for teens",
       "url": "https://www.independent.co.uk/news/world/australasia/tiktok-australia-under-16-social-media-ban-b3100050.html",
       "source": "The Independent",
       "published": "2026-12-10T06:25:18+00:00",
-      "score": 6,
+      "score": 5,
       "other_sources": [
         {
           "source": "Japan Times",
           "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/society/australia-social-media-ban-teens-online/",
           "title": "Australia’s social media ban turns one, but most teens are still online",
           "published": "2026-12-10T02:50:00+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-          "title": "One year on, has Australia’s social media ban for under-16s worked?",
-          "published": "2026-12-09T22:59:20+00:00"
         },
         {
           "source": "El País",
@@ -232,7 +226,7 @@
           "published": "2026-12-09T11:27:00+00:00"
         }
       ],
-      "consensus": 7.0
+      "consensus": 5.5
     },
     {
       "title": "Princess Diana’s iconic ‘revenge dress’ sells for record-breaking $5.8 million at auction",
@@ -242,41 +236,51 @@
       "score": 3,
       "other_sources": [
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-          "published": "2026-12-09T19:29:10+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
+          "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+          "published": "2026-12-09T17:47:54+00:00"
         },
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
-          "title": "Princess Diana’s iconic ‘revenge dress’ sells for record US$7.2 million",
-          "published": "2026-12-09T17:42:46+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+          "published": "2026-12-09T16:55:04+00:00"
         }
       ],
       "consensus": 3.5
     },
     {
-      "title": "Australia marks first year of world-first teen social media ban with mixed results",
-      "url": "https://www.straitstimes.com/asia/australia-marks-first-year-of-world-first-teen-social-media-ban-with-mixed-results",
-      "source": "Straits Times",
-      "published": "2026-12-10T04:45:33+00:00",
-      "score": 3,
+      "title": "Navanethem ‘Navi’ Pillay: 5 facts about 2026 Nobel Peace Prize winner",
+      "url": "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece",
+      "source": "The Hindu",
+      "published": "2026-12-10T07:16:20+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-          "title": "Has Australia's under-16s social media ban worked, one year on?",
-          "published": "2026-12-09T23:09:13+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/australasia/article/3377475/australia-fines-tiktok-us240000-first-penalty-under-teen-social-media-ban",
-          "title": "Australia fines TikTok US$240,000 in first penalty under teen social media ban",
-          "published": "2026-12-09T15:02:14+00:00"
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/",
+          "title": "ICC is \"not going away\", says Nobel Peace Prize winner Pillay",
+          "published": "2026-12-09T19:42:40+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 2.5
+    },
+    {
+      "title": "Nvidia warns of ‘material’ fines tied to Taiwan chip flows",
+      "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
+      "source": "Japan Times",
+      "published": "2026-12-10T07:12:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/09/2026/nvidia-warns-of-material-fines-issues-top-brass-15-million-apiece",
+          "title": "Nvidia warns of 'material' fines, issues top brass $15 million apiece",
+          "published": "2026-12-10T02:23:41+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Colombia president says he was target in attack which killed one person",
@@ -290,6 +294,22 @@
           "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-xml-mrss",
           "title": "Colombia president says he was targeted by drone strike",
           "published": "2026-12-10T04:04:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Australia marks first year of world-first teen social media ban with mixed results",
+      "url": "https://www.straitstimes.com/asia/australia-marks-first-year-of-world-first-teen-social-media-ban-with-mixed-results",
+      "source": "Straits Times",
+      "published": "2026-12-10T04:45:33+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+          "title": "Has Australia's under-16s social media ban worked, one year on?",
+          "published": "2026-12-09T23:09:13+00:00"
         }
       ],
       "consensus": 2.5
@@ -309,31 +329,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
-      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/humanoid-robot-soldier-china-air-show/",
-      "source": "Japan Times",
-      "published": "2026-12-10T04:41:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away",
-          "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
-          "published": "2026-12-10T01:49:44+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Sour grapes or hard truths? Former Volkswagen CEO’s EV warning hits a nerve in China",
-      "url": "https://www.scmp.com/business/china-evs/article/3377452/sour-grapes-or-hard-truths-former-volkswagen-ceos-ev-warning-hits-nerve-china",
-      "source": "SCMP",
-      "published": "2026-12-10T07:00:11+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -342,14 +337,8 @@
       "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024?cmp=rss",
       "source": "CBC World",
       "published": "2026-12-09T23:09:54+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377494/fbi-director-kash-patel-made-unannounced-visit-russia-insiders-say",
-          "title": "FBI Director Kash Patel made rare unannounced visit to Russia",
-          "published": "2026-12-09T21:38:48+00:00"
-        },
         {
           "source": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/kash-patel-moscow-russia-secret-flight-b3099907.html",
@@ -363,29 +352,29 @@
           "published": "2026-12-09T19:03:26+00:00"
         }
       ],
-      "consensus": 5.0
+      "consensus": 3.5
     },
     {
-      "title": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-09T22:18:06+00:00",
+      "title": "UK prosecutors charge Andrew Tate with sexual acts with underage girl",
+      "url": "https://www.channelnewsasia.com/world/andrew-tate-brothers-uk-charge-sexual-offences-6660001",
+      "source": "CNA",
+      "published": "2026-12-09T20:40:00+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/princess-diana-revenge-dress-auction-charles-affair-b3099916.html",
-          "title": "Why Princess Diana’s black ‘revenge’ dress set a new world record price at auction",
-          "published": "2026-12-09T20:19:29+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
+          "title": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
+          "published": "2026-12-09T19:52:59+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
-          "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
-          "published": "2026-12-09T17:47:54+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+          "title": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+          "published": "2026-12-09T16:21:21+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 3.5
     },
     {
       "title": "Canada’s Mark Carney to skip PM Modi's Toronto rally on December 11",
@@ -436,70 +425,6 @@
       "consensus": 2.5
     },
     {
-      "title": "UK prosecutors charge Andrew Tate with sexual acts with underage girl",
-      "url": "https://www.channelnewsasia.com/world/andrew-tate-brothers-uk-charge-sexual-offences-6660001",
-      "source": "CNA",
-      "published": "2026-12-09T20:40:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
-          "title": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
-          "published": "2026-12-09T19:52:59+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Federal Reserve raises rates by a quarter point despite pressure from Trump",
-      "url": "https://english.elpais.com/economy-and-business/2026-12-09/federal-reserve-raises-rates-by-a-quarter-point-despite-pressure-from-trump.html",
-      "source": "El País",
-      "published": "2026-12-09T20:05:20+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
-          "title": "US Federal Reserve raises rates by quarter percentage point, sees multiple hikes in 2027",
-          "published": "2026-12-09T19:26:48+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "US planning space weapon test in 2027",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377491/us-plans-space-weapon-test-2027-air-force-chief-says",
-      "source": "SCMP",
-      "published": "2026-12-09T19:48:11+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/space-weapon-china-air-force-golden-dome-trump-b3099914.html",
-          "title": "US to test space weapon in 2027 after China’s recent orbital projectile launch",
-          "published": "2026-12-09T19:44:03+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Influencer Andrew Tate faces 4 sexual offence charges involving 15-year-old",
-      "url": "https://www.cbc.ca/news/entertainment/andrew-tate-charges-15-year-old-9.7454400?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-09T19:00:35+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377485/andrew-tate-charged-uk-4-new-counts-sexual-activity-girl-15",
-          "title": "Andrew Tate charged in UK with 4 new sex offence counts involving 15-year-old girl",
-          "published": "2026-12-09T16:47:55+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "French parties to discuss change to presidential election dates",
       "url": "https://www.thehindu.com/news/international/french-parties-to-discuss-change-to-presidential-election-dates/article71796997.ece",
       "source": "The Hindu",
@@ -543,22 +468,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/china-executes-former-official-after-rare-death-sentence-in-330-million-graft-case",
           "title": "China executes former official after rare death sentence in $429 million graft case",
           "published": "2026-12-09T10:53:07+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "UK raises minimum age for social media to 16 from May 2027",
-      "url": "https://en.mercopress.com/2026/12/09/uk-raises-minimum-age-for-social-media-to-16-from-may-2027?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "published": "2026-12-09T11:31:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261208-uk-to-ban-social-media-for-under-16s-from-may",
-          "title": "UK to ban social media for under-16s from May",
-          "published": "2026-12-08T09:55:48+00:00"
         }
       ],
       "consensus": 2.5
@@ -676,6 +585,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+      "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/humanoid-robot-soldier-china-air-show/",
+      "source": "Japan Times",
+      "published": "2026-12-10T04:41:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away",
+          "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+          "published": "2026-12-10T01:49:44+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "US, South Korea still have 'shared goal' of North's denuclearisation",
       "url": "https://www.channelnewsasia.com/east-asia/us-south-korea-shared-goals-north-nuclear-6660676",
       "source": "CNA",
@@ -708,54 +633,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Chinese chef Jacky Liang's family struggling to accept his death, says cousin",
-      "url": "https://www.channelnewsasia.com/world/chinese-chef-jacky-liang-family-struggling-accept-death-cousin-subway-killing-6660246",
-      "source": "CNA",
-      "published": "2026-12-10T03:17:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377498/chinese-chef-jacky-liangs-family-struggling-accept-his-death-cousin-says",
-          "title": "Chinese chef Jacky Liang’s family struggling to accept his death, cousin says",
-          "published": "2026-12-09T23:31:22+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Colombia deploys troops after president says drone targeted his helicopter",
-      "url": "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter",
-      "source": "SCMP",
-      "published": "2026-12-10T02:47:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece",
-          "title": "Colombian President says his helicopter targeted by drone strike, one dead",
-          "published": "2026-12-10T01:11:40+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Megaspeed says it never authorised Chinese businessman Shao Shuwei to act on its behalf",
-      "url": "https://www.channelnewsasia.com/singapore/megaspeed-says-never-authorised-chinese-businessman-shao-shuwei-act-behalf-6656796",
-      "source": "CNA",
-      "published": "2026-12-10T02:47:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
-          "title": "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf",
-          "published": "2026-12-09T17:24:13+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
       "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
       "source": "The Hindu",
@@ -783,6 +660,54 @@
           "url": "https://www.channelnewsasia.com/world/australia-global-response-wave-ai-fuelled-hacks-6660341",
           "title": "Australia calls for global response to wave of AI-fuelled hacks",
           "published": "2026-12-09T23:56:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
+      "url": "https://www.france24.com/en/video/20261209-diana-s-revenge-dress-sells-for-record-5-8-mn-at-new-york-auction",
+      "source": "France24",
+      "published": "2026-12-09T22:30:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+          "published": "2026-12-09T19:29:10+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Marco Rubio ‘very concerned’ about UK social media ban for under-16s",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-uk-social-media-ban-tech-firms-b3099954.html",
+      "source": "The Independent",
+      "published": "2026-12-09T21:16:48+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261208-uk-to-ban-social-media-for-under-16s-from-may",
+          "title": "UK to ban social media for under-16s from May",
+          "published": "2026-12-08T09:55:48+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
+      "url": "https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms",
+      "source": "France24",
+      "published": "2026-12-09T19:54:07+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/cia-ai-intelligence-sharing-china-b3099783.html",
+          "title": "CIA is sharing top-secret intelligence with leading AI firms: report",
+          "published": "2026-12-09T17:19:20+00:00"
         }
       ],
       "consensus": 2.0
@@ -994,6 +919,49 @@
         }
       ],
       "consensus": 1.5
+    },
+    {
+      "title": "Winter floods swamp Gaza displacement camps, 1.4 million at risk",
+      "url": "http://www.africanews.com/2026/12/09/winter-floods-swamp-gaza-displacement-camps-14-million-at-risk/",
+      "source": "Africanews",
+      "published": "2026-12-09T07:42:18+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/09/winter-floods-swamp-gaza-displacement-camps-14-million-at-risk",
+          "title": "Winter floods swamp Gaza displacement camps, 1.4 million at risk",
+          "published": "2026-12-09T07:42:13+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Will larger cash payments really encourage couples to have a third child?",
+      "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/society/third-child-payment-policy/",
+      "source": "Japan Times",
+      "published": "2026-12-10T07:28:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Militants free 9 police after abduction in north-west Pakistan",
+      "url": "https://www.straitstimes.com/asia/south-asia/militants-free-9-police-after-abduction-in-north-west-pakistan",
+      "source": "Straits Times",
+      "published": "2026-12-10T07:24:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Malaysian air force drug syndicate ringleader arrested in Indonesia",
+      "url": "https://www.straitstimes.com/asia/se-asia/malaysian-air-force-drug-syndicate-ringleader-arrested-in-indonesia",
+      "source": "Straits Times",
+      "published": "2026-12-10T07:23:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "tickers": [
@@ -1092,26 +1060,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3802.4,
+        "price": 3797.3,
         "currency": "USD",
-        "change": 0.6,
-        "change_percent": 0.02,
+        "change": -4.5,
+        "change_percent": -0.12,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 45.49,
+        "price": 45.47,
         "currency": "USD",
-        "change": -0.4,
-        "change_percent": -0.88,
+        "change": -0.42,
+        "change_percent": -0.92,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.14,
+        "price": 87.85,
         "currency": "USD",
-        "change": 0.38,
-        "change_percent": 0.43,
+        "change": 0.09,
+        "change_percent": 0.1,
         "name": "Brent Crude"
       },
       {
@@ -1119,7 +1087,7 @@
         "price": 1.09,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.09,
+        "change_percent": -0.19,
         "name": "EUR/USD"
       },
       {
@@ -1127,23 +1095,23 @@
         "price": 1.3,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.08,
+        "change_percent": -0.15,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 160.92,
+        "price": 160.98,
         "currency": "JPY",
-        "change": -0.09,
-        "change_percent": -0.06,
+        "change": -0.03,
+        "change_percent": -0.02,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48799.26,
+        "price": 48489.33,
         "currency": "USD",
-        "change": -1626.99,
-        "change_percent": -3.23,
+        "change": -1936.92,
+        "change_percent": -3.84,
         "name": "Bitcoin"
       }
     ],
@@ -1445,14 +1413,6 @@
         "published": "2026-12-10T06:22:26.081000+00:00"
       },
       {
-        "title": "Made by humans, for humans",
-        "url": "https://idlip.in/log/made-by-humans/",
-        "comments_url": "https://lobste.rs/s/wymcc8/made_by_humans_for_humans",
-        "score": 0,
-        "source": "Lobste.rs",
-        "published": "2026-12-10T05:38:23.828000+00:00"
-      },
-      {
         "title": "Cheerio, _pyio",
         "url": "https://hugovk.dev/blog/2026/cheerio-pyio/",
         "comments_url": "https://lobste.rs/s/ywxsxr/cheerio_pyio",
@@ -1463,21 +1423,21 @@
       {
         "title": "Show HN: Ultra-wideband pt. 1 – how it works",
         "url": "https://awill.co/uwb-pt1",
-        "score": 15,
+        "score": 17,
         "source": "Hacker News",
         "published": "2026-12-10T05:26:16+00:00"
       },
       {
         "title": "Run iOS 27 as an App on Android",
         "url": "https://github.com/tiann/iDroid",
-        "score": 98,
+        "score": 130,
         "source": "Hacker News",
         "published": "2026-12-10T04:39:10+00:00"
       },
       {
         "title": "US draft law that could restrict publication of open weights AI models [pdf]",
         "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "score": 198,
+        "score": 233,
         "source": "Hacker News",
         "published": "2026-12-10T04:24:35+00:00"
       },
@@ -1492,21 +1452,21 @@
       {
         "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
         "url": "https://github.com/facebookresearch/universal-brain",
-        "score": 177,
+        "score": 185,
         "source": "Hacker News",
         "published": "2026-12-10T02:39:35+00:00"
       },
       {
         "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
         "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-        "score": 133,
+        "score": 140,
         "source": "Hacker News",
         "published": "2026-12-10T01:10:32+00:00"
       },
       {
         "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
         "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-        "score": 152,
+        "score": 160,
         "source": "Hacker News",
         "published": "2026-12-10T00:10:33+00:00"
       },
@@ -1529,23 +1489,31 @@
       {
         "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
         "url": "https://olo-desktop.com/",
-        "score": 349,
+        "score": 358,
         "source": "Hacker News",
         "published": "2026-12-09T21:29:44+00:00"
       },
       {
         "title": "After Oakland installed classroom air purifiers, kids missed less school",
         "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-        "score": 540,
+        "score": 552,
         "source": "Hacker News",
         "published": "2026-12-09T21:16:45+00:00"
       },
       {
         "title": ".NET Framework flaw lets unauthenticated attackers run code",
         "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
-        "score": 192,
+        "score": 207,
         "source": "Hacker News",
         "published": "2026-12-09T21:03:04+00:00"
+      },
+      {
+        "title": "Building a home wifi router",
+        "url": "https://www.youtube.com/watch?v=XJ351LOvpf0",
+        "comments_url": "https://lobste.rs/s/jp9nh6/building_home_wifi_router",
+        "score": 15,
+        "source": "Lobste.rs",
+        "published": "2026-12-09T20:51:04.412000+00:00"
       }
     ],
     "reddit": [

@@ -1,159 +1,181 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-11T21:01:06.741154+00:00",
+  "last_updated": "2026-12-11T21:31:02.572708+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 297
+      "ms": 213
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 371
+      "ms": 85
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 273
+      "ms": 117
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 408
+      "ms": 116
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 266
+      "ms": 148
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 395
+      "ms": 134
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 466
+      "ms": 92
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 609
+      "ms": 465
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 258
+      "ms": 34
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 237
+      "ms": 95
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 479
+      "ms": 453
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 319
+      "ms": 396
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 96
+      "ms": 92
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 140
+      "ms": 89
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 138
+      "ms": 92
     },
     "RNZ": {
       "ok": true,
-      "count": 50,
+      "count": 49,
       "error": null,
-      "ms": 376
+      "ms": 87
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 657
+      "ms": 543
     },
     "Semafor": {
       "ok": true,
       "count": 285,
       "error": null,
-      "ms": 722
+      "ms": 508
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 543
+      "ms": 321
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 289
+      "ms": 128
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3120
+      "ms": 3050
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 279
+      "ms": 226
     },
     "The Independent": {
       "ok": true,
-      "count": 70,
+      "count": 71,
       "error": null,
-      "ms": 187
+      "ms": 170
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 259
+      "ms": 121
     }
   },
   "breaking": [
+    {
+      "title": "Shooting at U.S. Islamic centre in Milwaukee, mayor’s office says ‘multiple victims’",
+      "url": "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T20:49:36+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
+          "title": "Multiple victims feared in Milwaukee Islamic centre shooting",
+          "published": "2026-12-11T20:32:39+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+          "title": "Police responding to shooting at Milwaukee Islamic centre in US",
+          "published": "2026-12-11T20:32:00+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
     {
       "title": "Punch the monkey dies in Japanese zoo",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-11T19:33:26+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
         {
           "source": "BBC News",
@@ -166,16 +188,100 @@
           "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
           "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
           "published": "2026-12-11T10:59:50+00:00"
-        },
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490",
-          "title": "Punch the abandoned baby monkey dies, Japanese zoo says",
-          "published": "2026-12-11T10:24:47+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 4.0
     },
+    {
+      "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+      "url": "https://www.channelnewsasia.com/world/trump-putin-russia-ukraine-ceasefire-holiday-prisoner-swap-6711246",
+      "source": "CNA",
+      "published": "2026-12-11T18:39:48+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/trump-putin-ukraine-holiday-ceasefire-b3101361.html",
+          "title": "Trump and Putin agree to Ukraine war holiday ceasefires and major prisoner swap",
+          "published": "2026-12-11T18:18:22+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/11/trump-says-putin-has-agreed-to-a-holiday-ceasefire-a812512",
+          "title": "Trump Says Putin Has Agreed to a Holiday Ceasefire",
+          "published": "2026-12-11T17:53:04+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Ukraine-Russia war latest: Trump says Putin agrees to holiday ceasefire after Moscow kills 25 in strikes on Kyiv",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
+      "source": "The Independent",
+      "published": "2026-12-11T21:15:37+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+          "published": "2026-12-11T17:44:48+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Can Gadi Eisenkot deliver political change in Israel?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T20:31:19+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "published": "2026-12-11T00:12:22+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+      "url": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226",
+      "source": "CNA",
+      "published": "2026-12-11T18:31:19+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/iran-announces-second-shutdown-on-december-12-to-face-gas-shortages-flu-spread/article71804365.ece",
+          "title": "Iran announces second shutdown on December 12 to face gas shortages, flu spread",
+          "published": "2026-12-11T15:34:53+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "How Congress is overplaying Washington’s hand in US-China tech war",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3377621/how-congress-overplaying-washingtons-hand-us-china-tech-war",
+      "source": "SCMP",
+      "published": "2026-12-11T21:30:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "The extraordinary allegations aired at Queensland's CFMEU inquiry to date",
+      "url": "https://www.abc.net.au/news/2026-12-12/queensland-cfmeu-commission-of-inquiry-key-takeaways-2026/107441766",
+      "source": "ABC Australia",
+      "published": "2026-12-11T21:19:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    }
+  ],
+  "world": [
     {
       "title": "Trump calls new Israeli PM Eisenkot and invites him to White House: ‘Really nice guy’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-israel-prime-minister-iran-gaza-b3101278.html",
@@ -210,122 +316,6 @@
       ],
       "consensus": 5.5
     },
-    {
-      "title": "Ukraine-Russia war latest: Trump says Putin agrees to holiday ceasefire after Moscow kills 25 in strikes on Kyiv",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
-      "source": "The Independent",
-      "published": "2026-12-11T20:50:19+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/11/trump-says-putin-has-agreed-to-a-holiday-ceasefire-a812512",
-          "title": "Trump Says Putin Has Agreed to a Holiday Ceasefire",
-          "published": "2026-12-11T17:53:04+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
-          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
-          "published": "2026-12-11T17:44:48+00:00"
-        },
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
-          "title": "Putin agrees to ceasefire, Trump says, after Russian strikes kill 29",
-          "published": "2026-12-11T17:31:46+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Shooting at U.S. Islamic centre in Milwaukee, mayor’s office says ‘multiple victims’",
-      "url": "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T20:49:36+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
-          "title": "Shooting at Milwaukee Islamic Center appears to have 'multiple victims', says mayor's office",
-          "published": "2026-12-11T20:37:07+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
-          "title": "Multiple victims feared in Milwaukee Islamic centre shooting",
-          "published": "2026-12-11T20:32:39+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
-      "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T20:23:05+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301",
-          "title": "UK's Burnham details 54 events with Man City figures after criticism of support for club's owners",
-          "published": "2026-12-11T19:17:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
-      "url": "https://www.channelnewsasia.com/world/trump-putin-russia-ukraine-ceasefire-holiday-prisoner-swap-6711246",
-      "source": "CNA",
-      "published": "2026-12-11T18:39:48+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/trump-putin-ukraine-holiday-ceasefire-b3101361.html",
-          "title": "Trump and Putin agree to Ukraine war holiday ceasefires and major prisoner swap",
-          "published": "2026-12-11T18:18:22+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-      "source": "NPR World",
-      "published": "2026-12-11T18:26:52+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi",
-          "title": "More than a landmark: Guggenheim opens in Abu Dhabi",
-          "published": "2026-12-11T15:55:14+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
-      "url": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226",
-      "source": "CNA",
-      "published": "2026-12-11T18:31:19+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/iran-announces-second-shutdown-on-december-12-to-face-gas-shortages-flu-spread/article71804365.ece",
-          "title": "Iran announces second shutdown on December 12 to face gas shortages, flu spread",
-          "published": "2026-12-11T15:34:53+00:00"
-        }
-      ],
-      "consensus": 2.0
-    }
-  ],
-  "world": [
     {
       "title": "Japan deploys long-range missiles near Russia",
       "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
@@ -425,6 +415,38 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
+      "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T20:23:05+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301",
+          "title": "UK's Burnham details 54 events with Man City figures after criticism of support for club's owners",
+          "published": "2026-12-11T19:17:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+      "source": "NPR World",
+      "published": "2026-12-11T18:26:52+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi",
+          "title": "More than a landmark: Guggenheim opens in Abu Dhabi",
+          "published": "2026-12-11T15:55:14+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
@@ -779,127 +801,100 @@
       "consensus": 1.5
     },
     {
-      "title": "South-east Asia data centres caught in crossfire of US-China chip war",
-      "url": "https://www.straitstimes.com/asia/se-asia/south-east-asia-data-centres-caught-in-crossfire-of-us-china-chip-war",
-      "source": "Straits Times",
-      "published": "2026-12-11T21:00:00+00:00",
+      "title": "Mixed response to Winter's 'principled' stand over Hobart stadium rising cost",
+      "url": "https://www.abc.net.au/news/2026-12-12/community-reax-voxpop-dean-winter-labor-stadium-cost/107490444",
+      "source": "ABC Australia",
+      "published": "2026-12-11T21:15:03+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Trump set to meet Xi for the fourth time this year at G20 summit",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
-      "source": "NPR World",
-      "published": "2026-12-11T20:54:21+00:00",
+      "title": "Lutnick’s bid to blame Bessent on Nvidia faces hurdles",
+      "url": "https://www.semafor.com/article/12/11/2026/lutnicks-bid-to-blame-bessent-on-nvidia-faces-hurdles",
+      "source": "Semafor",
+      "published": "2026-12-11T21:15:02+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Milwaukee police respond to reported shooting at Islamic Dawa Center",
-      "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawa-center-shooting-9.7458142?cmp=rss",
+      "title": "Macron embarks on farewell tour as Mélenchon and Le Pen vie for overseas votes",
+      "url": "https://www.euronews.com/2026/12/11/macron-embarks-on-farewell-tour-as-melenchon-and-le-pen-vie-for-overseas-votes",
+      "source": "Euronews",
+      "published": "2026-12-11T21:14:40+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Australian teen makes history with figure skating gold in China",
+      "url": "https://www.abc.net.au/news/2026-12-12/australia-hana-bath-gold-figure-skating-isu-junior-grand-prix/107492286",
+      "source": "ABC Australia",
+      "published": "2026-12-11T21:13:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Maryland declares state of emergency after cyberattacks on government agencies in 17 states",
+      "url": "https://www.independent.co.uk/news/world/americas/maryland-declares-state-of-emergency-cyberattacks-17-states-b3101417.html",
+      "source": "The Independent",
+      "published": "2026-12-11T21:12:13+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump isn’t encouraging Republicans’ spending bill slowdown",
+      "url": "https://www.semafor.com/article/12/11/2026/trump-isnt-encouraging-republicans-spending-bill-slowdown",
+      "source": "Semafor",
+      "published": "2026-12-11T21:12:03+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-11T21:09:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Eisenkot under pressure after forming coalition government",
+      "url": "https://www.abc.net.au/news/2026-12-12/gadi-eisenkot-first-day-as-prime-minister-israel/107492216",
+      "source": "ABC Australia",
+      "published": "2026-12-11T21:09:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Dems investigating Trump for using TikTok settlement as ‘slush fund’ for DC projects",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-investigation-tiktok-settlement-dc-projects-b3101433.html",
+      "source": "The Independent",
+      "published": "2026-12-11T21:07:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Heavy rain boosts river levels across Southland",
+      "url": "https://www.rnz.co.nz/news/weather/3174277/heavy-rain-boosts-river-levels-across-southland",
+      "source": "RNZ",
+      "published": "2026-12-11T21:05:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Netflix wins U.S. broadcast rights to the 2030, 2034 Men's World Cups: reports",
+      "url": "https://www.cbc.ca/sports/soccer/netflix-wins-u-s-broadcast-rights-to-2030-and-2034-men-s-world-cups-reports-9.7458202?cmp=rss",
       "source": "CBC World",
-      "published": "2026-12-11T20:51:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Firefighters contain South Wairarapa blaze",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3176040/firefighters-contain-south-wairarapa-blaze",
-      "source": "RNZ",
-      "published": "2026-12-11T20:48:25+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US stocks dip, Nvidia falls below price before CEO's return",
-      "url": "https://www.channelnewsasia.com/world/us-stocks-dip-nvidia-falls-below-price-ceos-return-6711361",
-      "source": "CNA",
-      "published": "2026-12-11T20:46:16+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Mother presumed murdered a year on from her disappearance",
-      "url": "https://www.abc.net.au/news/2026-12-12/trisha-graf-missing-for-one-year-presumed-murdered/107471338",
-      "source": "ABC Australia",
-      "published": "2026-12-11T20:44:27+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Crews to monitor site of extinguished Swannanoa wildfire",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3175874/crews-to-monitor-site-of-extinguished-swannanoa-wildfire",
-      "source": "RNZ",
-      "published": "2026-12-11T20:42:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Queensland braces for heatwaves, 'whack of humidity' for school holidays",
-      "url": "https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454",
-      "source": "ABC Australia",
-      "published": "2026-12-11T20:42:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Concern as brewery development proposal bypasses local voices",
-      "url": "https://www.abc.net.au/news/2026-12-12/last-st-brewery-development-plans-beechworth/107484092",
-      "source": "ABC Australia",
-      "published": "2026-12-11T20:27:45+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Multiple victims reported after shooting at Islamic Center in Wisconsin",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/milwaukee-islamic-center-shooting-updates-b3101410.html",
-      "source": "The Independent",
-      "published": "2026-12-11T20:25:33+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Thunderstorms forecast for northern North Island, heavy rain and gales elsewhere",
-      "url": "https://www.rnz.co.nz/news/weather/3174277/thunderstorms-forecast-for-northern-north-island-heavy-rain-and-gales-elsewhere",
-      "source": "RNZ",
-      "published": "2026-12-11T20:17:34+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US lashes out at Russia on Sudan, despite apparent alignment on UAE UN bid",
-      "url": "https://www.straitstimes.com/asia/us-lashes-out-at-russia-on-sudan-despite-apparent-alignment-on-uae-un-bid",
-      "source": "Straits Times",
-      "published": "2026-12-11T20:16:28+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Matildas to face champions Spain in tough World Cup opener",
-      "url": "https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214",
-      "source": "ABC Australia",
-      "published": "2026-12-11T20:15:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Three ex-UFC fighters charged with fixing fights in United States",
-      "url": "https://www.independent.co.uk/sport/ufc/james-krause-jeff-molina-darrick-minner-ufc-charged-b3101404.html",
-      "source": "The Independent",
-      "published": "2026-12-11T20:12:23+00:00",
+      "published": "2026-12-11T21:02:33+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -908,9 +903,9 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7066.03,
+      "price": 7066.17,
       "currency": "USD",
-      "change": 19.46,
+      "change": 19.6,
       "change_percent": 0.28,
       "name": "S&P 500"
     },
@@ -943,9 +938,9 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7066.03,
+        "price": 7066.17,
         "currency": "USD",
-        "change": 19.46,
+        "change": 19.6,
         "change_percent": 0.28,
         "name": "S&P 500"
       },
@@ -959,10 +954,10 @@
       },
       {
         "symbol": "^DJI",
-        "price": 48992.99,
+        "price": 48993.88,
         "currency": "USD",
-        "change": -155.6,
-        "change_percent": -0.32,
+        "change": -154.71,
+        "change_percent": -0.31,
         "name": "Dow Jones"
       },
       {
@@ -1001,26 +996,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3742.3,
+        "price": 3749.4,
         "currency": "USD",
-        "change": -3.5,
-        "change_percent": -0.09,
+        "change": 3.6,
+        "change_percent": 0.1,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.69,
+        "price": 43.83,
         "currency": "USD",
-        "change": -0.64,
-        "change_percent": -1.44,
+        "change": -0.49,
+        "change_percent": -1.11,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 82.87,
+        "price": 82.81,
         "currency": "USD",
-        "change": -5.3,
-        "change_percent": -6.01,
+        "change": -5.36,
+        "change_percent": -6.08,
         "name": "Brent Crude"
       },
       {
@@ -1028,7 +1023,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.15,
+        "change_percent": 0.19,
         "name": "EUR/USD"
       },
       {
@@ -1036,23 +1031,23 @@
         "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.02,
+        "change_percent": 0.07,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.37,
+        "price": 161.39,
         "currency": "JPY",
-        "change": -0.15,
-        "change_percent": -0.09,
+        "change": -0.14,
+        "change_percent": -0.08,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46387.71,
+        "price": 46672.28,
         "currency": "USD",
-        "change": -487.9,
-        "change_percent": -1.04,
+        "change": -203.33,
+        "change_percent": -0.43,
         "name": "Bitcoin"
       }
     ],
@@ -1223,22 +1218,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
-          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
-          "published": "2026-12-11T20:24:53+00:00",
-          "snippet": "US president says Russian leader to pause fighting after ‘productive’ phone call"
-        },
-        {
-          "title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
-          "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1",
-          "published": "2026-12-11T20:23:49+00:00",
-          "snippet": "Streaming company outbids Fox for Fifa’s tournaments in 2030 and 2034"
-        },
-        {
           "title": "US stocks recover after sell-off",
           "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-          "published": "2026-12-11T19:09:28+00:00",
+          "published": "2026-12-11T21:09:56+00:00",
           "snippet": "Wall Street indices gain as fall in oil price helps to halt tech-led decline"
+        },
+        {
+          "title": "Oil tumbles to four-month low over Iran peace hopes",
+          "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+          "published": "2026-12-11T21:04:24+00:00",
+          "snippet": "Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement"
+        },
+        {
+          "title": "Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors",
+          "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
+          "published": "2026-12-11T21:00:06+00:00",
+          "snippet": "Labour MPs and officials are nervous the plan is a ‘rush job’ put out before the Christmas break"
         }
       ]
     },
@@ -1348,36 +1343,43 @@
       {
         "title": "IBM banning communications about HashiCorp incident",
         "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-        "score": 37,
+        "score": 80,
         "source": "Hacker News",
         "published": "2026-12-11T20:17:24+00:00"
+      },
+      {
+        "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+        "url": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+        "score": 19,
+        "source": "Hacker News",
+        "published": "2026-12-11T19:56:12+00:00"
       },
       {
         "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
         "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
         "comments_url": "https://lobste.rs/s/vsqorr/risc_v_isa_manuals_ratified_as_iso_iec",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-11T19:32:09.935000+00:00"
       },
       {
         "title": "GPT-6.3 Astra",
         "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "score": 607,
+        "score": 689,
         "source": "Hacker News",
         "published": "2026-12-11T18:57:48+00:00"
       },
       {
         "title": "Jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "score": 141,
+        "score": 162,
         "source": "Hacker News",
         "published": "2026-12-11T18:53:40+00:00"
       },
       {
         "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
         "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-        "score": 36,
+        "score": 43,
         "source": "Hacker News",
         "published": "2026-12-11T18:23:01+00:00"
       },
@@ -1385,42 +1387,42 @@
         "title": "jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
         "comments_url": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative",
-        "score": 39,
+        "score": 43,
         "source": "Lobste.rs",
         "published": "2026-12-11T18:09:58.861000+00:00"
       },
       {
         "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
         "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-        "score": 212,
+        "score": 269,
         "source": "Hacker News",
         "published": "2026-12-11T18:09:45+00:00"
       },
       {
         "title": "Crush v1.0.0",
         "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-        "score": 93,
+        "score": 113,
         "source": "Hacker News",
         "published": "2026-12-11T18:05:42+00:00"
       },
       {
         "title": "Lean is cool, but have you heard of Dafny?",
         "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-        "score": 63,
+        "score": 76,
         "source": "Hacker News",
         "published": "2026-12-11T17:42:32+00:00"
       },
       {
         "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
         "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-        "score": 48,
+        "score": 52,
         "source": "Hacker News",
         "published": "2026-12-11T17:36:09+00:00"
       },
       {
         "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
         "url": "https://arxiv.org/abs/2509.24372",
-        "score": 115,
+        "score": 128,
         "source": "Hacker News",
         "published": "2026-12-11T17:12:56+00:00"
       },
@@ -1436,7 +1438,7 @@
         "title": "Sony's Camera BootROM Backdoor",
         "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
         "comments_url": "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-11T16:46:39.459000+00:00"
       },
@@ -1447,14 +1449,6 @@
         "score": 9,
         "source": "Lobste.rs",
         "published": "2026-12-11T14:35:35.825000+00:00"
-      },
-      {
-        "title": "Simple Self-Sovereign OpenBadges (V2)",
-        "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
-        "comments_url": "https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2",
-        "score": 4,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T13:42:37.940000+00:00"
       }
     ],
     "reddit": [

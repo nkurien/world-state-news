@@ -1,153 +1,187 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-11T12:30:56.106251+00:00",
+  "last_updated": "2026-12-11T13:01:05.093308+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 356
+      "ms": 2070
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 172
+      "ms": 231
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 303
+      "ms": 271
     },
     "BBC News": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 395
+      "ms": 331
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 232
+      "ms": 358
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 325
+      "ms": 230
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 131
+      "ms": 1917
     },
     "El País": {
       "ok": true,
       "count": 57,
       "error": null,
-      "ms": 289
+      "ms": 367
     },
     "Euronews": {
       "ok": true,
-      "count": 43,
+      "count": 44,
       "error": null,
-      "ms": 143
+      "ms": 181
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 252
+      "ms": 134
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 664
+      "ms": 299
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 214
+      "ms": 315
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 182
+      "ms": 197
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 140
+      "ms": 176
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 236
+      "ms": 402
     },
     "RNZ": {
       "ok": true,
       "count": 51,
       "error": null,
-      "ms": 479
+      "ms": 338
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 557
+      "ms": 609
     },
     "Semafor": {
       "ok": true,
-      "count": 288,
+      "count": 290,
       "error": null,
-      "ms": 457
+      "ms": 582
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 624
+      "ms": 474
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 294
+      "ms": 345
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3246
+      "ms": 3221
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 142
+      "ms": 165
     },
     "The Independent": {
       "ok": true,
       "count": 76,
       "error": null,
-      "ms": 176
+      "ms": 130
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 122
+      "ms": 236
     }
   },
   "breaking": [
+    {
+      "title": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
+      "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+      "source": "France24",
+      "published": "2026-12-11T10:04:47+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/11/gadi-eisenkot-becomes-israels-prime-minister-after-narrow-confidence-vote/",
+          "title": "Gadi Eisenkot becomes Israel’s prime minister after narrow confidence vote",
+          "published": "2026-12-11T08:51:29+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-netanyahu-israel-election-b3095209.html",
+          "title": "Netanyahu ousted as Eisenkot becomes Israel’s new prime minister",
+          "published": "2026-12-10T23:35:00+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683?cmp=rss",
+          "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
+          "published": "2026-12-10T20:25:45+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
+          "published": "2026-12-10T17:00:59+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
     {
       "title": "Nobel Peace laureate Navi Pillay receives prize in Oslo ceremony",
       "url": "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/",
@@ -177,76 +211,20 @@
       "consensus": 4.0
     },
     {
-      "title": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
-      "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
-      "source": "France24",
-      "published": "2026-12-11T10:04:47+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/11/gadi-eisenkot-becomes-israels-prime-minister-after-narrow-confidence-vote/",
-          "title": "Gadi Eisenkot becomes Israel’s prime minister after narrow confidence vote",
-          "published": "2026-12-11T08:51:29+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683?cmp=rss",
-          "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
-          "published": "2026-12-10T20:25:45+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
-          "published": "2026-12-10T17:00:59+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
-      "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T10:59:50+00:00",
-      "score": 3,
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-11T12:32:25+00:00",
+      "score": 2,
       "other_sources": [
         {
           "source": "ABC Australia",
           "url": "https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490",
           "title": "Punch the abandoned baby monkey dies, Japanese zoo says",
           "published": "2026-12-11T10:24:47+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
-          "title": "Japan’s viral baby monkey Punch dies",
-          "published": "2026-12-11T09:40:33+00:00"
         }
       ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
-      "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
-      "source": "Euronews",
-      "published": "2026-12-11T09:58:26+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856",
-          "title": "Japan deploys long-range missiles near Russia",
-          "published": "2026-12-11T06:24:19+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
-          "title": "Japan deploys third set of long-range missiles, this time near Russia",
-          "published": "2026-12-11T06:19:00+00:00"
-        }
-      ],
-      "consensus": 3.5
+      "consensus": 2.5
     },
     {
       "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
@@ -317,6 +295,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM",
+      "url": "https://www.thehindu.com/news/international/how-world-leaders-reacted-to-new-israel-pm-gadi-eisenkot-appointment/article71802969.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T12:17:22+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-israel-new-prime-minister-eisenkot-world-leaders-6709056",
+          "title": "Trump congratulates Israel's new PM Eisenkot as other world leaders react",
+          "published": "2026-12-11T02:35:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     }
   ],
   "world": [
@@ -343,6 +337,28 @@
       "consensus": 4.0
     },
     {
+      "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
+      "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+      "source": "Euronews",
+      "published": "2026-12-11T09:58:26+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856",
+          "title": "Japan deploys long-range missiles near Russia",
+          "published": "2026-12-11T06:24:19+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
+          "title": "Japan deploys third set of long-range missiles, this time near Russia",
+          "published": "2026-12-11T06:19:00+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Who is Time Person of The Year Dario Amodei?",
       "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -363,22 +379,6 @@
         }
       ],
       "consensus": 3.5
-    },
-    {
-      "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
-      "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T08:52:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
-          "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
-          "published": "2026-12-10T20:54:44+00:00"
-        }
-      ],
-      "consensus": 2.5
     },
     {
       "title": "World leaders welcome Gadi Eisenkot’s election as Israel’s new prime minister",
@@ -605,6 +605,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+      "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T10:59:50+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+          "title": "Japan’s viral baby monkey Punch dies",
+          "published": "2026-12-11T09:40:33+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Maldives hit by cyclone for first time in 150 years",
       "url": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
       "source": "The Hindu",
@@ -632,22 +648,6 @@
           "url": "https://www.thehindu.com/news/international/trump-says-will-extend-china-trade-truce/article71801264.ece",
           "title": "Trump says will extend China trade truce",
           "published": "2026-12-10T17:42:50+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Australian PM to meet AI CEOs as cyberattack surge threatens economy",
-      "url": "https://www.straitstimes.com/asia/australianz/australia-pm-to-meet-ai-ceos-as-cyberattack-surge-threatens-economy",
-      "source": "Straits Times",
-      "published": "2026-12-11T06:56:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931",
-          "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
-          "published": "2026-12-10T21:45:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -829,82 +829,82 @@
       "consensus": 1.5
     },
     {
-      "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-      "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+      "title": "Chinese social media hits out at Barack Obama over silence on Jacky Liang’s killing",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
       "source": "SCMP",
-      "published": "2026-12-11T12:30:11+00:00",
+      "published": "2026-12-11T13:00:13+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Europe’s ineffective China policy may slip out of Brussels’ hands altogether",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3377472/europes-ineffective-china-policy-may-slip-out-brussels-hands-altogether",
+      "title": "Who wins a place on China’s C929? For Comac, supplier quality beats origin",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377695/who-wins-place-chinas-c929-comac-supplier-quality-beats-origin",
       "source": "SCMP",
-      "published": "2026-12-11T12:30:08+00:00",
+      "published": "2026-12-11T13:00:10+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Michoacán and Mexico’s 20-year war",
-      "url": "https://english.elpais.com/international/2026-12-11/michoacan-and-mexicos-20-year-war.html",
-      "source": "El País",
-      "published": "2026-12-11T12:15:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Rise of Eisenkot, Israel’s first Mizrahi premier, not an ‘Obama moment’",
-      "url": "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T12:07:58+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-11T12:07:21+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Kyiv opera hopes for ‘fairytale ending’ with Christmas ballet after deadly strike",
-      "url": "https://www.rfi.fr/en/international/20261211-kyiv-opera-hopes-for-fairytale-ending-with-christmas-ballet-after-deadly-strike",
-      "source": "RFI English",
-      "published": "2026-12-11T12:05:33+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Secret Maduro raid details emerge in court as commander slams Polymarket-betting soldier",
-      "url": "https://www.independent.co.uk/news/world/americas/vandyke-maduro-polymarket-army-trial-b3101082.html",
-      "source": "The Independent",
-      "published": "2026-12-11T12:02:58+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Home still freezing even with the heating on? Here’s what to do",
-      "url": "https://www.independent.co.uk/life-style/keep-warm-home-heating-cold-weather-b3101067.html",
-      "source": "The Independent",
-      "published": "2026-12-11T11:59:22+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Penang Umno orders sole state exco to resign immediately after Pakatan drops other appointments",
-      "url": "https://www.straitstimes.com/asia/se-asia/penang-umno-orders-sole-state-exco-to-resign-immediately-after-pakatan-drops-other-appointments",
+      "title": "Japan sets $410 billion defence plan as US presses allies for more",
+      "url": "https://www.straitstimes.com/asia/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more",
       "source": "Straits Times",
-      "published": "2026-12-11T11:56:00+00:00",
+      "published": "2026-12-11T12:58:05+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Putin vows to continue Ukraine war",
+      "url": "https://www.semafor.com/article/12/11/2026/putin-vows-to-continue-ukraine-war",
+      "source": "Semafor",
+      "published": "2026-12-11T12:51:24+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Chasing the crown: The Philippines' beauty pageant obsession",
+      "url": "https://www.france24.com/en/tv-shows/reporters/20261211-chasing-the-crown-the-philippines-beauty-pageant-obsession",
+      "source": "France24",
+      "published": "2026-12-11T12:51:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Israel sees chance of a US reset with new PM",
+      "url": "https://www.semafor.com/article/12/11/2026/israel-sees-chance-for-a-us-reset-following-ousting-of-netanyahu",
+      "source": "Semafor",
+      "published": "2026-12-11T12:49:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "‘Free Palestine’: Gaming award winner calls for Xbox boycott",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T12:49:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "South Africa courts US with mining concessions",
+      "url": "https://www.semafor.com/article/12/11/2026/south-africa-courts-us-with-mining-concessions",
+      "source": "Semafor",
+      "published": "2026-12-11T12:47:46+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Angola’s ruling party picks Homem to succeed Lourenço",
+      "url": "https://www.semafor.com/article/12/11/2026/angolas-ruling-party-picks-homem-to-succeed-loureno",
+      "source": "Semafor",
+      "published": "2026-12-11T12:47:39+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -921,10 +921,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 136.6,
+      "price": 136.24,
       "currency": "GBP",
-      "change": -1.26,
-      "change_percent": -0.92,
+      "change": -1.62,
+      "change_percent": -1.18,
       "name": "FTSE All-World ETF"
     },
     {
@@ -937,10 +937,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 10775.57,
+      "price": 10762.94,
       "currency": "GBP",
-      "change": -101.75,
-      "change_percent": -0.94,
+      "change": -114.38,
+      "change_percent": -1.05,
       "name": "FTSE 100"
     }
   ],
@@ -956,10 +956,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 10775.57,
+        "price": 10762.94,
         "currency": "GBP",
-        "change": -101.75,
-        "change_percent": -0.94,
+        "change": -114.38,
+        "change_percent": -1.05,
         "name": "FTSE 100"
       },
       {
@@ -988,44 +988,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25230.66,
+        "price": 25138.41,
         "currency": "EUR",
-        "change": -374.39,
-        "change_percent": -1.46,
+        "change": -466.64,
+        "change_percent": -1.82,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8176.16,
+        "price": 8159.32,
         "currency": "EUR",
-        "change": -84.65,
-        "change_percent": -1.02,
+        "change": -101.49,
+        "change_percent": -1.23,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3752.7,
+        "price": 3744.2,
         "currency": "USD",
-        "change": 6.9,
-        "change_percent": 0.18,
+        "change": -1.6,
+        "change_percent": -0.04,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 44.33,
+        "price": 44.05,
         "currency": "USD",
-        "change": 0.0,
-        "change_percent": 0.0,
+        "change": -0.27,
+        "change_percent": -0.62,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 83.22,
+        "price": 83.75,
         "currency": "USD",
-        "change": -4.95,
-        "change_percent": -5.61,
+        "change": -4.42,
+        "change_percent": -5.01,
         "name": "Brent Crude"
       },
       {
@@ -1033,31 +1033,31 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.01,
-        "change_percent": 0.55,
+        "change_percent": 0.58,
         "name": "EUR/USD"
       },
       {
         "symbol": "GBPUSD=X",
         "price": 1.3,
         "currency": "USD",
-        "change": 0.0,
-        "change_percent": 0.36,
+        "change": 0.01,
+        "change_percent": 0.41,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.13,
+        "price": 161.21,
         "currency": "JPY",
-        "change": -0.39,
-        "change_percent": -0.24,
+        "change": -0.32,
+        "change_percent": -0.2,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46776.26,
+        "price": 46653.46,
         "currency": "USD",
-        "change": -99.35,
-        "change_percent": -0.21,
+        "change": -222.15,
+        "change_percent": -0.47,
         "name": "Bitcoin"
       }
     ],
@@ -1152,6 +1152,12 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "Quiz of The Week: 5-11 December",
+          "url": "https://theweek.com/puzzles/quiz-of-the-week-5-11-december",
+          "published": "2026-12-11T12:47:46+00:00",
+          "snippet": "Have you been paying attention to The Week’s news?"
+        },
+        {
           "title": "The week’s best photos",
           "url": "https://theweek.com/photos/the-weeks-best-photos-december-11-2026",
           "published": "2026-12-11T09:00:00+00:00",
@@ -1162,12 +1168,6 @@
           "url": "https://theweek.com/culture-life/tv-radio/dolly-aldertons-bold-reimagining-of-pride-and-prejudice",
           "published": "2026-12-11T06:00:00+00:00",
           "snippet": "Emma Corrin is ‘witty and flint-edged’ as Elizabeth in Netflix adaptation"
-        },
-        {
-          "title": "How will always-on stock trading change the economy?",
-          "url": "https://theweek.com/business/economy/how-will-always-on-stock-trading-change-the-economy",
-          "published": "2026-12-10T20:52:26+00:00",
-          "snippet": "Asian traders could get a jump on US investors with new Wall Street schedule"
         }
       ]
     },
@@ -1228,22 +1228,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "FirstFT: Investors bet against ‘the house’",
-          "url": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
-          "published": "2026-12-11T10:59:59+00:00",
-          "snippet": "Also in today’s newsletter: Eisenkot ousts Netanyahu and Nvidia’s ‘significant’ change to its business model"
+          "title": "Tech stocks stabilise after sharp sell-off",
+          "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+          "published": "2026-12-11T12:43:56+00:00",
+          "snippet": "Wall Street set to open slightly higher after prospect of higher rates sparks latest bout of concern over AI trade"
         },
         {
-          "title": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
-          "url": "https://www.ft.com/content/3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70?syn-25a6b1a6=1",
-          "published": "2026-12-11T10:53:52+00:00",
-          "snippet": "Ambassador Roelf Meyer offers Washington sweeping mineral concessions and up to $31bn worth of LNG purchases"
+          "title": "Amphibious homes: the quest to help bolster flood resilience",
+          "url": "https://www.ft.com/content/ba78efc2-21b4-4035-80ed-016a1828116b",
+          "published": "2026-12-11T12:00:02+00:00",
+          "snippet": "As governments grapple with the effects of a more volatile climate, architects are exploring how to reset our relationship with water, creating test-bed homes..."
         },
         {
-          "title": "Ukraine’s central bank governor resigns over tensions with Zelenskyy",
-          "url": "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
-          "published": "2026-12-11T10:38:56+00:00",
-          "snippet": "An analysis by the National Bank of Ukraine found evidence of increasing online attacks against Andriy Pyshnyi"
+          "title": "Young people embrace powers of attorney after Covid mortality shock",
+          "url": "https://www.ft.com/content/156983bd-8e49-4594-a932-b26086b30e91?syn-25a6b1a6=1",
+          "published": "2026-12-11T12:00:02+00:00",
+          "snippet": "Greater awareness of caring responsibilities and easier digital access have driven a boom in LPA applications"
         }
       ]
     },
@@ -1252,6 +1252,12 @@
       "name": "The Atlantic",
       "column": "global",
       "entries": [
+        {
+          "title": "Hopeful Images of 2026",
+          "url": "https://www.theatlantic.com/photography/2026/12/hopeful-images-2026/689724/?utm_source=feed",
+          "published": "2026-12-11T12:30:00+00:00",
+          "snippet": "Photos from the past year featuring some of the abundant joy and kindness present in the world around us—expressions of love and compassion, volunteers at..."
+        },
         {
           "title": "19 Years Old and Suddenly In Charge",
           "url": "https://www.theatlantic.com/politics/2026/12/sebastian-matta-teenager-arizona-clerk/689598/?utm_source=feed",
@@ -1263,12 +1269,6 @@
           "url": "https://www.theatlantic.com/culture/2026/12/best-albums-2026/689458/?utm_source=feed",
           "published": "2026-12-11T12:00:00+00:00",
           "snippet": "The artists behind this year’s most memorable records stared down a changing world—and sometimes changed it themselves."
-        },
-        {
-          "title": "Trump Lambastes the Declaration of Independence",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/trump-fbi-commencement-men-created-equal/689752/?utm_source=feed",
-          "published": "2026-12-11T00:28:00+00:00",
-          "snippet": "At an FBI ceremony today, the president fundamentally rejected a central tenet of America’s founding."
         }
       ]
     },
@@ -1351,109 +1351,116 @@
   "web": {
     "tech": [
       {
-        "title": "The Tragedy of Emmanuel Macron",
-        "url": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
-        "score": 3,
+        "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+        "url": "https://storage.googleapis.com/gweb-research2023-media/pubtools/1051914.pdf",
+        "comments_url": "https://lobste.rs/s/6bpe1c/why_agentic_coding_feels_more_draining",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T12:58:27.688000+00:00"
+      },
+      {
+        "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+        "score": 50,
         "source": "Hacker News",
-        "published": "2026-12-11T12:11:22+00:00"
+        "published": "2026-12-11T12:28:05+00:00"
+      },
+      {
+        "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+        "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+        "score": 8,
+        "source": "Hacker News",
+        "published": "2026-12-11T12:16:48+00:00"
+      },
+      {
+        "title": "Servo 0.9.0 (or November in Servo)",
+        "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+        "comments_url": "https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo",
+        "score": 5,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T11:58:35.709000+00:00"
       },
       {
         "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
         "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-        "score": 102,
+        "score": 121,
         "source": "Hacker News",
         "published": "2026-12-11T09:42:28+00:00"
       },
       {
         "title": "Anthropic claims that their internal model can improve itself",
         "url": "https://www.anthropic.com/news/risk-report-updates",
-        "score": 21,
+        "score": 47,
         "source": "Hacker News",
         "published": "2026-12-11T09:13:04+00:00"
       },
       {
         "title": "OpenFace – a permanent archive for open-source AI models",
         "url": "https://openface.co/",
-        "score": 30,
+        "score": 53,
         "source": "Hacker News",
         "published": "2026-12-11T08:57:01+00:00"
       },
       {
+        "title": "1.111B Class .xyz domains",
+        "url": "https://gowtham.dev/blog/1-111-class.html",
+        "comments_url": "https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains",
+        "score": 13,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T08:36:33.973000+00:00"
+      },
+      {
+        "title": "Update on the May 2026 GitHub security incident",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "comments_url": "https://lobste.rs/s/myzano/update_on_may_2026_github_security",
+        "score": 4,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T08:28:11.383000+00:00"
+      },
+      {
         "title": "Compromising Global Passport, Visa and Immigration Systems",
         "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-        "score": 103,
+        "score": 140,
         "source": "Hacker News",
         "published": "2026-12-11T08:17:03+00:00"
       },
       {
-        "title": "How to Make Real Pixel Art Games with AI",
-        "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-        "score": 173,
-        "source": "Hacker News",
-        "published": "2026-12-11T06:19:26+00:00"
+        "title": "Breaking HDCP 2.x - Keys in the Firmware",
+        "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "comments_url": "https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware",
+        "score": 6,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T06:28:21.403000+00:00"
       },
       {
         "title": "Is your son an open source AI hacker?",
         "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-        "score": 587,
+        "score": 626,
         "source": "Hacker News",
         "published": "2026-12-11T05:00:21+00:00"
       },
       {
+        "title": "GitLab Pushes a Prompt Injection to Every Instance",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "comments_url": "https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every",
+        "score": 25,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T04:04:41.922000+00:00"
+      },
+      {
+        "title": "WASM Font Shaper Performance",
+        "url": "https://simoncozens.github.io/wasm-performance/",
+        "comments_url": "https://lobste.rs/s/dc06vm/wasm_font_shaper_performance",
+        "score": 5,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T02:13:12.970000+00:00"
+      },
+      {
         "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
         "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-        "score": 280,
+        "score": 301,
         "source": "Hacker News",
         "published": "2026-12-11T01:58:35+00:00"
-      },
-      {
-        "title": "Pretraining data can play a large role in misalignment",
-        "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-        "score": 198,
-        "source": "Hacker News",
-        "published": "2026-12-11T01:42:06+00:00"
-      },
-      {
-        "title": "Bring back netbooks please",
-        "url": "https://jetgirl.art/bring-back-netbooks-please/",
-        "score": 463,
-        "source": "Hacker News",
-        "published": "2026-12-10T20:48:43+00:00"
-      },
-      {
-        "title": "GitLab pushes a prompt injection to every instance",
-        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-        "score": 679,
-        "source": "Hacker News",
-        "published": "2026-12-10T20:13:06+00:00"
-      },
-      {
-        "title": "Attention really is all you need",
-        "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-        "score": 655,
-        "source": "Hacker News",
-        "published": "2026-12-10T20:01:47+00:00"
-      },
-      {
-        "title": "Evangelion UI",
-        "url": "https://www.ff.bio/ui/evangelion",
-        "score": 823,
-        "source": "Hacker News",
-        "published": "2026-12-10T18:28:53+00:00"
-      },
-      {
-        "title": "DeepSeek weighs $250B IPO, filing by February",
-        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-        "score": 162,
-        "source": "Hacker News",
-        "published": "2026-12-10T11:40:19+00:00"
-      },
-      {
-        "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-        "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
-        "score": 24,
-        "source": "Hacker News",
-        "published": "2026-12-07T19:03:04+00:00"
       }
     ],
     "reddit": [

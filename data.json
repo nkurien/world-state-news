@@ -1,36 +1,36 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-11T04:30:55.232789+00:00",
+  "last_updated": "2026-12-11T05:01:04.769258+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 296
+      "ms": 558
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 341
+      "ms": 698
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 272
+      "ms": 246
     },
     "BBC News": {
       "ok": true,
       "count": 36,
       "error": null,
-      "ms": 537
+      "ms": 77
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 288
+      "ms": 94
     },
     "CNA": {
       "ok": true,
@@ -42,109 +42,109 @@
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 673
+      "ms": 632
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 483
+      "ms": 396
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 184
+      "ms": 206
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 165
+      "ms": 112
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 885
+      "ms": 668
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 233
+      "ms": 396
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 226
+      "ms": 223
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 150
+      "ms": 317
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 326
+      "ms": 235
     },
     "RNZ": {
       "ok": true,
-      "count": 49,
+      "count": 50,
       "error": null,
-      "ms": 397
+      "ms": 489
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 654
+      "ms": 905
     },
     "Semafor": {
       "ok": true,
       "count": 285,
       "error": null,
-      "ms": 691
+      "ms": 923
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 618
+      "ms": 761
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 411
+      "ms": 281
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3183
+      "ms": 3060
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 270
+      "ms": 523
     },
     "The Independent": {
       "ok": true,
-      "count": 80,
+      "count": 78,
       "error": null,
-      "ms": 219
+      "ms": 185
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 229
+      "ms": 526
     }
   },
   "breaking": [
@@ -177,6 +177,34 @@
       "consensus": 5.0
     },
     {
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-11T04:44:15+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece",
+          "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
+          "published": "2026-12-10T17:46:44+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/dario-amodei-time-magazine-anthropic-person-year-ai-6708571",
+          "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
+          "published": "2026-12-10T17:40:52+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/times-person-of-the-year-dario-amodei-anthropic-b3100397.html",
+          "title": "Anthropic CEO Dario Amodei named Time’s 2026 Person of the Year",
+          "published": "2026-12-10T15:16:05+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
       "title": "Thai PM Anutin wins no-confidence vote in parliament over corruption",
       "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption",
       "source": "SCMP",
@@ -199,28 +227,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
-      "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T01:45:11+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
-          "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
-          "published": "2026-12-10T20:54:44+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
-          "published": "2026-12-10T17:00:59+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -232,6 +238,54 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
           "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
           "published": "2026-12-11T01:19:48+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Canada to launch foreign intel service, Carney says",
+      "url": "https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/",
+      "source": "Japan Times",
+      "published": "2026-12-11T04:19:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "published": "2026-12-10T18:01:01+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+      "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T02:23:25+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
+          "title": "Salman Rushdie attacker gets 10 more years in US prison on terror charges",
+          "published": "2026-12-10T19:53:36+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+      "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T02:20:26+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+          "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+          "published": "2026-12-10T22:15:25+00:00"
         }
       ],
       "consensus": 2.5
@@ -251,54 +305,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
-      "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T01:34:40+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china",
-          "title": "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China",
-          "published": "2026-12-11T01:14:34+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Australia says cyber threats ‘accelerated’ by AI after major hacks",
-      "url": "https://www.straitstimes.com/asia/australianz/australia-says-cyber-threats-accelerated-by-ai-after-major-hacks",
-      "source": "Straits Times",
-      "published": "2026-12-11T03:20:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/australia-cybersecurity-attacks-threats-ai-6709406",
-          "title": "Australia warns cybersecurity threats 'accelerated' by AI",
-          "published": "2026-12-11T03:01:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "DeepSeek weighs $250 billion IPO valuation, sources say",
-      "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/",
-      "source": "Japan Times",
-      "published": "2026-12-11T02:12:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say",
-          "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February, sources say",
-          "published": "2026-12-10T09:57:00+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
@@ -371,34 +377,6 @@
       "consensus": 5.5
     },
     {
-      "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-      "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-10T22:04:32+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/10/pix-of-the-day-10th-december-2026-nobel-peace-prize-winner-navi-pillay-defends-icc/",
-          "title": "Pix of the Day, 10th December 2026: Nobel Peace Prize winner Navi Pillay defends ICC",
-          "published": "2026-12-10T16:07:38+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions",
-          "title": "Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
-          "published": "2026-12-10T13:45:32+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece",
-          "title": "Navanethem ‘Navi’ Pillay: 5 facts about 2026 Nobel Peace Prize winner",
-          "published": "2026-12-10T07:16:20+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
       "title": "Bye bye, American Pie: Singer Don McLean has died",
       "url": "https://www.channelnewsasia.com/lifestyle/entertainment/don-mclean-american-pie-vincent-dead-6709076",
       "source": "CNA",
@@ -416,6 +394,28 @@
           "url": "https://www.rnz.co.nz/life/music/american-pie-singer-don-mclean-has-died-aged-81",
           "title": "'American Pie' singer Don McLean dies at age 81",
           "published": "2026-12-10T21:54:57+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+      "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-10T22:04:32+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/10/pix-of-the-day-10th-december-2026-nobel-peace-prize-winner-navi-pillay-defends-icc/",
+          "title": "Pix of the Day, 10th December 2026: Nobel Peace Prize winner Navi Pillay defends ICC",
+          "published": "2026-12-10T16:07:38+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions",
+          "title": "Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
+          "published": "2026-12-10T13:45:32+00:00"
         }
       ],
       "consensus": 4.0
@@ -471,23 +471,23 @@
       "consensus": 4.0
     },
     {
-      "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
-      "url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece",
+      "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
+      "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
       "source": "The Hindu",
-      "published": "2026-12-10T17:46:44+00:00",
+      "published": "2026-12-11T01:45:11+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/dario-amodei-time-magazine-anthropic-person-year-ai-6708571",
-          "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
-          "published": "2026-12-10T17:40:52+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+          "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+          "published": "2026-12-10T20:54:44+00:00"
         },
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/times-person-of-the-year-dario-amodei-anthropic-b3100397.html",
-          "title": "Anthropic CEO Dario Amodei named Time’s 2026 Person of the Year",
-          "published": "2026-12-10T15:16:05+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
+          "published": "2026-12-10T17:00:59+00:00"
         }
       ],
       "consensus": 3.5
@@ -581,17 +581,17 @@
       "consensus": 3.0
     },
     {
-      "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
-      "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T02:20:26+00:00",
+      "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T01:34:40+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "France24",
-          "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
-          "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-          "published": "2026-12-10T22:15:25+00:00"
+          "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china",
+          "title": "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China",
+          "published": "2026-12-11T01:14:34+00:00"
         }
       ],
       "consensus": 2.5
@@ -661,22 +661,6 @@
       "consensus": 2.5
     },
     {
-      "title": "In a first, Canada has secretly launched its own overseas spy service, Carney says",
-      "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
-      "source": "SCMP",
-      "published": "2026-12-10T21:37:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-          "published": "2026-12-10T18:01:01+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Sindarov beats Gukesh to become world chess champion",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
       "source": "Al Jazeera",
@@ -688,22 +672,6 @@
           "url": "https://www.channelnewsasia.com/world/uzbekistan-sindarov-win-world-chess-title-6708731",
           "title": "Uzbekistan’s Sindarov beats Gukesh to win world chess title",
           "published": "2026-12-10T19:30:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Salman Rushdie attacker sentenced to additional 10 years in federal prison",
-      "url": "https://www.cbc.ca/news/world/salman-rushdie-hadi-matar-sentence-federal-prison-9.7456279?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-10T20:19:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
-          "title": "Salman Rushdie’s attacker sentenced to 10 years in federal prison over author’s stabbing",
-          "published": "2026-12-10T19:53:36+00:00"
         }
       ],
       "consensus": 2.5
@@ -811,6 +779,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+      "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
+      "source": "The Hindu",
+      "published": "2026-12-10T11:32:47+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+          "published": "2026-12-10T06:44:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
       "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -859,38 +843,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Colombia president says he was target in attack which killed one person",
-      "url": "https://www.channelnewsasia.com/world/colombia-president-says-target-drone-attack-6660026",
-      "source": "CNA",
-      "published": "2026-12-10T05:58:21+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Colombia president says he was targeted by drone strike",
-          "published": "2026-12-10T04:04:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Australia marks first year of world-first teen social media ban with mixed results",
-      "url": "https://www.straitstimes.com/asia/australia-marks-first-year-of-world-first-teen-social-media-ban-with-mixed-results",
-      "source": "Straits Times",
-      "published": "2026-12-10T04:45:33+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-          "title": "Has Australia's under-16s social media ban worked, one year on?",
-          "published": "2026-12-09T23:09:13+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "France confirms plans to build eight new nuclear reactors at four sites",
       "url": "https://www.rfi.fr/en/france/20261209-france-confirms-plans-to-build-eight-new-nuclear-reactors-at-four-sites",
       "source": "RFI English",
@@ -905,6 +857,54 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Maldives hit by cyclone for first time in 150 years",
+      "url": "https://www.straitstimes.com/asia/south-asia/maldives-hit-by-cyclone-for-first-time-in-150-years",
+      "source": "Straits Times",
+      "published": "2026-12-11T04:30:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/maldives-hit-cyclone-first-time-in-150-years-6709556",
+          "title": "Maldives hit by cyclone for first time in 150 years",
+          "published": "2026-12-11T04:16:32+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Australia says cyber threats ‘accelerated’ by AI after major hacks",
+      "url": "https://www.straitstimes.com/asia/australianz/australia-says-cyber-threats-accelerated-by-ai-after-major-hacks",
+      "source": "Straits Times",
+      "published": "2026-12-11T03:20:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/australia-cybersecurity-attacks-threats-ai-6709406",
+          "title": "Australia warns cybersecurity threats 'accelerated' by AI",
+          "published": "2026-12-11T03:01:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "DeepSeek weighs $250 billion IPO valuation, sources say",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/",
+      "source": "Japan Times",
+      "published": "2026-12-11T02:12:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say",
+          "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February, sources say",
+          "published": "2026-12-10T09:57:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
@@ -1121,10 +1121,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 58023.18,
+        "price": 57924.23,
         "currency": "JPY",
-        "change": -1790.86,
-        "change_percent": -2.99,
+        "change": -1889.81,
+        "change_percent": -3.16,
         "name": "Nikkei 225"
       },
       {
@@ -1147,26 +1147,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3667.7,
+        "price": 3671.0,
         "currency": "USD",
-        "change": -78.1,
-        "change_percent": -2.09,
+        "change": -74.8,
+        "change_percent": -2.0,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.7,
+        "price": 42.73,
         "currency": "USD",
-        "change": -1.62,
-        "change_percent": -3.65,
+        "change": -1.59,
+        "change_percent": -3.59,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.11,
+        "price": 88.06,
         "currency": "USD",
-        "change": -2.07,
-        "change_percent": -2.3,
+        "change": -2.12,
+        "change_percent": -2.35,
         "name": "Brent Crude"
       },
       {
@@ -1174,7 +1174,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.02,
+        "change_percent": 0.07,
         "name": "EUR/USD"
       },
       {
@@ -1182,23 +1182,23 @@
         "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.06,
+        "change_percent": -0.04,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.69,
+        "price": 161.67,
         "currency": "JPY",
-        "change": 0.17,
-        "change_percent": 0.1,
+        "change": 0.15,
+        "change_percent": 0.09,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46944.93,
+        "price": 46796.64,
         "currency": "USD",
-        "change": 69.32,
-        "change_percent": 0.15,
+        "change": -78.97,
+        "change_percent": -0.17,
         "name": "Bitcoin"
       }
     ],
@@ -1369,6 +1369,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Air show marks ‘graduation party’ for China’s weapons technology",
+          "url": "https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1",
+          "published": "2026-12-11T04:48:08+00:00",
+          "snippet": "Event in Zhuhai features more than 3,000 pieces of largely military equipment covering land, sea and air combat"
+        },
+        {
           "title": "Asian markets tumble on fears of further US rate rises",
           "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
           "published": "2026-12-11T03:19:09+00:00",
@@ -1379,12 +1385,6 @@
           "url": "https://www.ft.com/content/bff76e92-00c7-475f-b9a0-81e00d390d21?syn-25a6b1a6=1",
           "published": "2026-12-11T02:20:10+00:00",
           "snippet": "Beijing’s plan to limit technology exports could drive up costs of wafer production"
-        },
-        {
-          "title": "Jensen Huang’s affair was a ‘counter-intelligence catastrophe’, lawmaker says",
-          "url": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
-          "published": "2026-12-11T01:35:55+00:00",
-          "snippet": "Top Democrat on the House intelligence committee joined criticism of Nvidia chief after hearings"
         }
       ]
     },
@@ -1492,109 +1492,115 @@
   "web": {
     "tech": [
       {
+        "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
+        "url": "https://seg6.space/underlay/",
+        "score": 4,
+        "source": "Hacker News",
+        "published": "2026-12-11T04:39:47+00:00"
+      },
+      {
+        "title": "GitLab Pushes a Prompt Injection to Every Instance",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "comments_url": "https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every",
+        "score": 4,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T04:04:41.922000+00:00"
+      },
+      {
         "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
         "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-        "score": 150,
+        "score": 219,
         "source": "Hacker News",
         "published": "2026-12-11T02:39:54+00:00"
       },
       {
-        "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-        "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
-        "score": 39,
-        "source": "Hacker News",
-        "published": "2026-12-11T01:58:35+00:00"
+        "title": "WASM Font Shaper Performance",
+        "url": "https://simoncozens.github.io/wasm-performance/",
+        "comments_url": "https://lobste.rs/s/dc06vm/wasm_font_shaper_performance",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T02:13:12.970000+00:00"
       },
       {
         "title": "Pretraining Data Can Play a Large Role in Misalignment",
         "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-        "score": 82,
+        "score": 97,
         "source": "Hacker News",
         "published": "2026-12-11T01:42:06+00:00"
       },
       {
+        "title": "Formal Methods Theater",
+        "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+        "comments_url": "https://lobste.rs/s/dzwut4/formal_methods_theater",
+        "score": 12,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T01:32:30.536000+00:00"
+      },
+      {
         "title": "Artex: AI autonomous penetration testing system",
         "url": "https://github.com/BaaRai/ARTEX",
-        "score": 70,
+        "score": 74,
         "source": "Hacker News",
         "published": "2026-12-11T00:31:36+00:00"
       },
       {
         "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
         "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-        "score": 106,
+        "score": 109,
         "source": "Hacker News",
         "published": "2026-12-10T23:32:35+00:00"
       },
       {
+        "title": "VAGUE Desktop Project",
+        "url": "https://vague-desktop.org/",
+        "comments_url": "https://lobste.rs/s/loe1wi/vague_desktop_project",
+        "score": 17,
+        "source": "Lobste.rs",
+        "published": "2026-12-10T21:43:13.803000+00:00"
+      },
+      {
+        "title": "A 10x faster Hebrew Date algorithm",
+        "url": "https://www.benjoffe.com/fast-hebrew-date",
+        "comments_url": "https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm",
+        "score": 22,
+        "source": "Lobste.rs",
+        "published": "2026-12-10T21:14:46.552000+00:00"
+      },
+      {
+        "title": "The More Dependencies, the Better",
+        "url": "https://home.expurple.me/posts/the-more-dependencies-the-better/",
+        "comments_url": "https://lobste.rs/s/6iac9q/more_dependencies_better",
+        "score": 4,
+        "source": "Lobste.rs",
+        "published": "2026-12-10T21:06:57.764000+00:00"
+      },
+      {
         "title": "Bring back netbooks please",
         "url": "https://jetgirl.art/bring-back-netbooks-please/",
-        "score": 263,
+        "score": 274,
         "source": "Hacker News",
         "published": "2026-12-10T20:48:43+00:00"
       },
       {
         "title": "Visualizing code helps a lot",
         "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-        "score": 183,
+        "score": 189,
         "source": "Hacker News",
         "published": "2026-12-10T20:24:57+00:00"
       },
       {
         "title": "GitLab pushes a prompt injection to every instance",
         "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-        "score": 495,
+        "score": 510,
         "source": "Hacker News",
         "published": "2026-12-10T20:13:06+00:00"
       },
       {
         "title": "Attention really is all you need",
         "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-        "score": 423,
+        "score": 436,
         "source": "Hacker News",
         "published": "2026-12-10T20:01:47+00:00"
-      },
-      {
-        "title": "Grafana introduces open-weight models for Observability",
-        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-        "score": 198,
-        "source": "Hacker News",
-        "published": "2026-12-10T19:37:37+00:00"
-      },
-      {
-        "title": "Evangelion UI",
-        "url": "https://www.ff.bio/ui/evangelion",
-        "score": 424,
-        "source": "Hacker News",
-        "published": "2026-12-10T18:28:53+00:00"
-      },
-      {
-        "title": "Gemini Transcribe 1",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-        "score": 451,
-        "source": "Hacker News",
-        "published": "2026-12-10T17:17:34+00:00"
-      },
-      {
-        "title": "Qwen-SVG",
-        "url": "https://github.com/QwenLM/Qwen-SVG",
-        "score": 684,
-        "source": "Hacker News",
-        "published": "2026-12-10T12:50:21+00:00"
-      },
-      {
-        "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-        "url": "https://thanosapollo.org/posts/romacs-intro/",
-        "score": 167,
-        "source": "Hacker News",
-        "published": "2026-12-09T14:48:54+00:00"
-      },
-      {
-        "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
-        "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
-        "score": 17,
-        "source": "Hacker News",
-        "published": "2026-12-09T10:58:22+00:00"
       }
     ],
     "reddit": [

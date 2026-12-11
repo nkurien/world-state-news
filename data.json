@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-11T19:30:54.928842+00:00",
+  "last_updated": "2026-12-11T20:01:17.761855+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 366
+      "ms": 274
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 172
+      "ms": 231
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 227
+      "ms": 285
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 239
+      "ms": 157
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 338
+      "ms": 277
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 306
+      "ms": 319
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 537
+      "ms": 237
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 250
+      "ms": 399
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3238
+      "ok": true,
+      "count": 43,
+      "error": null,
+      "ms": 43
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 193
+      "ms": 98
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 270
+      "ms": 495
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 178
+      "ms": 272
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 301
+      "ms": 99
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 2601
+      "ms": 505
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 168
+      "ms": 102
     },
     "RNZ": {
       "ok": true,
       "count": 53,
       "error": null,
-      "ms": 343
+      "ms": 201
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 523
+      "ms": 562
     },
     "Semafor": {
       "ok": true,
-      "count": 284,
+      "count": 285,
       "error": null,
-      "ms": 430
+      "ms": 530
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 529
+      "ms": 551
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 257
+      "ms": 210
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3262
+      "ms": 3105
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 173
+      "ms": 222
     },
     "The Independent": {
       "ok": true,
-      "count": 75,
+      "count": 74,
       "error": null,
-      "ms": 129
+      "ms": 410
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 156
+      "ms": 128
     }
   },
   "breaking": [
@@ -187,8 +187,14 @@
       "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
       "source": "The Hindu",
       "published": "2026-12-11T17:22:36+00:00",
-      "score": 4,
+      "score": 5,
       "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+          "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
+          "published": "2026-12-11T09:58:26+00:00"
+        },
         {
           "source": "SCMP",
           "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
@@ -206,6 +212,28 @@
           "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
           "title": "Japan deploys third set of long-range missiles, this time near Russia",
           "published": "2026-12-11T06:19:00+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
+    {
+      "title": "Ukraine-Russia war latest: Trump says Putin agrees to holiday ceasefire after Moscow kills 25 in strikes on Kyiv",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
+      "source": "The Independent",
+      "published": "2026-12-11T19:10:14+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+          "published": "2026-12-11T17:44:48+00:00"
+        },
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
+          "title": "Putin agrees to ceasefire, Trump says, after Russian strikes kill 29",
+          "published": "2026-12-11T17:31:46+00:00"
         }
       ],
       "consensus": 4.0
@@ -231,22 +259,6 @@
         }
       ],
       "consensus": 3.5
-    },
-    {
-      "title": "Ukraine-Russia war latest: Trump says Putin agrees to holiday ceasefire after Moscow kills 25 in strikes on Kyiv",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
-      "source": "The Independent",
-      "published": "2026-12-11T19:10:14+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
-          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
-          "published": "2026-12-11T17:44:48+00:00"
-        }
-      ],
-      "consensus": 2.5
     },
     {
       "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
@@ -297,20 +309,13 @@
       "consensus": 2.0
     },
     {
-      "title": "Ukrainian general among 4 dead in central Kyiv car blast",
-      "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-12-11T16:41:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
-          "title": "Car Blast in Kyiv Kills Ukrainian General",
-          "published": "2026-12-11T09:13:39+00:00"
-        }
-      ],
-      "consensus": 2.0
+      "title": "Herds of Special Interest: Months after sika were the second to be delegated, the HOSI scheme is proving controversial",
+      "url": "https://www.rnz.co.nz/news/environment/3174379/herds-of-special-interest-months-after-sika-were-the-second-to-be-delegated-the-hosi-scheme-is-proving-controversial",
+      "source": "RNZ",
+      "published": "2026-12-11T19:58:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "world": [
@@ -381,6 +386,28 @@
       "consensus": 3.5
     },
     {
+      "title": "Nobel Peace laureate Navi Pillay receives prize in Oslo ceremony",
+      "url": "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/",
+      "source": "Africanews",
+      "published": "2026-12-11T10:23:56+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+          "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+          "published": "2026-12-10T17:36:26+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
+          "title": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
+          "published": "2026-12-10T15:46:38+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
       "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
       "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -413,17 +440,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Nobel Peace laureate Navi Pillay receives prize in Oslo ceremony",
-      "url": "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/",
-      "source": "Africanews",
-      "published": "2026-12-11T10:23:56+00:00",
+      "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
+      "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T08:52:08+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
-          "title": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
-          "published": "2026-12-10T15:46:38+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
+          "published": "2026-12-10T17:00:59+00:00"
         }
       ],
       "consensus": 2.5
@@ -541,6 +568,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Ukrainian general among 4 dead in central Kyiv car blast",
+      "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-11T16:41:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
+          "title": "Car Blast in Kyiv Kills Ukrainian General",
+          "published": "2026-12-11T09:13:39+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Japan court orders government to pay damages over death of detained Sri Lankan",
       "url": "https://www.straitstimes.com/asia/east-asia/japan-court-orders-government-to-pay-damages-over-death-of-detained-sri-lankan",
       "source": "Straits Times",
@@ -600,22 +643,6 @@
           "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
           "title": "Japan’s viral baby monkey Punch dies",
           "published": "2026-12-11T09:40:33+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Maldives hit by cyclone for first time in 150 years",
-      "url": "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T10:13:16+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/asia/maldives-hit-cyclone-first-time-in-150-years-6709556",
-          "title": "Maldives hit by cyclone for first time in 150 years",
-          "published": "2026-12-11T04:16:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -685,10 +712,126 @@
       "consensus": 2.0
     },
     {
+      "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
+      "url": "http://www.africanews.com/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name/",
+      "source": "Africanews",
+      "published": "2026-12-11T17:17:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name",
+          "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
+          "published": "2026-12-11T17:17:28+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
+      "url": "http://www.africanews.com/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro/",
+      "source": "Africanews",
+      "published": "2026-12-11T13:23:33+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
+          "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
+          "published": "2026-12-11T13:23:23+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Ukraine: Four killed in car explosion in central Kyiv",
+      "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
+      "source": "Africanews",
+      "published": "2026-12-11T13:02:14+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
+          "title": "Ukraine: Four killed in car explosion in central Kyiv",
+          "published": "2026-12-11T13:02:05+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Norway: Hundreds march by torchlight to honour Nobel laureate Navi Pillay",
+      "url": "http://www.africanews.com/2026/12/11/norway-hundreds-march-by-torchlight-to-honour-nobel-laureate-navi-pillay/",
+      "source": "Africanews",
+      "published": "2026-12-11T08:00:19+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/11/norway-hundreds-march-by-torchlight-to-honour-nobel-laureate-navi-pillay",
+          "title": "Norway: Hundreds march by torchlight to honour Nobel laureate Navi Pillay",
+          "published": "2026-12-11T08:00:12+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Fresh earthquake sends residents into the streets of Venezuela's capital",
+      "url": "http://www.africanews.com/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital/",
+      "source": "Africanews",
+      "published": "2026-12-11T07:29:28+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital",
+          "title": "Fresh earthquake sends residents into the streets of Venezuela's capital",
+          "published": "2026-12-11T07:29:23+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Thunderstorms forecast for northern North Island, heavy rain and gales elsewhere",
+      "url": "https://www.rnz.co.nz/news/weather/3174277/thunderstorms-forecast-for-northern-north-island-heavy-rain-and-gales-elsewhere",
+      "source": "RNZ",
+      "published": "2026-12-11T19:46:28+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US voters want engagement with Beijing, not a war over Taiwan, new poll finds",
+      "url": "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds",
+      "source": "SCMP",
+      "published": "2026-12-11T19:39:46+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Gillibrand is going places — but even she doesn’t know where yet",
+      "url": "https://www.semafor.com/article/12/11/2026/gillibrand-is-going-places-but-even-she-doesnt-know-where-yet",
+      "source": "Semafor",
+      "published": "2026-12-11T19:37:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Regulator suspends learning centre for 'unacceptable risks' to children",
       "url": "https://www.abc.net.au/news/2026-12-12/little-scholars-academy-child-safety-risk-suspension/107483838",
       "source": "ABC Australia",
       "published": "2026-12-11T19:29:36+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T19:25:49+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -730,6 +873,15 @@
       "consensus": 1.0
     },
     {
+      "title": "UK's Burnham details 54 events with Man City figures after criticism of support for club's owners",
+      "url": "https://www.channelnewsasia.com/world/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301",
+      "source": "CNA",
+      "published": "2026-12-11T19:17:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "USA draw rivals Sweden at FIFA Women’s World Cup 2027",
       "url": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
       "source": "Al Jazeera",
@@ -746,114 +898,15 @@
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
-    },
-    {
-      "title": "How the home battery rebate is changing after the mid-year budget update",
-      "url": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366",
-      "source": "ABC Australia",
-      "published": "2026-12-11T19:11:21+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Jess Wilson's decision on the Suburban Rail Loop may be start of her legacy",
-      "url": "https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888",
-      "source": "ABC Australia",
-      "published": "2026-12-11T19:11:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "How rescue boards, shark kits saved lives during Bondi terror attack",
-      "url": "https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582",
-      "source": "ABC Australia",
-      "published": "2026-12-11T19:06:41+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "The $7 billion search for answers to Defence's drone problem",
-      "url": "https://www.abc.net.au/news/2026-12-12/lasers-rockets-machine-guns-part-of-defence-drone-strategy/107491056",
-      "source": "ABC Australia",
-      "published": "2026-12-11T19:03:11+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Hegseth rebuked by top court for punishing senator who told troops not to break the law",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/mark-kelly-pete-hegseth-dispute-troops-video-lawsuit-b3101308.html",
-      "source": "The Independent",
-      "published": "2026-12-11T19:02:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
-      "source": "SCMP",
-      "published": "2026-12-11T18:59:20+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Why do Australians get better floating home loan rates? - Ask Susan",
-      "url": "https://www.rnz.co.nz/news/personal-finance/3171359/why-do-australians-get-better-floating-home-loan-rates-ask-susan",
-      "source": "RNZ",
-      "published": "2026-12-11T18:57:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-11T18:56:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan",
-      "url": "https://www.independent.co.uk/news/world/americas/pakistan-interior-ministry-islamabad-balochistan-india-b3101383.html",
-      "source": "The Independent",
-      "published": "2026-12-11T18:55:38+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
-      "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T18:50:38+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
-      "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
-      "source": "France24",
-      "published": "2026-12-11T18:48:29+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7093.72,
+      "price": 7079.44,
       "currency": "USD",
-      "change": 47.15,
-      "change_percent": 0.67,
+      "change": 32.87,
+      "change_percent": 0.47,
       "name": "S&P 500"
     },
     {
@@ -866,10 +919,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 23627.43,
+      "price": 23593.94,
       "currency": "USD",
-      "change": 293.09,
-      "change_percent": 1.26,
+      "change": 259.6,
+      "change_percent": 1.11,
       "name": "NASDAQ Composite"
     },
     {
@@ -885,10 +938,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7093.72,
+        "price": 7079.44,
         "currency": "USD",
-        "change": 47.15,
-        "change_percent": 0.67,
+        "change": 32.87,
+        "change_percent": 0.47,
         "name": "S&P 500"
       },
       {
@@ -901,18 +954,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49187.37,
+        "price": 49142.76,
         "currency": "USD",
-        "change": 38.78,
-        "change_percent": 0.08,
+        "change": -5.83,
+        "change_percent": -0.01,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23627.43,
+        "price": 23593.94,
         "currency": "USD",
-        "change": 293.09,
-        "change_percent": 1.26,
+        "change": 259.6,
+        "change_percent": 1.11,
         "name": "NASDAQ Composite"
       },
       {
@@ -943,26 +996,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3743.5,
+        "price": 3744.1,
         "currency": "USD",
-        "change": -2.3,
-        "change_percent": -0.06,
+        "change": -1.7,
+        "change_percent": -0.05,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.72,
+        "price": 43.74,
         "currency": "USD",
-        "change": -0.61,
-        "change_percent": -1.37,
+        "change": -0.58,
+        "change_percent": -1.32,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 83.19,
+        "price": 82.95,
         "currency": "USD",
-        "change": -4.98,
-        "change_percent": -5.65,
+        "change": -5.22,
+        "change_percent": -5.92,
         "name": "Brent Crude"
       },
       {
@@ -970,7 +1023,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.15,
+        "change_percent": 0.16,
         "name": "EUR/USD"
       },
       {
@@ -978,81 +1031,81 @@
         "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.02,
+        "change_percent": 0.03,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.37,
+        "price": 161.4,
         "currency": "JPY",
-        "change": -0.16,
-        "change_percent": -0.1,
+        "change": -0.13,
+        "change_percent": -0.08,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46669.77,
+        "price": 46626.33,
         "currency": "USD",
-        "change": -205.84,
-        "change_percent": -0.44,
+        "change": -249.28,
+        "change_percent": -0.53,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 441.11,
+        "price": 440.43,
         "currency": "USD",
-        "change": -0.5,
-        "change_percent": -0.11,
+        "change": -1.17,
+        "change_percent": -0.26,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 341.15,
+        "price": 340.41,
         "currency": "USD",
-        "change": -0.28,
-        "change_percent": -0.08,
+        "change": -1.02,
+        "change_percent": -0.3,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 128.54,
+        "price": 128.32,
         "currency": "USD",
-        "change": 2.97,
-        "change_percent": 2.37,
+        "change": 2.75,
+        "change_percent": 2.19,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 267.76,
+        "price": 267.45,
         "currency": "USD",
-        "change": -4.22,
-        "change_percent": -1.55,
+        "change": -4.53,
+        "change_percent": -1.66,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 252.55,
+        "price": 252.26,
         "currency": "USD",
-        "change": 2.66,
-        "change_percent": 1.06,
+        "change": 2.37,
+        "change_percent": 0.95,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 350.66,
+        "price": 349.92,
         "currency": "USD",
-        "change": 2.79,
-        "change_percent": 0.8,
+        "change": 2.05,
+        "change_percent": 0.59,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 682.73,
+        "price": 681.96,
         "currency": "USD",
-        "change": 33.39,
-        "change_percent": 5.14,
+        "change": 32.62,
+        "change_percent": 5.02,
         "name": "Meta"
       }
     ]
@@ -1196,10 +1249,10 @@
           "snippet": "The conversation we need to have about AI"
         },
         {
-          "title": "The Kind of Travel That Unlocks the Past",
+          "title": "An Out-of-the-Box Kind of Travel",
           "url": "https://www.theatlantic.com/newsletters/2026/12/books-briefing-travel-unlocks-past-lampedusa-palermo/689756/?utm_source=feed",
           "published": "2026-12-11T17:55:00+00:00",
-          "snippet": "The pleasures of this sort of tourism suit lovers of literature."
+          "snippet": "This kind of tourism can unlock the past."
         },
         {
           "title": "Enormous Plasma Jets",
@@ -1288,30 +1341,38 @@
   "web": {
     "tech": [
       {
+        "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+        "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+        "comments_url": "https://lobste.rs/s/vsqorr/risc_v_isa_manuals_ratified_as_iso_iec",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T19:32:09.935000+00:00"
+      },
+      {
         "title": "GPT-6.3 Astra",
         "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "score": 257,
+        "score": 410,
         "source": "Hacker News",
         "published": "2026-12-11T18:57:48+00:00"
       },
       {
         "title": "Jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "score": 17,
+        "score": 75,
         "source": "Hacker News",
         "published": "2026-12-11T18:53:40+00:00"
       },
       {
         "title": "What insurance claims say about Waymo safety",
         "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-        "score": 26,
+        "score": 63,
         "source": "Hacker News",
         "published": "2026-12-11T18:51:46+00:00"
       },
       {
         "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
         "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-        "score": 12,
+        "score": 23,
         "source": "Hacker News",
         "published": "2026-12-11T18:23:01+00:00"
       },
@@ -1319,49 +1380,49 @@
         "title": "jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
         "comments_url": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative",
-        "score": 22,
+        "score": 33,
         "source": "Lobste.rs",
         "published": "2026-12-11T18:09:58.861000+00:00"
       },
       {
         "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
         "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-        "score": 50,
+        "score": 107,
         "source": "Hacker News",
         "published": "2026-12-11T18:09:45+00:00"
       },
       {
         "title": "Crush v1.0.0",
         "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-        "score": 46,
+        "score": 69,
         "source": "Hacker News",
         "published": "2026-12-11T18:05:42+00:00"
       },
       {
         "title": "Lean is cool, but have you heard of Dafny?",
         "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-        "score": 22,
+        "score": 41,
         "source": "Hacker News",
         "published": "2026-12-11T17:42:32+00:00"
       },
       {
         "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
         "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-        "score": 32,
+        "score": 36,
         "source": "Hacker News",
         "published": "2026-12-11T17:36:09+00:00"
       },
       {
         "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
         "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
-        "score": 240,
+        "score": 285,
         "source": "Hacker News",
         "published": "2026-12-11T17:16:55+00:00"
       },
       {
         "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
         "url": "https://arxiv.org/abs/2509.24372",
-        "score": 51,
+        "score": 70,
         "source": "Hacker News",
         "published": "2026-12-11T17:12:56+00:00"
       },
@@ -1369,7 +1430,7 @@
         "title": "A Statement from Cryptography Researchers",
         "url": "https://cryptography-letter.ai/",
         "comments_url": "https://lobste.rs/s/qtl2h5/statement_from_cryptography",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-11T17:05:35.950000+00:00"
       },
@@ -1388,14 +1449,6 @@
         "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-11T14:35:35.825000+00:00"
-      },
-      {
-        "title": "Simple Self-Sovereign OpenBadges (V2)",
-        "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
-        "comments_url": "https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2",
-        "score": 3,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T13:42:37.940000+00:00"
       }
     ],
     "reddit": [

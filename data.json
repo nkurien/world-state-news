@@ -1,159 +1,193 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-11T17:01:08.840157+00:00",
+  "last_updated": "2026-12-11T17:30:59.321263+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 443
+      "ms": 378
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 408
+      "ms": 154
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 243
+      "ms": 185
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 165
+      "ms": 269
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 395
+      "ms": 408
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 169
+      "ms": 260
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 580
+      "ms": 651
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 580
+      "ms": 225
     },
     "Euronews": {
       "ok": true,
-      "count": 44,
+      "count": 43,
       "error": null,
-      "ms": 60
+      "ms": 127
     },
     "France24": {
-      "ok": false,
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
-      "ms": 3249
+      "ok": true,
+      "count": 24,
+      "error": null,
+      "ms": 1205
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 569
+      "ms": 386
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 287
+      "ms": 244
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 143
+      "ms": 254
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 153
+      "ms": 435
     },
     "RFI English": {
       "ok": true,
-      "count": 21,
+      "count": 22,
       "error": null,
-      "ms": 210
+      "ms": 405
     },
     "RNZ": {
       "ok": true,
       "count": 52,
       "error": null,
-      "ms": 437
+      "ms": 112
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 698
+      "ms": 816
     },
     "Semafor": {
       "ok": true,
       "count": 284,
       "error": null,
-      "ms": 647
+      "ms": 405
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 461
+      "ms": 619
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 328
+      "ms": 238
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3096
+      "ms": 3174
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 287
+      "ms": 122
     },
     "The Independent": {
       "ok": true,
-      "count": 77,
+      "count": 78,
       "error": null,
-      "ms": 212
+      "ms": 199
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 233
+      "ms": 181
     }
   },
   "breaking": [
     {
+      "title": "Japan deploys long-range missiles near Russia",
+      "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T17:22:36+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+          "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
+          "published": "2026-12-11T09:58:26+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
+          "title": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
+          "published": "2026-12-11T09:14:30+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856",
+          "title": "Japan deploys long-range missiles near Russia",
+          "published": "2026-12-11T06:24:19+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
+          "title": "Japan deploys third set of long-range missiles, this time near Russia",
+          "published": "2026-12-11T06:19:00+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
+    {
       "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
       "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
       "source": "The Hindu",
-      "published": "2026-12-11T16:13:47+00:00",
-      "score": 4,
+      "published": "2026-12-11T17:18:41+00:00",
+      "score": 3,
       "other_sources": [
         {
           "source": "CBC World",
@@ -166,15 +200,31 @@
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
           "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
           "published": "2026-12-11T14:22:47+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-          "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
-          "published": "2026-12-11T10:26:24+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 4.0
+    },
+    {
+      "title": "Trump team policy on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-trump-white-house-press-conference-b3101280.html",
+      "source": "The Independent",
+      "published": "2026-12-11T16:20:37+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger",
+          "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
+          "published": "2026-12-11T15:30:53+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions",
+          "title": "Nvidia CEO Jensen Huang faces US lawmakers again",
+          "published": "2026-12-10T11:52:13+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win",
@@ -243,22 +293,6 @@
       "consensus": 3.0
     },
     {
-      "title": "Trump team policy on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-trump-white-house-press-conference-b3101280.html",
-      "source": "The Independent",
-      "published": "2026-12-11T16:20:37+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions",
-          "title": "Nvidia CEO Jensen Huang faces US lawmakers again",
-          "published": "2026-12-10T11:52:13+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Ukrainian general among 4 dead in central Kyiv car blast",
       "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "source": "Politico EU",
@@ -275,47 +309,16 @@
       "consensus": 2.0
     },
     {
-      "title": "What to know about the new US ban on popular hemp products",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-11T16:54:17+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Russians Face Residency Hurdles in Armenia After Launch of New Migration Portal",
-      "url": "https://www.themoscowtimes.com/2026/12/11/russians-face-residency-hurdles-in-armenia-after-launch-of-new-migration-portal-a812510",
-      "source": "The Moscow Times",
-      "published": "2026-12-11T16:51:59+00:00",
+      "title": "Iraq closes Kurdistan border crossings with Iran",
+      "url": "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran",
+      "source": "France24",
+      "published": "2026-12-11T17:25:59+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
-    {
-      "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
-      "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
-      "source": "Euronews",
-      "published": "2026-12-11T09:58:26+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856",
-          "title": "Japan deploys long-range missiles near Russia",
-          "published": "2026-12-11T06:24:19+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
-          "title": "Japan deploys third set of long-range missiles, this time near Russia",
-          "published": "2026-12-11T06:19:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
     {
       "title": "Four killed in suspected car bombing in central Kyiv",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
@@ -500,22 +503,6 @@
           "url": "https://www.rnz.co.nz/life/music/american-pie-singer-don-mclean-has-died-aged-81",
           "title": "'American Pie' singer Don McLean dies at age 81",
           "published": "2026-12-10T21:54:57+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Storm kills at least 11 in Paraguay as Alliana declares emergency",
-      "url": "https://en.mercopress.com/2026/12/10/storm-kills-at-least-11-in-paraguay-as-alliana-declares-emergency?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "published": "2026-12-10T19:19:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/violent-storm-kills-at-least-11-as-winds-wreak-havoc-across-paraguay",
-          "title": "Violent storm kills at least 11 as winds wreak havoc across Paraguay",
-          "published": "2026-12-09T14:33:22+00:00"
         }
       ],
       "consensus": 2.5
@@ -809,28 +796,28 @@
       "consensus": 1.5
     },
     {
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-11T16:43:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "New York Magazine forced to delete viral post about murdered NYC chef over ‘racial hierarchy’ comment",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/new-york-magazine-jacky-liang-racial-hierarchy-b3101294.html",
+      "title": "Hegseth rebuked by top court for punishing senator who told troops not to break the law",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/mark-kelly-pete-hegseth-dispute-troops-video-lawsuit-b3101308.html",
       "source": "The Independent",
-      "published": "2026-12-11T16:35:33+00:00",
+      "published": "2026-12-11T17:24:17+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Russian Central Bank Fines Raiffeisen for Violating Foreign Payment Rules",
-      "url": "https://www.themoscowtimes.com/2026/12/11/russian-central-bank-fines-raiffeisen-for-violating-foreign-payment-rules-a812509",
-      "source": "The Moscow Times",
-      "published": "2026-12-11T16:29:50+00:00",
+      "title": "French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta",
+      "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta",
+      "source": "France24",
+      "published": "2026-12-11T17:22:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
+      "url": "https://www.euronews.com/video/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name",
+      "source": "Euronews",
+      "published": "2026-12-11T17:17:28+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -839,52 +826,70 @@
       "title": "Dem loser Haley Stevens savaged online after she extends arm in salute on Fox News: ‘Loony rag doll’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/haley-stevens-salute-capital-markets-fox-b3101244.html",
       "source": "The Independent",
-      "published": "2026-12-11T16:29:28+00:00",
+      "published": "2026-12-11T17:17:27+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377803/data-427000-people-could-be-exposed-wai-yuen-tong-medicine-cyberattack",
-      "source": "SCMP",
-      "published": "2026-12-11T16:26:40+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Race to replace UN Secretary General Antonio Guterres still hazy 3 weeks before his term ends",
-      "url": "https://www.cbc.ca/news/world/un-secretary-general-11th-vote-needed-9.7455423?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-11T16:23:34+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Nigeria passport hack reveals cybersecurity flaws",
-      "url": "https://www.semafor.com/article/12/11/2026/nigeria-security-passport-hack-reveals-cyber-flaws",
-      "source": "Semafor",
-      "published": "2026-12-11T16:22:41+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
+      "title": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
+      "url": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-11T16:22:34+00:00",
+      "published": "2026-12-11T17:15:39+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "UK plays down Chinese claim of closer military ties",
-      "url": "https://www.euronews.com/2026/12/11/china-says-it-has-agreed-to-expand-military-ties-with-uk",
+      "title": "US military kills two in Pacific strike on suspected drug boat",
+      "url": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
       "source": "Euronews",
-      "published": "2026-12-11T16:21:05+00:00",
+      "published": "2026-12-11T17:14:46+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Marco Rubio’s leaked 2027 plans hint at a possible presidential bid",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-president-plans-leaked-b3101199.html",
+      "source": "The Independent",
+      "published": "2026-12-11T17:11:52+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "South Africa: Fate of refugees hangs in balance",
+      "url": "https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance",
+      "source": "France24",
+      "published": "2026-12-11T17:11:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Congress is trying to govern AI with blunt instruments",
+      "url": "https://www.semafor.com/article/12/11/2026/congress-is-trying-to-govern-ai-with-blunt-instruments",
+      "source": "Semafor",
+      "published": "2026-12-11T17:11:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Companies torn on who takes the blame for rogue AI agents",
+      "url": "https://www.semafor.com/article/12/11/2026/companies-torn-on-who-takes-the-blame-for-rogue-ai-agents",
+      "source": "Semafor",
+      "published": "2026-12-11T17:09:05+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-11T17:03:26+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -893,10 +898,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7098.36,
+      "price": 7101.25,
       "currency": "USD",
-      "change": 51.79,
-      "change_percent": 0.73,
+      "change": 54.68,
+      "change_percent": 0.78,
       "name": "S&P 500"
     },
     {
@@ -909,10 +914,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 23602.23,
+      "price": 23620.44,
       "currency": "USD",
-      "change": 267.89,
-      "change_percent": 1.15,
+      "change": 286.1,
+      "change_percent": 1.23,
       "name": "NASDAQ Composite"
     },
     {
@@ -928,10 +933,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7098.36,
+        "price": 7101.25,
         "currency": "USD",
-        "change": 51.79,
-        "change_percent": 0.73,
+        "change": 54.68,
+        "change_percent": 0.78,
         "name": "S&P 500"
       },
       {
@@ -944,18 +949,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49384.53,
+        "price": 49343.03,
         "currency": "USD",
-        "change": 235.94,
-        "change_percent": 0.48,
+        "change": 194.44,
+        "change_percent": 0.4,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23602.23,
+        "price": 23620.44,
         "currency": "USD",
-        "change": 267.89,
-        "change_percent": 1.15,
+        "change": 286.1,
+        "change_percent": 1.23,
         "name": "NASDAQ Composite"
       },
       {
@@ -986,26 +991,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3730.3,
+        "price": 3735.0,
         "currency": "USD",
-        "change": -15.5,
-        "change_percent": -0.41,
+        "change": -10.8,
+        "change_percent": -0.29,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.35,
+        "price": 43.46,
         "currency": "USD",
-        "change": -0.97,
-        "change_percent": -2.2,
+        "change": -0.86,
+        "change_percent": -1.95,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 83.46,
+        "price": 83.35,
         "currency": "USD",
-        "change": -4.71,
-        "change_percent": -5.34,
+        "change": -4.82,
+        "change_percent": -5.47,
         "name": "Brent Crude"
       },
       {
@@ -1013,7 +1018,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.21,
+        "change_percent": 0.07,
         "name": "EUR/USD"
       },
       {
@@ -1021,81 +1026,81 @@
         "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.05,
+        "change_percent": -0.06,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.35,
+        "price": 161.38,
         "currency": "JPY",
-        "change": -0.17,
-        "change_percent": -0.11,
+        "change": -0.15,
+        "change_percent": -0.09,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46701.54,
+        "price": 46688.35,
         "currency": "USD",
-        "change": -174.07,
-        "change_percent": -0.37,
+        "change": -187.26,
+        "change_percent": -0.4,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 440.07,
+        "price": 441.55,
         "currency": "USD",
-        "change": -1.53,
-        "change_percent": -0.35,
+        "change": -0.05,
+        "change_percent": -0.01,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 340.18,
+        "price": 340.81,
         "currency": "USD",
-        "change": -1.25,
-        "change_percent": -0.37,
+        "change": -0.62,
+        "change_percent": -0.18,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 126.24,
+        "price": 126.59,
         "currency": "USD",
-        "change": 0.67,
-        "change_percent": 0.53,
+        "change": 1.02,
+        "change_percent": 0.81,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 267.93,
+        "price": 268.22,
         "currency": "USD",
-        "change": -4.05,
-        "change_percent": -1.49,
+        "change": -3.76,
+        "change_percent": -1.38,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 253.65,
+        "price": 253.45,
         "currency": "USD",
-        "change": 3.76,
-        "change_percent": 1.5,
+        "change": 3.56,
+        "change_percent": 1.42,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 344.8,
+        "price": 345.88,
         "currency": "USD",
-        "change": -3.07,
-        "change_percent": -0.88,
+        "change": -1.99,
+        "change_percent": -0.57,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 681.82,
+        "price": 684.16,
         "currency": "USD",
-        "change": 32.48,
-        "change_percent": 5.0,
+        "change": 34.82,
+        "change_percent": 5.36,
         "name": "Meta"
       }
     ]
@@ -1208,22 +1213,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "2027 to be the hottest year by far, Met predicts",
-          "url": "https://www.ft.com/content/81de9c2d-f018-421b-bef2-82b256e54c60?syn-25a6b1a6=1",
-          "published": "2026-12-11T16:41:21+00:00",
-          "snippet": "Average global temperature rise next year could reach 1.7C above pre-industrial levels"
+          "title": "US stocks rebound after sharp sell-off",
+          "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+          "published": "2026-12-11T17:18:38+00:00",
+          "snippet": "Wall Street indices gain as fall in oil price helps to halt tech-led decline"
         },
         {
-          "title": "Swiss parliament delays crucial vote on UBS capital rules",
-          "url": "https://www.ft.com/content/2dfbad2c-d04b-46cf-a9a1-bece1dd2b144?syn-25a6b1a6=1",
-          "published": "2026-12-11T16:34:28+00:00",
-          "snippet": "Postponement of decision until at least March will prolong uncertainty for bank"
+          "title": "In the rough: small vendors burned by collapse of LIV golf league",
+          "url": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
+          "published": "2026-12-11T17:10:32+00:00",
+          "snippet": "Saudi-backed venture has set aside just $30mn for unsecured creditors while paying millions to advisers"
         },
         {
-          "title": "US officials optimistic about post-Netanyahu Israel",
-          "url": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
-          "published": "2026-12-11T16:23:09+00:00",
-          "snippet": "Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens"
+          "title": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+          "url": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1",
+          "published": "2026-12-11T16:58:04+00:00",
+          "snippet": "Rise in military budget comes amid rising strains with China following prime minister’s remarks on Taiwan"
         }
       ]
     },
@@ -1232,6 +1237,12 @@
       "name": "The Atlantic",
       "column": "global",
       "entries": [
+        {
+          "title": "Enormous Plasma Jets",
+          "url": "https://www.theatlantic.com/photography/2026/12/day-11-2026-space-telescope-advent-calendar-enormous-plasma-jets/689634/?utm_source=feed",
+          "published": "2026-12-11T16:50:06+00:00",
+          "snippet": "Day 11 of the 2026 Space Telescope Advent Calendar"
+        },
         {
           "title": "The ‘Banal Horror’ of Third-Country Removals",
           "url": "https://www.theatlantic.com/ideas/2026/12/supreme-court-trump-dvd-dhs/689753/?utm_source=feed",
@@ -1243,12 +1254,6 @@
           "url": "https://www.theatlantic.com/international/2026/12/jared-kushner-diplomacy-golf-ukraine-russia/689750/?utm_source=feed",
           "published": "2026-12-11T13:00:00+00:00",
           "snippet": "Diplomacy isn’t golf."
-        },
-        {
-          "title": "Hopeful Images of 2026",
-          "url": "https://www.theatlantic.com/photography/2026/12/hopeful-images-2026/689724/?utm_source=feed",
-          "published": "2026-12-11T12:30:00+00:00",
-          "snippet": "Photos from the past year featuring some of the abundant joy and kindness present in the world around us—expressions of love and compassion, volunteers at..."
         }
       ]
     },
@@ -1331,115 +1336,109 @@
   "web": {
     "tech": [
       {
-        "title": "Sony's Camera BootROM Backdoor",
-        "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
-        "comments_url": "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor",
-        "score": 1,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T16:46:39.459000+00:00"
+        "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+        "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+        "score": 16,
+        "source": "Hacker News",
+        "published": "2026-12-11T17:03:34+00:00"
       },
       {
         "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
         "url": "https://twitter.com/jcenters/status/2131159012800626885",
-        "score": 19,
+        "score": 76,
         "source": "Hacker News",
         "published": "2026-12-11T16:36:22+00:00"
       },
       {
-        "title": "Gumtree Data Security Incident",
-        "url": "https://www.gumtree.com/info/safety/protecting-users/",
-        "score": 12,
-        "source": "Hacker News",
-        "published": "2026-12-11T16:31:13+00:00"
-      },
-      {
-        "title": "FreeBSD 15.2: The Features That Matter",
-        "url": "https://klarasystems.com/articles/freebsd-15-2-the-features-that-matter/",
-        "comments_url": "https://lobste.rs/s/rl3x84/freebsd_15_2_features_matter",
-        "score": 1,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T16:26:58.941000+00:00"
-      },
-      {
         "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
         "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
-        "score": 33,
+        "score": 69,
         "source": "Hacker News",
         "published": "2026-12-11T15:58:02+00:00"
       },
       {
         "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
         "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
-        "score": 11,
+        "score": 20,
         "source": "Hacker News",
         "published": "2026-12-11T15:56:55+00:00"
       },
       {
         "title": "Stop the STOP CSAM Act",
         "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-        "score": 388,
+        "score": 472,
         "source": "Hacker News",
         "published": "2026-12-11T15:49:40+00:00"
       },
       {
         "title": "Radius",
         "url": "https://earendil.com/posts/radius/",
-        "score": 139,
+        "score": 158,
         "source": "Hacker News",
         "published": "2026-12-11T14:57:28+00:00"
       },
       {
-        "title": "Inko 0.22.0 released",
-        "url": "https://inko-lang.org/news/inko-0-22-0-released/",
-        "comments_url": "https://lobste.rs/s/b6ajw0/inko_0_22_0_released",
-        "score": 7,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T14:35:35.825000+00:00"
-      },
-      {
         "title": "HashiCorp hasn't updated about the breach since 44 hours",
         "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-        "score": 159,
+        "score": 184,
         "source": "Hacker News",
         "published": "2026-12-11T13:44:03+00:00"
       },
       {
-        "title": "Simple Self-Sovereign OpenBadges (V2)",
-        "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
-        "comments_url": "https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2",
-        "score": 2,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T13:42:37.940000+00:00"
-      },
-      {
-        "title": "Keeping Flag Usage Synchronized with Package Comments",
-        "url": "https://matttproud.com/blog/posts/go-flag-usage-and-package-comment.html",
-        "comments_url": "https://lobste.rs/s/yfxq71/keeping_flag_usage_synchronized_with",
-        "score": 3,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T13:37:38.360000+00:00"
-      },
-      {
         "title": "A Statement from Cryptography Researchers",
         "url": "https://cryptography-letter.ai",
-        "score": 80,
+        "score": 108,
         "source": "Hacker News",
         "published": "2026-12-11T13:13:34+00:00"
       },
       {
-        "title": "Why write engineering blog posts?",
-        "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
-        "comments_url": "https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts",
-        "score": 5,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T13:12:56.852000+00:00"
+        "title": "OpenFace – A permanent archive for open-source AI models",
+        "url": "https://openface.co/",
+        "score": 493,
+        "source": "Hacker News",
+        "published": "2026-12-11T08:57:01+00:00"
       },
       {
-        "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-        "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-        "score": 360,
+        "title": "Compromising Global Passport, Visa and Immigration Systems",
+        "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+        "score": 344,
         "source": "Hacker News",
-        "published": "2026-12-11T12:16:48+00:00"
+        "published": "2026-12-11T08:17:03+00:00"
+      },
+      {
+        "title": "Is your son an open source AI hacker?",
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+        "score": 933,
+        "source": "Hacker News",
+        "published": "2026-12-11T05:00:21+00:00"
+      },
+      {
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+        "score": 449,
+        "source": "Hacker News",
+        "published": "2026-12-11T01:58:35+00:00"
+      },
+      {
+        "title": "IPLisp: A Lisp 1.5 written in IPL-V",
+        "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
+        "score": 28,
+        "source": "Hacker News",
+        "published": "2026-12-10T18:15:05+00:00"
+      },
+      {
+        "title": "DeepSeek weighs $250B IPO, filing by February",
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+        "score": 354,
+        "source": "Hacker News",
+        "published": "2026-12-10T11:40:19+00:00"
+      },
+      {
+        "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
+        "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+        "score": 93,
+        "source": "Hacker News",
+        "published": "2026-12-07T19:03:04+00:00"
       }
     ],
     "reddit": [

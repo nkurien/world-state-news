@@ -1,153 +1,225 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-11T16:01:04.627729+00:00",
+  "last_updated": "2026-12-11T16:31:09.304495+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 275
+      "ms": 283
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 542
+      "ms": 390
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 335
+      "ms": 61
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 346
+      "ms": 305
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 309
+      "ms": 122
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 196
+      "ms": 220
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 535
+      "ms": 1793
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 705
+      "ms": 671
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 107
+      "ms": 171
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 70
+      "ms": 200
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 413
+      "ms": 446
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 301
+      "ms": 522
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 74
+      "ms": 263
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 180
+      "ms": 277
     },
     "RFI English": {
       "ok": true,
-      "count": 20,
+      "count": 21,
       "error": null,
-      "ms": 242
+      "ms": 78
     },
     "RNZ": {
       "ok": true,
       "count": 52,
       "error": null,
-      "ms": 332
+      "ms": 414
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 883
+      "ms": 865
     },
     "Semafor": {
       "ok": true,
-      "count": 282,
+      "count": 284,
       "error": null,
-      "ms": 833
+      "ms": 951
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 602
+      "ms": 678
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 354
+      "ms": 332
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3080
+      "ms": 3192
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 377
+      "ms": 348
     },
     "The Independent": {
       "ok": true,
-      "count": 78,
+      "count": 76,
       "error": null,
-      "ms": 815
+      "ms": 162
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 240
+      "ms": 316
     }
   },
   "breaking": [
+    {
+      "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+      "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T16:13:47+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss",
+          "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+          "published": "2026-12-11T15:06:23+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+          "published": "2026-12-11T14:22:47+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+          "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
+          "published": "2026-12-11T10:26:24+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
+    {
+      "title": "Trump team policy on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-trump-white-house-press-conference-b3101280.html",
+      "source": "The Independent",
+      "published": "2026-12-11T16:20:37+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger",
+          "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
+          "published": "2026-12-11T15:30:53+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions",
+          "title": "Nvidia CEO Jensen Huang faces US lawmakers again",
+          "published": "2026-12-10T11:52:13+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/",
+      "source": "Japan Times",
+      "published": "2026-12-11T16:05:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/lifestyle/living/grand-theft-auto-6-gta-game-year-winner-6709701",
+          "title": "Megahit Grand Theft Auto VI wins Game of the Year at Game Awards",
+          "published": "2026-12-11T05:21:07+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/iraq-ban-grand-theft-auto-vi-b3100749.html",
+          "title": "Iraq bans Grand Theft Auto VI for ‘violating public morals’",
+          "published": "2026-12-10T22:56:44+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
     {
       "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
       "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
@@ -166,28 +238,6 @@
           "url": "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws",
           "title": "Indonesia picks Agriculture Minister Amran as new vice-president after Sugiono withdraws",
           "published": "2026-12-11T08:35:48+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
-      "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-11T15:06:23+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-          "published": "2026-12-11T14:22:47+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
-          "title": "Car Blast in Kyiv Kills Ukrainian General",
-          "published": "2026-12-11T09:13:39+00:00"
         }
       ],
       "consensus": 3.5
@@ -215,22 +265,6 @@
       "consensus": 3.0
     },
     {
-      "title": "Nvidia CEO Jensen Huang's apology does little to calm lawmakers' anger",
-      "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger",
-      "source": "France24",
-      "published": "2026-12-11T15:30:53+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions",
-          "title": "Nvidia CEO Jensen Huang faces US lawmakers again",
-          "published": "2026-12-10T11:52:13+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Iran declares another public holiday as authorities fight energy shortages",
       "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
       "source": "France24",
@@ -247,42 +281,19 @@
       "consensus": 2.5
     },
     {
-      "title": "Japan court orders government to pay damages over death of detained Sri Lankan",
-      "url": "https://www.straitstimes.com/asia/east-asia/japan-court-orders-government-to-pay-damages-over-death-of-detained-sri-lankan",
-      "source": "Straits Times",
-      "published": "2026-12-11T13:27:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/",
-          "title": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death",
-          "published": "2026-12-11T08:41:00+00:00"
-        }
-      ],
-      "consensus": 2.0
+      "title": "Russian Central Bank Fines Raiffeisen for Violating Foreign Payment Rules",
+      "url": "https://www.themoscowtimes.com/2026/12/11/russian-central-bank-fines-raiffeisen-for-violating-foreign-payment-rules-a812509",
+      "source": "The Moscow Times",
+      "published": "2026-12-11T16:29:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests",
+      "title": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377803/data-427000-people-could-be-exposed-wai-yuen-tong-medicine-cyberattack",
       "source": "SCMP",
-      "published": "2026-12-11T13:02:54+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/new-israel-pm-eisenkot-work-netanyahu-protests-6709786",
-          "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges rallies",
-          "published": "2026-12-11T11:07:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Yemen’s Houthis threaten Saudi capital's towers, Jeddah port",
-      "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/article71805290.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T15:51:36+00:00",
+      "published": "2026-12-11T16:26:40+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -416,22 +427,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Megahit Grand Theft Auto VI wins Game of the Year at Game Awards",
-      "url": "https://www.channelnewsasia.com/lifestyle/living/grand-theft-auto-6-gta-game-year-winner-6709701",
-      "source": "CNA",
-      "published": "2026-12-11T05:21:07+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/iraq-ban-grand-theft-auto-vi-b3100749.html",
-          "title": "Iraq bans Grand Theft Auto VI for ‘violating public morals’",
-          "published": "2026-12-10T22:56:44+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "What to expect from Israel's new government",
       "url": "https://www.abc.net.au/news/2026-12-11/who-is-in-gadi-eisenkot-new-israeli-government/107488512",
       "source": "ABC Australia",
@@ -544,22 +539,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Luigi Mangione to face state murder trial as judge rejects ‘double jeopardy’ claim",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-trial-update-judge-ruling-b3100474.html",
-      "source": "The Independent",
-      "published": "2026-12-10T16:09:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/luigi-mangione-murder-trial-double-jeopardy-claim-9.7455631?cmp=rss",
-          "title": "Judge rejects Luigi Mangione's double jeopardy claims, allowing state murder case to proceed",
-          "published": "2026-12-10T15:16:01+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
       "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
       "source": "The Hindu",
@@ -590,6 +569,38 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Japan court orders government to pay damages over death of detained Sri Lankan",
+      "url": "https://www.straitstimes.com/asia/east-asia/japan-court-orders-government-to-pay-damages-over-death-of-detained-sri-lankan",
+      "source": "Straits Times",
+      "published": "2026-12-11T13:27:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/",
+          "title": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death",
+          "published": "2026-12-11T08:41:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests",
+      "source": "SCMP",
+      "published": "2026-12-11T13:02:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/new-israel-pm-eisenkot-work-netanyahu-protests-6709786",
+          "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges rallies",
+          "published": "2026-12-11T11:07:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM",
@@ -816,82 +827,82 @@
       "consensus": 1.5
     },
     {
-      "title": "More than a landmark: Guggenheim opens in Abu Dhabi",
-      "url": "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi",
-      "source": "France24",
-      "published": "2026-12-11T15:55:14+00:00",
+      "title": "Race to replace UN Secretary General Antonio Guterres still hazy 3 weeks before his term ends",
+      "url": "https://www.cbc.ca/news/world/un-secretary-general-11th-vote-needed-9.7455423?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-11T16:23:34+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "‘I regret nothing’: Here’s why this man slapped French billionaire Vincent Bolloré",
-      "url": "https://www.france24.com/en/video/20261211-i-regret-nothing-here-s-why-this-man-slapped-french-billionaire-vincent-bollor%C3%A9",
-      "source": "France24",
-      "published": "2026-12-11T15:54:16+00:00",
+      "title": "Nigeria passport hack reveals cybersecurity flaws",
+      "url": "https://www.semafor.com/article/12/11/2026/nigeria-security-passport-hack-reveals-cyber-flaws",
+      "source": "Semafor",
+      "published": "2026-12-11T16:22:41+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'",
-      "url": "https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects",
-      "source": "France24",
-      "published": "2026-12-11T15:49:36+00:00",
+      "title": "China says it has agreed to expand military ties with UK",
+      "url": "https://www.euronews.com/2026/12/11/china-says-it-has-agreed-to-expand-military-ties-with-uk",
+      "source": "Euronews",
+      "published": "2026-12-11T16:21:05+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Civil servant accused of being 'risk to national security' no longer employed by Public Service Commission",
-      "url": "https://www.rnz.co.nz/news/political/3168933/civil-servant-accused-of-being-risk-to-national-security-no-longer-employed-by-public-service-commission",
-      "source": "RNZ",
-      "published": "2026-12-11T15:44:24+00:00",
+      "title": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
+      "url": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power",
+      "source": "Euronews",
+      "published": "2026-12-11T16:17:59+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "'We can breathe': Tel Aviv party celebrates Netanyahu fall",
-      "url": "https://www.france24.com/en/video/20261211-we-can-breathe-tel-aviv-party-celebrates-netanyahu-fall",
-      "source": "France24",
-      "published": "2026-12-11T15:37:57+00:00",
+      "title": "EU approves new sanctions on Russian athletes, ex-fighters, crypto",
+      "url": "https://www.politico.eu/article/eu-approves-new-sanctions-on-russian-athletes-ex-fighters-crypto/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-11T16:17:30+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Ukraine-Russia war latest: 25 killed in bus attacks as Russia ramps up strikes and general killed in Kyiv",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
-      "source": "The Independent",
-      "published": "2026-12-11T15:37:15+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
-      "url": "https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever",
-      "source": "France24",
-      "published": "2026-12-11T15:37:07+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "3 workers die after coal mine collapse in Turkey",
-      "url": "https://www.scmp.com/news/world/europe/article/3377801/3-workers-die-after-coal-mine-collapse-turkey",
-      "source": "SCMP",
-      "published": "2026-12-11T15:31:41+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Elon Musk plans to build wall the height of a six-story building around Mississippi data center to stop noise complaints",
+      "title": "Elon Musk is building huge wall around Mississippi data center",
       "url": "https://www.independent.co.uk/news/world/americas/elon-musk-mississippi-data-center-wall-noise-b3101154.html",
       "source": "The Independent",
-      "published": "2026-12-11T15:20:44+00:00",
+      "published": "2026-12-11T16:13:37+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton, 78, faces harsher prison conditions due to Iran threats",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/john-bolton-sentence-iran-threats-prison-b3101265.html",
+      "source": "The Independent",
+      "published": "2026-12-11T16:13:13+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US firms seek African tungsten",
+      "url": "https://www.semafor.com/article/12/11/2026/us-firms-seek-african-tungsten",
+      "source": "Semafor",
+      "published": "2026-12-11T16:12:01+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trial starts this month to find out if weight-loss drugs could treat puzzling chronic condition",
+      "url": "https://www.independent.co.uk/news/health/long-covid-trial-novo-nordisk-nih-symptoms-b3101139.html",
+      "source": "The Independent",
+      "published": "2026-12-11T16:06:49+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -900,34 +911,34 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7091.23,
+      "price": 7117.59,
       "currency": "USD",
-      "change": 44.66,
-      "change_percent": 0.63,
+      "change": 71.02,
+      "change_percent": 1.01,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 137.0,
+      "price": 137.26,
       "currency": "GBP",
-      "change": -0.86,
-      "change_percent": -0.62,
+      "change": -0.6,
+      "change_percent": -0.44,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 23574.47,
+      "price": 23696.34,
       "currency": "USD",
-      "change": 240.12,
-      "change_percent": 1.03,
+      "change": 362.0,
+      "change_percent": 1.55,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10756.19,
+      "price": 10772.61,
       "currency": "GBP",
-      "change": -121.13,
-      "change_percent": -1.11,
+      "change": -104.71,
+      "change_percent": -0.96,
       "name": "FTSE 100"
     }
   ],
@@ -935,34 +946,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7091.23,
+        "price": 7117.59,
         "currency": "USD",
-        "change": 44.66,
-        "change_percent": 0.63,
+        "change": 71.02,
+        "change_percent": 1.01,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10756.19,
+        "price": 10772.61,
         "currency": "GBP",
-        "change": -121.13,
-        "change_percent": -1.11,
+        "change": -104.71,
+        "change_percent": -0.96,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 49364.36,
+        "price": 49456.93,
         "currency": "USD",
-        "change": 215.77,
-        "change_percent": 0.44,
+        "change": 308.34,
+        "change_percent": 0.63,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23574.47,
+        "price": 23696.34,
         "currency": "USD",
-        "change": 240.12,
-        "change_percent": 1.03,
+        "change": 362.0,
+        "change_percent": 1.55,
         "name": "NASDAQ Composite"
       },
       {
@@ -975,44 +986,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25193.74,
+        "price": 25223.08,
         "currency": "EUR",
-        "change": -411.31,
-        "change_percent": -1.61,
+        "change": -381.97,
+        "change_percent": -1.49,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8189.87,
+        "price": 8205.22,
         "currency": "EUR",
-        "change": -70.94,
-        "change_percent": -0.86,
+        "change": -55.59,
+        "change_percent": -0.67,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3716.5,
+        "price": 3734.6,
         "currency": "USD",
-        "change": -29.3,
-        "change_percent": -0.78,
+        "change": -11.2,
+        "change_percent": -0.3,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.01,
+        "price": 43.35,
         "currency": "USD",
-        "change": -1.31,
-        "change_percent": -2.96,
+        "change": -0.97,
+        "change_percent": -2.2,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 83.18,
+        "price": 83.02,
         "currency": "USD",
-        "change": -4.99,
-        "change_percent": -5.66,
+        "change": -5.15,
+        "change_percent": -5.84,
         "name": "Brent Crude"
       },
       {
@@ -1028,7 +1039,7 @@
         "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.11,
+        "change_percent": 0.07,
         "name": "GBP/USD"
       },
       {
@@ -1041,68 +1052,68 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 46651.28,
+        "price": 46716.63,
         "currency": "USD",
-        "change": -224.33,
-        "change_percent": -0.48,
+        "change": -158.98,
+        "change_percent": -0.34,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 441.93,
+        "price": 442.9,
         "currency": "USD",
-        "change": 0.33,
-        "change_percent": 0.07,
+        "change": 1.3,
+        "change_percent": 0.3,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 339.45,
+        "price": 340.82,
         "currency": "USD",
-        "change": -1.98,
-        "change_percent": -0.58,
+        "change": -0.61,
+        "change_percent": -0.18,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 125.7,
+        "price": 127.33,
         "currency": "USD",
-        "change": 0.13,
-        "change_percent": 0.1,
+        "change": 1.76,
+        "change_percent": 1.4,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 267.07,
+        "price": 269.0,
         "currency": "USD",
-        "change": -4.91,
-        "change_percent": -1.81,
+        "change": -2.98,
+        "change_percent": -1.1,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 255.6,
+        "price": 255.63,
         "currency": "USD",
-        "change": 5.71,
-        "change_percent": 2.29,
+        "change": 5.74,
+        "change_percent": 2.3,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 346.01,
+        "price": 348.44,
         "currency": "USD",
-        "change": -1.86,
-        "change_percent": -0.53,
+        "change": 0.57,
+        "change_percent": 0.17,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 679.91,
+        "price": 684.87,
         "currency": "USD",
-        "change": 30.57,
-        "change_percent": 4.71,
+        "change": 35.53,
+        "change_percent": 5.47,
         "name": "Meta"
       }
     ]
@@ -1215,22 +1226,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "UK accounting regulator probes BDO’s audit of Man City",
-          "url": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1",
-          "published": "2026-12-11T15:38:34+00:00",
-          "snippet": "Investigations launched into accounting firm and four individuals involved in football club’s funding arrangements"
+          "title": "Inflation and interest rates tracker: see how your country compares",
+          "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
+          "published": "2026-12-11T16:14:20+00:00",
+          "snippet": "Explore the latest data through interactive charts"
         },
         {
-          "title": "Social media platforms should pay for polluting childhood",
-          "url": "https://www.ft.com/content/aedaf384-124c-4232-a5ea-b8a8fbe7f016",
-          "published": "2026-12-11T15:31:44+00:00",
-          "snippet": "Britain can learn from Australia, one year on from the ban on accounts for the under-16s"
+          "title": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
+          "url": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
+          "published": "2026-12-11T16:01:42+00:00",
+          "snippet": "Funding provided by Arkansas-based lender to help begin work on a housing development in West Palm Beach"
         },
         {
-          "title": "Brazil backs ‘big tech tax’, inflaming US tensions",
-          "url": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
-          "published": "2026-12-11T15:15:22+00:00",
-          "snippet": "More than a dozen tech titans including Meta and Google are likely to be hit with the levy"
+          "title": "Home Office refuses to tell universities new visa criteria",
+          "url": "https://www.ft.com/content/97fd8449-b820-4f97-b431-10669b7ae74a?syn-25a6b1a6=1",
+          "published": "2026-12-11T15:55:13+00:00",
+          "snippet": "Institutions will have to turn away more international students, industry body warns"
         }
       ]
     },
@@ -1338,9 +1349,38 @@
   "web": {
     "tech": [
       {
+        "title": "FreeBSD 15.2: The Features That Matter",
+        "url": "https://klarasystems.com/articles/freebsd-15-2-the-features-that-matter/",
+        "comments_url": "https://lobste.rs/s/rl3x84/freebsd_15_2_features_matter",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T16:26:58.941000+00:00"
+      },
+      {
+        "title": "Ask HN: Technical Books for Learning AI?",
+        "url": "https://news.ycombinator.com/item?id=50854831",
+        "score": 21,
+        "source": "Hacker News",
+        "published": "2026-12-11T15:57:15+00:00"
+      },
+      {
+        "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
+        "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
+        "score": 7,
+        "source": "Hacker News",
+        "published": "2026-12-11T15:56:55+00:00"
+      },
+      {
+        "title": "Stop the STOP CSAM Act",
+        "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+        "score": 210,
+        "source": "Hacker News",
+        "published": "2026-12-11T15:49:40+00:00"
+      },
+      {
         "title": "Radius",
         "url": "https://earendil.com/posts/radius/",
-        "score": 76,
+        "score": 117,
         "source": "Hacker News",
         "published": "2026-12-11T14:57:28+00:00"
       },
@@ -1348,14 +1388,14 @@
         "title": "Inko 0.22.0 released",
         "url": "https://inko-lang.org/news/inko-0-22-0-released/",
         "comments_url": "https://lobste.rs/s/b6ajw0/inko_0_22_0_released",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-11T14:35:35.825000+00:00"
       },
       {
         "title": "HashiCorp hasn't updated about the breach since 44 hours",
         "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-        "score": 104,
+        "score": 131,
         "source": "Hacker News",
         "published": "2026-12-11T13:44:03+00:00"
       },
@@ -1376,24 +1416,24 @@
         "published": "2026-12-11T13:37:38.360000+00:00"
       },
       {
+        "title": "A Statement from Cryptography Researchers",
+        "url": "https://cryptography-letter.ai",
+        "score": 55,
+        "source": "Hacker News",
+        "published": "2026-12-11T13:13:34+00:00"
+      },
+      {
         "title": "Why write engineering blog posts?",
         "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
         "comments_url": "https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts",
-        "score": 3,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-11T13:12:56.852000+00:00"
       },
       {
-        "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-        "score": 1212,
-        "source": "Hacker News",
-        "published": "2026-12-11T12:28:05+00:00"
-      },
-      {
         "title": "Whoops We All Relied on Microsoft and Got Burned Again",
         "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-        "score": 299,
+        "score": 329,
         "source": "Hacker News",
         "published": "2026-12-11T12:16:48+00:00"
       },
@@ -1401,21 +1441,14 @@
         "title": "Servo 0.9.0 (or November in Servo)",
         "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
         "comments_url": "https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo",
-        "score": 35,
+        "score": 38,
         "source": "Lobste.rs",
         "published": "2026-12-11T11:58:35.709000+00:00"
       },
       {
-        "title": "Don McLean has died",
-        "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-        "score": 198,
-        "source": "Hacker News",
-        "published": "2026-12-11T09:42:28+00:00"
-      },
-      {
         "title": "OpenFace – a permanent archive for open-source AI models",
         "url": "https://openface.co/",
-        "score": 310,
+        "score": 363,
         "source": "Hacker News",
         "published": "2026-12-11T08:57:01+00:00"
       },
@@ -1423,32 +1456,9 @@
         "title": "1.111B Class .xyz domains",
         "url": "https://gowtham.dev/blog/1-111-class.html",
         "comments_url": "https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains",
-        "score": 23,
+        "score": 25,
         "source": "Lobste.rs",
         "published": "2026-12-11T08:36:33.973000+00:00"
-      },
-      {
-        "title": "Update on the May 2026 GitHub security incident",
-        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-        "comments_url": "https://lobste.rs/s/myzano/update_on_may_2026_github_security",
-        "score": 6,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T08:28:11.383000+00:00"
-      },
-      {
-        "title": "Compromising Global Passport, Visa and Immigration Systems",
-        "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-        "score": 285,
-        "source": "Hacker News",
-        "published": "2026-12-11T08:17:03+00:00"
-      },
-      {
-        "title": "Breaking HDCP 2.x - Keys in the Firmware",
-        "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-        "comments_url": "https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware",
-        "score": 8,
-        "source": "Lobste.rs",
-        "published": "2026-12-11T06:28:21.403000+00:00"
       }
     ],
     "reddit": [

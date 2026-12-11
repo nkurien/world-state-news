@@ -1,153 +1,181 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-11T20:01:17.761855+00:00",
+  "last_updated": "2026-12-11T20:30:54.912546+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 274
+      "ms": 302
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 231
+      "ms": 212
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 285
+      "ms": 157
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 157
+      "ms": 333
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 277
+      "ms": 282
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 319
+      "ms": 286
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 237
+      "ms": 2988
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 399
+      "ms": 380
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 43
+      "ms": 146
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 98
+      "ms": 177
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 495
+      "ms": 537
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 272
+      "ms": 270
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 99
+      "ms": 394
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 505
+      "ms": 455
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 102
+      "ms": 91
     },
     "RNZ": {
       "ok": true,
       "count": 53,
       "error": null,
-      "ms": 201
+      "ms": 261
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 562
+      "ms": 840
     },
     "Semafor": {
       "ok": true,
       "count": 285,
       "error": null,
-      "ms": 530
+      "ms": 581
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 551
+      "ms": 587
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 210
+      "ms": 387
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3105
+      "ms": 3133
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 222
+      "ms": 430
     },
     "The Independent": {
       "ok": true,
-      "count": 74,
+      "count": 72,
       "error": null,
-      "ms": 410
+      "ms": 220
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 128
+      "ms": 168
     }
   },
   "breaking": [
+    {
+      "title": "Punch the monkey dies in Japanese zoo",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T19:33:26+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+          "published": "2026-12-11T12:32:25+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+          "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+          "published": "2026-12-11T10:59:50+00:00"
+        },
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490",
+          "title": "Punch the abandoned baby monkey dies, Japanese zoo says",
+          "published": "2026-12-11T10:24:47+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
     {
       "title": "Trump calls new Israeli PM Eisenkot and invites him to White House: ‘Really nice guy’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-israel-prime-minister-iran-gaza-b3101278.html",
@@ -178,40 +206,6 @@
           "url": "https://www.themoscowtimes.com/2026/12/11/putin-congratulates-new-israeli-pm-eisenkot-after-netanyahus-ouster-a812504",
           "title": "Putin Congratulates New Israeli PM Eisenkot After Netanyahu’s Ouster",
           "published": "2026-12-11T10:50:06+00:00"
-        }
-      ],
-      "consensus": 5.5
-    },
-    {
-      "title": "Japan deploys long-range missiles near Russia",
-      "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T17:22:36+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
-          "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
-          "published": "2026-12-11T09:58:26+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
-          "title": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
-          "published": "2026-12-11T09:14:30+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856",
-          "title": "Japan deploys long-range missiles near Russia",
-          "published": "2026-12-11T06:24:19+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
-          "title": "Japan deploys third set of long-range missiles, this time near Russia",
-          "published": "2026-12-11T06:19:00+00:00"
         }
       ],
       "consensus": 5.5
@@ -277,22 +271,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
-      "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T17:18:41+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss",
-          "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
-          "published": "2026-12-11T15:06:23+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
       "url": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226",
       "source": "CNA",
@@ -309,16 +287,59 @@
       "consensus": 2.0
     },
     {
-      "title": "Herds of Special Interest: Months after sika were the second to be delegated, the HOSI scheme is proving controversial",
-      "url": "https://www.rnz.co.nz/news/environment/3174379/herds-of-special-interest-months-after-sika-were-the-second-to-be-delegated-the-hosi-scheme-is-proving-controversial",
+      "title": "Concern as brewery development proposal bypasses local voices",
+      "url": "https://www.abc.net.au/news/2026-12-12/last-st-brewery-development-plans-beechworth/107484092",
+      "source": "ABC Australia",
+      "published": "2026-12-11T20:27:45+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Thunderstorms forecast for northern North Island, heavy rain and gales elsewhere",
+      "url": "https://www.rnz.co.nz/news/weather/3174277/thunderstorms-forecast-for-northern-north-island-heavy-rain-and-gales-elsewhere",
       "source": "RNZ",
-      "published": "2026-12-11T19:58:04+00:00",
+      "published": "2026-12-11T20:17:34+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
+    {
+      "title": "Japan deploys long-range missiles near Russia",
+      "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T17:22:36+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+          "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
+          "published": "2026-12-11T09:58:26+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
+          "title": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
+          "published": "2026-12-11T09:14:30+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856",
+          "title": "Japan deploys long-range missiles near Russia",
+          "published": "2026-12-11T06:24:19+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
+          "title": "Japan deploys third set of long-range missiles, this time near Russia",
+          "published": "2026-12-11T06:19:00+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
     {
       "title": "Trump team policy on Nvidia CEO Jensen Huang: ‘Don’t ask, don’t tell’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/jensen-huang-trump-white-house-press-conference-b3101280.html",
@@ -364,28 +385,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
-      "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T15:29:14+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/indonesia-parliament-picks-agriculture-minister-as-new-vice-president/article71803415.ece",
-          "title": "Indonesia parliament picks Agriculture Minister as new Vice President",
-          "published": "2026-12-11T09:33:03+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws",
-          "title": "Indonesia picks Agriculture Minister Amran as new vice-president after Sugiono withdraws",
-          "published": "2026-12-11T08:35:48+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Nobel Peace laureate Navi Pillay receives prize in Oslo ceremony",
       "url": "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/",
       "source": "Africanews",
@@ -408,33 +407,17 @@
       "consensus": 3.0
     },
     {
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-11T12:32:25+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490",
-          "title": "Punch the abandoned baby monkey dies, Japanese zoo says",
-          "published": "2026-12-11T10:24:47+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Modi to seek trade deal in Canada as protesters gather ahead of Toronto rally",
-      "url": "https://www.straitstimes.com/asia/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests",
-      "source": "Straits Times",
-      "published": "2026-12-11T11:06:58+00:00",
+      "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+      "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T17:18:41+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "CBC World",
-          "url": "https://www.cbc.ca/news/politics/livestory/india-prime-minister-narendra-modi-visit-canada-toronto-rally-live-updates-9.7456812?cmp=rss",
-          "title": "Modi lands in Toronto as protesters gather ahead of rally that will kick off Indian PM's Canada visit",
-          "published": "2025-11-23T16:49:58+00:00"
+          "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss",
+          "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+          "published": "2026-12-11T15:06:23+00:00"
         }
       ],
       "consensus": 2.5
@@ -600,22 +583,6 @@
       "consensus": 2.0
     },
     {
-      "title": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM",
-      "url": "https://www.thehindu.com/news/international/how-world-leaders-reacted-to-new-israel-pm-gadi-eisenkot-appointment/article71802969.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T12:17:22+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-israel-new-prime-minister-eisenkot-world-leaders-6709056",
-          "title": "Trump congratulates Israel's new PM Eisenkot as other world leaders react",
-          "published": "2026-12-11T02:35:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Rare cyclone leaves after battering Maldives",
       "url": "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481",
       "source": "CNA",
@@ -632,10 +599,10 @@
       "consensus": 2.0
     },
     {
-      "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
-      "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T10:59:50+00:00",
+      "title": "Punch the viral monkey dies at the age of 1",
+      "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/",
+      "source": "Japan Times",
+      "published": "2026-12-11T09:58:00+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -792,10 +759,109 @@
       "consensus": 1.5
     },
     {
-      "title": "Thunderstorms forecast for northern North Island, heavy rain and gales elsewhere",
-      "url": "https://www.rnz.co.nz/news/weather/3174277/thunderstorms-forecast-for-northern-north-island-heavy-rain-and-gales-elsewhere",
+      "title": "US lashes out at Russia on Sudan, despite apparent alignment on UAE UN bid",
+      "url": "https://www.straitstimes.com/asia/us-lashes-out-at-russia-on-sudan-despite-apparent-alignment-on-uae-un-bid",
+      "source": "Straits Times",
+      "published": "2026-12-11T20:16:28+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Matildas to face champions Spain in tough World Cup opener",
+      "url": "https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214",
+      "source": "ABC Australia",
+      "published": "2026-12-11T20:15:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Three ex-UFC fighters charged with fixing fights in United States",
+      "url": "https://www.independent.co.uk/sport/ufc/james-krause-jeff-molina-darrick-minner-ufc-charged-b3101404.html",
+      "source": "The Independent",
+      "published": "2026-12-11T20:12:23+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Firefighters battle truck blaze amid high winds in Arkansas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/firefighters-battle-truck-blaze-amid-high-winds-in-arkansas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T20:10:15+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Qatar coach Lopetegui falls before Asian Cup with Martinez lined up",
+      "url": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T20:06:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
+      "url": "https://www.straitstimes.com/asia/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza",
+      "source": "Straits Times",
+      "published": "2026-12-11T20:04:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Tyson Fury vs Anthony Joshua LIVE: Heavyweight boxing bout",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T20:01:36+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "How Cooper Woods calms the chaos of a 'dream' year following Olympic gold",
+      "url": "https://www.abc.net.au/news/2026-12-12/cooper-woods-returns-to-world-cup-a-year-after-olympic-gold/107223732",
+      "source": "ABC Australia",
+      "published": "2026-12-11T19:58:30+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Herds of Special Interest: Months after sika were the second to be delegated, the HOSI scheme is proving controversial",
+      "url": "https://www.rnz.co.nz/news/environment/3174379/herds-of-special-interest-months-after-sika-were-the-second-to-be-delegated-the-hosi-scheme-is-proving-controversial",
       "source": "RNZ",
-      "published": "2026-12-11T19:46:28+00:00",
+      "published": "2026-12-11T19:58:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
+      "url": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T19:49:18+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T19:44:03+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-11T19:43:48+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -817,96 +883,15 @@
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
-    },
-    {
-      "title": "Regulator suspends learning centre for 'unacceptable risks' to children",
-      "url": "https://www.abc.net.au/news/2026-12-12/little-scholars-academy-child-safety-risk-suspension/107483838",
-      "source": "ABC Australia",
-      "published": "2026-12-11T19:29:36+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Kushner says ‘considerable’ work left to end Ukraine war",
-      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T19:25:49+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "This world-class Aussie long-distance runner is also a golf content creator",
-      "url": "https://www.abc.net.au/news/2026-12-12/athletics-zatopek-10-lauren-ryan-seth-o-donnell-melbourne/107491664",
-      "source": "ABC Australia",
-      "published": "2026-12-11T19:21:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Country Life: At the barbers with some curious alpacas",
-      "url": "https://www.rnz.co.nz/news/country/3173491/country-life-at-the-barbers-with-some-curious-alpacas",
-      "source": "RNZ",
-      "published": "2026-12-11T19:18:17+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Country Life: An hour from help, Wairarapa volunteer firefighters on the frontline",
-      "url": "https://www.rnz.co.nz/news/country/3173490/country-life-an-hour-from-help-wairarapa-volunteer-firefighters-on-the-frontline",
-      "source": "RNZ",
-      "published": "2026-12-11T19:18:17+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Country Life: A new generation takes the wheel on Hawke's Bay farm",
-      "url": "https://www.rnz.co.nz/news/country/3173489/country-life-a-new-generation-takes-the-wheel-on-hawke-s-bay-farm",
-      "source": "RNZ",
-      "published": "2026-12-11T19:18:16+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "UK's Burnham details 54 events with Man City figures after criticism of support for club's owners",
-      "url": "https://www.channelnewsasia.com/world/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301",
-      "source": "CNA",
-      "published": "2026-12-11T19:17:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "USA draw rivals Sweden at FIFA Women’s World Cup 2027",
-      "url": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T19:15:51+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Police bodycam of ‘Benjamin Franklin’ arrest is released: ‘Colonial weapons on you?’",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/benjamin-franklin-arrest-footage-boston-b3101322.html",
-      "source": "The Independent",
-      "published": "2026-12-11T19:14:24+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7079.44,
+      "price": 7067.0,
       "currency": "USD",
-      "change": 32.87,
-      "change_percent": 0.47,
+      "change": 20.43,
+      "change_percent": 0.29,
       "name": "S&P 500"
     },
     {
@@ -919,10 +904,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 23593.94,
+      "price": 23528.94,
       "currency": "USD",
-      "change": 259.6,
-      "change_percent": 1.11,
+      "change": 194.6,
+      "change_percent": 0.83,
       "name": "NASDAQ Composite"
     },
     {
@@ -938,10 +923,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7079.44,
+        "price": 7067.0,
         "currency": "USD",
-        "change": 32.87,
-        "change_percent": 0.47,
+        "change": 20.43,
+        "change_percent": 0.29,
         "name": "S&P 500"
       },
       {
@@ -954,18 +939,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49142.76,
+        "price": 49065.28,
         "currency": "USD",
-        "change": -5.83,
-        "change_percent": -0.01,
+        "change": -83.31,
+        "change_percent": -0.17,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23593.94,
+        "price": 23528.94,
         "currency": "USD",
-        "change": 259.6,
-        "change_percent": 1.11,
+        "change": 194.6,
+        "change_percent": 0.83,
         "name": "NASDAQ Composite"
       },
       {
@@ -996,26 +981,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3744.1,
+        "price": 3741.5,
         "currency": "USD",
-        "change": -1.7,
-        "change_percent": -0.05,
+        "change": -4.3,
+        "change_percent": -0.11,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.74,
+        "price": 43.67,
         "currency": "USD",
-        "change": -0.58,
-        "change_percent": -1.32,
+        "change": -0.65,
+        "change_percent": -1.46,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 82.95,
+        "price": 82.72,
         "currency": "USD",
-        "change": -5.22,
-        "change_percent": -5.92,
+        "change": -5.45,
+        "change_percent": -6.18,
         "name": "Brent Crude"
       },
       {
@@ -1023,7 +1008,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.16,
+        "change_percent": 0.19,
         "name": "EUR/USD"
       },
       {
@@ -1031,81 +1016,81 @@
         "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.03,
+        "change_percent": 0.05,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.4,
+        "price": 161.37,
         "currency": "JPY",
-        "change": -0.13,
-        "change_percent": -0.08,
+        "change": -0.15,
+        "change_percent": -0.09,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46626.33,
+        "price": 46477.99,
         "currency": "USD",
-        "change": -249.28,
-        "change_percent": -0.53,
+        "change": -397.62,
+        "change_percent": -0.85,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 440.43,
+        "price": 440.52,
         "currency": "USD",
-        "change": -1.17,
-        "change_percent": -0.26,
+        "change": -1.08,
+        "change_percent": -0.24,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 340.41,
+        "price": 339.6,
         "currency": "USD",
-        "change": -1.02,
-        "change_percent": -0.3,
+        "change": -1.83,
+        "change_percent": -0.54,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 128.32,
+        "price": 127.62,
         "currency": "USD",
-        "change": 2.75,
-        "change_percent": 2.19,
+        "change": 2.06,
+        "change_percent": 1.64,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 267.45,
+        "price": 268.15,
         "currency": "USD",
-        "change": -4.53,
-        "change_percent": -1.66,
+        "change": -3.83,
+        "change_percent": -1.41,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 252.26,
+        "price": 252.04,
         "currency": "USD",
-        "change": 2.37,
-        "change_percent": 0.95,
+        "change": 2.15,
+        "change_percent": 0.86,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 349.92,
+        "price": 348.96,
         "currency": "USD",
-        "change": 2.05,
-        "change_percent": 0.59,
+        "change": 1.09,
+        "change_percent": 0.31,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 681.96,
+        "price": 681.26,
         "currency": "USD",
-        "change": 32.62,
-        "change_percent": 5.02,
+        "change": 31.92,
+        "change_percent": 4.92,
         "name": "Meta"
       }
     ]
@@ -1142,6 +1127,12 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "What’s behind the spectacular rise of horror?",
+          "url": "https://theweek.com/culture-life/whats-behind-the-spectacular-rise-of-horror",
+          "published": "2026-12-11T20:06:54+00:00",
+          "snippet": "Why audiences are choosing to be scared more than ever"
+        },
+        {
           "title": "Why is the left fighting over AOC’s Senate plans?",
           "url": "https://theweek.com/politics/aoc-senate-presidential-campaign-2028-progressive-candidate",
           "published": "2026-12-11T17:47:42+00:00",
@@ -1152,12 +1143,6 @@
           "url": "https://theweek.com/culture-life/theatre/the-touring-theater-productions-to-see-this-winter-hells-kitchen-oh-mary-operation-mincemeat-sound-of-music",
           "published": "2026-12-11T16:30:11+00:00",
           "snippet": "The best of Broadway presented on a thrilling platter"
-        },
-        {
-          "title": "Diana’s revenge dress and the other most valuable clothes at auction",
-          "url": "https://theweek.com/culture-life/fashion-jewellery/dianas-revenge-dress-and-the-other-most-valuable-clothes-at-auction",
-          "published": "2026-12-11T14:42:33+00:00",
-          "snippet": "The late princess’ dress was sold for a record sum, placing it in the same bracket as some of the most iconic garments of all time"
         }
       ]
     },
@@ -1218,22 +1203,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Trump and Putin agree ‘holiday ceasefire’ in Ukraine",
+          "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+          "published": "2026-12-11T20:24:53+00:00",
+          "snippet": "US president says Russian leader to pause fighting after a ‘productive’ phone call"
+        },
+        {
+          "title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
+          "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1",
+          "published": "2026-12-11T20:23:49+00:00",
+          "snippet": "Streaming company outbids Fox for Fifa’s tournaments in 2030 and 2034"
+        },
+        {
           "title": "US stocks recover after sell-off",
           "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
           "published": "2026-12-11T19:09:28+00:00",
           "snippet": "Wall Street indices gain as fall in oil price helps to halt tech-led decline"
-        },
-        {
-          "title": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
-          "url": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
-          "published": "2026-12-11T18:46:49+00:00",
-          "snippet": "Apollo and CVC separately expressed early interest in buying FTSE 100 group’s airframes unit"
-        },
-        {
-          "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
-          "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-          "published": "2026-12-11T18:20:58+00:00",
-          "snippet": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries"
         }
       ]
     },
@@ -1351,28 +1336,28 @@
       {
         "title": "GPT-6.3 Astra",
         "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "score": 410,
+        "score": 521,
         "source": "Hacker News",
         "published": "2026-12-11T18:57:48+00:00"
       },
       {
         "title": "Jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "score": 75,
+        "score": 117,
         "source": "Hacker News",
         "published": "2026-12-11T18:53:40+00:00"
       },
       {
         "title": "What insurance claims say about Waymo safety",
         "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
-        "score": 63,
+        "score": 93,
         "source": "Hacker News",
         "published": "2026-12-11T18:51:46+00:00"
       },
       {
         "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
         "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-        "score": 23,
+        "score": 27,
         "source": "Hacker News",
         "published": "2026-12-11T18:23:01+00:00"
       },
@@ -1380,49 +1365,49 @@
         "title": "jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
         "comments_url": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative",
-        "score": 33,
+        "score": 34,
         "source": "Lobste.rs",
         "published": "2026-12-11T18:09:58.861000+00:00"
       },
       {
         "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
         "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-        "score": 107,
+        "score": 153,
         "source": "Hacker News",
         "published": "2026-12-11T18:09:45+00:00"
       },
       {
         "title": "Crush v1.0.0",
         "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-        "score": 69,
+        "score": 79,
         "source": "Hacker News",
         "published": "2026-12-11T18:05:42+00:00"
       },
       {
         "title": "Lean is cool, but have you heard of Dafny?",
         "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-        "score": 41,
+        "score": 50,
         "source": "Hacker News",
         "published": "2026-12-11T17:42:32+00:00"
       },
       {
         "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
         "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
-        "score": 36,
+        "score": 41,
         "source": "Hacker News",
         "published": "2026-12-11T17:36:09+00:00"
       },
       {
         "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
         "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
-        "score": 285,
+        "score": 319,
         "source": "Hacker News",
         "published": "2026-12-11T17:16:55+00:00"
       },
       {
         "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
         "url": "https://arxiv.org/abs/2509.24372",
-        "score": 70,
+        "score": 89,
         "source": "Hacker News",
         "published": "2026-12-11T17:12:56+00:00"
       },
@@ -1446,7 +1431,7 @@
         "title": "Inko 0.22.0 released",
         "url": "https://inko-lang.org/news/inko-0-22-0-released/",
         "comments_url": "https://lobste.rs/s/b6ajw0/inko_0_22_0_released",
-        "score": 8,
+        "score": 9,
         "source": "Lobste.rs",
         "published": "2026-12-11T14:35:35.825000+00:00"
       }

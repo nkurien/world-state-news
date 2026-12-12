@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-12T19:01:12.658187+00:00",
+  "last_updated": "2026-12-12T19:30:54.281968+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 297
+      "ms": 446
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 338
+      "ms": 381
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 125
+      "ms": 343
     },
     "BBC News": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "ms": 161
+      "ms": 319
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 120
+      "ms": 119
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 226
+      "ms": 189
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 56
+      "ms": 559
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 428
+      "ms": 646
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 53
+      "ms": 161
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 125
+      "ms": 105
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 363
+      "ms": 430
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 248
+      "ms": 273
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 102
+      "ms": 400
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 477
+      "ms": 704
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 86
+      "ms": 75
     },
     "RNZ": {
       "ok": true,
       "count": 37,
       "error": null,
-      "ms": 168
+      "ms": 177
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 477
+      "ms": 708
     },
     "Semafor": {
       "ok": true,
       "count": 260,
       "error": null,
-      "ms": 426
+      "ms": 677
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 615
+      "ms": 586
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 227
+      "ms": 441
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3118
+      "ms": 3073
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 211
+      "ms": 257
     },
     "The Independent": {
       "ok": true,
-      "count": 30,
+      "count": 27,
       "error": null,
-      "ms": 150
+      "ms": 145
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 198
+      "ms": 265
     }
   },
   "breaking": [
@@ -187,7 +187,7 @@
       "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
       "source": "France24",
       "published": "2026-12-12T17:38:00+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "CNA",
@@ -206,15 +206,25 @@
           "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
           "title": "Belgian government collapses as PM resigns over budget deadlock",
           "published": "2026-12-12T14:32:20+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
-          "title": "Belgian government collapses as king accepts prime minister’s resignation",
-          "published": "2026-12-12T12:57:33+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 4.0
+    },
+    {
+      "title": "Trump signs spending bill, averting last-minute government shutdown",
+      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T19:21:06+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-senate-government-shutdown-bill-b3101677.html",
+          "title": "Trump signs bill and says ‘there’ll be no shutdown’ after Senate comes to last-minute deal",
+          "published": "2026-12-12T18:49:34+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Despite a sluggish first year, Australia’s social media ban is gaining fans",
@@ -233,22 +243,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Pakistan warns U.S. of threat from 25 militant groups operating from Afghanistan",
-      "url": "https://www.thehindu.com/news/international/pakistan-warns-us-of-threat-from-25-militant-groups-operating-from-afghanistan/article71808636.ece",
-      "source": "The Hindu",
-      "published": "2026-12-12T17:01:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/pakistan-interior-ministry-islamabad-balochistan-india-b3101383.html",
-          "title": "Pakistan warns US of threat from 25 militant groups operating from Afghanistan",
-          "published": "2026-12-11T18:55:38+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Yemen's Houthis say 55 killed in prison strike",
       "url": "https://www.thehindu.com/news/international/yemens-houthis-say-55-killed-in-prison-strike/article71808696.ece",
       "source": "The Hindu",
@@ -260,22 +254,6 @@
           "url": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
           "title": "Houthis say 55 killed in prison strike",
           "published": "2026-12-12T15:01:57+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T16:10:54+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/japan-fans-mourn-death-of-punch-the-lonely-monkey-with-flowers",
-          "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
-          "published": "2026-12-12T08:20:01+00:00"
         }
       ],
       "consensus": 2.5
@@ -311,6 +289,15 @@
         }
       ],
       "consensus": 2.0
+    },
+    {
+      "title": "Family's effort to keep Matilda's legacy alive, 12 months after Bondi",
+      "url": "https://www.abc.net.au/news/2026-12-13/bondi-victim-matilda-bee-brother-vadym-dellidis-speaks/107487908",
+      "source": "ABC Australia",
+      "published": "2026-12-12T19:20:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "world": [
@@ -330,7 +317,7 @@
         {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss",
-          "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,600 injured and town evacuated",
+          "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
           "published": "2026-12-12T10:30:16+00:00"
         },
         {
@@ -511,6 +498,22 @@
       "consensus": 3.0
     },
     {
+      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T16:10:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/japan-fans-mourn-death-of-punch-the-lonely-monkey-with-flowers",
+          "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
+          "published": "2026-12-12T08:20:01+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -656,22 +659,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/the-loneliness-of-power-in-xis-china",
           "title": "The loneliness of power in Xi’s China",
           "published": "2026-12-12T01:05:22+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce",
-      "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
-      "source": "The Hindu",
-      "published": "2026-12-12T00:59:22+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russia-hits-ukraine-buses-killing-25-car-bomb-in-kyiv-kills-army-figures-6711126",
-          "title": "Russia hits Ukraine buses, killing 25, as car bomb in Kyiv kills army figures",
-          "published": "2026-12-11T17:39:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -869,6 +856,78 @@
       "consensus": 1.5
     },
     {
+      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says",
+      "url": "https://www.straitstimes.com/asia/family-of-chinese-immigrant-killed-on-new-york-subway-has-arrived-in-us-trump-says",
+      "source": "Straits Times",
+      "published": "2026-12-12T19:17:12+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+      "url": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T19:16:45+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump urges Zelenskyy to go to Moscow for peace talks, FT reports",
+      "url": "https://www.channelnewsasia.com/world/trump-urges-zelenskyy-moscow-peace-talks-6712381",
+      "source": "CNA",
+      "published": "2026-12-12T19:11:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Northern Cook Islands group urged to remain vigilant as Yani stregthens",
+      "url": "https://www.rnz.co.nz/news/pacific/3187813/northern-cook-islands-group-urged-to-remain-vigilant-as-yani-stregthens",
+      "source": "RNZ",
+      "published": "2026-12-12T19:10:44+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Potoroo 'locally extinct' after Grampians fires but wallabies saved",
+      "url": "https://www.abc.net.au/news/2026-12-13/gariwerd-potoroos-extinct-after-fires-but-rock-wallabies-saved/107333634",
+      "source": "ABC Australia",
+      "published": "2026-12-12T19:09:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
+      "url": "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20",
+      "source": "Euronews",
+      "published": "2026-12-12T19:08:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-12T19:03:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+      "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-12T19:03:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Malaysian 'vigilante content' creators join anti-Rohingya social media pile-on",
       "url": "https://www.abc.net.au/news/2026-12-13/anti-rohingya-vigilante-content-creators-malaysia/107436492",
       "source": "ABC Australia",
@@ -878,91 +937,19 @@
       "consensus": 1.0
     },
     {
+      "title": "Brynderwyn Hills expressway re-routed through frogs' home after quarry commissioned engineering report",
+      "url": "https://www.rnz.co.nz/news/political/3187697/brynderwyn-hills-expressway-re-routed-through-frogs-home-after-quarry-commissioned-engineering-report",
+      "source": "RNZ",
+      "published": "2026-12-12T18:55:55+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Hefty fines, CEOs accountable in tough data protection laws overseas",
       "url": "https://www.abc.net.au/news/2026-12-13/data-security-around-the-world-cyber-attacks/107480056",
       "source": "ABC Australia",
       "published": "2026-12-12T18:53:28+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Western Sydney airport fire station understaffed during landing",
-      "url": "https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064",
-      "source": "ABC Australia",
-      "published": "2026-12-12T18:51:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "India PM in Ottawa for Carney talks, eyes Canada trade deal",
-      "url": "https://www.channelnewsasia.com/world/indian-prime-minister-canada-trade-deal-6712346",
-      "source": "CNA",
-      "published": "2026-12-12T18:50:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump signs bill and says ‘there’ll be no shutdown’ after Senate comes to last-minute deal",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-senate-government-shutdown-bill-b3101677.html",
-      "source": "The Independent",
-      "published": "2026-12-12T18:49:34+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump to dine with Xi Jinping after G20 as US officials downplay tensions",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-xi-erdogan-g20-vietnam-b3101670.html",
-      "source": "The Independent",
-      "published": "2026-12-12T18:35:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Australia has reached a 'tipping point' of AI hacks",
-      "url": "https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210",
-      "source": "ABC Australia",
-      "published": "2026-12-12T18:34:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "This award-winning Kiwi film gets the messiness of teenage love",
-      "url": "https://www.abc.net.au/news/2026-12-13/big-girls-dont-cry-film/107488234",
-      "source": "ABC Australia",
-      "published": "2026-12-12T18:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Twenty years later, we check in on the Choir of Hard Knocks",
-      "url": "https://www.abc.net.au/news/2026-12-13/choir-of-hard-knocks-20-years-later/107420000",
-      "source": "ABC Australia",
-      "published": "2026-12-12T18:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Eleven dead and more than 1,700 injured after massive explosion in Serbia’s capital Belgrade",
-      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
-      "source": "The Independent",
-      "published": "2026-12-12T18:18:23+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump to sign trade deal with Vietnam during G-20 summit, White House says",
-      "url": "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
-      "source": "Straits Times",
-      "published": "2026-12-12T18:13:33+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1040,7 +1027,7 @@
         "symbol": "^N225",
         "price": 57564.61,
         "currency": "JPY",
-        "change": -2249.39,
+        "change": -2249.43,
         "change_percent": -3.76,
         "name": "Nikkei 225"
       },
@@ -1112,10 +1099,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47667.68,
+        "price": 47746.72,
         "currency": "USD",
-        "change": 733.21,
-        "change_percent": 1.56,
+        "change": 812.25,
+        "change_percent": 1.73,
         "name": "Bitcoin"
       }
     ],
@@ -1409,6 +1396,14 @@
   "web": {
     "tech": [
       {
+        "title": "We can do better than realloc",
+        "url": "https://belkadan.com/blog/2026/12/realloc/",
+        "comments_url": "https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-12T19:18:59.650000+00:00"
+      },
+      {
         "title": "How I compute: an opinionated nerd post for computer nerds",
         "url": "https://carette.xyz/posts/how_do_i_compute/",
         "comments_url": "https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for",
@@ -1428,28 +1423,28 @@
         "title": "EmacsConf 2026",
         "url": "https://www.emacsconf.org/2026/",
         "comments_url": "https://lobste.rs/s/ocmtxq/emacsconf_2026",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-12T18:35:58.596000+00:00"
       },
       {
         "title": "OpenAI proves the abc conjecture [pdf]",
         "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-        "score": 160,
+        "score": 211,
         "source": "Hacker News",
         "published": "2026-12-12T18:11:14+00:00"
       },
       {
         "title": "QEMU is wasting your time",
         "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-        "score": 30,
+        "score": 52,
         "source": "Hacker News",
         "published": "2026-12-12T17:52:08+00:00"
       },
       {
         "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-        "score": 50,
+        "score": 71,
         "source": "Hacker News",
         "published": "2026-12-12T17:42:47+00:00"
       },
@@ -1465,28 +1460,28 @@
         "title": "Miser: an economical Common Lisp",
         "url": "https://www.stylewarning.com/posts/miser/",
         "comments_url": "https://lobste.rs/s/ya5mq2/miser_economical_common_lisp",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-12T17:16:35.583000+00:00"
       },
       {
         "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
         "url": "https://github.com/McFredward/TableTop-Beamer",
-        "score": 100,
+        "score": 114,
         "source": "Hacker News",
         "published": "2026-12-12T17:02:50+00:00"
       },
       {
         "title": "Southern Ocean nears ominous shell-dissolving threshold",
         "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-        "score": 98,
+        "score": 113,
         "source": "Hacker News",
         "published": "2026-12-12T15:44:21+00:00"
       },
       {
         "title": "Where We Live, and Where We Don't",
         "url": "https://wherewelive.bogachev.fr/",
-        "score": 90,
+        "score": 99,
         "source": "Hacker News",
         "published": "2026-12-12T15:10:30+00:00"
       },
@@ -1501,25 +1496,16 @@
       {
         "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
         "url": "https://github.com/dadanobel/ptolemy",
-        "score": 57,
+        "score": 61,
         "source": "Hacker News",
         "published": "2026-12-12T14:46:13+00:00"
       },
       {
-        "title": "Common Lisp data structures",
-        "url": "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/",
-        "comments_url": "https://lobste.rs/s/3pawso/common_lisp_data_structures",
-        "score": 6,
-        "source": "Lobste.rs",
-        "published": "2026-12-12T13:26:46.104000+00:00"
-      },
-      {
-        "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?",
-        "url": "https://joshua.hu/chatgpt-fail-loading-firefox",
-        "comments_url": "https://lobste.rs/s/cbgc4k/wtf_is_ns_error_invalid_content_encoding",
-        "score": 3,
-        "source": "Lobste.rs",
-        "published": "2026-12-12T11:35:03.066000+00:00"
+        "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+        "url": "https://github.com/Azzurriii/egron",
+        "score": 62,
+        "source": "Hacker News",
+        "published": "2026-12-12T14:06:24+00:00"
       }
     ],
     "reddit": [

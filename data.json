@@ -1,153 +1,187 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-12T02:01:04.249815+00:00",
+  "last_updated": "2026-12-12T02:30:55.112299+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 438
+      "ms": 424
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 508
+      "ms": 533
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 210
+      "ms": 197
     },
     "BBC News": {
       "ok": true,
       "count": 27,
       "error": null,
-      "ms": 215
+      "ms": 195
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 96
+      "ms": 276
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 300
+      "ms": 171
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 37
+      "ms": 867
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 647
+      "ms": 653
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 183
+      "ms": 171
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 86
+      "ms": 148
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 301
+      "ms": 557
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 328
+      "ms": 347
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 332
+      "ms": 154
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 1936
+      "ms": 149
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 1409
+      "ms": 206
     },
     "RNZ": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 317
+      "ms": 424
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 803
+      "ms": 740
     },
     "Semafor": {
       "ok": true,
       "count": 285,
       "error": null,
-      "ms": 870
+      "ms": 828
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 437
+      "ms": 770
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 453
+      "ms": 281
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3070
+      "ms": 3213
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 542
+      "ms": 292
     },
     "The Independent": {
       "ok": true,
       "count": 67,
       "error": null,
-      "ms": 151
+      "ms": 264
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 331
+      "ms": 401
     }
   },
   "breaking": [
+    {
+      "title": "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce",
+      "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
+      "source": "The Hindu",
+      "published": "2026-12-12T00:59:22+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
+          "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+          "published": "2026-12-11T23:44:00+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
+          "title": "Ukraine-Russia war latest: Trump says Putin agrees to holiday ceasefire after Moscow kills 25 in strikes on Kyiv",
+          "published": "2026-12-11T21:45:26+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+          "published": "2026-12-11T17:44:48+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/russia-hits-ukraine-buses-killing-25-car-bomb-in-kyiv-kills-army-figures-6711126",
+          "title": "Russia hits Ukraine buses, killing 25, as car bomb in Kyiv kills army figures",
+          "published": "2026-12-11T17:39:00+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
     {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
@@ -169,6 +203,44 @@
         }
       ],
       "consensus": 4.0
+    },
+    {
+      "title": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
+      "url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
+      "source": "SCMP",
+      "published": "2026-12-12T02:00:39+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece",
+          "title": "World’s oldest person Ethel Caterham dies at 117: researchers",
+          "published": "2026-12-12T01:18:46+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/",
+          "title": "World’s oldest person Ethel Caterham dies at 117",
+          "published": "2026-12-12T00:26:00+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
+      "title": "U.S. Congress passes funding bill to avert Christmas shutdown",
+      "url": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/",
+      "source": "Japan Times",
+      "published": "2026-12-12T02:15:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/usa/2026-12-11/senate-to-vote-on-funding-bill-to-avert-us-government-shutdown-hours-before-deadline.html",
+          "title": "Senate to vote on funding bill to avert US government shutdown hours before deadline",
+          "published": "2026-12-11T10:14:05+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "US offers Cuba's leaders exile in Turkey or risk of invasion, NYT reports",
@@ -203,60 +275,26 @@
       "consensus": 2.0
     },
     {
-      "title": "World’s oldest person Ethel Caterham dies at 117: researchers",
-      "url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece",
-      "source": "The Hindu",
-      "published": "2026-12-12T01:18:46+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/",
-          "title": "World’s oldest person Ethel Caterham dies at 117",
-          "published": "2026-12-12T00:26:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce",
-      "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
-      "source": "The Hindu",
-      "published": "2026-12-12T00:59:22+00:00",
+      "title": "Hacker says he posted documents of world leaders in immigration system breach",
+      "url": "https://www.japantimes.co.jp/news/2026/12/12/world/hacker-world-leaders-breach/",
+      "source": "Japan Times",
+      "published": "2026-12-11T23:45:00+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russia-hits-ukraine-buses-killing-25-car-bomb-in-kyiv-kills-army-figures-6711126",
-          "title": "Russia hits Ukraine buses, killing 25, as car bomb in Kyiv kills army figures",
-          "published": "2026-12-11T17:39:00+00:00"
+          "url": "https://www.channelnewsasia.com/world/hack-passports-visa-security-royals-world-leaders-breached-6711046",
+          "title": "Hacker says posts documents of world leaders in immigration breach",
+          "published": "2026-12-11T16:56:54+00:00"
         }
       ],
       "consensus": 2.0
     },
     {
-      "title": "Chinese store mocked over Mount Fuji cloth backdrop copying famous Japan photo spot",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377795/chinese-store-mocked-over-mount-fuji-cloth-backdrop-copying-famous-japan-photo-spot",
-      "source": "SCMP",
-      "published": "2026-12-12T02:00:13+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Reporter’s notebook: what I learned about China’s military at Zhuhai air show",
-      "url": "https://www.scmp.com/news/china/military/article/3377704/reporters-notebook-what-i-learned-about-chinas-military-zhuhai-air-show",
-      "source": "SCMP",
-      "published": "2026-12-12T02:00:09+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Fire crews scramble to fight blaze in Havelock North",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3181859/fire-crews-scramble-to-fight-blaze-in-havelock-north",
-      "source": "RNZ",
-      "published": "2026-12-12T02:00:04+00:00",
+      "title": "Canberra doctors speak out as report finds allegations 'unsubstantiated'",
+      "url": "https://www.abc.net.au/news/2026-12-12/cardiologists-speak-following-report-into-allegations/107491678",
+      "source": "ABC Australia",
+      "published": "2026-12-12T02:22:06+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -302,7 +340,7 @@
       "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
       "source": "The Hindu",
       "published": "2026-12-11T17:22:36+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "Euronews",
@@ -317,41 +355,13 @@
           "published": "2026-12-11T09:14:30+00:00"
         },
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856",
-          "title": "Japan deploys long-range missiles near Russia",
-          "published": "2026-12-11T06:24:19+00:00"
-        },
-        {
           "source": "Straits Times",
           "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
           "title": "Japan deploys third set of long-range missiles, this time near Russia",
           "published": "2026-12-11T06:19:00+00:00"
         }
       ],
-      "consensus": 5.5
-    },
-    {
-      "title": "Punch the monkey dies in Japanese zoo",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-11T19:33:26+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-          "published": "2026-12-11T12:32:25+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
-          "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
-          "published": "2026-12-11T10:59:50+00:00"
-        }
-      ],
-      "consensus": 4.0
+      "consensus": 4.5
     },
     {
       "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
@@ -409,22 +419,6 @@
           "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
           "title": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
           "published": "2026-12-11T18:48:29+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Ukraine-Russia war latest: Trump says Putin agrees to holiday ceasefire after Moscow kills 25 in strikes on Kyiv",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
-      "source": "The Independent",
-      "published": "2026-12-11T21:45:26+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
-          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
-          "published": "2026-12-11T17:44:48+00:00"
         }
       ],
       "consensus": 2.5
@@ -702,10 +696,10 @@
       "consensus": 2.0
     },
     {
-      "title": "Punch the viral monkey dies at the age of 1",
-      "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/",
-      "source": "Japan Times",
-      "published": "2026-12-11T09:58:00+00:00",
+      "title": "Baby monkey Punch, global internet sensation, dies in Japan: zoo",
+      "url": "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T10:59:50+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -862,6 +856,51 @@
       "consensus": 1.5
     },
     {
+      "title": "Boston Marathon bomber loses bid to overturn death sentence over juror bias",
+      "url": "https://www.channelnewsasia.com/world/boston-marathon-bomber-dzhokhar-tsarnaev-trial-6711636",
+      "source": "CNA",
+      "published": "2026-12-12T02:12:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ryanair confirms data breach affecting 500,000 customers",
+      "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T02:05:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Chinese store mocked over Mount Fuji cloth backdrop copying famous Japan photo spot",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377795/chinese-store-mocked-over-mount-fuji-cloth-backdrop-copying-famous-japan-photo-spot",
+      "source": "SCMP",
+      "published": "2026-12-12T02:00:13+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Reporter’s notebook: what I learned about China’s military at Zhuhai air show",
+      "url": "https://www.scmp.com/news/china/military/article/3377704/reporters-notebook-what-i-learned-about-chinas-military-zhuhai-air-show",
+      "source": "SCMP",
+      "published": "2026-12-12T02:00:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Fire crews scramble to fight blaze in Havelock North",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3181859/fire-crews-scramble-to-fight-blaze-in-havelock-north",
+      "source": "RNZ",
+      "published": "2026-12-12T02:00:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Jobs, incomes and AI: China’s economic priorities for 2027 reflect mounting pressures",
       "url": "https://www.straitstimes.com/asia/east-asia/jobs-incomes-and-ai-chinas-economic-priorities-for-2027-reflect-mounting-pressures",
       "source": "Straits Times",
@@ -884,33 +923,6 @@
       "url": "https://en.mercopress.com/2026/12/12/argentine-court-blocks-investors-bid-to-challenge-dismissal-of-libra-case-against-milei?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
       "source": "MercoPress",
       "published": "2026-12-12T01:48:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "PM Modi four-nation tour LIVE: At Toronto rally, Modi credits Carney for 'new momentum' in India-Canada ties",
-      "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
-      "source": "The Hindu",
-      "published": "2026-12-12T01:44:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
-      "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T01:41:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Former Levain Artisan Bakery employee awarded $10,000 for being ‘unjustifiably disadvantaged’",
-      "url": "https://www.rnz.co.nz/news/business/3181758/former-levain-artisan-bakery-employee-awarded-10-000-for-being-unjustifiably-disadvantaged",
-      "source": "RNZ",
-      "published": "2026-12-12T01:38:20+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1060,10 +1072,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47535.64,
+        "price": 47372.53,
         "currency": "USD",
-        "change": 601.17,
-        "change_percent": 1.28,
+        "change": 438.06,
+        "change_percent": 0.93,
         "name": "Bitcoin"
       }
     ],
@@ -1359,16 +1371,16 @@
       {
         "title": "Biology · Left to Solve",
         "url": "https://lefttosolve.com/biology",
-        "score": 13,
+        "score": 23,
         "source": "Hacker News",
         "published": "2026-12-12T01:22:24+00:00"
       },
       {
-        "title": "Pesto – free, open-source desktop client for Kubernetes",
-        "url": "https://pesto.pt/",
-        "score": 8,
+        "title": "How Diplomats See the World",
+        "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+        "score": 7,
         "source": "Hacker News",
-        "published": "2026-12-12T01:08:24+00:00"
+        "published": "2026-12-12T01:09:04+00:00"
       },
       {
         "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
@@ -1382,7 +1394,7 @@
         "title": "An Agreement with André, and What's Next",
         "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
         "comments_url": "https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-12T00:09:42.501000+00:00"
       },
@@ -1390,28 +1402,28 @@
         "title": "Hundreds of papers report randomly generated numbers as data",
         "url": "https://blacklight.science/posts/papers-report-rng-data",
         "comments_url": "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly",
-        "score": 12,
+        "score": 13,
         "source": "Lobste.rs",
         "published": "2026-12-11T23:37:49.177000+00:00"
       },
       {
         "title": "Cosmopolitan v5.0",
         "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-        "score": 109,
+        "score": 120,
         "source": "Hacker News",
         "published": "2026-12-11T23:10:41+00:00"
       },
       {
         "title": "PostHog got attacked and what we're doing about it",
         "url": "https://posthog.com/blog/posthog-attack-dec-2026",
-        "score": 87,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-11T22:46:00+00:00"
       },
       {
         "title": "Detecting unreported random number generation in scientific papers",
         "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-        "score": 117,
+        "score": 132,
         "source": "Hacker News",
         "published": "2026-12-11T21:40:53+00:00"
       },
@@ -1426,21 +1438,21 @@
       {
         "title": "Portable Markdown – A PDF Alternative",
         "url": "https://portablemarkdown.com",
-        "score": 202,
+        "score": 218,
         "source": "Hacker News",
         "published": "2026-12-11T21:32:56+00:00"
       },
       {
         "title": "A kind thing more people should do",
         "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-        "score": 84,
+        "score": 89,
         "source": "Hacker News",
         "published": "2026-12-11T21:23:24+00:00"
       },
       {
         "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
         "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-        "score": 237,
+        "score": 254,
         "source": "Hacker News",
         "published": "2026-12-11T21:12:51+00:00"
       },
@@ -1455,14 +1467,14 @@
       {
         "title": "GPT-6.3 Astra",
         "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "score": 1122,
+        "score": 1145,
         "source": "Hacker News",
         "published": "2026-12-11T18:57:48+00:00"
       },
       {
         "title": "Jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "score": 289,
+        "score": 300,
         "source": "Hacker News",
         "published": "2026-12-11T18:53:40+00:00"
       }

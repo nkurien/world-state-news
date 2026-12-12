@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-12T18:01:01.009970+00:00",
+  "last_updated": "2026-12-12T18:30:56.876594+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 185
+      "ms": 326
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 144
+      "ms": 332
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 131
+      "ms": 84
     },
     "BBC News": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 295
+      "ms": 62
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 82
+      "ms": 166
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 368
+      "ms": 72
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 3285
+      "ms": 719
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 392
+      "ms": 582
     },
     "Euronews": {
-      "ok": true,
-      "count": 43,
-      "error": null,
-      "ms": 123
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3092
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 57
+      "ms": 469
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 337
+      "ms": 501
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 303
+      "ms": 281
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 334
+      "ms": 70
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 454
+      "ms": 749
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 85
+      "ms": 260
     },
     "RNZ": {
       "ok": true,
-      "count": 38,
+      "count": 37,
       "error": null,
-      "ms": 162
+      "ms": 395
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 613
+      "ms": 1010
     },
     "Semafor": {
       "ok": true,
       "count": 260,
       "error": null,
-      "ms": 401
+      "ms": 619
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 601
+      "ms": 853
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 306
+      "ms": 319
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3249
+      "ms": 3125
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 163
+      "ms": 263
     },
     "The Independent": {
       "ok": true,
-      "count": 31,
+      "count": 30,
       "error": null,
-      "ms": 77
+      "ms": 154
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 162
+      "ms": 215
     }
   },
   "breaking": [
@@ -215,6 +215,22 @@
         }
       ],
       "consensus": 5.5
+    },
+    {
+      "title": "Despite a sluggish first year, Australia’s social media ban is gaining fans",
+      "url": "https://www.abc.net.au/news/2026-12-13/social-media-ban-anniversary-still-impactful-underwhelming/107489956",
+      "source": "ABC Australia",
+      "published": "2026-12-12T18:00:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/international/2026-12-09/one-year-on-from-australias-social-media-ban-for-under-16s-our-daughter-told-us-how-easy-it-was-to-lie-about-her-age.html",
+          "title": "One year on from Australia’s social media ban for under-16s: ‘Our daughter told us how easy it was to lie about her age’",
+          "published": "2026-12-09T15:26:13+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Pakistan warns U.S. of threat from 25 militant groups operating from Afghanistan",
@@ -295,15 +311,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Kroger eviscerated by senator for laying off 3,000 corporate workers before Christmas to move jobs overseas",
-      "url": "https://www.independent.co.uk/news/world/americas/kroger-ohio-sentator-slams-layoffs-overseas-jobs-b3101630.html",
-      "source": "The Independent",
-      "published": "2026-12-12T17:50:44+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -312,7 +319,7 @@
       "url": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
       "source": "The Hindu",
       "published": "2026-12-12T14:04:43+00:00",
-      "score": 9,
+      "score": 7,
       "other_sources": [
         {
           "source": "Politico EU",
@@ -339,12 +346,6 @@
           "published": "2026-12-12T09:18:01+00:00"
         },
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
-          "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
-          "published": "2026-12-12T08:50:16+00:00"
-        },
-        {
           "source": "France24",
           "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
           "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
@@ -355,15 +356,9 @@
           "url": "https://www.rfi.fr/en/international/20261212-a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
           "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
           "published": "2026-12-12T08:47:38+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
-          "title": "Serbia blasts toll rises to 11 dead, more than 1,600 injured",
-          "published": "2026-12-12T07:26:00+00:00"
         }
       ],
-      "consensus": 8.5
+      "consensus": 7.5
     },
     {
       "title": "U.S. Senate passes stopgap Bill to avert govt. shutdown, sends to Trump's desk for signature",
@@ -456,28 +451,6 @@
       "consensus": 4.0
     },
     {
-      "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
-      "url": "https://www.channelnewsasia.com/world/trump-putin-russia-ukraine-ceasefire-holiday-prisoner-swap-6711246",
-      "source": "CNA",
-      "published": "2026-12-11T18:39:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/trump-putin-ukraine-holiday-ceasefire-b3101361.html",
-          "title": "Trump and Putin agree to Ukraine war holiday ceasefires and major prisoner swap",
-          "published": "2026-12-11T18:18:22+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
-          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
-          "published": "2026-12-11T17:44:48+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Trump calls new Israeli PM Eisenkot and invites him to White House: ‘Really nice guy’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-israel-prime-minister-iran-gaza-b3101278.html",
       "source": "The Independent",
@@ -498,50 +471,6 @@
         }
       ],
       "consensus": 3.5
-    },
-    {
-      "title": "Japan deploys long-range missiles near Russia",
-      "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T17:22:36+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
-          "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
-          "published": "2026-12-11T09:58:26+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
-          "title": "Japan deploys third set of long-range missiles, this time near Russia",
-          "published": "2026-12-11T06:19:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Anthony Joshua beats rival Tyson Fury in lacklustre bout to become 3-time heavyweight champion",
-      "url": "https://www.cbc.ca/sports/olympics/summer/boxing/tyson-fury-anthony-joshua-9.7458960?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-12T12:20:13+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/12/anthony-joshua-beats-tyson-fury-to-claim-wba-super-heavyweight-title/",
-          "title": "Anthony Joshua beats Tyson Fury to claim WBA ‘super’ heavyweight title",
-          "published": "2026-12-12T10:40:21+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/12/anthony-joshua-beats-rival-tyson-fury-in-lackluster-bout-to-become-3-time-heavyweight-cham",
-          "title": "Anthony Joshua beats rival Tyson Fury to become 3-time heavyweight champion in long-awaited fight",
-          "published": "2026-12-12T08:22:57+00:00"
-        }
-      ],
-      "consensus": 3.0
     },
     {
       "title": "Almost 1,500 Myanmar nationals sent back by Malaysia return amid safety concerns",
@@ -604,17 +533,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Who was affected in the global passport data breach? Data of PM Modi, Macron, and Sam Altman among those exposed",
-      "url": "https://www.thehindu.com/news/international/global-passport-data-breach-exposes-world-leaders-what-you-need-to-know-harry-megan-modi-cybersecurity-breach/article71806970.ece",
-      "source": "The Hindu",
-      "published": "2026-12-12T07:21:17+00:00",
+      "title": "Anthony Joshua beats rival Tyson Fury in lacklustre bout to become 3-time heavyweight champion",
+      "url": "https://www.cbc.ca/sports/olympics/summer/boxing/tyson-fury-anthony-joshua-9.7458960?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-12T12:20:13+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-12/queen-mary-world-figures-caught-passport-visa-data-breach/107492374",
-          "title": "Queen Mary's details exposed in global passport data breach",
-          "published": "2026-12-12T02:56:12+00:00"
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/12/anthony-joshua-beats-tyson-fury-to-claim-wba-super-heavyweight-title/",
+          "title": "Anthony Joshua beats Tyson Fury to claim WBA ‘super’ heavyweight title",
+          "published": "2026-12-12T10:40:21+00:00"
         }
       ],
       "consensus": 2.5
@@ -631,22 +560,6 @@
           "url": "https://www.cbc.ca/news/politics/livestory/india-prime-minister-narendra-modi-visit-canada-toronto-rally-live-updates-9.7456812?cmp=rss",
           "title": "Trade deal between Canada and India taking 'final shape,' Modi tells Toronto rally",
           "published": "2025-11-23T16:49:58+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
-      "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T08:52:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
-          "published": "2026-12-10T17:00:59+00:00"
         }
       ],
       "consensus": 2.5
@@ -780,6 +693,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+      "url": "https://www.channelnewsasia.com/world/trump-putin-russia-ukraine-ceasefire-holiday-prisoner-swap-6711246",
+      "source": "CNA",
+      "published": "2026-12-11T18:39:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+          "published": "2026-12-11T17:44:48+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
       "url": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226",
       "source": "CNA",
@@ -791,6 +720,22 @@
           "url": "https://www.thehindu.com/news/international/iran-announces-second-shutdown-on-december-12-to-face-gas-shortages-flu-spread/article71804365.ece",
           "title": "Iran announces second shutdown on December 12 to face gas shortages, flu spread",
           "published": "2026-12-11T15:34:53+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Japan deploys long-range missiles near Russia",
+      "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T17:22:36+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
+          "title": "Japan deploys third set of long-range missiles, this time near Russia",
+          "published": "2026-12-11T06:19:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -828,6 +773,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Indonesia parliament picks Agriculture Minister as new Vice President",
+      "url": "https://www.thehindu.com/news/international/indonesia-parliament-picks-agriculture-minister-as-new-vice-president/article71803415.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T09:33:03+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws",
+          "title": "Indonesia picks Agriculture Minister Amran as new vice-president after Sugiono withdraws",
+          "published": "2026-12-11T08:35:48+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Former Israeli general Eisenkot replaces Netanyahu as prime minister",
       "url": "https://www.semafor.com/article/12/10/2026/eisenkot-replaces-netanyahu-as-israeli-prime-minister",
       "source": "Semafor",
@@ -844,84 +805,121 @@
       "consensus": 2.0
     },
     {
-      "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
-      "url": "http://www.africanews.com/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right/",
-      "source": "Africanews",
-      "published": "2026-12-12T16:09:16+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
-          "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
-          "published": "2026-12-12T16:09:08+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Trump to dine with Xi after G20 as officials downplay tensions",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-xi-erdogan-g20-vietnam-b3101670.html",
+      "source": "The Independent",
+      "published": "2026-12-12T18:24:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Japan: Cosplayers bring iconic characters to life at Tokyo Comic Con",
-      "url": "http://www.africanews.com/2026/12/12/japan-cosplayers-bring-iconic-characters-to-life-at-tokyo-comic-con/",
-      "source": "Africanews",
-      "published": "2026-12-12T00:47:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/12/japan-cosplayers-bring-iconic-characters-to-life-at-tokyo-comic-con",
-          "title": "Japan: Cosplayers bring iconic characters to life at Tokyo Comic Con",
-          "published": "2026-12-12T00:47:26+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Eleven dead and more than 1,700 injured after massive explosion in Serbia’s capital Belgrade",
+      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+      "source": "The Independent",
+      "published": "2026-12-12T18:18:23+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
-      "url": "http://www.africanews.com/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name/",
-      "source": "Africanews",
-      "published": "2026-12-11T17:17:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name",
-          "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
-          "published": "2026-12-11T17:17:28+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+      "url": "https://www.straitstimes.com/asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+      "source": "Straits Times",
+      "published": "2026-12-12T18:13:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
-      "url": "http://www.africanews.com/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro/",
-      "source": "Africanews",
-      "published": "2026-12-11T13:23:33+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
-          "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
-          "published": "2026-12-11T13:23:23+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "NZ's lamb crop nudges up as farmgate price recovers for wool and sheepmeat",
+      "url": "https://www.rnz.co.nz/news/country/3187141/nz-s-lamb-crop-nudges-up-as-farmgate-price-recovers-for-wool-and-sheepmeat",
+      "source": "RNZ",
+      "published": "2026-12-12T18:10:13+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Ukraine: Four killed in car explosion in central Kyiv",
-      "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
-      "source": "Africanews",
-      "published": "2026-12-11T13:02:14+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
-          "title": "Ukraine: Four killed in car explosion in central Kyiv",
-          "published": "2026-12-11T13:02:05+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-12T18:04:30+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Israel’s defence minister tells U.S. Vice President looks forward to ‘deepening cooperation’",
+      "url": "https://www.thehindu.com/news/international/israels-defence-minister-tells-us-vice-president-looks-forward-to-deepening-cooperation/article71808833.ece",
+      "source": "The Hindu",
+      "published": "2026-12-12T18:04:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US plays down expectations for Trump and Xi's G20 dinner",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-g20-summit-xi-jinping-6712301",
+      "source": "CNA",
+      "published": "2026-12-12T18:03:45+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "AOC picks the Senate over the White House. What now for Democrats?",
+      "url": "https://www.abc.net.au/news/2026-12-13/aoc-senate-what-now-for-democrats/107484262",
+      "source": "ABC Australia",
+      "published": "2026-12-12T18:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "A mysterious couple climbed to the top of the tech world — then vanished",
+      "url": "https://www.abc.net.au/news/2026-12-13/who-is-alice-huang-and-her-husband-nvdia-spy-scandal/107478674",
+      "source": "ABC Australia",
+      "published": "2026-12-12T18:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "A boy was left to die. His family is fighting a loophole for hit-and-run drivers",
+      "url": "https://www.abc.net.au/news/2026-12-13/hit-and-run-car-accident-alcohol-drugs-law/107475990",
+      "source": "ABC Australia",
+      "published": "2026-12-12T18:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Fiji exports 'Earth's finest water' as almost 100 communities run dry",
+      "url": "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062",
+      "source": "ABC Australia",
+      "published": "2026-12-12T18:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-12T17:59:21+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Kroger eviscerated by senator for laying off 3,000 corporate workers before Christmas to move jobs overseas",
+      "url": "https://www.independent.co.uk/news/world/americas/kroger-ohio-sentator-slams-layoffs-overseas-jobs-b3101630.html",
+      "source": "The Independent",
+      "published": "2026-12-12T17:50:44+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "Serbia: Massive blasts at explosives factory, hundreds wounded",
@@ -937,69 +935,6 @@
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-natalie-harp-email-fed-response-b3101615.html",
       "source": "The Independent",
       "published": "2026-12-12T17:28:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "NZ's lamb crop nudges up as farmgate price recovers for wool and sheepmeat",
-      "url": "https://www.rnz.co.nz/news/country/3187141/nz-s-lamb-crop-nudges-up-as-farmgate-price-recovers-for-wool-and-sheepmeat",
-      "source": "RNZ",
-      "published": "2026-12-12T17:27:47+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "It was a small world for Japan’s stages in 2026",
-      "url": "https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/",
-      "source": "Japan Times",
-      "published": "2026-12-12T17:18:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "'Apocalyptic' Swannanoa fire justifies investment in volunteer brigade - firefighter",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3187084/apocalyptic-swannanoa-fire-justifies-investment-in-volunteer-brigade-firefighter",
-      "source": "RNZ",
-      "published": "2026-12-12T17:17:19+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Teen named as shooter in ‘targeted attack’ on Wisconsin mosque that left 1 victim dead as racist screed found",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/wisconsin-shooting-kaiden-fitterer-suspect-milwaukee-b3101642.html",
-      "source": "The Independent",
-      "published": "2026-12-12T17:16:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-12T17:15:24+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Iran shuts down schools, offices as energy shortage bites",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T17:02:40+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Yemeni authorities say four killed in Houthi strike on Aden coast guards",
-      "url": "https://www.channelnewsasia.com/world/yemen-aden-strike-houthi-four-killed-6712241",
-      "source": "CNA",
-      "published": "2026-12-12T17:00:49+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1077,7 +1012,7 @@
         "symbol": "^N225",
         "price": 57564.61,
         "currency": "JPY",
-        "change": -2249.43,
+        "change": -2249.39,
         "change_percent": -3.76,
         "name": "Nikkei 225"
       },
@@ -1149,10 +1084,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47863.62,
+        "price": 47741.91,
         "currency": "USD",
-        "change": 929.15,
-        "change_percent": 1.98,
+        "change": 807.44,
+        "change_percent": 1.72,
         "name": "Bitcoin"
       }
     ],
@@ -1323,22 +1258,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "US Senate averts shutdown by passing short-term funding bill",
+          "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+          "published": "2026-12-12T18:07:16+00:00",
+          "snippet": "Donald Trump signs deal to maintain government spending at current levels until next year"
+        },
+        {
+          "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+          "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
+          "published": "2026-12-12T17:11:14+00:00",
+          "snippet": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders"
+        },
+        {
           "title": "11 dead and over 1,000 injured in Serbian arms factory explosions",
           "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
           "published": "2026-12-12T16:32:56+00:00",
           "snippet": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade"
-        },
-        {
-          "title": "Belgian government collapses over budget crisis",
-          "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1",
-          "published": "2026-12-12T14:19:49+00:00",
-          "snippet": "Prime Minister Bart De Wever’s resignation is accepted by King Philippe"
-        },
-        {
-          "title": "Iran expands attacks to throttle Gulf oil exports",
-          "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
-          "published": "2026-12-12T14:00:06+00:00",
-          "snippet": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman"
         }
       ]
     },
@@ -1446,6 +1381,20 @@
   "web": {
     "tech": [
       {
+        "title": "OpenAI proves the abc conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "score": 67,
+        "source": "Hacker News",
+        "published": "2026-12-12T18:11:14+00:00"
+      },
+      {
+        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "score": 12,
+        "source": "Hacker News",
+        "published": "2026-12-12T17:42:47+00:00"
+      },
+      {
         "title": "An offline computer fed through a webcam data diode",
         "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
         "comments_url": "https://lobste.rs/s/3uabp6/offline_computer_fed_through_webcam_data",
@@ -1457,35 +1406,28 @@
         "title": "Miser: an economical Common Lisp",
         "url": "https://www.stylewarning.com/posts/miser/",
         "comments_url": "https://lobste.rs/s/ya5mq2/miser_economical_common_lisp",
-        "score": 2,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-12T17:16:35.583000+00:00"
       },
       {
-        "title": "A critical Home Assistant bug",
-        "url": "https://lwn.net/Articles/1113166/",
-        "score": 32,
-        "source": "Hacker News",
-        "published": "2026-12-12T17:04:55+00:00"
-      },
-      {
         "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
         "url": "https://github.com/McFredward/TableTop-Beamer",
-        "score": 31,
+        "score": 76,
         "source": "Hacker News",
         "published": "2026-12-12T17:02:50+00:00"
       },
       {
         "title": "Southern Ocean nears ominous shell-dissolving threshold",
         "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-        "score": 56,
+        "score": 79,
         "source": "Hacker News",
         "published": "2026-12-12T15:44:21+00:00"
       },
       {
         "title": "Where We Live, and Where We Don't",
         "url": "https://wherewelive.bogachev.fr/",
-        "score": 68,
+        "score": 81,
         "source": "Hacker News",
         "published": "2026-12-12T15:10:30+00:00"
       },
@@ -1493,23 +1435,16 @@
         "title": "Software archaeology: a hard-coded check for Hyperterminal in WinExec",
         "url": "http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/",
         "comments_url": "https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-12T14:54:26.968000+00:00"
       },
       {
         "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
         "url": "https://github.com/dadanobel/ptolemy",
-        "score": 44,
+        "score": 51,
         "source": "Hacker News",
         "published": "2026-12-12T14:46:13+00:00"
-      },
-      {
-        "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-        "url": "https://github.com/Azzurriii/egron",
-        "score": 42,
-        "source": "Hacker News",
-        "published": "2026-12-12T14:06:24+00:00"
       },
       {
         "title": "Common Lisp data structures",
@@ -1530,14 +1465,14 @@
       {
         "title": "Show HN: Building a Peer to Peer \"Internet\"",
         "url": "https://github.com/plainprince/pwb",
-        "score": 133,
+        "score": 141,
         "source": "Hacker News",
         "published": "2026-12-12T10:35:10+00:00"
       },
       {
         "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
         "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-        "score": 370,
+        "score": 390,
         "source": "Hacker News",
         "published": "2026-12-12T10:14:16+00:00"
       },
@@ -1545,7 +1480,7 @@
         "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
         "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
         "comments_url": "https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this",
-        "score": 17,
+        "score": 18,
         "source": "Lobste.rs",
         "published": "2026-12-12T09:20:25.918000+00:00"
       },

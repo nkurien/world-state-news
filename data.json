@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-12T03:01:18.336231+00:00",
+  "last_updated": "2026-12-12T03:30:50.588809+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 198
+      "ms": 355
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 170
+      "ms": 259
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 130
+      "ms": 265
     },
     "BBC News": {
       "ok": true,
-      "count": 27,
+      "count": 28,
       "error": null,
-      "ms": 207
+      "ms": 172
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 65
+      "ms": 172
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 193
+      "ms": 205
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 334
+      "ms": 505
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 197
+      "ms": 432
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 85
+      "ms": 180
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 84
+      "ms": 165
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 250
+      "ms": 367
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 242
+      "ms": 251
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 98
+      "ms": 347
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 131
+      "ms": 149
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 138
+      "ms": 98
     },
     "RNZ": {
       "ok": true,
-      "count": 43,
+      "count": 44,
       "error": null,
-      "ms": 231
+      "ms": 390
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 562
+      "ms": 1066
     },
     "Semafor": {
       "ok": true,
       "count": 285,
       "error": null,
-      "ms": 651
+      "ms": 521
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 532
+      "ms": 481
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 151
+      "ms": 284
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3296
+      "ms": 3086
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 102
+      "ms": 295
     },
     "The Independent": {
       "ok": true,
       "count": 67,
       "error": null,
-      "ms": 233
+      "ms": 145
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 111
+      "ms": 184
     }
   },
   "breaking": [
@@ -181,6 +181,34 @@
         }
       ],
       "consensus": 5.5
+    },
+    {
+      "title": "US Senate passes bill to keep government open, sends it to Trump",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
+      "source": "SCMP",
+      "published": "2026-12-12T02:49:09+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "published": "2026-12-12T02:16:56+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/",
+          "title": "U.S. Congress passes funding bill to avert Christmas shutdown",
+          "published": "2026-12-12T02:15:00+00:00"
+        },
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/usa/2026-12-11/senate-to-vote-on-funding-bill-to-avert-us-government-shutdown-hours-before-deadline.html",
+          "title": "Senate to vote on funding bill to avert US government shutdown hours before deadline",
+          "published": "2026-12-11T10:14:05+00:00"
+        }
+      ],
+      "consensus": 4.5
     },
     {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
@@ -227,22 +255,6 @@
       "consensus": 3.0
     },
     {
-      "title": "U.S. Congress passes funding bill to avert Christmas shutdown",
-      "url": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/",
-      "source": "Japan Times",
-      "published": "2026-12-12T02:15:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/usa/2026-12-11/senate-to-vote-on-funding-bill-to-avert-us-government-shutdown-hours-before-deadline.html",
-          "title": "Senate to vote on funding bill to avert US government shutdown hours before deadline",
-          "published": "2026-12-11T10:14:05+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "US offers Cuba's leaders exile in Turkey or risk of invasion, NYT reports",
       "url": "https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
       "source": "MercoPress",
@@ -275,7 +287,7 @@
       "consensus": 2.0
     },
     {
-      "title": "1,500 migrants sent back by Malaysia arrive in Myanmar: Navy officer",
+      "title": "Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar: Navy officer",
       "url": "https://www.straitstimes.com/asia/se-asia/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar-navy-officer",
       "source": "Straits Times",
       "published": "2026-12-12T02:00:00+00:00",
@@ -291,10 +303,10 @@
       "consensus": 2.0
     },
     {
-      "title": "As drink-spiking scams rise in Japan, foreigners are warned not to drop their guard",
-      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377777/drink-spiking-scams-rise-japan-foreigners-are-warned-not-drop-their-guard",
-      "source": "SCMP",
-      "published": "2026-12-12T03:00:12+00:00",
+      "title": "Boxing: Joshua outpoints Fury in heavyweight Battle of Britain",
+      "url": "https://www.rnz.co.nz/news/sport/3182421/boxing-joshua-outpoints-fury-in-heavyweight-battle-of-britain",
+      "source": "RNZ",
+      "published": "2026-12-12T03:17:24+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -920,6 +932,15 @@
       "consensus": 1.5
     },
     {
+      "title": "As drink-spiking scams rise in Japan, foreigners are warned not to drop their guard",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377777/drink-spiking-scams-rise-japan-foreigners-are-warned-not-drop-their-guard",
+      "source": "SCMP",
+      "published": "2026-12-12T03:00:12+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
       "url": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy",
       "source": "SCMP",
@@ -938,19 +959,10 @@
       "consensus": 1.0
     },
     {
-      "title": "Long-awaited Queanbeyan respite centre completed but unable to operate",
+      "title": "NSW MP told to find a way forward for respite centre without business case",
       "url": "https://www.abc.net.au/news/2026-12-12/queanbeyan-respite-centre-completed-but-unable-to-operate/107491650",
       "source": "ABC Australia",
       "published": "2026-12-12T02:57:24+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Queen Mary's details exposed in global passport data breach",
-      "url": "https://www.abc.net.au/news/2026-12-12/queen-mary-world-figures-caught-passport-visa-data-breach/107492374",
-      "source": "ABC Australia",
-      "published": "2026-12-12T02:56:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -977,7 +989,7 @@
       "symbol": "^IXIC",
       "price": 23587.96,
       "currency": "USD",
-      "change": 253.66,
+      "change": 253.62,
       "change_percent": 1.09,
       "name": "NASDAQ Composite"
     },
@@ -1012,7 +1024,7 @@
         "symbol": "^DJI",
         "price": 48993.88,
         "currency": "USD",
-        "change": -154.72,
+        "change": -154.71,
         "change_percent": -0.31,
         "name": "Dow Jones"
       },
@@ -1020,7 +1032,7 @@
         "symbol": "^IXIC",
         "price": 23587.96,
         "currency": "USD",
-        "change": 253.66,
+        "change": 253.62,
         "change_percent": 1.09,
         "name": "NASDAQ Composite"
       },
@@ -1028,7 +1040,7 @@
         "symbol": "^N225",
         "price": 57564.61,
         "currency": "JPY",
-        "change": -2249.39,
+        "change": -2249.43,
         "change_percent": -3.76,
         "name": "Nikkei 225"
       },
@@ -1100,10 +1112,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47381.9,
+        "price": 47425.73,
         "currency": "USD",
-        "change": 447.43,
-        "change_percent": 0.95,
+        "change": 491.26,
+        "change_percent": 1.05,
         "name": "Bitcoin"
       }
     ],
@@ -1397,26 +1409,19 @@
   "web": {
     "tech": [
       {
-        "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
-        "url": "https://blue-continuum.com/the-invention-of-immortality",
-        "score": 6,
-        "source": "Hacker News",
-        "published": "2026-12-12T02:04:11+00:00"
+        "title": "Zellij: Our position on Rex and Superlogical",
+        "url": "https://zellij.dev/news/rex-closed-source",
+        "comments_url": "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical",
+        "score": 5,
+        "source": "Lobste.rs",
+        "published": "2026-12-12T02:55:44.367000+00:00"
       },
       {
         "title": "How Diplomats See the World",
         "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-        "score": 14,
+        "score": 27,
         "source": "Hacker News",
         "published": "2026-12-12T01:09:04+00:00"
-      },
-      {
-        "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
-        "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
-        "comments_url": "https://lobste.rs/s/fvxrwl/why_agentic_coding_feels_more_draining",
-        "score": 2,
-        "source": "Lobste.rs",
-        "published": "2026-12-12T00:53:08.240000+00:00"
       },
       {
         "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
@@ -1438,21 +1443,21 @@
         "title": "Hundreds of papers report randomly generated numbers as data",
         "url": "https://blacklight.science/posts/papers-report-rng-data",
         "comments_url": "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly",
-        "score": 14,
+        "score": 17,
         "source": "Lobste.rs",
         "published": "2026-12-11T23:37:49.177000+00:00"
       },
       {
         "title": "Cosmopolitan v5.0",
         "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-        "score": 130,
+        "score": 150,
         "source": "Hacker News",
         "published": "2026-12-11T23:10:41+00:00"
       },
       {
         "title": "Detecting unreported random number generation in scientific papers",
         "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-        "score": 146,
+        "score": 157,
         "source": "Hacker News",
         "published": "2026-12-11T21:40:53+00:00"
       },
@@ -1460,28 +1465,28 @@
         "title": "Portable Markdown – a PDF alternative",
         "url": "https://portablemarkdown.com",
         "comments_url": "https://lobste.rs/s/jqbcwk/portable_markdown_pdf_alternative",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-11T21:33:11.209000+00:00"
       },
       {
         "title": "Portable Markdown – A PDF Alternative",
         "url": "https://portablemarkdown.com",
-        "score": 227,
+        "score": 242,
         "source": "Hacker News",
         "published": "2026-12-11T21:32:56+00:00"
       },
       {
         "title": "A kind thing more people should do",
         "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-        "score": 102,
+        "score": 109,
         "source": "Hacker News",
         "published": "2026-12-11T21:23:24+00:00"
       },
       {
         "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
         "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-        "score": 262,
+        "score": 279,
         "source": "Hacker News",
         "published": "2026-12-11T21:12:51+00:00"
       },
@@ -1496,16 +1501,24 @@
       {
         "title": "GPT-6.3 Astra",
         "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "score": 1170,
+        "score": 1192,
         "source": "Hacker News",
         "published": "2026-12-11T18:57:48+00:00"
       },
       {
         "title": "Jank is being renamed to ClojureNative",
         "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "score": 306,
+        "score": 310,
         "source": "Hacker News",
         "published": "2026-12-11T18:53:40+00:00"
+      },
+      {
+        "title": "jank is being renamed to ClojureNative",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "comments_url": "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative",
+        "score": 86,
+        "source": "Lobste.rs",
+        "published": "2026-12-11T18:09:58.861000+00:00"
       }
     ],
     "reddit": [

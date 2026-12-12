@@ -1,166 +1,160 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-12T11:30:56.818543+00:00",
+  "last_updated": "2026-12-12T12:01:06.813047+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 333
+      "ms": 459
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 539
+      "ms": 282
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 169
+      "ms": 110
     },
     "BBC News": {
       "ok": true,
-      "count": 29,
+      "count": 31,
       "error": null,
-      "ms": 283
+      "ms": 57
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 460
+      "ms": 217
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 225
+      "ms": 158
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 383
+      "ms": 747
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 755
+      "ms": 390
     },
     "Euronews": {
-      "ok": true,
-      "count": 43,
-      "error": null,
-      "ms": 234
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3082
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 303
+      "ms": 143
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 408
+      "ms": 708
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 325
+      "ms": 384
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 236
+      "ms": 61
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 142
+      "ms": 250
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 143
+      "ms": 172
     },
     "RNZ": {
       "ok": true,
       "count": 38,
       "error": null,
-      "ms": 610
+      "ms": 599
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 864
+      "ms": 820
     },
     "Semafor": {
       "ok": true,
       "count": 285,
       "error": null,
-      "ms": 909
+      "ms": 911
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 737
+      "ms": 859
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 400
+      "ms": 152
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3367
+      "ms": 3107
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 338
+      "ms": 399
     },
     "The Independent": {
       "ok": true,
-      "count": 47,
+      "count": 46,
       "error": null,
-      "ms": 242
+      "ms": 189
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 370
+      "ms": 311
     }
   },
   "breaking": [
     {
-      "title": "Hundreds injured in blast at explosives factory in Serbia",
-      "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-12-12T10:48:55+00:00",
-      "score": 10,
+      "title": "Massive blast at Serbian explosives factory leaves at least 1 dead, hundreds injured and town evacuated",
+      "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-12T10:30:16+00:00",
+      "score": 8,
       "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss",
-          "title": "Massive blast at Serbian explosives factory leaves at least 1 dead, hundreds injured and town evacuated",
-          "published": "2026-12-12T10:30:16+00:00"
-        },
         {
           "source": "Africanews",
           "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
@@ -186,12 +180,6 @@
           "published": "2026-12-12T09:12:37+00:00"
         },
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
-          "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
-          "published": "2026-12-12T08:50:16+00:00"
-        },
-        {
           "source": "France24",
           "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
           "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
@@ -210,8 +198,99 @@
           "published": "2026-12-12T06:51:55+00:00"
         }
       ],
-      "consensus": 10.0
+      "consensus": 9.0
     },
+    {
+      "title": "Putin agrees to holiday ceasefire",
+      "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+      "source": "France24",
+      "published": "2026-12-12T09:21:34+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
+          "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’",
+          "published": "2026-12-12T08:47:28+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
+          "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
+          "published": "2026-12-11T23:44:00+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
+          "title": "Putin Agrees to Holiday Ceasefire in Ukraine",
+          "published": "2026-12-11T17:53:04+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-12T11:33:13+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Politico EU",
+          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "title": "Hundreds injured in blast at explosives factory in Serbia",
+          "published": "2026-12-12T10:48:55+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Money thicker than blood? 5 of Hong Kong’s most bitter family feuds",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377837/money-thicker-blood-5-hong-kongs-most-bitter-family-feuds",
+      "source": "SCMP",
+      "published": "2026-12-12T12:00:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "China’s first dynasty rose from a climate shock that toppled ancient civilisations",
+      "url": "https://www.scmp.com/news/china/science/article/3377835/chinas-first-dynasty-rose-climate-shock-toppled-ancient-civilisations",
+      "source": "SCMP",
+      "published": "2026-12-12T12:00:12+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump wants Poland in the G20. Russia is standing in the way.",
+      "url": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-12T11:44:56+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "China summons General Motors, other US automakers over connected-vehicle security Bill",
+      "url": "https://www.channelnewsasia.com/east-asia/us-bar-chinese-cars-legislation-china-general-motors-6711966",
+      "source": "CNA",
+      "published": "2026-12-12T11:41:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Bangladesh hopeful of hostage release as talks with insurgents make progress",
+      "url": "https://www.thehindu.com/news/international/bangladesh-hopeful-of-hostage-release-as-talks-with-insurgents-make-progress/article71807639.ece",
+      "source": "The Hindu",
+      "published": "2026-12-12T11:40:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    }
+  ],
+  "world": [
     {
       "title": "U.S. Senate passes stopgap Bill to avert govt. shutdown, sends to Trump's desk for signature",
       "url": "https://www.thehindu.com/news/international/us-senate-passes-stopgap-bill-to-avert-govt-shutdown-sends-to-trumps-desk-for-signature/article71806826.ece",
@@ -253,115 +332,6 @@
       "consensus": 7.0
     },
     {
-      "title": "Putin agrees to holiday ceasefire",
-      "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
-      "source": "France24",
-      "published": "2026-12-12T09:21:34+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
-          "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’",
-          "published": "2026-12-12T08:47:28+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/",
-          "title": "Russia’s Putin agrees to a holiday ceasefire in Ukraine",
-          "published": "2026-12-11T23:44:00+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
-          "title": "Putin Agrees to Holiday Ceasefire in Ukraine",
-          "published": "2026-12-11T17:53:04+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
-      "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T11:21:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "PM Modi four-nation tour LIVE: India, Canada eye trade deal as Modi begins Ottawa leg",
-      "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
-      "source": "The Hindu",
-      "published": "2026-12-12T11:17:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
-      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
-      "source": "The Independent",
-      "published": "2026-12-12T11:15:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-12T11:14:55+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Inside the Houthi attacks on ‘safe haven’ Riyadh’s billion dollar skyscrapers",
-      "url": "https://www.independent.co.uk/news/world/middle-east/houthis-saudi-arabia-skyscraper-strikes-riyadh-b3100557.html",
-      "source": "The Independent",
-      "published": "2026-12-12T11:08:15+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    }
-  ],
-  "world": [
-    {
-      "title": "Trump calls new Israeli PM Eisenkot and invites him to White House: ‘Really nice guy’",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-israel-prime-minister-iran-gaza-b3101278.html",
-      "source": "The Independent",
-      "published": "2026-12-11T18:25:08+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
-          "title": "Trump invites new Israel PM Eisenkot to White House",
-          "published": "2026-12-11T18:17:55+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "published": "2026-12-11T11:40:39+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/new-israel-pm-eisenkot-work-netanyahu-protests-6709786",
-          "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges rallies",
-          "published": "2026-12-11T11:07:00+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/11/putin-congratulates-new-israeli-pm-eisenkot-after-netanyahus-ouster-a812504",
-          "title": "Putin Congratulates New Israeli PM Eisenkot After Netanyahu’s Ouster",
-          "published": "2026-12-11T10:50:06+00:00"
-        }
-      ],
-      "consensus": 5.5
-    },
-    {
       "title": "World's oldest person dies aged 117",
       "url": "https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780",
       "source": "ABC Australia",
@@ -390,26 +360,32 @@
       "consensus": 4.5
     },
     {
-      "title": "Japan deploys long-range missiles near Russia",
-      "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T17:22:36+00:00",
-      "score": 3,
+      "title": "Trump calls new Israeli PM Eisenkot and invites him to White House: ‘Really nice guy’",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenkot-israel-prime-minister-iran-gaza-b3101278.html",
+      "source": "The Independent",
+      "published": "2026-12-11T18:25:08+00:00",
+      "score": 4,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
-          "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
-          "published": "2026-12-11T09:58:26+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+          "title": "Trump invites new Israel PM Eisenkot to White House",
+          "published": "2026-12-11T18:17:55+00:00"
         },
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
-          "title": "Japan deploys third set of long-range missiles, this time near Russia",
-          "published": "2026-12-11T06:19:00+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "published": "2026-12-11T11:40:39+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/11/putin-congratulates-new-israeli-pm-eisenkot-after-netanyahus-ouster-a812504",
+          "title": "Putin Congratulates New Israeli PM Eisenkot After Netanyahu’s Ouster",
+          "published": "2026-12-11T10:50:06+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 4.5
     },
     {
       "title": "Almost 1,500 Myanmar nationals sent back by Malaysia return amid safety concerns",
@@ -568,22 +544,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Israel Parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
-      "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T08:52:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
-          "published": "2026-12-10T17:00:59+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Gadi Eisenkot becomes Israel’s prime minister after narrow confidence vote",
       "url": "http://www.africanews.com/2026/12/11/gadi-eisenkot-becomes-israels-prime-minister-after-narrow-confidence-vote/",
       "source": "Africanews",
@@ -611,22 +571,6 @@
           "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
           "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
           "published": "2026-12-10T13:18:59+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
-      "url": "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
-      "source": "The Hindu",
-      "published": "2026-12-10T17:25:59+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
-          "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
-          "published": "2026-12-10T14:30:51+00:00"
         }
       ],
       "consensus": 2.5
@@ -696,22 +640,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
-      "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
-      "source": "France24",
-      "published": "2026-12-11T20:37:07+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
-          "title": "Two dead, including suspected gunman, in Milwaukee mosque shooting",
-          "published": "2026-12-11T20:32:39+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
       "url": "https://www.channelnewsasia.com/world/trump-putin-russia-ukraine-ceasefire-holiday-prisoner-swap-6711246",
       "source": "CNA",
@@ -739,6 +667,22 @@
           "url": "https://www.thehindu.com/news/international/iran-announces-second-shutdown-on-december-12-to-face-gas-shortages-flu-spread/article71804365.ece",
           "title": "Iran announces second shutdown on December 12 to face gas shortages, flu spread",
           "published": "2026-12-11T15:34:53+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Japan deploys long-range missiles near Russia",
+      "url": "https://www.thehindu.com/news/international/japan-deploys-long-range-missiles-near-russia/article71805430.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T17:22:36+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
+          "title": "Japan deploys third set of long-range missiles, this time near Russia",
+          "published": "2026-12-11T06:19:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -792,6 +736,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Indonesia parliament picks Agriculture Minister as new Vice President",
+      "url": "https://www.thehindu.com/news/international/indonesia-parliament-picks-agriculture-minister-as-new-vice-president/article71803415.ece",
+      "source": "The Hindu",
+      "published": "2026-12-11T09:33:03+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws",
+          "title": "Indonesia picks Agriculture Minister Amran as new vice-president after Sugiono withdraws",
+          "published": "2026-12-11T08:35:48+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "China says Xi to attend G20, keeps mum on trade truce extension",
       "url": "https://www.straitstimes.com/asia/east-asia/chinas-xi-will-attend-g20-summit-in-florida-beijing-says",
       "source": "Straits Times",
@@ -824,84 +784,85 @@
       "consensus": 2.0
     },
     {
-      "title": "Japan: Cosplayers bring iconic characters to life at Tokyo Comic Con",
-      "url": "http://www.africanews.com/2026/12/12/japan-cosplayers-bring-iconic-characters-to-life-at-tokyo-comic-con/",
-      "source": "Africanews",
-      "published": "2026-12-12T00:47:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/12/japan-cosplayers-bring-iconic-characters-to-life-at-tokyo-comic-con",
-          "title": "Japan: Cosplayers bring iconic characters to life at Tokyo Comic Con",
-          "published": "2026-12-12T00:47:26+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Data breach hits European airlines including Ryanair, Wizz Air",
+      "url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
+      "source": "SCMP",
+      "published": "2026-12-12T11:58:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
-      "url": "http://www.africanews.com/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name/",
-      "source": "Africanews",
-      "published": "2026-12-11T17:17:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name",
-          "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
-          "published": "2026-12-11T17:17:28+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Hong Kong to step up fight against fake qualifications, rogue agents",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3377838/hong-kong-step-fight-against-fake-qualifications-rogue-agents",
+      "source": "SCMP",
+      "published": "2026-12-12T11:48:18+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
-      "url": "http://www.africanews.com/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro/",
-      "source": "Africanews",
-      "published": "2026-12-11T13:23:33+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/11/ukraine-russian-strikes-kill-two-and-wound-ten-in-odesa-and-dnipro",
-          "title": "Ukraine: Russian strikes kill two and wound ten in Odesa and Dnipro",
-          "published": "2026-12-11T13:23:23+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Liberal candidate wins Sunbury in Victorian election",
+      "url": "https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222",
+      "source": "ABC Australia",
+      "published": "2026-12-12T11:35:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Ukraine: Four killed in car explosion in central Kyiv",
-      "url": "http://www.africanews.com/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv/",
-      "source": "Africanews",
-      "published": "2026-12-11T13:02:14+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
-          "title": "Ukraine: Four killed in car explosion in central Kyiv",
-          "published": "2026-12-11T13:02:05+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Belgian PM De Wever to hand his government’s resignation",
+      "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-12T11:32:43+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Nobel Peace laureate Navi Pillay receives prize in Oslo ceremony",
-      "url": "http://www.africanews.com/2026/12/10/nobel-peace-laureate-navi-pillay-receives-prize-in-oslo-ceremony/",
-      "source": "Africanews",
-      "published": "2026-12-11T10:23:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
-          "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
-          "published": "2026-12-10T17:36:26+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Deaths confirmed after massive explosion in Serbia’s capital Belgrade injures at least 700 people",
+      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
+      "source": "The Independent",
+      "published": "2026-12-12T11:27:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-12T11:25:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+      "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-12T11:21:42+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-12T11:14:55+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Inside the Houthi attacks on ‘safe haven’ Riyadh’s billion dollar skyscrapers",
+      "url": "https://www.independent.co.uk/news/world/middle-east/houthis-saudi-arabia-skyscraper-strikes-riyadh-b3100557.html",
+      "source": "The Independent",
+      "published": "2026-12-12T11:08:15+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "Mourners pay tribute to Punch the lonely monkey in Japan",
@@ -913,7 +874,7 @@
       "consensus": 1.0
     },
     {
-      "title": "Why first footage of No 3 catapult use marks a key milestone for China’s Fujian carrier",
+      "title": "Why first footage of No 3 catapult launch marks key milestone for China’s Fujian carrier",
       "url": "https://www.scmp.com/news/china/military/article/3377828/why-first-footage-no-3-catapult-use-marks-key-milestone-chinas-fujian-carrier",
       "source": "SCMP",
       "published": "2026-12-12T11:00:06+00:00",
@@ -935,33 +896,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-12T10:42:58+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-12T10:40:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Quick hits: Injury added to insult for Rocc, Cummins notches unwanted first",
-      "url": "https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-quick-hits/107489902",
-      "source": "ABC Australia",
-      "published": "2026-12-12T10:40:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Air pollution in Bangkok’s major shopping districts breach safety limits",
-      "url": "https://www.straitstimes.com/asia/se-asia/air-pollution-in-bangkoks-major-shopping-districts-breach-safety-limits",
-      "source": "Straits Times",
-      "published": "2026-12-12T10:30:23+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -988,7 +922,7 @@
       "symbol": "^IXIC",
       "price": 23587.96,
       "currency": "USD",
-      "change": 253.62,
+      "change": 253.66,
       "change_percent": 1.09,
       "name": "NASDAQ Composite"
     },
@@ -1031,7 +965,7 @@
         "symbol": "^IXIC",
         "price": 23587.96,
         "currency": "USD",
-        "change": 253.62,
+        "change": 253.66,
         "change_percent": 1.09,
         "name": "NASDAQ Composite"
       },
@@ -1039,7 +973,7 @@
         "symbol": "^N225",
         "price": 57564.61,
         "currency": "JPY",
-        "change": -2249.43,
+        "change": -2249.39,
         "change_percent": -3.76,
         "name": "Nikkei 225"
       },
@@ -1111,10 +1045,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47724.24,
+        "price": 47617.42,
         "currency": "USD",
-        "change": 789.77,
-        "change_percent": 1.68,
+        "change": 682.95,
+        "change_percent": 1.46,
         "name": "Bitcoin"
       }
     ],
@@ -1408,18 +1342,26 @@
   "web": {
     "tech": [
       {
-        "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-        "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-        "score": 12,
-        "source": "Hacker News",
-        "published": "2026-12-12T10:20:18+00:00"
+        "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?",
+        "url": "https://joshua.hu/chatgpt-fail-loading-firefox",
+        "comments_url": "https://lobste.rs/s/cbgc4k/wtf_is_ns_error_invalid_content_encoding",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-12T11:35:03.066000+00:00"
       },
       {
-        "title": "One-shot fifteen minute game creation as an AI benchmark",
-        "url": "https://news.ycombinator.com/item?id=50864361",
+        "title": "Show HN: Building a Peer to Peer \"Internet\"",
+        "url": "https://github.com/plainprince/pwb",
+        "score": 7,
+        "source": "Hacker News",
+        "published": "2026-12-12T10:35:10+00:00"
+      },
+      {
+        "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+        "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
         "score": 15,
         "source": "Hacker News",
-        "published": "2026-12-12T10:19:00+00:00"
+        "published": "2026-12-12T10:20:18+00:00"
       },
       {
         "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
@@ -1448,14 +1390,14 @@
       {
         "title": "Search smuggling: AI rigs its research to prove its point",
         "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "score": 158,
+        "score": 182,
         "source": "Hacker News",
         "published": "2026-12-12T06:09:21+00:00"
       },
       {
         "title": "Notes on the TRACE Act",
         "url": "https://neilmacintyre.com/posts/trace-act/",
-        "score": 143,
+        "score": 148,
         "source": "Hacker News",
         "published": "2026-12-12T05:16:54+00:00"
       },
@@ -1463,7 +1405,7 @@
         "title": "Zellij: Our position on Rex and Superlogical",
         "url": "https://zellij.dev/news/rex-closed-source",
         "comments_url": "https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical",
-        "score": 46,
+        "score": 52,
         "source": "Lobste.rs",
         "published": "2026-12-12T02:55:44.367000+00:00"
       },
@@ -1471,14 +1413,14 @@
         "title": "L4 In Small Pieces",
         "url": "https://tk.inc/blog/l4-in-small-pieces/",
         "comments_url": "https://lobste.rs/s/nfy9ny/l4_small_pieces",
-        "score": 9,
+        "score": 10,
         "source": "Lobste.rs",
         "published": "2026-12-12T02:02:12.975000+00:00"
       },
       {
         "title": "How Diplomats See the World",
         "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-        "score": 285,
+        "score": 299,
         "source": "Hacker News",
         "published": "2026-12-12T01:09:04+00:00"
       },
@@ -1510,16 +1452,9 @@
         "title": "Hundreds of papers report randomly generated numbers as data",
         "url": "https://blacklight.science/posts/papers-report-rng-data",
         "comments_url": "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly",
-        "score": 44,
+        "score": 46,
         "source": "Lobste.rs",
         "published": "2026-12-11T23:37:49.177000+00:00"
-      },
-      {
-        "title": "What's new in TensorFlow 2.22",
-        "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-        "score": 142,
-        "source": "Hacker News",
-        "published": "2026-12-11T23:26:07+00:00"
       }
     ],
     "reddit": [

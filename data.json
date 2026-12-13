@@ -1,153 +1,181 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-13T13:01:03.633785+00:00",
+  "last_updated": "2026-12-13T13:30:51.666809+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 305
+      "ms": 445
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 164
+      "ms": 374
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 203
+      "ms": 289
     },
     "BBC News": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 150
+      "ms": 263
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 355
+      "ms": 109
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 642
+      "ms": 281
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 672
+      "ms": 59
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 266
+      "ms": 692
     },
     "Euronews": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 89
+      "ms": 127
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 86
+      "ms": 308
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 264
+      "ms": 310
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 217
+      "ms": 431
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 339
+      "ms": 163
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 547
+      "ms": 854
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 138
+      "ms": 526
     },
     "RNZ": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 260
+      "ms": 213
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 527
+      "ms": 718
     },
     "Semafor": {
       "ok": true,
       "count": 260,
       "error": null,
-      "ms": 341
+      "ms": 765
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 700
+      "ms": 796
     },
     "Straits Times": {
       "ok": true,
-      "count": 42,
+      "count": 41,
       "error": null,
-      "ms": 270
+      "ms": 339
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3064
+      "ms": 3121
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 152
+      "ms": 324
     },
     "The Independent": {
       "ok": true,
       "count": 31,
       "error": null,
-      "ms": 160
+      "ms": 95
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 135
+      "ms": 296
     }
   },
   "breaking": [
+    {
+      "title": "Death toll rises to 13 after Serbian explosives factory blast, as rescuers find more bodies",
+      "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-death-toll-9.7459608?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-13T13:16:07+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+          "title": "Serbia mourns as factory explosions death toll rises to 13",
+          "published": "2026-12-13T12:25:50+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
+          "title": "Death toll in Serbia explosives factory blast rises to 13",
+          "published": "2026-12-13T11:58:43+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/serbia-explosives-factory-blast-death-toll-rises/article71810491.ece",
+          "title": "Serbia explosives factory blast: Rescuers find more bodies, raising death toll to 13",
+          "published": "2026-12-13T11:00:41+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
     {
       "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
       "url": "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece",
@@ -177,131 +205,66 @@
       "consensus": 4.5
     },
     {
-      "title": "Serbia mourns as factory explosions death toll rises to 13",
-      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T12:25:50+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
-          "title": "Death toll in Serbia explosives factory blast rises to 13",
-          "published": "2026-12-13T11:58:43+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/serbia-explosives-factory-blast-death-toll-rises/article71810491.ece",
-          "title": "Serbia explosives factory blast: Rescuers find more bodies, raising death toll to 13",
-          "published": "2026-12-13T11:00:41+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Escaped tiger captured after eight-day hunt in India",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T10:15:02+00:00",
+      "title": "New Israel FM vows to address Palestinian suffering; PM Eisenkot launches probe on October 7 attacks",
+      "url": "https://www.thehindu.com/news/international/new-israel-fm-vows-to-address-palestinian-suffering-pm-eisenkot-launches-probe-on-october-7-attacks/article71810850.ece",
+      "source": "The Hindu",
+      "published": "2026-12-13T13:22:48+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/escaped-tiger-captured-in-india-after-frantic-search",
-          "title": "Escaped tiger captured in India after frantic search",
-          "published": "2026-12-13T04:20:00+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
+          "title": "New Israel FM vows to address Palestinian suffering and restore diplomatic relations",
+          "published": "2026-12-13T12:47:26+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
-      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
-      "source": "The Independent",
-      "published": "2026-12-13T10:12:03+00:00",
+      "title": "Pope Leo announces his first new cardinals, including Paris archbishop",
+      "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop",
+      "source": "France24",
+      "published": "2026-12-13T13:11:05+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
-          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
-          "published": "2026-12-13T06:36:24+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop",
+          "title": "Pope Leo to appoint first 7 cardinals of his papacy, including New York archbishop",
+          "published": "2026-12-13T12:51:08+00:00"
         }
       ],
-      "consensus": 2.0
+      "consensus": 2.5
     },
     {
-      "title": "Pope Leo to appoint first 7 cardinals of his papacy, including New York archbishop",
-      "url": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop",
-      "source": "SCMP",
-      "published": "2026-12-13T12:51:08+00:00",
+      "title": "Indonesia military helicopter crash kills six",
+      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-military-helicopter-crash-kills-six",
+      "source": "Straits Times",
+      "published": "2026-12-13T13:25:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "What caused Serbia factory explosion: PM hints blast ‘suspicious’",
+      "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
+      "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T13:04:15+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "What caused Serbia factory explosion: PM hints blast is ‘suspicious’",
       "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-factory-explosion-cause-b3101801.html",
       "source": "The Independent",
-      "published": "2026-12-13T12:46:01+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-      "source": "NPR World",
-      "published": "2026-12-13T12:45:12+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "2024 pagers explosives victims turn to theatre",
-      "url": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
-      "source": "France24",
-      "published": "2026-12-13T12:32:32+00:00",
+      "published": "2026-12-13T12:58:26+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
-    {
-      "title": "11 killed, over 1,600 injured in huge blast at Serbian explosives factory",
-      "url": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
-      "source": "The Hindu",
-      "published": "2026-12-12T14:04:43+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "Politico EU",
-          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
-          "published": "2026-12-12T10:48:55+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss",
-          "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,770 injured and town evacuated",
-          "published": "2026-12-12T10:30:16+00:00"
-        },
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
-          "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
-          "published": "2026-12-12T10:15:29+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
-          "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
-          "published": "2026-12-12T08:50:16+00:00"
-        }
-      ],
-      "consensus": 5.5
-    },
     {
       "title": "US rallies honour Chinese chef killed in NYC subway attack",
       "url": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
@@ -331,23 +294,29 @@
       "consensus": 4.5
     },
     {
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-13T03:36:30+00:00",
-      "score": 3,
+      "title": "11 killed, over 1,600 injured in huge blast at Serbian explosives factory",
+      "url": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
+      "source": "The Hindu",
+      "published": "2026-12-12T14:04:43+00:00",
+      "score": 4,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/indian-prime-minister-canada-trade-deal-6712346",
-          "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
-          "published": "2026-12-12T18:50:00+00:00"
+          "source": "Politico EU",
+          "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+          "published": "2026-12-12T10:48:55+00:00"
         },
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282?cmp=rss",
-          "title": "Canada, India conclude negotiations on deal that will reduce or eliminate tariffs on 95% of trade: Carney",
-          "published": "2025-11-23T16:49:58+00:00"
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
+          "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+          "published": "2026-12-12T10:15:29+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
+          "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+          "published": "2026-12-12T08:50:16+00:00"
         }
       ],
       "consensus": 4.0
@@ -417,6 +386,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Escaped tiger captured after eight-day hunt in India",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T10:15:02+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/escaped-tiger-captured-in-india-after-frantic-search",
+          "title": "Escaped tiger captured in India after frantic search",
+          "published": "2026-12-13T04:20:00+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Trump’s G20 to feature Putin on Zoom, dinner with Xi",
@@ -499,6 +484,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-13T03:36:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/indian-prime-minister-canada-trade-deal-6712346",
+          "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
+          "published": "2026-12-12T18:50:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Senate passes funding bill to avert US government shutdown",
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -532,22 +533,6 @@
           "url": "https://www.rfi.fr/en/international/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
           "title": "Belgium government collapses, PM resigns after budget talks fail",
           "published": "2026-12-12T15:40:06+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Yemen's Houthis say 55 killed in prison strike",
-      "url": "https://www.thehindu.com/news/international/yemens-houthis-say-55-killed-in-prison-strike/article71808696.ece",
-      "source": "The Hindu",
-      "published": "2026-12-12T16:59:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
-          "title": "Houthis say 55 killed in prison strike",
-          "published": "2026-12-12T15:01:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -631,6 +616,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
+      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
+      "source": "The Independent",
+      "published": "2026-12-13T10:12:03+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+          "published": "2026-12-13T06:36:24+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Trump confident Putin will 'stop' escalating Ukraine war",
@@ -873,6 +874,24 @@
       "consensus": 1.5
     },
     {
+      "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
+      "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+      "source": "The Hindu",
+      "published": "2026-12-13T13:16:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+      "source": "NPR World",
+      "published": "2026-12-13T12:45:12+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "How war is reshaping business, trade and the economy in Sudan",
       "url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
       "source": "Al Jazeera",
@@ -882,46 +901,19 @@
       "consensus": 1.0
     },
     {
+      "title": "2024 pagers explosives victims turn to theatre",
+      "url": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
+      "source": "France24",
+      "published": "2026-12-13T12:32:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Was the Industrial Revolution good for ordinary people? It depends",
       "url": "https://www.scmp.com/opinion/world-opinion/article/3377696/was-industrial-revolution-good-ordinary-people-it-depends",
       "source": "SCMP",
       "published": "2026-12-13T12:30:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
-      "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T12:25:07+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China must divert water from the Tibetan Plateau to the northwest: lead scientist",
-      "url": "https://www.scmp.com/news/china/science/article/3377502/china-must-divert-water-tibetan-plateau-northwest-lead-scientist",
-      "source": "SCMP",
-      "published": "2026-12-13T12:18:03+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "UNRWA's interim chief fights to keep the agency alive",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
-      "source": "NPR World",
-      "published": "2026-12-13T12:15:46+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Stonehenge will host weddings starting in 2027",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6070912/stonehenge-will-host-weddings-starting-in-2027",
-      "source": "NPR World",
-      "published": "2026-12-13T12:15:43+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1071,10 +1063,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47775.3,
+        "price": 47759.38,
         "currency": "USD",
-        "change": 173.83,
-        "change_percent": 0.37,
+        "change": 157.91,
+        "change_percent": 0.33,
         "name": "Bitcoin"
       }
     ],
@@ -1270,6 +1262,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "When the Chatbot Knows and You Don’t",
+          "url": "https://www.theatlantic.com/family/2026/12/ai-chatbot-kid-confidant/689713/?utm_source=feed",
+          "published": "2026-12-13T13:00:00+00:00",
+          "snippet": "More kids are using AI for help with their toughest problems."
+        },
+        {
           "title": "Russia’s Coming War on Europe",
           "url": "https://www.theatlantic.com/international/2026/12/putin-russia-nato-us/689734/?utm_source=feed",
           "published": "2026-12-13T12:00:00+00:00",
@@ -1280,12 +1278,6 @@
           "url": "https://www.theatlantic.com/photography/2026/12/day-12-2026-space-telescope-advent-calendar-black-eye-galaxy/689635/?utm_source=feed",
           "published": "2026-12-12T16:53:24+00:00",
           "snippet": "Day 12 of the 2026 Space Telescope Advent Calendar"
-        },
-        {
-          "title": "Trump’s Most Brazen D.C. Land Grab",
-          "url": "https://www.theatlantic.com/culture/2026/12/red-cross-trump/689765/?utm_source=feed",
-          "published": "2026-12-12T16:18:00+00:00",
-          "snippet": "Taking over the Red Cross building is far-fetched enough for the president to try."
         }
       ]
     },
@@ -1368,24 +1360,38 @@
   "web": {
     "tech": [
       {
+        "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+        "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+        "score": 21,
+        "source": "Hacker News",
+        "published": "2026-12-13T13:10:05+00:00"
+      },
+      {
         "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
         "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-        "score": 19,
+        "score": 32,
         "source": "Hacker News",
         "published": "2026-12-13T11:30:43+00:00"
       },
       {
         "title": "Disappearing White Christmas",
         "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-        "score": 47,
+        "score": 67,
         "source": "Hacker News",
         "published": "2026-12-13T10:33:27+00:00"
+      },
+      {
+        "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+        "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+        "score": 26,
+        "source": "Hacker News",
+        "published": "2026-12-13T08:54:24+00:00"
       },
       {
         "title": "And now we are Rust",
         "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
         "comments_url": "https://lobste.rs/s/fo3c2p/now_we_are_rust",
-        "score": 20,
+        "score": 22,
         "source": "Lobste.rs",
         "published": "2026-12-13T08:37:00.928000+00:00"
       },
@@ -1393,14 +1399,14 @@
         "title": "MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
         "comments_url": "https://lobste.rs/s/jcu79h/mediatek_mt_wifi_ap_driver_wpa2_wpa3",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-13T07:51:39.707000+00:00"
       },
       {
         "title": "Memory safe C and C++, checked at compile time",
         "url": "https://safe-c-project.github.io/",
-        "score": 215,
+        "score": 223,
         "source": "Hacker News",
         "published": "2026-12-13T05:21:47+00:00"
       },
@@ -1408,42 +1414,28 @@
         "title": "Stop the STOP CSAM Act",
         "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
         "comments_url": "https://lobste.rs/s/uw6jqr/stop_stop_csam_act",
-        "score": 29,
+        "score": 31,
         "source": "Lobste.rs",
         "published": "2026-12-13T05:20:19.172000+00:00"
       },
       {
-        "title": "RScode: A VSCode Clone in Rust",
-        "url": "https://github.com/rokartur/rscode",
-        "score": 94,
-        "source": "Hacker News",
-        "published": "2026-12-13T04:45:00+00:00"
-      },
-      {
         "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
         "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-        "score": 122,
+        "score": 130,
         "source": "Hacker News",
         "published": "2026-12-13T04:34:55+00:00"
       },
       {
         "title": "Ask HN: What are you optimistic about?",
         "url": "https://news.ycombinator.com/item?id=50872798",
-        "score": 246,
+        "score": 275,
         "source": "Hacker News",
         "published": "2026-12-13T04:16:47+00:00"
       },
       {
-        "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-        "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-        "score": 101,
-        "source": "Hacker News",
-        "published": "2026-12-13T01:03:29+00:00"
-      },
-      {
         "title": "Installing PWA just became way easier",
         "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-        "score": 223,
+        "score": 227,
         "source": "Hacker News",
         "published": "2026-12-13T00:21:40+00:00"
       },
@@ -1466,7 +1458,7 @@
       {
         "title": "The extended Riemann hypothesis",
         "url": "https://math.mit.edu/~drew/erh/",
-        "score": 402,
+        "score": 406,
         "source": "Hacker News",
         "published": "2026-12-12T22:48:46+00:00"
       },

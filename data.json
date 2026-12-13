@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-13T08:01:07.636242+00:00",
+  "last_updated": "2026-12-13T08:30:54.366898+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 217
+      "ms": 374
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 199
+      "ms": 502
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 43
+      "ms": 210
     },
     "BBC News": {
       "ok": true,
       "count": 32,
       "error": null,
-      "ms": 41
+      "ms": 294
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 105
+      "ms": 260
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 136
+      "ms": 308
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 82
+      "ms": 3277
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 374
+      "ms": 661
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 1068
+      "ms": 148
     },
     "France24": {
-      "ok": false,
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
-      "ms": 3110
+      "ok": true,
+      "count": 24,
+      "error": null,
+      "ms": 337
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 347
+      "ms": 564
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 162
+      "ms": 262
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 112
+      "ms": 340
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 100
+      "ms": 218
     },
     "RFI English": {
-      "ok": false,
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.rfi.fr/en/rss",
-      "ms": 3188
+      "ok": true,
+      "count": 21,
+      "error": null,
+      "ms": 222
     },
     "RNZ": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 115
+      "ms": 348
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
-      "ms": 3114
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 783
     },
     "Semafor": {
       "ok": true,
       "count": 260,
       "error": null,
-      "ms": 375
+      "ms": 803
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 300
+      "ms": 766
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 189
+      "ms": 484
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3047
+      "ms": 3346
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 138
+      "ms": 358
     },
     "The Independent": {
       "ok": true,
-      "count": 29,
+      "count": 31,
       "error": null,
-      "ms": 67
+      "ms": 298
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 121
+      "ms": 315
     }
   },
   "breaking": [
@@ -175,8 +175,14 @@
       "url": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
       "source": "ABC Australia",
       "published": "2026-12-13T06:57:15+00:00",
-      "score": 2,
+      "score": 3,
       "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
+          "title": "Israelis hold rival rallies for and against Eisenkot",
+          "published": "2026-12-13T06:43:19+00:00"
+        },
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
@@ -184,7 +190,93 @@
           "published": "2026-12-13T00:28:53+00:00"
         }
       ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Rallies for and against Israel's new government sweep Tel Aviv",
+      "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
+      "source": "Euronews",
+      "published": "2026-12-13T08:07:57+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
+          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "published": "2026-12-13T01:52:00+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/netanyahu-urge-israel-voice-heard-new-government-6712471",
+          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "published": "2026-12-12T21:07:00+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+      "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T08:07:36+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+          "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
+          "published": "2026-12-13T04:49:09+00:00"
+        }
+      ],
       "consensus": 2.5
+    },
+    {
+      "title": "Serbia holds national mourning for victims of factory blasts",
+      "url": "https://www.rfi.fr/en/international/20261213-serbia-holds-national-mourning-for-victims-of-factory-blasts",
+      "source": "RFI English",
+      "published": "2026-12-13T06:48:52+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836",
+          "title": "Serbia holds national mourning for victims of factory blasts",
+          "published": "2026-12-13T06:35:33+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
+      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
+      "source": "The Independent",
+      "published": "2026-12-13T08:15:26+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+          "published": "2026-12-13T06:36:24+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "What we know about the deadly Serbia factory blast",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-13T06:34:05+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town",
+          "title": "What we know: The Serbian factory blast devastating an entire town",
+          "published": "2026-12-12T13:57:56+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Trump downplays reports of Cuba attack planning as Havana bolsters defences",
@@ -201,51 +293,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Melbourne's Jewish community looks for a brighter future after Bondi",
-      "url": "https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228",
-      "source": "ABC Australia",
-      "published": "2026-12-13T07:48:36+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Early passengers praise fast, comfortable ECRL as analysts see economic boost for Terengganu",
-      "url": "https://www.straitstimes.com/asia/se-asia/early-passengers-praise-fast-comfortable-ecrl-as-analysts-see-economic-boost-for-terengganu",
-      "source": "Straits Times",
-      "published": "2026-12-13T07:38:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
-      "url": "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T07:30:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Decision on NBA expansion to Seattle unlikely to be finalized until 2027",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/13/basketball/nba/seattle-expansion-team-seattle/",
-      "source": "Japan Times",
-      "published": "2026-12-13T07:27:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Lower Hutt homes evacuated as fire-fighters battle large vegetation fire",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3189556/lower-hutt-homes-evacuated-as-fire-fighters-battle-large-vegetation-fire",
-      "source": "RNZ",
-      "published": "2026-12-13T07:24:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -290,6 +337,34 @@
       "consensus": 6.5
     },
     {
+      "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
+      "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
+      "source": "ABC Australia",
+      "published": "2026-12-13T00:15:56+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+          "title": "Gaza baby saved from womb of mother killed in Israeli strike",
+          "published": "2026-12-12T22:20:25+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "published": "2026-12-12T14:45:27+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "published": "2026-12-12T12:44:39+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
       "title": "Anthony Joshua beats rival Tyson Fury in lacklustre bout to become 3-time heavyweight champion",
       "url": "https://www.cbc.ca/sports/olympics/summer/boxing/tyson-fury-anthony-joshua-9.7458960?cmp=rss",
       "source": "CBC World",
@@ -310,22 +385,6 @@
         }
       ],
       "consensus": 3.0
-    },
-    {
-      "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
-      "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
-      "source": "ABC Australia",
-      "published": "2026-12-13T00:15:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "published": "2026-12-12T12:44:39+00:00"
-        }
-      ],
-      "consensus": 2.5
     },
     {
       "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
@@ -360,6 +419,44 @@
       "consensus": 2.5
     },
     {
+      "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+      "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
+      "source": "France24",
+      "published": "2026-12-12T17:38:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/belgian-prime-minister-resign-budget-talks-fail-6712281",
+          "title": "Belgian government resigns after budget talks fail",
+          "published": "2026-12-12T17:32:17+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
+          "title": "Belgium government collapses, PM resigns after budget talks fail",
+          "published": "2026-12-12T15:40:06+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Yemen's Houthis say 55 killed in prison strike",
+      "url": "https://www.thehindu.com/news/international/yemens-houthis-say-55-killed-in-prison-strike/article71808696.ece",
+      "source": "The Hindu",
+      "published": "2026-12-12T16:59:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/houthis-say-55-killed-in-prison-strike",
+          "title": "Houthis say 55 killed in prison strike",
+          "published": "2026-12-12T15:01:57+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "World's oldest person, British supercentenarian Ethel Caterham, dies at 117",
       "url": "https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072?cmp=rss",
       "source": "CBC World",
@@ -387,6 +484,28 @@
           "url": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss",
           "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
           "published": "2026-12-11T20:51:50+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "source": "NPR World",
+      "published": "2026-12-12T14:05:15+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+          "title": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
+          "published": "2026-12-12T10:18:20+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+          "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+          "published": "2026-12-12T09:27:35+00:00"
         }
       ],
       "consensus": 2.5
@@ -456,17 +575,65 @@
       "consensus": 2.0
     },
     {
-      "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
-      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
+      "title": "Trump to host G20 and Xi dinner at his golf club",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-xi-dinner-golf-club/",
       "source": "Japan Times",
-      "published": "2026-12-13T01:52:00+00:00",
+      "published": "2026-12-13T01:46:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/netanyahu-urge-israel-voice-heard-new-government-6712471",
-          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
-          "published": "2026-12-12T21:07:00+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
+          "title": "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House",
+          "published": "2026-12-12T16:24:59+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Deadly Serbian arms factory blast hits a country with no government",
+      "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-12T17:25:48+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
+          "title": "Deadly blast hits Serbian factory, injuring hundreds of people",
+          "published": "2026-12-12T14:28:02+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+      "url": "https://www.channelnewsasia.com/world/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-6712216",
+      "source": "CNA",
+      "published": "2026-12-12T16:32:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
+          "title": "Data breaches hit European budget airlines including Ryanair, Jet2",
+          "published": "2026-12-12T11:58:08+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Belgium’s PM quits after failing to break budget deadlock",
+      "url": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock",
+      "source": "SCMP",
+      "published": "2026-12-12T14:44:12+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/article71808231.ece",
+          "title": "Belgium’s Prime Minister resigns after failing to break budget deadlock",
+          "published": "2026-12-12T14:34:43+00:00"
         }
       ],
       "consensus": 2.0
@@ -488,17 +655,17 @@
       "consensus": 2.0
     },
     {
-      "title": "The loneliness of power in Xi’s China",
-      "url": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/",
-      "source": "Japan Times",
-      "published": "2026-12-12T02:34:00+00:00",
+      "title": "Malaysia’s China-backed US$18 billion East Coast Rail Link takes maiden trip",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377846/malaysias-china-backed-us18-billion-east-coast-rail-link-takes-maiden-trip",
+      "source": "SCMP",
+      "published": "2026-12-12T13:21:47+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/the-loneliness-of-power-in-xis-china",
-          "title": "The loneliness of power in Xi’s China",
-          "published": "2026-12-12T01:05:22+00:00"
+          "url": "https://www.straitstimes.com/asia/se-asia/malaysias-new-china-financed-railway-east-coast-rail-link-launches-maiden-journey",
+          "title": "Malaysia’s China-backed East Coast Rail Link begins operations",
+          "published": "2026-12-12T08:00:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -616,6 +783,105 @@
       "consensus": 1.5
     },
     {
+      "title": "A Hong Kong university degree should not depend on future conduct",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377296/hong-kong-university-degree-should-not-depend-future-conduct",
+      "source": "SCMP",
+      "published": "2026-12-13T08:30:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Snow globes, elves and a 22-metre tree: Hong Kong lights up for Christmas",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377887/snow-globes-elves-and-22-metre-tree-hong-kong-lights-christmas",
+      "source": "SCMP",
+      "published": "2026-12-13T08:29:56+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Swimming instructor sues Serena Williams over dog attack at Florida home",
+      "url": "https://www.independent.co.uk/sport/tennis/serena-williams-dog-attack-lawsuit-b3101767.html",
+      "source": "The Independent",
+      "published": "2026-12-13T08:13:02+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat",
+      "source": "SCMP",
+      "published": "2026-12-13T08:08:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "2026: The year in pictures",
+      "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T08:05:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Philippines’ long Christmas scaled back as war and drought push up prices",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377788/philippines-long-christmas-scaled-back-war-and-drought-push-prices",
+      "source": "SCMP",
+      "published": "2026-12-13T08:00:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Wing of missing training plane found on seabed off Ehime prefecture",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/missing-plane-wing-ehime/",
+      "source": "Japan Times",
+      "published": "2026-12-13T07:52:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Three people found dead after house fire in Hamilton",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3188900/three-people-found-dead-after-house-fire-in-hamilton",
+      "source": "RNZ",
+      "published": "2026-12-13T07:48:40+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Melbourne's Jewish community looks for a brighter future after Bondi",
+      "url": "https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228",
+      "source": "ABC Australia",
+      "published": "2026-12-13T07:48:36+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Early passengers praise fast, comfortable ECRL as analysts see economic boost for Terengganu",
+      "url": "https://www.straitstimes.com/asia/se-asia/early-passengers-praise-fast-comfortable-ecrl-as-analysts-see-economic-boost-for-terengganu",
+      "source": "Straits Times",
+      "published": "2026-12-13T07:38:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
+      "url": "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece",
+      "source": "The Hindu",
+      "published": "2026-12-13T07:30:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Judge blocks U.S. President Trump's DC golf course redo, in latest setback for his Washington revamp",
       "url": "https://www.thehindu.com/news/international/judge-blocks-us-president-trumps-dc-golf-course-redo-in-latest-setback-for-his-washington-revamp/article71810150.ece",
       "source": "The Hindu",
@@ -625,163 +891,10 @@
       "consensus": 1.0
     },
     {
-      "title": "HAYI terror group, active in Europe, believed to be linked to Iran",
-      "url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-13T07:24:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump, Xi prepare to meet again as Nvidia fallout leaves rockier path for U.S.-China relations",
-      "url": "https://www.thehindu.com/news/international/trump-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-rockier-path-for-us-china-relations/article71810099.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T07:17:25+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Only 200 Malaysian taxis are providing cross-border services to S’pore after quota raised to 500",
-      "url": "https://www.straitstimes.com/asia/se-asia/only-200-malaysian-taxis-are-providing-cross-border-services-to-spore-after-quota-raised-to-500",
-      "source": "Straits Times",
-      "published": "2026-12-13T07:15:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ohio State star Jeremiah Smith wins Heisman Trophy",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/jeremiah-smith-heisman-trophy/",
+      "title": "Decision on NBA expansion to Seattle unlikely to be finalized until 2027",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/13/basketball/nba/seattle-expansion-team-seattle/",
       "source": "Japan Times",
-      "published": "2026-12-13T07:10:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
-      "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T07:04:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
-      "url": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-13T06:48:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Serbia holds national mourning for victims of factory blasts",
-      "url": "https://www.channelnewsasia.com/world/serbia-holds-national-mourning-victims-factory-blasts-6712836",
-      "source": "CNA",
-      "published": "2026-12-13T06:35:33+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "What we know about the deadly Serbia factory blast",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-13T06:34:05+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US Senator displays bomb casing decorated for Christmas",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T06:34:03+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "What the Houthis really want",
-      "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T06:28:21+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Three people found dead after house fire in Hamilton",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3188900/three-people-found-dead-after-house-fire-in-hamilton",
-      "source": "RNZ",
-      "published": "2026-12-13T06:25:39+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T06:25:30+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Israel’s new government seals the exclusion of Palestinian citizens",
-      "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T06:24:40+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Johor authorities seize four vehicles, issue 263 notices in Medini illegal racing crackdown",
-      "url": "https://www.straitstimes.com/asia/se-asia/johor-authorities-seize-four-vehicles-issue-263-notices-in-medini-illegal-racing-crackdown",
-      "source": "Straits Times",
-      "published": "2026-12-13T06:17:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T06:06:10+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Bike rider dies after crash at Manfeild Stadium in Manawatū",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3189127/bike-rider-dies-after-crash-at-manfeild-stadium-in-manawatu",
-      "source": "RNZ",
-      "published": "2026-12-13T06:06:05+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "South Africa’s poorest pupils still learning under asbestos roofs",
-      "url": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T05:51:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "How a quirk of Russian geography suddenly became a flash point with Europe",
-      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/russian-geography-flash-point-europe/",
-      "source": "Japan Times",
-      "published": "2026-12-13T05:51:00+00:00",
+      "published": "2026-12-13T07:27:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -931,10 +1044,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 48601.38,
+        "price": 48394.31,
         "currency": "USD",
-        "change": 999.91,
-        "change_percent": 2.1,
+        "change": 792.84,
+        "change_percent": 1.67,
         "name": "Bitcoin"
       }
     ],
@@ -1029,22 +1142,22 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "A slow ride through southern Japan",
+          "url": "https://theweek.com/culture-life/travel/a-slow-ride-through-southern-japan",
+          "published": "2026-12-13T08:00:00+00:00",
+          "snippet": "Plus culinary delights in Castilla-La Mancha, and winter peace in Montenegro"
+        },
+        {
+          "title": "Angola’s little-visited wonders",
+          "url": "https://theweek.com/culture-life/travel/angolas-little-visited-wonders",
+          "published": "2026-12-13T08:00:00+00:00",
+          "snippet": "Emerging from civil war, the African country is a destination that ‘feels like a discovery’"
+        },
+        {
           "title": "Cumin wings recipe",
           "url": "https://theweek.com/culture-life/food-drink/cumin-wings-recipe",
           "published": "2026-12-12T08:00:00+00:00",
           "snippet": "This simple chicken dish tastes deliciously of cumin, ginger, soy, honey and chilli"
-        },
-        {
-          "title": "What’s behind the spectacular rise of horror?",
-          "url": "https://theweek.com/culture-life/whats-behind-the-spectacular-rise-of-horror",
-          "published": "2026-12-11T20:06:54+00:00",
-          "snippet": "Why audiences are choosing to be scared more than ever"
-        },
-        {
-          "title": "Why is the left fighting over Rep. Alexandria Ocasio-Cortez’s Senate plans?",
-          "url": "https://theweek.com/politics/aoc-senate-presidential-campaign-2028-progressive-candidate",
-          "published": "2026-12-11T17:47:42+00:00",
-          "snippet": "The progressive congresswoman’s run for the upper chamber isn’t sitting well with some allies"
         }
       ]
     },
@@ -1231,21 +1344,21 @@
         "title": "oss-security - MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
         "comments_url": "https://lobste.rs/s/jcu79h/oss_security_mediatek_mt_wifi_ap_driver",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-13T07:51:39.707000+00:00"
       },
       {
         "title": "Oxford Handbooks – OUP",
         "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-        "score": 8,
+        "score": 14,
         "source": "Hacker News",
         "published": "2026-12-13T06:54:47+00:00"
       },
       {
         "title": "Memory safe C and C++, checked at compile time",
         "url": "https://safe-c-project.github.io/",
-        "score": 81,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-13T05:21:47+00:00"
       },
@@ -1260,49 +1373,42 @@
       {
         "title": "OriDomi – fold the DOM like paper",
         "url": "https://oridomi.dmotz.net/",
-        "score": 24,
+        "score": 29,
         "source": "Hacker News",
         "published": "2026-12-13T05:05:25+00:00"
       },
       {
         "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
         "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-        "score": 57,
+        "score": 72,
         "source": "Hacker News",
         "published": "2026-12-13T04:34:55+00:00"
       },
       {
         "title": "An Agreement with André, and What's Next",
         "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
-        "score": 24,
+        "score": 26,
         "source": "Hacker News",
         "published": "2026-12-13T04:10:39+00:00"
       },
       {
         "title": "SSH-only operating system for the Macintosh SE",
         "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-        "score": 34,
+        "score": 38,
         "source": "Hacker News",
         "published": "2026-12-13T03:11:46+00:00"
       },
       {
-        "title": "Where does P-256 live in a passport?",
-        "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
-        "score": 48,
-        "source": "Hacker News",
-        "published": "2026-12-13T02:51:43+00:00"
-      },
-      {
         "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
         "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-        "score": 70,
+        "score": 72,
         "source": "Hacker News",
         "published": "2026-12-13T01:03:29+00:00"
       },
       {
         "title": "Installing PWA just became way easier",
         "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-        "score": 161,
+        "score": 173,
         "source": "Hacker News",
         "published": "2026-12-13T00:21:40+00:00"
       },
@@ -1323,9 +1429,9 @@
         "published": "2026-12-12T23:11:01.289000+00:00"
       },
       {
-        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "title": "The extended Riemann hypothesis",
         "url": "https://math.mit.edu/~drew/erh/",
-        "score": 333,
+        "score": 346,
         "source": "Hacker News",
         "published": "2026-12-12T22:48:46+00:00"
       },
@@ -1336,6 +1442,13 @@
         "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-12T21:53:13.314000+00:00"
+      },
+      {
+        "title": "I found re-used images in Alzheimer's papers",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "score": 496,
+        "source": "Hacker News",
+        "published": "2026-12-12T21:44:48+00:00"
       }
     ],
     "reddit": [

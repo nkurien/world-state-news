@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-13T11:30:50.755847+00:00",
+  "last_updated": "2026-12-13T12:01:00.267150+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 352
+      "ms": 253
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 270
+      "ms": 248
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 200
+      "ms": 409
     },
     "BBC News": {
       "ok": true,
-      "count": 28,
+      "count": 29,
       "error": null,
-      "ms": 227
+      "ms": 168
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 215
+      "ms": 199
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 360
+      "ms": 272
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 620
+      "ms": 67
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 360
+      "ms": 549
     },
     "Euronews": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 95
+      "ms": 221
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 196
+      "ms": 77
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 514
+      "ms": 485
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 200
+      "ms": 275
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 184
+      "ms": 118
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 146
+      "ms": 690
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 115
+      "ms": 334
     },
     "RNZ": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 370
+      "ms": 233
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 520
+      "ms": 682
     },
     "Semafor": {
       "ok": true,
       "count": 260,
       "error": null,
-      "ms": 467
+      "ms": 558
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 747
+      "ms": 475
     },
     "Straits Times": {
       "ok": true,
-      "count": 45,
+      "count": 43,
       "error": null,
-      "ms": 320
+      "ms": 391
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3149
+      "ms": 3105
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 158
+      "ms": 198
     },
     "The Independent": {
       "ok": true,
-      "count": 32,
+      "count": 33,
       "error": null,
-      "ms": 161
+      "ms": 103
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 143
+      "ms": 168
     }
   },
   "breaking": [
@@ -263,6 +263,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Death toll in Serbia explosives factory blast rises to 13",
+      "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
+      "source": "SCMP",
+      "published": "2026-12-13T11:58:43+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/serbia-explosives-factory-blast-death-toll-rises/article71810491.ece",
+          "title": "Serbia explosives factory blast: Rescuers find more bodies, raising death toll to 13",
+          "published": "2026-12-13T11:00:41+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
       "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
       "source": "The Independent",
@@ -274,22 +290,6 @@
           "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
           "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
           "published": "2026-12-13T06:36:24+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Trump confident Putin will 'stop' escalating Ukraine war",
-      "url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
-      "source": "Euronews",
-      "published": "2026-12-13T09:04:24+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
-          "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-          "published": "2026-12-12T20:45:50+00:00"
         }
       ],
       "consensus": 2.0
@@ -597,6 +597,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Trump confident Putin will 'stop' escalating Ukraine war",
+      "url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+      "source": "Euronews",
+      "published": "2026-12-13T09:04:24+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+          "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+          "published": "2026-12-12T20:45:50+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Trump downplays reports of Cuba attack planning as Havana bolsters defences",
       "url": "https://www.thehindu.com/news/international/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences/article71810037.ece",
       "source": "The Hindu",
@@ -821,6 +837,67 @@
       "consensus": 1.5
     },
     {
+      "title": "Protest against Israel's new government leads to arrests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+      "source": "NPR World",
+      "published": "2026-12-13T11:52:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "French Green Party members approve alliance with far-left Mélenchon",
+      "url": "https://www.rfi.fr/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
+      "source": "RFI English",
+      "published": "2026-12-13T11:48:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
+          "title": "French Green Party members approve alliance with far-left Mélenchon",
+          "published": "2026-12-13T10:44:32+00:00"
+        }
+      ],
+      "consensus": 1.0
+    },
+    {
+      "title": "India, Canada announce trade deal: How do they each gain?",
+      "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T11:34:20+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Japan, EU to agree to deepen economic security cooperation",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/japan/japan-eu-economic-security-cooperation/",
+      "source": "Japan Times",
+      "published": "2026-12-13T11:34:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "India and Canada agree free trade deal to complete dramatic turnaround in relationship",
+      "url": "https://www.independent.co.uk/asia/india/india-canada-free-trade-deal-modi-carney-visit-b3101803.html",
+      "source": "The Independent",
+      "published": "2026-12-13T11:33:42+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-13T11:33:40+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Wounded Australian lawmaker Haines seen in photos with governor-general",
       "url": "https://www.straitstimes.com/asia/wounded-australian-lawmaker-haines-seen-in-photos-with-governor-general",
       "source": "Straits Times",
@@ -852,69 +929,6 @@
       "url": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
       "source": "France24",
       "published": "2026-12-13T11:15:34+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "AI security fears drive push to overhaul how personal data is protected",
-      "url": "https://www.rfi.fr/en/international/20261213-ai-security-fears-drive-a-push-to-overhaul-how-personal-data-is-protected-cryptography",
-      "source": "RFI English",
-      "published": "2026-12-13T11:14:37+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Weakened Trump goes to G20 in Florida in search of win",
-      "url": "https://www.straitstimes.com/asia/weakened-trump-goes-to-g20-in-florida-in-search-of-win",
-      "source": "Straits Times",
-      "published": "2026-12-13T11:09:55+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
-      "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T11:03:27+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Zhuhai air show: what did the world make of China’s latest military technology?",
-      "url": "https://www.scmp.com/news/china/military/article/3377894/zhuhai-air-show-what-did-world-make-chinas-latest-military-technology",
-      "source": "SCMP",
-      "published": "2026-12-13T11:00:30+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Cathay Pacific eyes 50 new destinations by 2035 as it boosts North America links",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377893/cathay-pacific-eyes-50-new-destinations-2035-it-boosts-north-america-links",
-      "source": "SCMP",
-      "published": "2026-12-13T11:00:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Indian officials capture elusive tiger after frustrating eight-day search",
-      "url": "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
-      "source": "France24",
-      "published": "2026-12-13T10:55:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
-      "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T10:53:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1064,10 +1078,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47842.99,
+        "price": 47646.76,
         "currency": "USD",
-        "change": 241.52,
-        "change_percent": 0.51,
+        "change": 45.29,
+        "change_percent": 0.1,
         "name": "Bitcoin"
       }
     ],
@@ -1361,16 +1375,23 @@
   "web": {
     "tech": [
       {
+        "title": "Disappearing White Christmas",
+        "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+        "score": 10,
+        "source": "Hacker News",
+        "published": "2026-12-13T10:33:27+00:00"
+      },
+      {
         "title": "Ace Music V1 Flash: Local open weight text to song",
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-        "score": 26,
+        "score": 31,
         "source": "Hacker News",
         "published": "2026-12-13T09:30:38+00:00"
       },
       {
         "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
         "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-        "score": 14,
+        "score": 17,
         "source": "Hacker News",
         "published": "2026-12-13T08:54:24+00:00"
       },
@@ -1378,7 +1399,7 @@
         "title": "And now we are Rust",
         "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
         "comments_url": "https://lobste.rs/s/fo3c2p/now_we_are_rust",
-        "score": 10,
+        "score": 15,
         "source": "Lobste.rs",
         "published": "2026-12-13T08:37:00.928000+00:00"
       },
@@ -1391,16 +1412,9 @@
         "published": "2026-12-13T07:51:39.707000+00:00"
       },
       {
-        "title": "Oxford Handbooks",
-        "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-        "score": 40,
-        "source": "Hacker News",
-        "published": "2026-12-13T06:54:47+00:00"
-      },
-      {
         "title": "Memory safe C and C++, checked at compile time",
         "url": "https://safe-c-project.github.io/",
-        "score": 184,
+        "score": 195,
         "source": "Hacker News",
         "published": "2026-12-13T05:21:47+00:00"
       },
@@ -1408,42 +1422,42 @@
         "title": "Stop the STOP CSAM Act",
         "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
         "comments_url": "https://lobste.rs/s/uw6jqr/stop_stop_csam_act",
-        "score": 20,
+        "score": 24,
         "source": "Lobste.rs",
         "published": "2026-12-13T05:20:19.172000+00:00"
       },
       {
         "title": "RScode: A VSCode Clone in Rust",
         "url": "https://github.com/rokartur/rscode",
-        "score": 55,
+        "score": 69,
         "source": "Hacker News",
         "published": "2026-12-13T04:45:00+00:00"
       },
       {
         "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
         "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-        "score": 107,
+        "score": 111,
         "source": "Hacker News",
         "published": "2026-12-13T04:34:55+00:00"
       },
       {
         "title": "Ask HN: What are you optimistic about?",
         "url": "https://news.ycombinator.com/item?id=50872798",
-        "score": 152,
+        "score": 190,
         "source": "Hacker News",
         "published": "2026-12-13T04:16:47+00:00"
       },
       {
         "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
         "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-        "score": 97,
+        "score": 99,
         "source": "Hacker News",
         "published": "2026-12-13T01:03:29+00:00"
       },
       {
         "title": "Installing PWA just became way easier",
         "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-        "score": 213,
+        "score": 218,
         "source": "Hacker News",
         "published": "2026-12-13T00:21:40+00:00"
       },
@@ -1466,7 +1480,7 @@
       {
         "title": "The extended Riemann hypothesis",
         "url": "https://math.mit.edu/~drew/erh/",
-        "score": 383,
+        "score": 386,
         "source": "Hacker News",
         "published": "2026-12-12T22:48:46+00:00"
       }

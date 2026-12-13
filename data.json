@@ -1,169 +1,153 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-13T05:01:01.314017+00:00",
+  "last_updated": "2026-12-13T05:30:53.801889+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 286
+      "ms": 530
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 626
+      "ms": 456
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 278
+      "ms": 151
     },
     "BBC News": {
       "ok": true,
       "count": 31,
       "error": null,
-      "ms": 897
+      "ms": 212
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 173
+      "ms": 393
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 148
+      "ms": 257
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 38
+      "ms": 2001
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 566
+      "ms": 668
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 209
+      "ms": 200
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 121
+      "ms": 264
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 742
+      "ms": 412
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 378
+      "ms": 399
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 318
+      "ms": 96
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 166
+      "ms": 152
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 224
+      "ms": 229
     },
     "RNZ": {
       "ok": true,
       "count": 27,
       "error": null,
-      "ms": 210
+      "ms": 227
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 876
+      "ms": 773
     },
     "Semafor": {
       "ok": true,
       "count": 260,
       "error": null,
-      "ms": 852
+      "ms": 798
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 703
+      "ms": 1109
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 368
+      "ms": 404
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3056
+      "ms": 3191
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 372
+      "ms": 341
     },
     "The Independent": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 102
+      "ms": 235
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 436
+      "ms": 321
     }
   },
   "breaking": [
-    {
-      "title": "Tiger that escaped Indian zoo safely recaptured, forest minister says",
-      "url": "https://www.straitstimes.com/asia/tiger-that-escaped-indian-zoo-safely-recaptured-forest-minister-says",
-      "source": "Straits Times",
-      "published": "2026-12-13T04:39:09+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220",
-          "title": "Tiger that escaped Indian zoo caught after massive search",
-          "published": "2026-12-13T04:30:37+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
     {
       "title": "Escaped tiger captured in India after frantic search",
       "url": "https://www.straitstimes.com/asia/south-asia/escaped-tiger-captured-in-india-after-frantic-search",
@@ -179,6 +163,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Trump downplays reports of Cuba attack planning as Havana bolsters defences",
+      "url": "https://www.thehindu.com/news/international/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defences/article71810037.ece",
+      "source": "The Hindu",
+      "published": "2026-12-13T05:01:18+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771",
+          "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+          "published": "2026-12-13T04:56:31+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Vance tells U.S. executives at G20 ‘era of globalism is over’",
@@ -213,6 +213,15 @@
       "consensus": 2.0
     },
     {
+      "title": "Thai consumer watchdog urges travel booking sites to verify hotel licences",
+      "url": "https://www.straitstimes.com/asia/se-asia/thai-consumer-watchdog-urges-travel-booking-sites-to-verify-hotel-licences",
+      "source": "Straits Times",
+      "published": "2026-12-13T05:15:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "What Quad’s maritime drill under its banner means for Asia-Pacific security",
       "url": "https://www.scmp.com/week-asia/politics/article/3377824/what-quads-maritime-drill-under-its-banner-means-asia-pacific-security",
       "source": "SCMP",
@@ -222,19 +231,10 @@
       "consensus": 1.0
     },
     {
-      "title": "Cuba boosts defences as Trump plays down reports of attack plans",
-      "url": "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771",
-      "source": "CNA",
-      "published": "2026-12-13T04:56:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Sri Lankan President Dissanayake to be chief guest at Republic Day 2027",
-      "url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T04:52:56+00:00",
+      "title": "French right-wing mayor to hold first major presidential campaign rally",
+      "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T04:59:58+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -255,7 +255,7 @@
       "url": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
       "source": "The Hindu",
       "published": "2026-12-12T14:04:43+00:00",
-      "score": 8,
+      "score": 7,
       "other_sources": [
         {
           "source": "Politico EU",
@@ -276,12 +276,6 @@
           "published": "2026-12-12T10:15:29+00:00"
         },
         {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-          "published": "2026-12-12T09:18:01+00:00"
-        },
-        {
           "source": "Euronews",
           "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
           "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
@@ -300,7 +294,29 @@
           "published": "2026-12-12T08:47:38+00:00"
         }
       ],
-      "consensus": 7.5
+      "consensus": 6.5
+    },
+    {
+      "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
+      "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
+      "source": "ABC Australia",
+      "published": "2026-12-13T00:15:56+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+          "title": "Gaza baby saved from womb of mother killed in Israeli strike",
+          "published": "2026-12-12T22:20:25+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "published": "2026-12-12T12:44:39+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
@@ -323,28 +339,6 @@
         }
       ],
       "consensus": 3.5
-    },
-    {
-      "title": "Gaza doctors save baby after mother killed in Israeli airstrike",
-      "url": "https://www.independent.co.uk/news/world/middle-east/gaza-baby-hospital-israel-strike-palestine-b3101719.html",
-      "source": "The Independent",
-      "published": "2026-12-12T22:22:56+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
-          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
-          "published": "2026-12-12T14:45:27+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "published": "2026-12-12T12:44:39+00:00"
-        }
-      ],
-      "consensus": 3.0
     },
     {
       "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’",
@@ -413,17 +407,17 @@
       "consensus": 3.0
     },
     {
-      "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
-      "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
-      "source": "ABC Australia",
-      "published": "2026-12-13T00:15:56+00:00",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-13T02:09:38+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
-          "title": "Gaza baby saved from womb of mother killed in Israeli strike",
-          "published": "2026-12-12T22:20:25+00:00"
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+          "published": "2026-12-12T09:18:01+00:00"
         }
       ],
       "consensus": 2.5
@@ -617,6 +611,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Gaza doctors save baby after mother killed in Israeli airstrike",
+      "url": "https://www.independent.co.uk/news/world/middle-east/gaza-baby-hospital-israel-strike-palestine-b3101719.html",
+      "source": "The Independent",
+      "published": "2026-12-12T22:22:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "published": "2026-12-12T14:45:27+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Deadly Serbian arms factory blast hits a country with no government",
       "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "source": "Politico EU",
@@ -708,22 +718,6 @@
           "url": "https://www.straitstimes.com/asia/australianz/australian-researchers-create-font-to-frustrate-ai-bots",
           "title": "Australian researchers create font to frustrate AI bots",
           "published": "2026-12-11T07:33:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Indonesia parliament picks Agriculture Minister as new Vice President",
-      "url": "https://www.thehindu.com/news/international/indonesia-parliament-picks-agriculture-minister-as-new-vice-president/article71803415.ece",
-      "source": "The Hindu",
-      "published": "2026-12-11T09:33:03+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president-after-sugiono-withdraws",
-          "title": "Indonesia picks Agriculture Minister Amran as new vice-president after Sugiono withdraws",
-          "published": "2026-12-11T08:35:48+00:00"
         }
       ],
       "consensus": 2.0
@@ -841,10 +835,28 @@
       "consensus": 1.5
     },
     {
+      "title": "Sri Lankan President Dissanayake to be chief guest at Republic Day 2027",
+      "url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
+      "source": "The Hindu",
+      "published": "2026-12-13T04:52:56+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
       "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
       "source": "The Hindu",
       "published": "2026-12-13T04:50:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Tiger that escaped Indian zoo safely recaptured, forest minister says",
+      "url": "https://www.straitstimes.com/asia/tiger-that-escaped-indian-zoo-safely-recaptured-forest-minister-says",
+      "source": "Straits Times",
+      "published": "2026-12-13T04:39:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -877,37 +889,19 @@
       "consensus": 1.0
     },
     {
+      "title": "Escaped tiger from Indian zoo caught after massive search",
+      "url": "https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220",
+      "source": "ABC Australia",
+      "published": "2026-12-13T04:30:37+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Security Sunday: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann",
       "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-afd-an-der-macht-ein-risiko-fur-deutschlands-sicherheit-mit-peter-neumann/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "source": "Politico EU",
       "published": "2026-12-13T04:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "National Erebus memorial unveiled in Christchurch",
-      "url": "https://www.rnz.co.nz/news/community/3188782/national-erebus-memorial-unveiled-in-christchurch",
-      "source": "RNZ",
-      "published": "2026-12-13T04:22:44+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
-      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T04:18:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "News in Frames: A trail of faith across borders",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/news-in-frames-a-trail-of-faith-across-borders/article71809973.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T04:18:33+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1057,10 +1051,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 48513.5,
+        "price": 48478.85,
         "currency": "USD",
-        "change": 912.03,
-        "change_percent": 1.92,
+        "change": 877.38,
+        "change_percent": 1.84,
         "name": "Bitcoin"
       }
     ],
@@ -1231,22 +1225,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "El Niño casts another cloud over south-east Asia’s data centre boom",
-          "url": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf?syn-25a6b1a6=1",
-          "published": "2026-12-13T01:00:07+00:00",
-          "snippet": "Higher temperatures, erratic rainfall and haze could affect operation and construction projects in the region"
+          "title": "France’s free-market radical taking on Marine Le Pen",
+          "url": "https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305?syn-25a6b1a6=1",
+          "published": "2026-12-13T05:00:17+00:00",
+          "snippet": "Cannes mayor David Lisnard’s rapid rise in the polls faces a test at a rally in Lyon on Sunday as he seeks to win over a country wedded to the state"
         },
         {
-          "title": "Presidential candidate’s convoy attacked in southern Nigeria",
-          "url": "https://www.ft.com/content/26fd3749-d068-4c38-be78-5c8fef95dcc6?syn-25a6b1a6=1",
-          "published": "2026-12-13T00:26:53+00:00",
-          "snippet": "Atiku Abubakar’s party says gunmen were part of an ‘assassination attempt’"
+          "title": "Gadi Eisenkot expected to take more ‘strategic’ approach to Iran",
+          "url": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1",
+          "published": "2026-12-13T05:00:17+00:00",
+          "snippet": "The new Israeli prime minister will focus on preventing Iran from acquiring nuclear capability"
         },
         {
-          "title": "Vance declares end of globalism as he hones populist pitch",
-          "url": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
-          "published": "2026-12-12T23:24:37+00:00",
-          "snippet": "Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success"
+          "title": "Fast-food chains look to iced drinks to bring in Gen Z",
+          "url": "https://www.ft.com/content/1d84b146-d1e6-46cc-bed0-63df3de6bbbd?syn-25a6b1a6=1",
+          "published": "2026-12-13T05:00:17+00:00",
+          "snippet": "Expanded beverage menus help boost customer footfall outside peak mealtimes"
         }
       ]
     },
@@ -1354,37 +1348,45 @@
   "web": {
     "tech": [
       {
+        "title": "Stop the STOP CSAM Act",
+        "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+        "comments_url": "https://lobste.rs/s/uw6jqr/stop_stop_csam_act",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-13T05:20:19.172000+00:00"
+      },
+      {
         "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
         "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-        "score": 5,
+        "score": 16,
         "source": "Hacker News",
         "published": "2026-12-13T04:34:55+00:00"
       },
       {
         "title": "SSH-only operating system for the Macintosh SE",
         "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-        "score": 9,
+        "score": 15,
         "source": "Hacker News",
         "published": "2026-12-13T03:11:46+00:00"
       },
       {
         "title": "Where does P-256 live in a passport?",
         "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
-        "score": 17,
+        "score": 22,
         "source": "Hacker News",
         "published": "2026-12-13T02:51:43+00:00"
       },
       {
         "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
         "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-        "score": 42,
+        "score": 52,
         "source": "Hacker News",
         "published": "2026-12-13T01:03:29+00:00"
       },
       {
         "title": "Installing PWA just became way easier",
         "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-        "score": 110,
+        "score": 116,
         "source": "Hacker News",
         "published": "2026-12-13T00:21:40+00:00"
       },
@@ -1400,14 +1402,14 @@
         "title": "A Proof Annotation Language for C#",
         "url": "https://risemsr.github.io/blog/2026-12-12-palcs/",
         "comments_url": "https://lobste.rs/s/qaesxs/proof_annotation_language_for_c",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-12T23:11:01.289000+00:00"
       },
       {
         "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
         "url": "https://math.mit.edu/~drew/erh/",
-        "score": 261,
+        "score": 276,
         "source": "Hacker News",
         "published": "2026-12-12T22:48:46+00:00"
       },
@@ -1415,21 +1417,21 @@
         "title": "microecta: A lightweight library for enumerative program synthesis",
         "url": "https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/",
         "comments_url": "https://lobste.rs/s/kyod9r/microecta_lightweight_library_for",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-12T21:53:13.314000+00:00"
       },
       {
         "title": "I found re-used images in Alzheimer's papers",
         "url": "https://science.caseyhandmer.com/alzheimers/",
-        "score": 408,
+        "score": 431,
         "source": "Hacker News",
         "published": "2026-12-12T21:44:48+00:00"
       },
       {
         "title": "Zinc: An OCaml Bytecode CPU on FPGA",
         "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-        "score": 107,
+        "score": 108,
         "source": "Hacker News",
         "published": "2026-12-12T21:13:04+00:00"
       },
@@ -1437,14 +1439,14 @@
         "title": "JXL Art Gallery – JPEG XL",
         "url": "https://jpegxl.info/art/",
         "comments_url": "https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl",
-        "score": 17,
+        "score": 19,
         "source": "Lobste.rs",
         "published": "2026-12-12T21:08:58.419000+00:00"
       },
       {
         "title": "Cat Petting Simulator",
         "url": "https://pet-the-cat.pages.dev/",
-        "score": 191,
+        "score": 202,
         "source": "Hacker News",
         "published": "2026-12-12T20:19:27+00:00"
       },
@@ -1452,17 +1454,9 @@
         "title": "Advent of NT 4",
         "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
         "comments_url": "https://lobste.rs/s/rqretg/advent_nt_4",
-        "score": 8,
+        "score": 9,
         "source": "Lobste.rs",
         "published": "2026-12-12T19:49:52.730000+00:00"
-      },
-      {
-        "title": "We can do better than realloc",
-        "url": "https://belkadan.com/blog/2026/12/realloc/",
-        "comments_url": "https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc",
-        "score": 17,
-        "source": "Lobste.rs",
-        "published": "2026-12-12T19:18:59.650000+00:00"
       }
     ],
     "reddit": [

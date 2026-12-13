@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-13T08:30:54.366898+00:00",
+  "last_updated": "2026-12-13T09:01:33.851059+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 374
+      "ms": 245
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 502
+      "ms": 210
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 210
+      "ms": 155
     },
     "BBC News": {
       "ok": true,
       "count": 32,
       "error": null,
-      "ms": 294
+      "ms": 65
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 260
+      "ms": 224
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 308
+      "ms": 247
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 3277
+      "ms": 121
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 661
+      "ms": 299
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 148
+      "ms": 40
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 337
+      "ms": 81
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 564
+      "ms": 281
     },
     "MercoPress": {
-      "ok": true,
-      "count": 10,
-      "error": null,
-      "ms": 262
+      "ok": false,
+      "count": 0,
+      "error": "HTTPSConnectionPool(host='en.mercopress.com', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutE",
+      "ms": 33265
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 340
+      "ms": 435
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 218
+      "ms": 4084
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 222
+      "ms": 262
     },
     "RNZ": {
       "ok": true,
-      "count": 28,
+      "count": 29,
       "error": null,
-      "ms": 348
+      "ms": 234
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 783
+      "ms": 754
     },
     "Semafor": {
       "ok": true,
       "count": 260,
       "error": null,
-      "ms": 803
+      "ms": 443
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 766
+      "ms": 497
     },
     "Straits Times": {
       "ok": true,
-      "count": 50,
+      "count": 48,
       "error": null,
-      "ms": 484
+      "ms": 330
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3346
+      "ms": 3060
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 358
+      "ms": 135
     },
     "The Independent": {
       "ok": true,
       "count": 31,
       "error": null,
-      "ms": 298
+      "ms": 434
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 315
+      "ms": 144
     }
   },
   "breaking": [
@@ -186,7 +186,7 @@
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-          "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
+          "title": "Israelis hold rallies for and against Eisenkot’s new government",
           "published": "2026-12-13T00:28:53+00:00"
         }
       ],
@@ -341,7 +341,7 @@
       "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
       "source": "ABC Australia",
       "published": "2026-12-13T00:15:56+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
         {
           "source": "SCMP",
@@ -350,19 +350,13 @@
           "published": "2026-12-12T22:20:25+00:00"
         },
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
-          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
-          "published": "2026-12-12T14:45:27+00:00"
-        },
-        {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
           "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
           "published": "2026-12-12T12:44:39+00:00"
         }
       ],
-      "consensus": 5.0
+      "consensus": 4.0
     },
     {
       "title": "Anthony Joshua beats rival Tyson Fury in lacklustre bout to become 3-time heavyweight champion",
@@ -591,6 +585,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Gaza doctors save baby after mother killed in Israeli airstrike",
+      "url": "https://www.independent.co.uk/news/world/middle-east/gaza-baby-hospital-israel-strike-palestine-b3101719.html",
+      "source": "The Independent",
+      "published": "2026-12-12T22:22:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "published": "2026-12-12T14:45:27+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Deadly Serbian arms factory blast hits a country with no government",
       "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "source": "Politico EU",
@@ -783,6 +793,33 @@
       "consensus": 1.5
     },
     {
+      "title": "Australia and New Zealand emerge from Perth bruised but unbeaten",
+      "url": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302",
+      "source": "ABC Australia",
+      "published": "2026-12-13T08:55:15+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Non-practising osteopath Charles Rodrigues, of New Plymouth, found to have committed professional misconduct",
+      "url": "https://www.rnz.co.nz/news/community/3189888/non-practising-osteopath-charles-rodrigues-of-new-plymouth-found-to-have-committed-professional-misconduct",
+      "source": "RNZ",
+      "published": "2026-12-13T08:44:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Governor-general posts first photos of Helen Haines since alleged attack",
+      "url": "https://www.abc.net.au/news/2026-12-13/helen-haines-photos-released/107494478",
+      "source": "ABC Australia",
+      "published": "2026-12-13T08:41:23+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "A Hong Kong university degree should not depend on future conduct",
       "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3377296/hong-kong-university-degree-should-not-depend-future-conduct",
       "source": "SCMP",
@@ -796,6 +833,15 @@
       "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377887/snow-globes-elves-and-22-metre-tree-hong-kong-lights-christmas",
       "source": "SCMP",
       "published": "2026-12-13T08:29:56+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US’s Vance tells CEOs that ‘era of globalism is over’",
+      "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T08:24:53+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -850,51 +896,6 @@
       "url": "https://www.rnz.co.nz/news/emergencies_local/3188900/three-people-found-dead-after-house-fire-in-hamilton",
       "source": "RNZ",
       "published": "2026-12-13T07:48:40+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Melbourne's Jewish community looks for a brighter future after Bondi",
-      "url": "https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228",
-      "source": "ABC Australia",
-      "published": "2026-12-13T07:48:36+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Early passengers praise fast, comfortable ECRL as analysts see economic boost for Terengganu",
-      "url": "https://www.straitstimes.com/asia/se-asia/early-passengers-praise-fast-comfortable-ecrl-as-analysts-see-economic-boost-for-terengganu",
-      "source": "Straits Times",
-      "published": "2026-12-13T07:38:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
-      "url": "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T07:30:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Judge blocks U.S. President Trump's DC golf course redo, in latest setback for his Washington revamp",
-      "url": "https://www.thehindu.com/news/international/judge-blocks-us-president-trumps-dc-golf-course-redo-in-latest-setback-for-his-washington-revamp/article71810150.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T07:28:24+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Decision on NBA expansion to Seattle unlikely to be finalized until 2027",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/13/basketball/nba/seattle-expansion-team-seattle/",
-      "source": "Japan Times",
-      "published": "2026-12-13T07:27:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1044,10 +1045,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 48394.31,
+        "price": 48176.0,
         "currency": "USD",
-        "change": 792.84,
-        "change_percent": 1.67,
+        "change": 574.53,
+        "change_percent": 1.21,
         "name": "Bitcoin"
       }
     ],
@@ -1230,10 +1231,10 @@
           "snippet": "The new Israeli prime minister will focus on preventing Iran from acquiring nuclear capability"
         },
         {
-          "title": "Fast-food chains look to iced drinks to bring in Gen Z",
+          "title": "Gen Z turn to iced drinks as cheap alternative to the pub",
           "url": "https://www.ft.com/content/1d84b146-d1e6-46cc-bed0-63df3de6bbbd?syn-25a6b1a6=1",
           "published": "2026-12-13T05:00:17+00:00",
-          "snippet": "Expanded beverage menus help boost customer footfall outside peak mealtimes"
+          "snippet": "Fast-food chains say that cold beverage sales are growing even in winter"
         }
       ]
     },
@@ -1341,6 +1342,14 @@
   "web": {
     "tech": [
       {
+        "title": "And now we are Rust",
+        "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+        "comments_url": "https://lobste.rs/s/fo3c2p/now_we_are_rust",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-13T08:37:00.928000+00:00"
+      },
+      {
         "title": "oss-security - MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
         "comments_url": "https://lobste.rs/s/jcu79h/oss_security_mediatek_mt_wifi_ap_driver",
@@ -1349,16 +1358,16 @@
         "published": "2026-12-13T07:51:39.707000+00:00"
       },
       {
-        "title": "Oxford Handbooks – OUP",
+        "title": "Oxford Handbooks",
         "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-        "score": 14,
+        "score": 19,
         "source": "Hacker News",
         "published": "2026-12-13T06:54:47+00:00"
       },
       {
         "title": "Memory safe C and C++, checked at compile time",
         "url": "https://safe-c-project.github.io/",
-        "score": 94,
+        "score": 112,
         "source": "Hacker News",
         "published": "2026-12-13T05:21:47+00:00"
       },
@@ -1366,49 +1375,56 @@
         "title": "Stop the STOP CSAM Act",
         "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
         "comments_url": "https://lobste.rs/s/uw6jqr/stop_stop_csam_act",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-13T05:20:19.172000+00:00"
       },
       {
         "title": "OriDomi – fold the DOM like paper",
         "url": "https://oridomi.dmotz.net/",
-        "score": 29,
+        "score": 34,
         "source": "Hacker News",
         "published": "2026-12-13T05:05:25+00:00"
       },
       {
         "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
         "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-        "score": 72,
+        "score": 82,
         "source": "Hacker News",
         "published": "2026-12-13T04:34:55+00:00"
       },
       {
+        "title": "Ask HN: What are you optimistic about?",
+        "url": "https://news.ycombinator.com/item?id=50872798",
+        "score": 51,
+        "source": "Hacker News",
+        "published": "2026-12-13T04:16:47+00:00"
+      },
+      {
         "title": "An Agreement with André, and What's Next",
         "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
-        "score": 26,
+        "score": 27,
         "source": "Hacker News",
         "published": "2026-12-13T04:10:39+00:00"
       },
       {
         "title": "SSH-only operating system for the Macintosh SE",
         "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
-        "score": 38,
+        "score": 39,
         "source": "Hacker News",
         "published": "2026-12-13T03:11:46+00:00"
       },
       {
         "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
         "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-        "score": 72,
+        "score": 76,
         "source": "Hacker News",
         "published": "2026-12-13T01:03:29+00:00"
       },
       {
         "title": "Installing PWA just became way easier",
         "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-        "score": 173,
+        "score": 182,
         "source": "Hacker News",
         "published": "2026-12-13T00:21:40+00:00"
       },
@@ -1431,24 +1447,9 @@
       {
         "title": "The extended Riemann hypothesis",
         "url": "https://math.mit.edu/~drew/erh/",
-        "score": 346,
+        "score": 354,
         "source": "Hacker News",
         "published": "2026-12-12T22:48:46+00:00"
-      },
-      {
-        "title": "microecta: A lightweight library for enumerative program synthesis",
-        "url": "https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/",
-        "comments_url": "https://lobste.rs/s/kyod9r/microecta_lightweight_library_for",
-        "score": 4,
-        "source": "Lobste.rs",
-        "published": "2026-12-12T21:53:13.314000+00:00"
-      },
-      {
-        "title": "I found re-used images in Alzheimer's papers",
-        "url": "https://science.caseyhandmer.com/alzheimers/",
-        "score": 496,
-        "source": "Hacker News",
-        "published": "2026-12-12T21:44:48+00:00"
       }
     ],
     "reddit": [

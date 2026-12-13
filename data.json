@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-13T10:01:02.437126+00:00",
+  "last_updated": "2026-12-13T10:31:04.371125+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 271
+      "ms": 177
     },
     "Africanews": {
       "ok": true,
@@ -18,133 +18,133 @@
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 162
+      "ms": 142
     },
     "BBC News": {
       "ok": true,
       "count": 32,
       "error": null,
-      "ms": 52
+      "ms": 96
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 275
+      "ms": 155
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 123
+      "ms": 119
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 420
+      "ms": 398
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 710
+      "ms": 432
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 1072
+      "ms": 43
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 302
+      "ms": 111
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 283
+      "ms": 249
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 355
+      "ms": 280
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 142
+      "ms": 85
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 122
+      "ms": 82
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 418
+      "ms": 170
     },
     "RNZ": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 379
+      "ms": 139
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 657
+      "ms": 501
     },
     "Semafor": {
       "ok": true,
       "count": 260,
       "error": null,
-      "ms": 683
+      "ms": 564
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 846
+      "ms": 552
     },
     "Straits Times": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 366
+      "ms": 119
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3204
+      "ms": 3105
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 281
+      "ms": 192
     },
     "The Independent": {
       "ok": true,
       "count": 32,
       "error": null,
-      "ms": 74
+      "ms": 124
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 302
+      "ms": 239
     }
   },
   "breaking": [
@@ -177,6 +177,28 @@
       "consensus": 4.5
     },
     {
+      "title": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
+      "source": "Japan Times",
+      "published": "2026-12-13T09:34:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+          "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+          "published": "2026-12-13T08:07:36+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+          "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
+          "published": "2026-12-13T04:49:09+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Rallies for and against Israel's new government sweep Tel Aviv",
       "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
       "source": "Euronews",
@@ -199,6 +221,22 @@
       "consensus": 3.5
     },
     {
+      "title": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+      "url": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T09:33:25+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-13/live-updates-australia-vs-new-zealand-perth-test-day-five/107494002",
+          "title": "Cummins and Carey help Australia salvage draw against New Zealand",
+          "published": "2026-12-13T01:52:25+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "New law bans Japanese princess from becoming empress, prompting protests",
       "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
       "source": "NPR World",
@@ -215,36 +253,20 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-      "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T08:07:36+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
-          "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
-          "published": "2026-12-13T04:49:09+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
-      "url": "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T07:30:50+00:00",
+      "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
+      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
+      "source": "The Independent",
+      "published": "2026-12-13T10:12:03+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
-          "title": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
-          "published": "2026-12-13T01:31:30+00:00"
+          "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+          "published": "2026-12-13T06:36:24+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 2.0
     },
     {
       "title": "Trump confident Putin will 'stop' escalating Ukraine war",
@@ -263,26 +285,10 @@
       "consensus": 2.0
     },
     {
-      "title": "Serbia begins three days of mourning after factory explosion kills 11 and injures over 1,700 people",
-      "url": "https://www.independent.co.uk/news/world/europe/serbia-explosions-belgrade-factory-blast-mourning-toll-b3101766.html",
-      "source": "The Independent",
-      "published": "2026-12-13T08:15:26+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
-          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
-          "published": "2026-12-13T06:36:24+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "China single mums hire ‘shared dads’ for male role models, sparking fatherhood debate",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377863/china-single-mums-hire-shared-dads-male-role-models-sparking-fatherhood-debate",
-      "source": "SCMP",
-      "published": "2026-12-13T10:00:10+00:00",
+      "title": "Serbia probes blasts at explosives plant after 11 killed and more than 1,700 hurt",
+      "url": "https://www.channelnewsasia.com/world/serbia-probes-blasts-explosives-plant-after-11-killed-and-more-1700-hurt-6712921",
+      "source": "CNA",
+      "published": "2026-12-13T10:18:27+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -358,28 +364,6 @@
       "consensus": 4.5
     },
     {
-      "title": "Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv",
-      "url": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
-      "source": "ABC Australia",
-      "published": "2026-12-13T06:57:15+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
-          "title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
-          "published": "2026-12-13T06:43:19+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-          "title": "Israelis hold rallies for and against Eisenkot’s new government",
-          "published": "2026-12-13T00:28:53+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
       "title": "Anthony Joshua beats rival Tyson Fury in lacklustre bout to become 3-time heavyweight champion",
       "url": "https://www.cbc.ca/sports/olympics/summer/boxing/tyson-fury-anthony-joshua-9.7458960?cmp=rss",
       "source": "CBC World",
@@ -413,6 +397,22 @@
           "url": "https://www.straitstimes.com/asia/south-asia/escaped-tiger-captured-in-india-after-frantic-search",
           "title": "Escaped tiger captured in India after frantic search",
           "published": "2026-12-13T04:20:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv",
+      "url": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
+      "source": "ABC Australia",
+      "published": "2026-12-13T06:57:15+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
+          "title": "Israelis hold rival rallies for and against Eisenkot",
+          "published": "2026-12-13T06:43:19+00:00"
         }
       ],
       "consensus": 2.5
@@ -540,13 +540,19 @@
       "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
       "source": "NPR World",
       "published": "2026-12-12T14:05:15+00:00",
-      "score": 2,
+      "score": 3,
       "other_sources": [
         {
           "source": "RFI English",
           "url": "https://www.rfi.fr/en/international/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
           "title": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
           "published": "2026-12-12T10:18:20+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+          "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+          "published": "2026-12-12T09:27:35+00:00"
         }
       ],
       "consensus": 2.5
@@ -856,6 +862,51 @@
       "consensus": 1.5
     },
     {
+      "title": "Trump hit with major legal setback over controversial plan to redo DC golf course",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-golf-course-east-potomac-b3101785.html",
+      "source": "The Independent",
+      "published": "2026-12-13T10:07:31+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Taiwan quadruples US advisory budget to embed Pentagon expertise year-round",
+      "url": "https://www.scmp.com/news/china/military/article/3377892/taiwan-quadruples-us-advisory-budget-embed-pentagon-expertise-year-round",
+      "source": "SCMP",
+      "published": "2026-12-13T10:02:17+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "China single mums hire ‘shared dads’ for male role models, sparking fatherhood debate",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377863/china-single-mums-hire-shared-dads-male-role-models-sparking-fatherhood-debate",
+      "source": "SCMP",
+      "published": "2026-12-13T10:00:10+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+      "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "source": "NPR World",
+      "published": "2026-12-13T10:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Andy Burnham faces a key test as the UK takes up the G20 presidency",
+      "url": "https://www.independent.co.uk/news/uk/politics/burnham-g20-debt-africa-children-b3101357.html",
+      "source": "The Independent",
+      "published": "2026-12-13T10:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "French rightwing hopeful seeks to cement rise at key rally",
       "url": "https://www.rfi.fr/en/france/20261213-french-rightwing-hopeful-seeks-to-cement-rise-at-key-rally",
       "source": "RFI English",
@@ -881,55 +932,10 @@
       "consensus": 1.0
     },
     {
-      "title": "Australia’s Mitch Marsh quits lengthy IPL to play 5-week PSL instead",
+      "title": "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
       "url": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-13T09:25:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Photos: Drought and war leave Darfur struggling for survival",
-      "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T09:22:37+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Putin Says Russia Has Put Sarmat Nuclear Missile Into Operational Service - TASS",
-      "url": "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514",
-      "source": "The Moscow Times",
-      "published": "2026-12-13T09:19:32+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Netflix deal for World Cup takes streaming services’ push into sports to new level",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/13/soccer/netflix-world-cup-deal-streaming/",
-      "source": "Japan Times",
-      "published": "2026-12-13T09:15:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Teen female driver targeting Formula 1 history",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T09:14:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China warns of ‘lingering poison’ of Japanese militarism on Nanking massacre anniversary",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377890/china-warns-lingering-poison-japanese-militarism-nanking-massacre-anniversary",
-      "source": "SCMP",
-      "published": "2026-12-13T09:13:57+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1079,10 +1085,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 48099.33,
+        "price": 47834.6,
         "currency": "USD",
-        "change": 497.86,
-        "change_percent": 1.05,
+        "change": 233.13,
+        "change_percent": 0.49,
         "name": "Bitcoin"
       }
     ],
@@ -1378,14 +1384,14 @@
       {
         "title": "Ace Music V1 Flash: Local open weight text to song",
         "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-        "score": 6,
+        "score": 12,
         "source": "Hacker News",
         "published": "2026-12-13T09:30:38+00:00"
       },
       {
         "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
         "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-        "score": 8,
+        "score": 11,
         "source": "Hacker News",
         "published": "2026-12-13T08:54:24+00:00"
       },
@@ -1393,7 +1399,7 @@
         "title": "And now we are Rust",
         "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
         "comments_url": "https://lobste.rs/s/fo3c2p/now_we_are_rust",
-        "score": 6,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-13T08:37:00.928000+00:00"
       },
@@ -1408,14 +1414,14 @@
       {
         "title": "Oxford Handbooks",
         "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-        "score": 31,
+        "score": 34,
         "source": "Hacker News",
         "published": "2026-12-13T06:54:47+00:00"
       },
       {
         "title": "Memory safe C and C++, checked at compile time",
         "url": "https://safe-c-project.github.io/",
-        "score": 137,
+        "score": 153,
         "source": "Hacker News",
         "published": "2026-12-13T05:21:47+00:00"
       },
@@ -1423,49 +1429,42 @@
         "title": "Stop the STOP CSAM Act",
         "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
         "comments_url": "https://lobste.rs/s/uw6jqr/stop_stop_csam_act",
-        "score": 14,
+        "score": 18,
         "source": "Lobste.rs",
         "published": "2026-12-13T05:20:19.172000+00:00"
       },
       {
-        "title": "OriDomi – fold the DOM like paper",
-        "url": "https://oridomi.dmotz.net/",
-        "score": 40,
-        "source": "Hacker News",
-        "published": "2026-12-13T05:05:25+00:00"
-      },
-      {
         "title": "RScode: A VSCode Clone in Rust",
         "url": "https://github.com/rokartur/rscode",
-        "score": 31,
+        "score": 42,
         "source": "Hacker News",
         "published": "2026-12-13T04:45:00+00:00"
       },
       {
         "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
         "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-        "score": 93,
+        "score": 98,
         "source": "Hacker News",
         "published": "2026-12-13T04:34:55+00:00"
       },
       {
         "title": "Ask HN: What are you optimistic about?",
         "url": "https://news.ycombinator.com/item?id=50872798",
-        "score": 94,
+        "score": 112,
         "source": "Hacker News",
         "published": "2026-12-13T04:16:47+00:00"
       },
       {
         "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
         "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-        "score": 82,
+        "score": 87,
         "source": "Hacker News",
         "published": "2026-12-13T01:03:29+00:00"
       },
       {
         "title": "Installing PWA just became way easier",
         "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-        "score": 191,
+        "score": 197,
         "source": "Hacker News",
         "published": "2026-12-13T00:21:40+00:00"
       },
@@ -1484,6 +1483,13 @@
         "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-12T23:11:01.289000+00:00"
+      },
+      {
+        "title": "The extended Riemann hypothesis",
+        "url": "https://math.mit.edu/~drew/erh/",
+        "score": 375,
+        "source": "Hacker News",
+        "published": "2026-12-12T22:48:46+00:00"
       }
     ],
     "reddit": [

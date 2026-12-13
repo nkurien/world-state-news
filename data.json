@@ -1,153 +1,169 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-13T04:30:48.853062+00:00",
+  "last_updated": "2026-12-13T05:01:01.314017+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 317
+      "ms": 286
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 172
+      "ms": 626
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 78
+      "ms": 278
     },
     "BBC News": {
       "ok": true,
       "count": 31,
       "error": null,
-      "ms": 118
+      "ms": 897
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 417
+      "ms": 173
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 241
+      "ms": 148
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 478
+      "ms": 38
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 296
+      "ms": 566
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 67
+      "ms": 209
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 111
+      "ms": 121
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 389
+      "ms": 742
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 315
+      "ms": 378
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 304
+      "ms": 318
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 504
+      "ms": 166
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 262
+      "ms": 224
     },
     "RNZ": {
       "ok": true,
-      "count": 28,
+      "count": 27,
       "error": null,
-      "ms": 233
+      "ms": 210
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 857
+      "ms": 876
     },
     "Semafor": {
       "ok": true,
       "count": 260,
       "error": null,
-      "ms": 463
+      "ms": 852
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 620
+      "ms": 703
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 329
+      "ms": 368
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3049
+      "ms": 3056
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 143
+      "ms": 372
     },
     "The Independent": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 99
+      "ms": 102
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 143
+      "ms": 436
     }
   },
   "breaking": [
+    {
+      "title": "Tiger that escaped Indian zoo safely recaptured, forest minister says",
+      "url": "https://www.straitstimes.com/asia/tiger-that-escaped-indian-zoo-safely-recaptured-forest-minister-says",
+      "source": "Straits Times",
+      "published": "2026-12-13T04:39:09+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220",
+          "title": "Tiger that escaped Indian zoo caught after massive search",
+          "published": "2026-12-13T04:30:37+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
     {
       "title": "Escaped tiger captured in India after frantic search",
       "url": "https://www.straitstimes.com/asia/south-asia/escaped-tiger-captured-in-india-after-frantic-search",
@@ -160,22 +176,6 @@
           "url": "https://www.euronews.com/2026/12/10/camera-trap-captures-escaped-tiger-as-search-enters-sixth-day-in-india",
           "title": "Camera trap captures escaped tiger as search enters sixth day in India",
           "published": "2026-12-10T13:47:01+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-13T02:09:38+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-          "published": "2026-12-12T09:18:01+00:00"
         }
       ],
       "consensus": 2.5
@@ -213,44 +213,37 @@
       "consensus": 2.0
     },
     {
-      "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
-      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
-      "source": "Japan Times",
-      "published": "2026-12-13T01:52:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/netanyahu-urge-israel-voice-heard-new-government-6712471",
-          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
-          "published": "2026-12-12T21:07:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "National Erebus memorial unveiled in Christchurch",
-      "url": "https://www.rnz.co.nz/news/community/3188782/national-erebus-memorial-unveiled-in-christchurch",
-      "source": "RNZ",
-      "published": "2026-12-13T04:22:44+00:00",
+      "title": "What Quad’s maritime drill under its banner means for Asia-Pacific security",
+      "url": "https://www.scmp.com/week-asia/politics/article/3377824/what-quads-maritime-drill-under-its-banner-means-asia-pacific-security",
+      "source": "SCMP",
+      "published": "2026-12-13T05:00:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
-      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T04:18:59+00:00",
+      "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+      "url": "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771",
+      "source": "CNA",
+      "published": "2026-12-13T04:56:31+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "News in Frames: A trail of faith across borders",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/news-in-frames-a-trail-of-faith-across-borders/article71809973.ece",
+      "title": "Sri Lankan President Dissanayake to be chief guest at Republic Day 2027",
+      "url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
       "source": "The Hindu",
-      "published": "2026-12-13T04:18:33+00:00",
+      "published": "2026-12-13T04:52:56+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
+      "url": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
+      "source": "SCMP",
+      "published": "2026-12-13T04:49:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -262,7 +255,7 @@
       "url": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece",
       "source": "The Hindu",
       "published": "2026-12-12T14:04:43+00:00",
-      "score": 7,
+      "score": 8,
       "other_sources": [
         {
           "source": "Politico EU",
@@ -283,6 +276,12 @@
           "published": "2026-12-12T10:15:29+00:00"
         },
         {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+          "published": "2026-12-12T09:18:01+00:00"
+        },
+        {
           "source": "Euronews",
           "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
           "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
@@ -301,35 +300,7 @@
           "published": "2026-12-12T08:47:38+00:00"
         }
       ],
-      "consensus": 6.5
-    },
-    {
-      "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
-      "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
-      "source": "ABC Australia",
-      "published": "2026-12-13T00:15:56+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
-          "title": "Gaza baby saved from womb of mother killed in Israeli strike",
-          "published": "2026-12-12T22:20:25+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
-          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
-          "published": "2026-12-12T14:45:27+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "published": "2026-12-12T12:44:39+00:00"
-        }
-      ],
-      "consensus": 5.0
+      "consensus": 7.5
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
@@ -354,26 +325,26 @@
       "consensus": 3.5
     },
     {
-      "title": "World's oldest person, British supercentenarian Ethel Caterham, dies at 117",
-      "url": "https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-12T15:40:11+00:00",
+      "title": "Gaza doctors save baby after mother killed in Israeli airstrike",
+      "url": "https://www.independent.co.uk/news/world/middle-east/gaza-baby-hospital-israel-strike-palestine-b3101719.html",
+      "source": "The Independent",
+      "published": "2026-12-12T22:22:56+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece",
-          "title": "World’s oldest person Ethel Caterham dies at 117: researchers",
-          "published": "2026-12-12T02:34:18+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "published": "2026-12-12T14:45:27+00:00"
         },
         {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/",
-          "title": "World’s oldest person Ethel Caterham dies at 117",
-          "published": "2026-12-12T00:26:00+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "published": "2026-12-12T12:44:39+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 3.0
     },
     {
       "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’",
@@ -440,6 +411,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
+      "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
+      "source": "ABC Australia",
+      "published": "2026-12-13T00:15:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+          "title": "Gaza baby saved from womb of mother killed in Israeli strike",
+          "published": "2026-12-12T22:20:25+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Two dead after Sydney music festival: Police",
@@ -512,6 +499,22 @@
       "consensus": 2.5
     },
     {
+      "title": "World's oldest person, British supercentenarian Ethel Caterham, dies at 117",
+      "url": "https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-12T15:40:11+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece",
+          "title": "World’s oldest person Ethel Caterham dies at 117: researchers",
+          "published": "2026-12-12T02:34:18+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -564,6 +567,38 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+      "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-11T15:06:23+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
+          "title": "Car Blast in Kyiv Kills Ukrainian General",
+          "published": "2026-12-11T09:13:39+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+      "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
+      "source": "Japan Times",
+      "published": "2026-12-13T01:52:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/netanyahu-urge-israel-voice-heard-new-government-6712471",
+          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "published": "2026-12-12T21:07:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Trump to host G20 and Xi dinner at his golf club",
@@ -673,22 +708,6 @@
           "url": "https://www.straitstimes.com/asia/australianz/australian-researchers-create-font-to-frustrate-ai-bots",
           "title": "Australian researchers create font to frustrate AI bots",
           "published": "2026-12-11T07:33:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Ukrainian general among 4 dead in central Kyiv car blast",
-      "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-12-11T16:41:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/11/car-blast-in-kyiv-kills-ukrainian-general-a812502",
-          "title": "Car Blast in Kyiv Kills Ukrainian General",
-          "published": "2026-12-11T09:13:39+00:00"
         }
       ],
       "consensus": 2.0
@@ -822,91 +841,73 @@
       "consensus": 1.5
     },
     {
-      "title": "How many victims? Most Hong Kong firms that report data breaches won’t tell",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3377851/how-many-victims-most-hong-kong-firms-report-data-breaches-wont-tell",
-      "source": "SCMP",
-      "published": "2026-12-13T04:00:15+00:00",
+      "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
+      "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+      "source": "The Hindu",
+      "published": "2026-12-13T04:50:26+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Guns over Gaza? Why India’s political elite need Israel",
-      "url": "https://www.scmp.com/week-asia/politics/article/3377781/guns-over-gaza-why-indias-political-elite-need-israel",
-      "source": "SCMP",
-      "published": "2026-12-13T04:00:12+00:00",
+      "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+      "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T04:37:08+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Why African students are choosing China for degrees – but not for jobs",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377626/why-african-students-are-choosing-china-degrees-not-jobs",
-      "source": "SCMP",
-      "published": "2026-12-13T04:00:09+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "The Florida model: What Ron DeSantis wants to export to the Republican Party",
-      "url": "https://english.elpais.com/usa/2026-12-13/the-florida-model-what-ron-desantis-wants-to-export-to-the-republican-party.html",
-      "source": "El País",
-      "published": "2026-12-13T04:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "A 20-year-war on drugs continues to see Mexico bleed",
-      "url": "https://english.elpais.com/international/2026-12-13/a-20-year-war-on-drugs-continues-to-see-mexico-bleed.html",
-      "source": "El País",
-      "published": "2026-12-13T04:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Learning to walk and to fall: Venezuela earthquake amputees get back on their feet",
-      "url": "https://english.elpais.com/international/2026-12-13/learning-to-walk-and-to-fall-venezuela-earthquake-amputees-get-back-on-their-feet.html",
-      "source": "El País",
-      "published": "2026-12-13T04:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "From potato chips to toilet paper: 10 products that have shrunk due to shrinkflation",
-      "url": "https://english.elpais.com/economy-and-business/2026-12-13/from-potato-chips-to-toilet-paper-10-products-that-have-shrunk-due-to-shrinkflation.html",
-      "source": "El País",
-      "published": "2026-12-13T04:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Drones and guided bombs: Life in the last 10% of the Donbas still held by Ukraine",
-      "url": "https://english.elpais.com/international/2026-12-13/drones-and-guided-bombs-life-in-the-last-10-of-the-donbas-still-held-by-ukraine.html",
-      "source": "El País",
-      "published": "2026-12-13T04:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Michael Bush, the designer who dressed Michael Jackson for three decades: ‘It was one of those jobs you kill for’",
-      "url": "https://english.elpais.com/culture/2026-12-13/michael-bush-the-designer-who-dressed-michael-jackson-for-three-decades-it-was-one-of-those-jobs-you-kill-for.html",
-      "source": "El País",
-      "published": "2026-12-13T04:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Outback cheerleader eyes NFL prestige with LA Rams",
-      "url": "https://www.abc.net.au/news/2026-12-13/outback-cheerleader-eyes-nfl-prestige-with-la-rams/107455460",
+      "title": "'We belong': Australia's youngest MP promises to be a voice for youth",
+      "url": "https://www.abc.net.au/news/2026-12-13/maryam-nasim-broadmeadows-youngest-mp-elected-in-australia/107493900",
       "source": "ABC Australia",
-      "published": "2026-12-13T04:00:00+00:00",
+      "published": "2026-12-13T04:34:02+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Dave Keuning’s wife jumps from window with baby to escape armed robbers at US home",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377866/dave-keunings-wife-jumps-window-baby-escape-armed-robbers-us-home",
+      "source": "SCMP",
+      "published": "2026-12-13T04:31:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Security Sunday: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann",
+      "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-afd-an-der-macht-ein-risiko-fur-deutschlands-sicherheit-mit-peter-neumann/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-13T04:30:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "National Erebus memorial unveiled in Christchurch",
+      "url": "https://www.rnz.co.nz/news/community/3188782/national-erebus-memorial-unveiled-in-christchurch",
+      "source": "RNZ",
+      "published": "2026-12-13T04:22:44+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-13T04:18:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "News in Frames: A trail of faith across borders",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/news-in-frames-a-trail-of-faith-across-borders/article71809973.ece",
+      "source": "The Hindu",
+      "published": "2026-12-13T04:18:33+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1056,10 +1057,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47939.13,
+        "price": 48513.5,
         "currency": "USD",
-        "change": 337.66,
-        "change_percent": 0.71,
+        "change": 912.03,
+        "change_percent": 1.92,
         "name": "Bitcoin"
       }
     ],
@@ -1353,16 +1354,37 @@
   "web": {
     "tech": [
       {
+        "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+        "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+        "score": 5,
+        "source": "Hacker News",
+        "published": "2026-12-13T04:34:55+00:00"
+      },
+      {
+        "title": "SSH-only operating system for the Macintosh SE",
+        "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+        "score": 9,
+        "source": "Hacker News",
+        "published": "2026-12-13T03:11:46+00:00"
+      },
+      {
+        "title": "Where does P-256 live in a passport?",
+        "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+        "score": 17,
+        "source": "Hacker News",
+        "published": "2026-12-13T02:51:43+00:00"
+      },
+      {
         "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
         "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-        "score": 36,
+        "score": 42,
         "source": "Hacker News",
         "published": "2026-12-13T01:03:29+00:00"
       },
       {
         "title": "Installing PWA just became way easier",
         "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-        "score": 102,
+        "score": 110,
         "source": "Hacker News",
         "published": "2026-12-13T00:21:40+00:00"
       },
@@ -1370,7 +1392,7 @@
         "title": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
         "url": "https://subjective.work/blog/saenguine/en.html",
         "comments_url": "https://lobste.rs/s/enevyf/saenguine_wifi_auth_bypass_more_on",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-12T23:29:40.418000+00:00"
       },
@@ -1385,16 +1407,9 @@
       {
         "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
         "url": "https://math.mit.edu/~drew/erh/",
-        "score": 245,
+        "score": 261,
         "source": "Hacker News",
         "published": "2026-12-12T22:48:46+00:00"
-      },
-      {
-        "title": "BMDS – Bare Metal Do Stuff",
-        "url": "https://github.com/jthwho/bmds",
-        "score": 59,
-        "source": "Hacker News",
-        "published": "2026-12-12T22:17:45+00:00"
       },
       {
         "title": "microecta: A lightweight library for enumerative program synthesis",
@@ -1407,14 +1422,14 @@
       {
         "title": "I found re-used images in Alzheimer's papers",
         "url": "https://science.caseyhandmer.com/alzheimers/",
-        "score": 384,
+        "score": 408,
         "source": "Hacker News",
         "published": "2026-12-12T21:44:48+00:00"
       },
       {
         "title": "Zinc: An OCaml Bytecode CPU on FPGA",
         "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-        "score": 105,
+        "score": 107,
         "source": "Hacker News",
         "published": "2026-12-12T21:13:04+00:00"
       },
@@ -1422,14 +1437,14 @@
         "title": "JXL Art Gallery – JPEG XL",
         "url": "https://jpegxl.info/art/",
         "comments_url": "https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl",
-        "score": 14,
+        "score": 17,
         "source": "Lobste.rs",
         "published": "2026-12-12T21:08:58.419000+00:00"
       },
       {
         "title": "Cat Petting Simulator",
         "url": "https://pet-the-cat.pages.dev/",
-        "score": 174,
+        "score": 191,
         "source": "Hacker News",
         "published": "2026-12-12T20:19:27+00:00"
       },
@@ -1448,22 +1463,6 @@
         "score": 17,
         "source": "Lobste.rs",
         "published": "2026-12-12T19:18:59.650000+00:00"
-      },
-      {
-        "title": "How I compute: an opinionated nerd post for computer nerds",
-        "url": "https://carette.xyz/posts/how_do_i_compute/",
-        "comments_url": "https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for",
-        "score": 8,
-        "source": "Lobste.rs",
-        "published": "2026-12-12T18:42:51.087000+00:00"
-      },
-      {
-        "title": "There are two kinds of theorems",
-        "url": "https://blog.plover.com/math/two-kinds-of-theorems.html",
-        "comments_url": "https://lobste.rs/s/lzmmd7/there_are_two_kinds_theorems",
-        "score": 6,
-        "source": "Lobste.rs",
-        "published": "2026-12-12T18:36:46.619000+00:00"
       }
     ],
     "reddit": [

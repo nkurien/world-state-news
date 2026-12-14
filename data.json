@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-14T07:01:16.779451+00:00",
+  "last_updated": "2026-12-14T07:31:00.280519+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 299
+      "ms": 212
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 140
+      "ms": 210
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 163
+      "ms": 231
     },
     "BBC News": {
       "ok": true,
       "count": 31,
       "error": null,
-      "ms": 127
+      "ms": 70
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 365
+      "ms": 386
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 127
+      "ms": 176
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 53
+      "ms": 2543
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 414
+      "ms": 369
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 46
+      "ms": 128
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 94
+      "ms": 127
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 376
+      "ms": 344
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 283
+      "ms": 297
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 112
+      "ms": 140
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 83
+      "ms": 115
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 133
+      "ms": 143
     },
     "RNZ": {
       "ok": true,
-      "count": 48,
+      "count": 47,
       "error": null,
-      "ms": 107
+      "ms": 229
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 518
+      "ms": 648
     },
     "Semafor": {
       "ok": true,
       "count": 218,
       "error": null,
-      "ms": 452
+      "ms": 418
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 533
+      "ms": 1043
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 211
+      "ms": 298
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3115
+      "ms": 3218
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 228
+      "ms": 173
     },
     "The Independent": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 444
+      "ms": 322
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 184
+      "ms": 156
     }
   },
   "breaking": [
@@ -204,7 +204,7 @@
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-          "title": "Earthquake in northwest China kills at least 61",
+          "title": "Earthquake in northwest China kills at least 61 people",
           "published": "2026-12-14T03:02:15+00:00"
         }
       ],
@@ -239,6 +239,28 @@
       "consensus": 4.5
     },
     {
+      "title": "Nithya Raman sworn in as Los Angeles mayor",
+      "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-14T06:50:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/indian-born-nithya-raman-sworn-in-as-los-angeles-mayor/article71812730.ece",
+          "title": "Indian-born Nithya Raman sworn in as Los Angeles Mayor",
+          "published": "2026-12-14T03:52:21+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor",
+          "title": "Democratic socialist Nithya Raman becomes Los Angeles mayor ahead of 2028 Olympics",
+          "published": "2026-12-14T00:34:13+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
       "title": "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China",
       "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
       "source": "France24",
@@ -259,6 +281,22 @@
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks",
+      "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
+      "source": "France24",
+      "published": "2026-12-14T07:04:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures",
+          "title": "Israel’s new PM Eisenkot announces inquiry into October 7 security failures",
+          "published": "2026-12-13T17:26:19+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Trump gathers world leaders in south Florida for G20 summit",
@@ -288,38 +326,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
           "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
           "published": "2026-12-14T05:31:51+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Iran's IRGC says it targeted U.S. drone communication centre in Kuwait",
-      "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
-      "source": "The Hindu",
-      "published": "2026-12-14T06:36:04+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
-          "title": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say",
-          "published": "2026-12-14T06:10:48+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump and Kim both 'feel the need' to meet again, South Korea's Lee says",
-      "url": "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
-      "source": "Euronews",
-      "published": "2026-12-14T06:18:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/trump-and-north-koreas-kim-both-feel-the-need-to-meet-again-says-south-korea-president-lee",
-          "title": "Trump and North Korea’s Kim both ‘feel the need’ to meet again, says South Korea President Lee",
-          "published": "2026-12-14T03:26:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -353,6 +359,28 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "Two killed, dozens trapped after Indian coal mine explosion",
+      "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-14T02:15:28+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
+          "title": "About 40 Indian miners trapped after explosion in coal mine",
+          "published": "2026-12-13T21:07:18+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/40-indian-miners-feared-trapped-after-coal-mine-explosion",
+          "title": "40 Indian miners feared trapped after coal mine explosion",
+          "published": "2026-12-13T19:37:33+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
@@ -421,28 +449,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Eisenkot says new Israeli government will launch inquiry into Oct. 7 security failures",
-      "url": "https://www.cbc.ca/news/world/inquiry-oct-7-security-failures-eisenkot-9.7460055?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-13T21:26:02+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377914/israeli-pm-gadi-eisenkot-announces-inquiry-october-7-security-failures",
-          "title": "Israel’s new PM Eisenkot announces inquiry into October 7 security failures",
-          "published": "2026-12-13T17:26:19+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/eisenkot-announces-israeli-inquiry-into-october-7-security-failures/article71811643.ece",
-          "title": "Eisenkot announces Israeli inquiry into October 7 security failures",
-          "published": "2026-12-13T17:14:44+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
       "url": "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece",
       "source": "The Hindu",
@@ -487,6 +493,38 @@
       "consensus": 3.0
     },
     {
+      "title": "Iran's IRGC says it targeted U.S. drone communication centre in Kuwait",
+      "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
+      "source": "The Hindu",
+      "published": "2026-12-14T06:36:04+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+          "title": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say",
+          "published": "2026-12-14T06:10:48+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump and Kim both 'feel the need' to meet again, South Korea's Lee says",
+      "url": "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
+      "source": "Euronews",
+      "published": "2026-12-14T06:18:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/trump-and-north-koreas-kim-both-feel-the-need-to-meet-again-says-south-korea-president-lee",
+          "title": "Trump and North Korea’s Kim both ‘feel the need’ to meet again, says South Korea President Lee",
+          "published": "2026-12-14T03:26:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Ecuador declares 90-day national emergency over El Nino",
       "url": "https://www.thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece",
       "source": "The Hindu",
@@ -498,38 +536,6 @@
           "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage",
           "title": "Ecuador declares 90-day national emergency over El Niño-related storm damage",
           "published": "2026-12-14T06:08:46+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "One dead, 50 feared trapped after coal mine explosion in eastern India",
-      "url": "https://www.straitstimes.com/asia/one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india",
-      "source": "Straits Times",
-      "published": "2026-12-14T06:14:43+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
-          "title": "Forty Indian coal miners feared trapped after mine explosion",
-          "published": "2026-12-14T02:15:28+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Indian-born Nithya Raman sworn in as Los Angeles Mayor",
-      "url": "https://www.thehindu.com/news/international/indian-born-nithya-raman-sworn-in-as-los-angeles-mayor/article71812730.ece",
-      "source": "The Hindu",
-      "published": "2026-12-14T03:52:21+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor",
-          "title": "Democratic socialist Nithya Raman becomes Los Angeles mayor ahead of 2028 Olympics",
-          "published": "2026-12-14T00:34:13+00:00"
         }
       ],
       "consensus": 2.5
@@ -551,17 +557,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Indonesia military helicopter crash kills six soldiers, injures another",
-      "url": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-13T22:00:35+00:00",
+      "title": "Eisenkot says new Israeli government will launch inquiry into Oct. 7 security failures",
+      "url": "https://www.cbc.ca/news/world/inquiry-oct-7-security-failures-eisenkot-9.7460055?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-13T21:26:02+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-military-helicopter-crash-kills-six",
-          "title": "Indonesia military helicopter crash kills six",
-          "published": "2026-12-13T13:25:00+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/eisenkot-announces-israeli-inquiry-into-october-7-security-failures/article71811643.ece",
+          "title": "Eisenkot announces Israeli inquiry into October 7 security failures",
+          "published": "2026-12-13T17:14:44+00:00"
         }
       ],
       "consensus": 2.5
@@ -594,22 +600,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
           "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
           "published": "2026-12-13T18:45:13+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "New Israel FM vows to end ‘settler terrorism’, says Palestinian state unlikely in coming years",
-      "url": "https://www.thehindu.com/news/international/new-israel-fm-vows-to-address-palestinian-suffering-pm-eisenkot-launches-probe-on-october-7-attacks/article71810850.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T17:54:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
-          "title": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
-          "published": "2026-12-13T12:47:26+00:00"
         }
       ],
       "consensus": 2.5
@@ -717,17 +707,33 @@
       "consensus": 2.5
     },
     {
-      "title": "India mobilises air force, rescue teams after mine blast traps 40 workers",
-      "url": "https://www.straitstimes.com/asia/south-asia/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers",
-      "source": "Straits Times",
-      "published": "2026-12-14T03:45:00+00:00",
+      "title": "South Korea appoints ministerial pick who called Singapore home to ‘dirtiest races’",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377973/south-korea-appoints-ministerial-pick-who-called-singapore-home-dirtiest-races",
+      "source": "SCMP",
+      "published": "2026-12-14T07:17:22+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
-          "title": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
-          "published": "2026-12-14T03:43:38+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-appoints-minister-despite-dirtiest-races-remark",
+          "title": "South Korea appoints minister despite ‘dirtiest races’ remark",
+          "published": "2026-12-14T06:38:46+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "South Korea to launch free homegrown AI service to challenge foreign rivals",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/tech/south-korea-ai-foreign-rivals/",
+      "source": "Japan Times",
+      "published": "2026-12-14T07:03:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals",
+          "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+          "published": "2026-12-14T06:30:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -744,6 +750,22 @@
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3377920/uks-andy-burnham-arrives-g20-miami-ai-aims-challenge-putin",
           "title": "UK’s Burnham brings AI safety push to G20, vows to ‘call out’ Russia",
           "published": "2026-12-13T22:01:12+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+      "url": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece",
+      "source": "The Hindu",
+      "published": "2026-12-14T03:39:26+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/world-leaders-arrive-g20-summit-trump-6713701",
+          "title": "World leaders arrive for Trump-hosted G20 summit, Putin to join on Zoom",
+          "published": "2026-12-13T21:47:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -824,22 +846,6 @@
           "url": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
           "title": "🔴 Watch live: French presidential hopeful Lisnard kicks off first major campaign rally",
           "published": "2026-12-13T14:46:39+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Lee Majors, star of The Six Million Dollar Man, dies at 87",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/lee-majors-dies-six-million-dollar-man-fall-guy-actor-6713541",
-      "source": "CNA",
-      "published": "2026-12-13T18:20:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87",
-          "title": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dead at 87",
-          "published": "2026-12-13T16:30:32+00:00"
         }
       ],
       "consensus": 2.0
@@ -941,46 +947,46 @@
       "consensus": 1.5
     },
     {
-      "title": "Can China and the US make progress on AI guard rails at the G20 in Miami?",
-      "url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami",
+      "title": "HKMA explores extending interbank settlement hours, paving way for longer stock trading",
+      "url": "https://www.scmp.com/business/banking-finance/article/3377975/hkma-explores-extending-interbank-settlement-hours-paving-way-longer-stock-trading",
       "source": "SCMP",
-      "published": "2026-12-14T07:00:05+00:00",
+      "published": "2026-12-14T07:30:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "‘Luffy’ crime group ringleader gets death penalty",
-      "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/crime-legal/luffy-ringleader-ruling/",
+      "title": "Hong Kong civil servant charged for allegedly taking bribes to secure building contracts",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377979/hong-kong-civil-servant-charged-allegedly-taking-bribes-secure-building-contracts",
+      "source": "SCMP",
+      "published": "2026-12-14T07:28:24+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drones target base used by US",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us",
+      "source": "SCMP",
+      "published": "2026-12-14T07:25:01+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Under the surface at G20 Miami",
+      "url": "https://www.scmp.com/economy/series/3377974/under-surface-g20-miami",
+      "source": "SCMP",
+      "published": "2026-12-14T07:24:12+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Astellas employee returns to Japan after serving China spy sentence",
+      "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/japan-astellas-employee-china-spy-charge-released/",
       "source": "Japan Times",
-      "published": "2026-12-14T06:51:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Inside Xi Jinping’s non-stop Beijing-Miami flight for G20 summit talks with Trump",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3377968/inside-xi-jinpings-non-stop-beijing-miami-flight-g20-summit-talks-trump",
-      "source": "SCMP",
-      "published": "2026-12-14T06:50:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "What is at stake for Africa at Trump’s controversial G20 summit?",
-      "url": "https://www.rfi.fr/en/international/20261214-what-is-at-stake-for-africa-at-trump-s-controversial-g20-summit",
-      "source": "RFI English",
-      "published": "2026-12-14T06:48:32+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "South Korea appoints minister despite ‘dirtiest races’ remark",
-      "url": "https://www.straitstimes.com/asia/east-asia/south-korea-appoints-minister-despite-dirtiest-races-remark",
-      "source": "Straits Times",
-      "published": "2026-12-14T06:38:46+00:00",
+      "published": "2026-12-14T07:24:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1082,26 +1088,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3729.3,
+        "price": 3731.0,
         "currency": "USD",
-        "change": -14.4,
-        "change_percent": -0.38,
+        "change": -12.7,
+        "change_percent": -0.34,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.24,
+        "price": 43.31,
         "currency": "USD",
-        "change": -0.44,
-        "change_percent": -1.01,
+        "change": -0.37,
+        "change_percent": -0.84,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 83.94,
+        "price": 83.6,
         "currency": "USD",
-        "change": 0.9,
-        "change_percent": 1.08,
+        "change": 0.56,
+        "change_percent": 0.67,
         "name": "Brent Crude"
       },
       {
@@ -1109,7 +1115,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.05,
+        "change_percent": -0.07,
         "name": "EUR/USD"
       },
       {
@@ -1117,7 +1123,7 @@
         "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.02,
+        "change_percent": -0.09,
         "name": "GBP/USD"
       },
       {
@@ -1130,10 +1136,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47428.08,
+        "price": 47265.25,
         "currency": "USD",
-        "change": -154.38,
-        "change_percent": -0.32,
+        "change": -317.21,
+        "change_percent": -0.67,
         "name": "Bitcoin"
       }
     ],
@@ -1228,6 +1234,12 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "Data center air pollution exposure could lead to premature death",
+          "url": "https://theweek.com/environment/data-center-air-pollution-exposure-could-lead-to-premature-death",
+          "published": "2026-12-14T07:00:00+00:00",
+          "snippet": "Most of the centers’ power comes from fossil fuels"
+        },
+        {
           "title": "A slow ride through southern Japan",
           "url": "https://theweek.com/culture-life/travel/a-slow-ride-through-southern-japan",
           "published": "2026-12-13T08:00:00+00:00",
@@ -1238,12 +1250,6 @@
           "url": "https://theweek.com/culture-life/travel/angolas-little-visited-wonders",
           "published": "2026-12-13T08:00:00+00:00",
           "snippet": "Emerging from civil war, the African country is a destination that ‘feels like a discovery’"
-        },
-        {
-          "title": "Cumin wings recipe",
-          "url": "https://theweek.com/culture-life/food-drink/cumin-wings-recipe",
-          "published": "2026-12-12T08:00:00+00:00",
-          "snippet": "This simple chicken dish tastes deliciously of cumin, ginger, soy, honey and chilli"
         }
       ]
     },
@@ -1304,6 +1310,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Russian spies attacked UK energy sector this summer, says Burnham",
+          "url": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1",
+          "published": "2026-12-14T07:00:08+00:00",
+          "snippet": "Cyber operation linked to Russia’s FSB security service marks a rise in Moscow’s hybrid warfare campaign against Britain"
+        },
+        {
           "title": "Key Nvidia China partner cuts financial backing for chip purchases",
           "url": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
           "published": "2026-12-14T06:28:40+00:00",
@@ -1314,12 +1326,6 @@
           "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
           "published": "2026-12-14T06:19:32+00:00",
           "snippet": "Asian equities are in positive territory and Wall Street is poised to gain at start of last full trading week of 2026"
-        },
-        {
-          "title": "Australia’s biggest retailer takes $117mn sales hit from cyber attacks",
-          "url": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0?syn-25a6b1a6=1",
-          "published": "2026-12-14T06:03:35+00:00",
-          "snippet": "Multiple hacks come as PM Anthony Albanese says humans must remain in control of AI"
         }
       ]
     },
@@ -1438,49 +1444,49 @@
         "title": "A Language For Nobody",
         "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
         "comments_url": "https://lobste.rs/s/byrvks/language_for_nobody",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-14T06:21:04.264000+00:00"
       },
       {
         "title": "Instagram, WhatsApp, Muse, and other Meta products down",
         "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
-        "score": 39,
+        "score": 51,
         "source": "Hacker News",
         "published": "2026-12-14T06:06:12+00:00"
       },
       {
         "title": "High Disruption WhatsApp Business API",
         "url": "https://metastatus.com/whatsapp-business-api",
-        "score": 25,
+        "score": 32,
         "source": "Hacker News",
         "published": "2026-12-14T05:34:22+00:00"
       },
       {
         "title": "Young viewers are losing interest in AI-made content",
         "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-        "score": 381,
+        "score": 413,
         "source": "Hacker News",
         "published": "2026-12-14T01:37:28+00:00"
       },
       {
         "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
         "url": "https://colo.to/vtv.html",
-        "score": 67,
+        "score": 69,
         "source": "Hacker News",
         "published": "2026-12-14T00:45:48+00:00"
       },
       {
         "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-        "score": 231,
+        "score": 245,
         "source": "Hacker News",
         "published": "2026-12-14T00:31:21+00:00"
       },
       {
         "title": "I’m leaving Canonical and planning to support open source software in Namibia",
         "url": "https://vurt.org/articles/leaving-canonical/",
-        "score": 285,
+        "score": 307,
         "source": "Hacker News",
         "published": "2026-12-13T23:31:19+00:00"
       },
@@ -1495,7 +1501,7 @@
       {
         "title": "Native macOS on OnePlus Pad 2 Pro",
         "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-        "score": 172,
+        "score": 175,
         "source": "Hacker News",
         "published": "2026-12-13T21:00:41+00:00"
       },
@@ -1510,14 +1516,14 @@
       {
         "title": "Ask HN: What are you working on? (December 2026)",
         "url": "https://news.ycombinator.com/item?id=50880426",
-        "score": 238,
+        "score": 246,
         "source": "Hacker News",
         "published": "2026-12-13T19:58:37+00:00"
       },
       {
         "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
         "url": "https://gravitylinux.org/blog/m4-release/",
-        "score": 466,
+        "score": 481,
         "source": "Hacker News",
         "published": "2026-12-13T19:39:58+00:00"
       },

@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-14T05:30:55.605076+00:00",
+  "last_updated": "2026-12-14T06:01:04.317744+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 396
+      "ms": 352
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 354
+      "ms": 264
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 210
+      "ms": 318
     },
     "BBC News": {
       "ok": true,
       "count": 32,
       "error": null,
-      "ms": 178
+      "ms": 217
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 144
+      "ms": 202
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 386
+      "ms": 340
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 482
+      "ms": 185
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 596
+      "ms": 350
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 191
+      "ms": 111
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 187
+      "ms": 138
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 526
+      "ms": 456
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 328
+      "ms": 349
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 113
+      "ms": 139
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 95
+      "ms": 84
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 297
+      "ms": 377
     },
     "RNZ": {
       "ok": true,
-      "count": 47,
+      "count": 48,
       "error": null,
-      "ms": 412
+      "ms": 341
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 710
+      "ms": 501
     },
     "Semafor": {
       "ok": true,
       "count": 218,
       "error": null,
-      "ms": 625
+      "ms": 434
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 495
+      "ms": 1151
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 367
+      "ms": 320
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3125
+      "ms": 3086
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 308
+      "ms": 228
     },
     "The Independent": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 129
+      "ms": 159
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 313
+      "ms": 191
     }
   },
   "breaking": [
@@ -153,7 +153,7 @@
       "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
       "source": "Euronews",
       "published": "2026-12-14T04:03:18+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
         {
           "source": "The Hindu",
@@ -164,17 +164,11 @@
         {
           "source": "ABC Australia",
           "url": "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062",
-          "title": "Magnitude-5.8 earthquake in China kills at least 61 people",
+          "title": "Magnitude-5.8 earthquake kills at least 61 people in China",
           "published": "2026-12-14T03:05:40+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-          "title": "Earthquake in northwest China kills at least 39",
-          "published": "2026-12-14T03:02:15+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 4.0
     },
     {
       "title": "Trump muses about daughter Ivanka as UN ambassador. She says no",
@@ -237,6 +231,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+      "url": "https://www.straitstimes.com/asia/earthquake-in-northwest-china-kills-39-trapping-dozens",
+      "source": "Straits Times",
+      "published": "2026-12-14T03:12:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+          "title": "Earthquake in northwest China kills at least 39",
+          "published": "2026-12-14T03:02:15+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "India mobilises air force, rescue teams after mine blast traps 40 workers",
       "url": "https://www.straitstimes.com/asia/south-asia/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers",
       "source": "Straits Times",
@@ -269,26 +279,10 @@
       "consensus": 2.0
     },
     {
-      "title": "What to expect from this week's G20 summit",
-      "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
-      "source": "CNA",
-      "published": "2026-12-14T02:57:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/",
-          "title": "What to expect from this week’s G20 summit",
-          "published": "2026-12-14T01:53:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Sport Integrity Commission's powers and processes under scrutiny after landmark investigation",
-      "url": "https://www.rnz.co.nz/news/sport/3210371/sport-integrity-commission-s-powers-and-processes-under-scrutiny-after-landmark-investigation",
-      "source": "RNZ",
-      "published": "2026-12-14T05:27:09+00:00",
+      "title": "Buy Chinese gold miners’ shares, as metal will return to record levels, Goldman Sachs says",
+      "url": "https://www.scmp.com/business/markets/article/3377958/buy-chinese-gold-miners-shares-metal-will-return-record-levels-goldman-sachs-says",
+      "source": "SCMP",
+      "published": "2026-12-14T06:00:17+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -758,6 +752,22 @@
       "consensus": 2.0
     },
     {
+      "title": "What to expect from this week's G20 summit",
+      "url": "https://www.channelnewsasia.com/world/g20-summit-week-what-expect-trump-xi-tariffs-6712961",
+      "source": "CNA",
+      "published": "2026-12-14T02:57:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/",
+          "title": "What to expect from this week’s G20 summit",
+          "published": "2026-12-14T01:53:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Burnham will call out Putin if he joins G20 via video",
       "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -918,55 +928,46 @@
       "consensus": 1.5
     },
     {
-      "title": "<i>Tankan</i> shows business confidence at highest levels since 1991",
-      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
-      "source": "Japan Times",
-      "published": "2026-12-14T05:25:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Reserve Bank says no need to panic as cyber attacks mount",
-      "url": "https://www.rnz.co.nz/news/science-and-technology/3211999/reserve-bank-says-no-need-to-panic-as-cyber-attacks-mount",
-      "source": "RNZ",
-      "published": "2026-12-14T05:23:21+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China’s deadliest earthquake of 2026 kills dozens in Gansu province",
-      "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
-      "source": "Japan Times",
-      "published": "2026-12-14T05:22:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "'Vast opportunities' for NZ tourism tech in Latin America",
-      "url": "https://www.rnz.co.nz/news/business/3211960/vast-opportunities-for-nz-tourism-tech-in-latin-america",
-      "source": "RNZ",
-      "published": "2026-12-14T05:20:47+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Misleading jobs lure South-east Asians to Russia’s front lines",
-      "url": "https://www.straitstimes.com/asia/se-asia/misleading-jobs-lure-south-east-asians-to-russias-front-lines",
+      "title": "India’s IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+      "url": "https://www.straitstimes.com/asia/south-asia/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
       "source": "Straits Times",
-      "published": "2026-12-14T05:20:00+00:00",
+      "published": "2026-12-14T05:58:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
-      "url": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
-      "source": "Euronews",
-      "published": "2026-12-14T05:19:15+00:00",
+      "title": "Tech billionaire says by mid 2030s the South Island will have flocks of moa",
+      "url": "https://www.rnz.co.nz/news/environment/3211686/tech-billionaire-says-by-mid-2030s-the-south-island-will-have-flocks-of-moa",
+      "source": "RNZ",
+      "published": "2026-12-14T05:47:23+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "South Korea’s top court upholds ex-minister’s jail term in martial law case",
+      "url": "https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-ex-ministers-jail-term-in-martial-law-case",
+      "source": "Straits Times",
+      "published": "2026-12-14T05:45:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "‘Arashi’ selected as kanji of 2026 after year of emotional highs and lows",
+      "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/society/2026-kanji-of-the-year/",
+      "source": "Japan Times",
+      "published": "2026-12-14T05:44:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Hong Kong man loses HK$15 million in Ethereum romance scam",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377960/hong-kong-man-loses-hk15-million-ethereum-romance-scam",
+      "source": "SCMP",
+      "published": "2026-12-14T05:44:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1042,10 +1043,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 58652.43,
+        "price": 58642.0,
         "currency": "JPY",
-        "change": 1087.82,
-        "change_percent": 1.89,
+        "change": 1077.39,
+        "change_percent": 1.87,
         "name": "Nikkei 225"
       },
       {
@@ -1068,26 +1069,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3734.0,
+        "price": 3728.9,
         "currency": "USD",
-        "change": -9.7,
-        "change_percent": -0.26,
+        "change": -14.8,
+        "change_percent": -0.4,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.48,
+        "price": 43.38,
         "currency": "USD",
-        "change": -0.21,
-        "change_percent": -0.47,
+        "change": -0.3,
+        "change_percent": -0.69,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 83.95,
+        "price": 83.85,
         "currency": "USD",
-        "change": 0.91,
-        "change_percent": 1.1,
+        "change": 0.81,
+        "change_percent": 0.98,
         "name": "Brent Crude"
       },
       {
@@ -1095,7 +1096,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.02,
+        "change_percent": -0.06,
         "name": "EUR/USD"
       },
       {
@@ -1103,23 +1104,23 @@
         "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.03,
+        "change_percent": -0.02,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.44,
+        "price": 161.57,
         "currency": "JPY",
-        "change": 0.07,
-        "change_percent": 0.04,
+        "change": 0.2,
+        "change_percent": 0.12,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 47284.63,
+        "price": 47534.46,
         "currency": "USD",
-        "change": -297.83,
-        "change_percent": -0.63,
+        "change": -48.0,
+        "change_percent": -0.1,
         "name": "Bitcoin"
       }
     ],
@@ -1413,37 +1414,51 @@
   "web": {
     "tech": [
       {
+        "title": "High Disruption WhatsApp Business API",
+        "url": "https://metastatus.com/whatsapp-business-api",
+        "score": 9,
+        "source": "Hacker News",
+        "published": "2026-12-14T05:34:22+00:00"
+      },
+      {
+        "title": "TortillaGit: TortoiseGit for Everyone!",
+        "url": "https://tortillagit.org",
+        "score": 10,
+        "source": "Hacker News",
+        "published": "2026-12-14T05:10:43+00:00"
+      },
+      {
         "title": "Young viewers are losing interest in AI-made content",
         "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-        "score": 264,
+        "score": 303,
         "source": "Hacker News",
         "published": "2026-12-14T01:37:28+00:00"
       },
       {
         "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
         "url": "https://colo.to/vtv.html",
-        "score": 57,
+        "score": 61,
         "source": "Hacker News",
         "published": "2026-12-14T00:45:48+00:00"
       },
       {
         "title": "Be sure to clean up your SPF records when moving hosts",
         "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-        "score": 40,
+        "score": 43,
         "source": "Hacker News",
         "published": "2026-12-14T00:33:06+00:00"
       },
       {
         "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-        "score": 194,
+        "score": 204,
         "source": "Hacker News",
         "published": "2026-12-14T00:31:21+00:00"
       },
       {
         "title": "I’m leaving Canonical and planning to support open source software in Namibia",
         "url": "https://vurt.org/articles/leaving-canonical/",
-        "score": 239,
+        "score": 251,
         "source": "Hacker News",
         "published": "2026-12-13T23:31:19+00:00"
       },
@@ -1458,7 +1473,7 @@
       {
         "title": "Native macOS on OnePlus Pad 2 Pro",
         "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-        "score": 156,
+        "score": 162,
         "source": "Hacker News",
         "published": "2026-12-13T21:00:41+00:00"
       },
@@ -1473,14 +1488,14 @@
       {
         "title": "Ask HN: What are you working on? (December 2026)",
         "url": "https://news.ycombinator.com/item?id=50880426",
-        "score": 212,
+        "score": 225,
         "source": "Hacker News",
         "published": "2026-12-13T19:58:37+00:00"
       },
       {
         "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
         "url": "https://gravitylinux.org/blog/m4-release/",
-        "score": 436,
+        "score": 448,
         "source": "Hacker News",
         "published": "2026-12-13T19:39:58+00:00"
       },
@@ -1503,25 +1518,9 @@
       {
         "title": "First steps on a new server",
         "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-        "score": 455,
+        "score": 462,
         "source": "Hacker News",
         "published": "2026-12-13T14:28:14+00:00"
-      },
-      {
-        "title": "Multiple Return Values, Without Boxing",
-        "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
-        "comments_url": "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing",
-        "score": 15,
-        "source": "Lobste.rs",
-        "published": "2026-12-13T13:51:44.673000+00:00"
-      },
-      {
-        "title": "PainterEngine",
-        "url": "https://www.painterengine.com/",
-        "comments_url": "https://lobste.rs/s/cl4baz/painterengine",
-        "score": 4,
-        "source": "Lobste.rs",
-        "published": "2026-12-13T13:46:15.372000+00:00"
       }
     ],
     "reddit": [

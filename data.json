@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-14T08:31:03.564541+00:00",
+  "last_updated": "2026-12-14T09:01:06.461752+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 284
+      "ms": 318
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 265
+      "ms": 247
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 100
+      "ms": 230
     },
     "BBC News": {
       "ok": true,
-      "count": 31,
+      "count": 21,
       "error": null,
-      "ms": 96
+      "ms": 50
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 220
+      "ms": 591
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 110
+      "ms": 244
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 86
+      "ms": 2520
     },
     "El País": {
       "ok": true,
       "count": 58,
       "error": null,
-      "ms": 364
+      "ms": 477
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 47
+      "ms": 59
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 165
+      "ms": 257
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 467
+      "ms": 530
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 295
+      "ms": 298
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 150
+      "ms": 132
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 79
+      "ms": 127
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 131
+      "ms": 498
     },
     "RNZ": {
       "ok": true,
       "count": 47,
       "error": null,
-      "ms": 147
+      "ms": 313
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 436
+      "ms": 684
     },
     "Semafor": {
       "ok": true,
       "count": 218,
       "error": null,
-      "ms": 439
+      "ms": 567
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 555
+      "ms": 714
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 165
+      "ms": 390
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3104
+      "ms": 3162
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 152
+      "ms": 175
     },
     "The Independent": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 140
+      "ms": 554
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 224
+      "ms": 206
     }
   },
   "breaking": [
@@ -181,6 +181,34 @@
         }
       ],
       "consensus": 6.0
+    },
+    {
+      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "source": "NPR World",
+      "published": "2026-12-14T06:46:24+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "published": "2026-12-14T05:33:36+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/earthquake-in-northwest-china-kills-39-trapping-dozens",
+          "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+          "published": "2026-12-14T03:12:39+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+          "title": "Earthquake in northwest China kills at least 61 people",
+          "published": "2026-12-14T03:02:15+00:00"
+        }
+      ],
+      "consensus": 5.5
     },
     {
       "title": "Donald Trump floats daughter Ivanka as next ambassador to the UN, she declines",
@@ -233,28 +261,6 @@
       "consensus": 4.0
     },
     {
-      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-      "source": "NPR World",
-      "published": "2026-12-14T06:46:24+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "published": "2026-12-14T05:33:36+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/earthquake-in-northwest-china-kills-39-trapping-dozens",
-          "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
-          "published": "2026-12-14T03:12:39+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
       "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
       "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
       "source": "The Hindu",
@@ -277,89 +283,55 @@
       "consensus": 3.5
     },
     {
-      "title": "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China",
-      "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
-      "source": "France24",
-      "published": "2026-12-14T06:15:21+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
-          "title": "Powerful 5.8 magnitude earthquake kills at least 61 people in China's northwestern Gansu province",
-          "published": "2026-12-14T04:03:18+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-          "title": "Earthquake in northwest China kills at least 61 people",
-          "published": "2026-12-14T03:02:15+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Trump gathers world leaders in south Florida for G20 summit",
-      "url": "https://www.straitstimes.com/asia/trump-gathers-world-leaders-in-south-florida-for-g20-summit",
-      "source": "Straits Times",
-      "published": "2026-12-14T06:37:37+00:00",
+      "title": "Trump, Putin and Burnham: Today’s G20 flashpoints",
+      "url": "https://www.politico.eu/podcast/politics-at-sam-and-annes/trump-putin-and-burnham-todays-g20-flashpoints/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-14T08:48:06+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/12/g20-summit-trump-excludes-south-africa-from-florida-gathering/",
-          "title": "G20 Summit: Trump excludes South Africa from Florida gathering",
-          "published": "2026-12-12T16:16:34+00:00"
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/",
+          "title": "Burnham will confront Putin at G20 and risk showdown with Trump",
+          "published": "2026-12-14T03:59:00+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Trump and Kim both 'feel the need' to meet again, South Korea's Lee says",
-      "url": "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
-      "source": "Euronews",
-      "published": "2026-12-14T06:18:56+00:00",
+      "title": "A weakened Trump seeks to flex his muscles on the world stage at Florida G20 summit",
+      "url": "https://english.elpais.com/usa/2026-12-14/a-weakened-trump-seeks-to-flex-his-muscles-on-the-world-stage-at-florida-g20-summit.html",
+      "source": "El País",
+      "published": "2026-12-14T08:40:23+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/trump-and-north-koreas-kim-both-feel-the-need-to-meet-again-says-south-korea-president-lee",
-          "title": "Trump and North Korea’s Kim both ‘feel the need’ to meet again, says South Korea President Lee",
-          "published": "2026-12-14T03:26:00+00:00"
+          "url": "https://www.straitstimes.com/asia/trump-gathers-world-leaders-in-south-florida-for-g20-summit",
+          "title": "Trump gathers world leaders in south Florida for G20 summit",
+          "published": "2026-12-14T06:37:37+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "British leader accuses Russia of cyberattack on energy sector",
+      "url": "https://www.scmp.com/news/world/europe/article/3377990/british-leader-accuses-russia-cyberattack-energy-sector",
+      "source": "SCMP",
+      "published": "2026-12-14T08:16:07+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+          "title": "UK accuses Russia of June cyberattack on British energy sector",
+          "published": "2026-12-14T08:05:14+00:00"
         }
       ],
       "consensus": 2.5
     }
   ],
   "world": [
-    {
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-14T05:17:58+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-          "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-          "published": "2026-12-14T00:05:57+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida/article71811827.ece",
-          "title": "Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
-          "published": "2026-12-13T20:17:49+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/11/putin-congratulates-new-israeli-pm-eisenkot-after-netanyahus-ouster-a812504",
-          "title": "Putin Congratulates New Israeli PM Eisenkot After Netanyahu’s Ouster",
-          "published": "2026-12-11T10:50:06+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
     {
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
@@ -383,6 +355,28 @@
       "consensus": 4.0
     },
     {
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-14T05:17:58+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida/article71811827.ece",
+          "title": "Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
+          "published": "2026-12-13T20:17:49+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/11/putin-congratulates-new-israeli-pm-eisenkot-after-netanyahus-ouster-a812504",
+          "title": "Putin Congratulates New Israeli PM Eisenkot After Netanyahu’s Ouster",
+          "published": "2026-12-11T10:50:06+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
       "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
       "source": "Al Jazeera",
@@ -400,28 +394,6 @@
           "url": "https://www.straitstimes.com/asia/australianz/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks",
           "title": "Australian PM Albanese urges human control of AI amid wave of cyberattacks",
           "published": "2026-12-13T23:32:26+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "A year on from Bondi shootings, Australia vows to ‘stamp out’ antisemitism",
-      "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/australia-antisemitism-bondi-shootings/",
-      "source": "Japan Times",
-      "published": "2026-12-14T01:22:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
-          "title": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting",
-          "published": "2026-12-13T23:37:12+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/australia-vows-to-stamp-out-anti-semitism-one-year-after-bondi-shootings",
-          "title": "Australia vows to ‘stamp out’ anti-Semitism one year after Bondi shootings",
-          "published": "2026-12-13T18:16:57+00:00"
         }
       ],
       "consensus": 3.5
@@ -487,6 +459,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Trump and Kim both 'feel the need' to meet again, South Korea's Lee says",
+      "url": "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
+      "source": "Euronews",
+      "published": "2026-12-14T06:18:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/trump-and-north-koreas-kim-both-feel-the-need-to-meet-again-says-south-korea-president-lee",
+          "title": "Trump and North Korea’s Kim both ‘feel the need’ to meet again, says South Korea President Lee",
+          "published": "2026-12-14T03:26:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Ecuador declares 90-day national emergency over El Nino",
       "url": "https://www.thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece",
       "source": "The Hindu",
@@ -514,6 +502,22 @@
           "url": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
           "title": "About 40 Indian miners trapped after explosion in coal mine",
           "published": "2026-12-13T21:07:18+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting",
+      "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
+      "source": "France24",
+      "published": "2026-12-13T23:37:12+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/australia-vows-to-stamp-out-anti-semitism-one-year-after-bondi-shootings",
+          "title": "Australia remembers Bondi shooting, vows to curb anti-Semitism",
+          "published": "2026-12-13T18:16:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -578,28 +582,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
           "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
           "published": "2026-12-13T18:45:13+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of Paris",
-      "url": "https://www.rfi.fr/en/international/20261213-pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-paris",
-      "source": "RFI English",
-      "published": "2026-12-13T15:18:46+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article71810970.ece",
-          "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church",
-          "published": "2026-12-13T14:35:23+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop",
-          "title": "Pope Leo announces his first new cardinals, including Paris archbishop",
-          "published": "2026-12-13T13:11:05+00:00"
         }
       ],
       "consensus": 2.5
@@ -717,6 +699,22 @@
       "consensus": 2.0
     },
     {
+      "title": "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China",
+      "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
+      "source": "France24",
+      "published": "2026-12-14T06:15:21+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+          "title": "Powerful 5.8 magnitude earthquake kills at least 61 people in China's northwestern Gansu province",
+          "published": "2026-12-14T04:03:18+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "U.K.’s Burnham vows to call out Putin over Ukraine at G20",
       "url": "https://www.thehindu.com/news/international/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/article71811828.ece",
       "source": "The Hindu",
@@ -829,6 +827,38 @@
       "consensus": 2.0
     },
     {
+      "title": "Pope Leo names seven new cardinals in first move to shape his succession",
+      "url": "https://www.independent.co.uk/news/world/europe/pope-leo-cardinals-new-york-westminster-b3101852.html",
+      "source": "The Independent",
+      "published": "2026-12-13T15:22:28+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261213-pope-leo-xiv-names-his-first-7-cardinals-including-the-archbishop-of-paris",
+          "title": "Pope Leo XIV names his first cardinals, including the archbishop of Paris",
+          "published": "2026-12-13T15:18:46+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+      "url": "http://www.africanews.com/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province/",
+      "source": "Africanews",
+      "published": "2026-12-14T08:35:04+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/14/china-buildings-shake-violently-as-deadly-earthquake-strikes-gansu-province",
+          "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+          "published": "2026-12-14T08:05:48+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
       "title": "Ukraine: Russian strikes hit a hospital in Zaporizhzhia and an industrial site in Chernihiv region",
       "url": "http://www.africanews.com/2026/12/13/ukraine-russian-strikes-hit-a-hospital-in-zaporizhzhia-and-an-industrial-site-in-chernihiv/",
       "source": "Africanews",
@@ -909,71 +939,37 @@
       "consensus": 1.5
     },
     {
-      "title": "US: Killing of Chinese chef sparks nationwide protests",
-      "url": "http://www.africanews.com/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests/",
-      "source": "Africanews",
-      "published": "2026-12-13T13:49:43+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests",
-          "title": "US: Killing of Chinese chef sparks nationwide protests",
-          "published": "2026-12-13T13:49:35+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "FM Lavrov Arrives in Miami for G20 Summit",
+      "url": "https://www.themoscowtimes.com/2026/12/14/fm-lavrov-arrives-in-miami-for-g20-summit-a812516",
+      "source": "The Moscow Times",
+      "published": "2026-12-14T08:56:55+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "UK seeks under-16 social media curbs too. Do bans work, though?",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3377797/uk-seeks-under-16-social-media-curbs-too-do-bans-work-though",
+      "title": "US Measles outbreak hits Amish community",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-14T08:48:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "3 women taken to hospital after explosion and fire at Hong Kong industrial building",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378001/3-women-taken-hospital-after-explosion-and-fire-hong-kong-industrial-building",
       "source": "SCMP",
-      "published": "2026-12-14T08:30:13+00:00",
+      "published": "2026-12-14T08:46:13+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Why US-built parts put Dutch chip gear giant ASML in Washington’s crosshairs over China",
-      "url": "https://www.scmp.com/tech/tech-war/article/3377992/why-us-built-parts-put-dutch-chip-gear-giant-asml-washingtons-crosshairs-over-china",
-      "source": "SCMP",
-      "published": "2026-12-14T08:30:10+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Japanese citizen held in China since 2023 released",
-      "url": "https://www.straitstimes.com/asia/east-asia/japanese-citizen-held-in-china-since-2023-released",
-      "source": "Straits Times",
-      "published": "2026-12-14T08:28:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "British leader accuses Russia of cyberattack on energy sector",
-      "url": "https://www.scmp.com/news/world/europe/article/3377990/british-leader-accuses-russia-cyberattack-energy-sector",
-      "source": "SCMP",
-      "published": "2026-12-14T08:16:07+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "M+ chair Paulo Pong on art, wine, family time and the Hong Kong museum’s fortunes",
-      "url": "https://www.scmp.com/lifestyle/arts/article/3377596/m-chair-paulo-pong-art-wine-family-time-and-hong-kong-museums-fortunes",
-      "source": "SCMP",
-      "published": "2026-12-14T08:15:12+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Middle powers must build Asia’s next security network",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/14/japan/middle-powers-asias-security-network/",
-      "source": "Japan Times",
-      "published": "2026-12-14T08:15:00+00:00",
+      "title": "Can you guess how oil, gold and the dollar moved in 2026?",
+      "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-14T08:44:45+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -990,10 +986,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 138.0,
+      "price": 137.78,
       "currency": "GBP",
-      "change": 0.24,
-      "change_percent": 0.17,
+      "change": 0.02,
+      "change_percent": 0.01,
       "name": "FTSE All-World ETF"
     },
     {
@@ -1006,10 +1002,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 10782.45,
+      "price": 10811.68,
       "currency": "GBP",
-      "change": -8.47,
-      "change_percent": -0.08,
+      "change": 20.76,
+      "change_percent": 0.19,
       "name": "FTSE 100"
     }
   ],
@@ -1025,10 +1021,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 10782.45,
+        "price": 10811.68,
         "currency": "GBP",
-        "change": -8.47,
-        "change_percent": -0.08,
+        "change": 20.76,
+        "change_percent": 0.19,
         "name": "FTSE 100"
       },
       {
@@ -1057,44 +1053,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25388.49,
+        "price": 25367.84,
         "currency": "EUR",
-        "change": 72.89,
-        "change_percent": 0.29,
+        "change": 52.24,
+        "change_percent": 0.21,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8256.25,
+        "price": 8255.02,
         "currency": "EUR",
-        "change": 25.96,
-        "change_percent": 0.32,
+        "change": 24.73,
+        "change_percent": 0.3,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3711.4,
+        "price": 3712.5,
         "currency": "USD",
-        "change": -32.3,
-        "change_percent": -0.86,
+        "change": -31.2,
+        "change_percent": -0.83,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.86,
+        "price": 42.91,
         "currency": "USD",
-        "change": -0.82,
-        "change_percent": -1.88,
+        "change": -0.77,
+        "change_percent": -1.77,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 83.69,
+        "price": 83.84,
         "currency": "USD",
-        "change": 0.65,
-        "change_percent": 0.78,
+        "change": 0.8,
+        "change_percent": 0.96,
         "name": "Brent Crude"
       },
       {
@@ -1102,7 +1098,7 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.16,
+        "change_percent": -0.22,
         "name": "EUR/USD"
       },
       {
@@ -1110,23 +1106,23 @@
         "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.16,
+        "change_percent": -0.22,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.72,
+        "price": 161.79,
         "currency": "JPY",
-        "change": 0.35,
-        "change_percent": 0.22,
+        "change": 0.42,
+        "change_percent": 0.26,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 47035.1,
+        "price": 46940.49,
         "currency": "USD",
-        "change": -547.36,
-        "change_percent": -1.15,
+        "change": -641.97,
+        "change_percent": -1.35,
         "name": "Bitcoin"
       }
     ],
@@ -1447,21 +1443,21 @@
         "title": "A Language For Nobody",
         "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
         "comments_url": "https://lobste.rs/s/byrvks/language_for_nobody",
-        "score": 5,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-14T06:21:04.264000+00:00"
       },
       {
         "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
         "url": "https://colo.to/vtv.html",
-        "score": 77,
+        "score": 79,
         "source": "Hacker News",
         "published": "2026-12-14T00:45:48+00:00"
       },
       {
         "title": "I’m leaving Canonical and planning to support open source software in Namibia",
         "url": "https://vurt.org/articles/leaving-canonical/",
-        "score": 344,
+        "score": 376,
         "source": "Hacker News",
         "published": "2026-12-13T23:31:19+00:00"
       },
@@ -1476,7 +1472,7 @@
       {
         "title": "Native macOS on OnePlus Pad 2 Pro",
         "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-        "score": 179,
+        "score": 182,
         "source": "Hacker News",
         "published": "2026-12-13T21:00:41+00:00"
       },
@@ -1484,28 +1480,28 @@
         "title": "Is xsync.Map Still Worth It After Go's sync.Map Rewrite?",
         "url": "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite",
         "comments_url": "https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync",
-        "score": 6,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-13T20:19:31.248000+00:00"
       },
       {
         "title": "Ask HN: What are you working on? (December 2026)",
         "url": "https://news.ycombinator.com/item?id=50880426",
-        "score": 259,
+        "score": 267,
         "source": "Hacker News",
         "published": "2026-12-13T19:58:37+00:00"
       },
       {
         "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
         "url": "https://gravitylinux.org/blog/m4-release/",
-        "score": 502,
+        "score": 520,
         "source": "Hacker News",
         "published": "2026-12-13T19:39:58+00:00"
       },
       {
         "title": "Google Fi adds Verizon as a second 5G network",
         "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-        "score": 236,
+        "score": 239,
         "source": "Hacker News",
         "published": "2026-12-13T18:56:23+00:00"
       },
@@ -1513,7 +1509,7 @@
         "title": "Rust needs to decentralize",
         "url": "https://jyn.dev/rust-needs-to-decentralize/",
         "comments_url": "https://lobste.rs/s/y0zb5t/rust_needs_decentralize",
-        "score": 26,
+        "score": 25,
         "source": "Lobste.rs",
         "published": "2026-12-13T18:41:15.007000+00:00"
       },
@@ -1521,14 +1517,14 @@
         "title": "Setting the DHCP DNS server on a Funbox (SoftAtHome) router",
         "url": "https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router",
         "comments_url": "https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-13T16:16:35.591000+00:00"
       },
       {
         "title": "First steps on a new server",
         "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-        "score": 503,
+        "score": 512,
         "source": "Hacker News",
         "published": "2026-12-13T14:28:14+00:00"
       }

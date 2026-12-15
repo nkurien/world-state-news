@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-15T16:01:08.678915+00:00",
+  "last_updated": "2026-12-15T16:31:02.869120+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 604
+      "ms": 247
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 526
+      "ms": 166
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 222
+      "ms": 121
     },
     "BBC News": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 260
+      "ms": 335
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 157
+      "ms": 292
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 213
+      "ms": 227
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 441
+      "ms": 2367
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 219
+      "ms": 156
     },
     "Euronews": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 117
+      "ms": 213
     },
     "France24": {
-      "ok": false,
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
-      "ms": 3160
+      "ok": true,
+      "count": 24,
+      "error": null,
+      "ms": 136
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 526
+      "ms": 364
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 406
+      "ms": 262
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 356
+      "ms": 302
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 330
+      "ms": 374
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 235
+      "ms": 229
     },
     "RNZ": {
       "ok": true,
       "count": 47,
       "error": null,
-      "ms": 261
+      "ms": 177
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 816
+      "ms": 575
     },
     "Semafor": {
       "ok": true,
       "count": 243,
       "error": null,
-      "ms": 950
+      "ms": 330
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 532
+      "ms": 587
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 276
+      "ms": 241
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3090
+      "ms": 3058
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 313
+      "ms": 126
     },
     "The Independent": {
       "ok": true,
-      "count": 74,
+      "count": 71,
       "error": null,
-      "ms": 162
+      "ms": 118
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 373
+      "ms": 190
     }
   },
   "breaking": [
@@ -205,17 +205,45 @@
       "consensus": 4.5
     },
     {
+      "title": "Planes collide at JFK Airport, injuring three",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T16:06:23+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/jfk-airport-planes-collision-b3102831.html",
+          "title": "Two passenger planes collide at JFK airport in late night emergency leaving three injured",
+          "published": "2026-12-15T14:22:57+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+          "title": "Three people injured after planes clip tails at JFK airport in New York",
+          "published": "2026-12-15T12:51:18+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
       "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
       "source": "Euronews",
       "published": "2026-12-15T15:00:23+00:00",
-      "score": 3,
+      "score": 4,
       "other_sources": [
         {
           "source": "RFI English",
           "url": "https://www.rfi.fr/en/international/20261215-icc-urges-eu-to-act-now-to-protect-it-against-us-sanctions",
           "title": "ICC urges EU to act 'now' to protect it against US sanctions",
           "published": "2026-12-15T12:49:54+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
+          "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+          "published": "2026-12-15T12:49:28+00:00"
         },
         {
           "source": "CNA",
@@ -249,26 +277,20 @@
       "consensus": 3.5
     },
     {
-      "title": "Big Tech failing to tackle AI-generated child sexual abuse material: Australian regulator",
-      "url": "https://www.straitstimes.com/asia/australianz/big-tech-failing-to-tackle-ai-generated-child-sexual-abuse-material-australian-regulator",
-      "source": "Straits Times",
-      "published": "2026-12-15T13:18:56+00:00",
-      "score": 3,
+      "title": "Bangladesh Probes Russian Nuclear Workers’ Deaths as Toll Tops 50 Since 2018",
+      "url": "https://www.themoscowtimes.com/2026/12/15/bangladesh-probes-russian-nuclear-workers-deaths-as-toll-tops-50-since-2018-a812532",
+      "source": "The Moscow Times",
+      "published": "2026-12-15T16:10:17+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
-          "title": "Tech giants still failing to detect child sexual abuse material",
-          "published": "2026-12-15T11:49:22+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/musks-spacex-faces-mass-litigation-over-ai-generated-child-sexual-abuse-images/article71816346.ece",
-          "title": "Musk’s SpaceX faces mass litigation over AI-generated child sexual abuse images",
-          "published": "2026-12-15T01:39:52+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/bangladesh-probes-russian-nuclear-worker-deaths-as-toll-tops-50-since-2018",
+          "title": "Bangladesh probes Russian nuclear worker deaths as toll tops 50 since 2018",
+          "published": "2026-12-15T15:41:03+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 2.5
     },
     {
       "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's invasion",
@@ -301,25 +323,53 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Perú declares national emergency over dengue outbreak",
-      "url": "https://www.semafor.com/article/12/15/2026/per-declares-national-emergency-over-dengue-outbreak",
-      "source": "Semafor",
-      "published": "2026-12-15T13:44:14+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/peru-dengue-el-nino-heatwave-national-emergency-b3102598.html",
-          "title": "Peru declares national health emergency as El Nino heatwave fuels dengue outbreak",
-          "published": "2026-12-14T18:52:51+00:00"
-        }
-      ],
-      "consensus": 2.5
     }
   ],
   "world": [
+    {
+      "title": "Big Tech failing to tackle AI-generated child sexual abuse material: Australian regulator",
+      "url": "https://www.straitstimes.com/asia/australianz/big-tech-failing-to-tackle-ai-generated-child-sexual-abuse-material-australian-regulator",
+      "source": "Straits Times",
+      "published": "2026-12-15T13:18:56+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
+          "title": "Tech giants still failing to detect child sexual abuse material",
+          "published": "2026-12-15T11:49:22+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/musks-spacex-faces-mass-litigation-over-ai-generated-child-sexual-abuse-images/article71816346.ece",
+          "title": "Musk’s SpaceX faces mass litigation over AI-generated child sexual abuse images",
+          "published": "2026-12-15T01:39:52+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+      "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T12:18:24+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
+          "title": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
+          "published": "2026-12-15T04:26:12+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+          "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+          "published": "2026-12-14T20:14:38+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
     {
       "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
       "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
@@ -365,6 +415,38 @@
       "consensus": 3.0
     },
     {
+      "title": "More than 50 injured in explosion at concert in Colombia",
+      "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T15:53:26+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
+          "title": "More than 50 injured in explosion during village festival in Colombia",
+          "published": "2026-12-15T15:38:02+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Perú declares national emergency over dengue outbreak",
+      "url": "https://www.semafor.com/article/12/15/2026/per-declares-national-emergency-over-dengue-outbreak",
+      "source": "Semafor",
+      "published": "2026-12-15T13:44:14+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/peru-dengue-el-nino-heatwave-national-emergency-b3102598.html",
+          "title": "Peru declares national health emergency as El Nino heatwave fuels dengue outbreak",
+          "published": "2026-12-14T18:52:51+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "French troops return to Chad two years after breaking military ties",
       "url": "https://www.semafor.com/article/12/15/2026/french-troops-return-to-chad-two-years-after-breaking-military-ties",
       "source": "Semafor",
@@ -392,38 +474,6 @@
           "url": "https://english.elpais.com/international/2026-12-15/ukraine-and-russia-carry-out-largest-pow-exchange-of-the-war.html",
           "title": "Ukraine and Russia carry out largest POW exchange of the war",
           "published": "2026-12-15T12:56:54+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T12:18:24+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
-          "title": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
-          "published": "2026-12-15T04:26:12+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T11:23:59+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-          "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-          "published": "2026-12-14T12:02:02+00:00"
         }
       ],
       "consensus": 2.5
@@ -461,6 +511,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+      "url": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
+      "source": "France24",
+      "published": "2026-12-15T09:46:52+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
+          "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
+          "published": "2026-12-14T18:11:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Delcy Rodríguez announces pardon for over 1,000 people ‘linked to the political conflict’ in Venezuela",
       "url": "https://english.elpais.com/international/2026-12-15/delcy-rodriguez-announces-pardon-for-over-1000-people-linked-to-the-political-conflict-in-venezuela.html",
       "source": "El País",
@@ -493,22 +559,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
-      "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-14T18:11:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Serbian prosecutors probe deadly blast at explosives factory",
-          "published": "2026-12-13T19:29:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Russia claims it will observe Christmas ceasefire with Ukraine",
       "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-ceasefire-christmas-russia-b3102371.html",
       "source": "The Independent",
@@ -520,22 +570,6 @@
           "url": "https://www.semafor.com/article/12/14/2026/ukraine-and-russia-agreed-a-us-brokered-christmas-ceasefire",
           "title": "Ukraine and Russia agree to Christmas ceasefire",
           "published": "2026-12-14T11:59:54+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
-      "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
-      "source": "The Hindu",
-      "published": "2026-12-14T15:51:16+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
-          "title": "Kuwait slams 'dangerous escalation' after Iranian drone attack",
-          "published": "2026-12-14T04:48:24+00:00"
         }
       ],
       "consensus": 2.5
@@ -573,6 +607,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York subway beating",
+      "url": "https://www.euronews.com/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s",
+      "source": "Euronews",
+      "published": "2026-12-15T16:11:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/usa/2026-12-14/fear-spreads-in-the-new-york-subway-after-the-brutal-beating-of-a-chinese-chef.html",
+          "title": "Fear spreads in the New York subway after the brutal beating of a Chinese chef",
+          "published": "2026-12-14T13:11:13+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-15T15:28:02+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+          "title": "Russia and Ukraine begin largest prisoner swap of war",
+          "published": "2026-12-15T14:38:06+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Cathay Pacific launches first direct boarding from new lounge at New York’s JFK airport",
       "url": "https://www.scmp.com/news/hong-kong/transport/article/3378202/cathay-pacific-launches-first-direct-boarding-new-lounge-new-yorks-jfk-airport",
       "source": "SCMP",
@@ -600,6 +666,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
           "title": "Top court asks for Air India crash report to be submitted confidentially",
           "published": "2026-12-15T11:29:12+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "North Korea says US, South Korea, Japan threats prompt nuclear policy shift",
+      "url": "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+      "source": "Euronews",
+      "published": "2026-12-15T10:36:43+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+          "title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+          "published": "2026-12-15T00:30:51+00:00"
         }
       ],
       "consensus": 2.0
@@ -648,6 +730,22 @@
           "url": "https://www.straitstimes.com/asia/australianz/australian-supermarket-giant-woolworths-says-supplies-disrupted-after-cyberattack",
           "title": "Australian supermarket giant Woolworths says supplies disrupted after cyberattack",
           "published": "2026-12-15T05:22:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "'How many more soldiers?': Merz confronts Lavrov over Ukraine war at G20 summit",
+      "url": "https://www.euronews.com/2026/12/15/how-many-more-soldiers-merz-confronts-lavrov-over-ukraine-war-at-g20-summit",
+      "source": "Euronews",
+      "published": "2026-12-15T05:13:31+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+          "title": "European leaders confront Putin over Ukraine war at G20 summit",
+          "published": "2026-12-15T00:55:58+00:00"
         }
       ],
       "consensus": 2.0
@@ -765,118 +863,73 @@
       "consensus": 1.5
     },
     {
-      "title": "Asthma may develop earlier in children than previously thought, experts warn",
-      "url": "https://www.independent.co.uk/news/health/asthma-child-health-study-wisconsin-b3103101.html",
+      "title": "Russian ‘Indoctrination’ of Ukrainian Children Violates International Law, UN Probe Says",
+      "url": "https://www.themoscowtimes.com/2026/12/15/russian-indoctrination-of-ukrainian-children-violates-international-law-un-probe-a812533",
+      "source": "The Moscow Times",
+      "published": "2026-12-15T16:28:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Chinese executive resigns from Lettall days after U.S. Nvidia-chip indictment",
+      "url": "https://www.thehindu.com/news/international/chinese-executive-resigns-from-lettall-days-after-us-nvidia-chip-indictment/article71819017.ece",
+      "source": "The Hindu",
+      "published": "2026-12-15T16:17:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "ICE agents used heart emojis to get OK from bosses to arrest migrants without warrants",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/ice-agents-heart-emoji-arrests-b3103156.html",
       "source": "The Independent",
-      "published": "2026-12-15T15:56:52+00:00",
+      "published": "2026-12-15T16:15:52+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Locals feast on marine worms ‘like caviar’ during once-a-year mass spawning event",
-      "url": "https://www.independent.co.uk/news/world/americas/palolo-worm-america-samoa-mass-spawning-event-b3103206.html",
+      "title": "Ukraine-Russia war latest: Trump claims Zelensky and Putin could agree deal to end conflict ‘in 10 minutes’",
+      "url": "https://www.independent.co.uk/news/world/europe/g20-russia-ukraine-war-live-updates-trump-burnham-putin-b3102752.html",
       "source": "The Independent",
-      "published": "2026-12-15T15:55:50+00:00",
+      "published": "2026-12-15T16:15:07+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Seven found dead in river near Zambia’s border",
-      "url": "https://www.independent.co.uk/news/world/africa/zambia-border-botswana-migrants-deaths-b3103203.html",
-      "source": "The Independent",
-      "published": "2026-12-15T15:55:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Polytechnic staff gave business students qualifications they didn't deserve",
-      "url": "https://www.rnz.co.nz/news/education/3224550/polytechnic-staff-gave-business-students-qualifications-they-didn-t-deserve",
-      "source": "RNZ",
-      "published": "2026-12-15T15:45:27+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Crucial information about proposed LNG terminal kept hidden from public",
-      "url": "https://www.rnz.co.nz/news/environment/3224549/crucial-information-about-proposed-lng-terminal-kept-hidden-from-public",
-      "source": "RNZ",
-      "published": "2026-12-15T15:45:26+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Agri-tech firm Halter nears $10b value after another big capital raise",
-      "url": "https://www.rnz.co.nz/news/business/3224548/agri-tech-firm-halter-nears-10b-value-after-another-big-capital-raise",
-      "source": "RNZ",
-      "published": "2026-12-15T15:45:26+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Coroner criticises Health NZ for sending elderly woman back into son's care",
-      "url": "https://www.rnz.co.nz/news/health/3224547/coroner-criticises-health-nz-for-sending-elderly-woman-back-into-son-s-care",
-      "source": "RNZ",
-      "published": "2026-12-15T15:45:26+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "ACC using ‘Claim Compass’ AI summary tool despite concerns raised by own ethics panel",
-      "url": "https://www.rnz.co.nz/news/political/3224546/acc-using-claim-compass-ai-summary-tool-despite-concerns-raised-by-own-ethics-panel",
-      "source": "RNZ",
-      "published": "2026-12-15T15:45:26+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Pike River families call for justice ahead of police update",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3224545/pike-river-families-call-for-justice-ahead-of-police-update",
-      "source": "RNZ",
-      "published": "2026-12-15T15:45:26+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Merz trashes Putin’s G20 appearance as ‘a complete failure’",
-      "url": "https://www.politico.eu/article/germany-friedrich-merz-on-vladimir-putin-g20-appearance-failure/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "title": "Trump-sanctioned ICC pleads for banking lifeline",
+      "url": "https://www.politico.eu/article/donald-trump-sanctions-icc-european-banking-lifeline/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "source": "Politico EU",
-      "published": "2026-12-15T15:44:49+00:00",
+      "published": "2026-12-15T16:12:03+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Stolen truck filled with 15 decomposed bodies found abandoned down an alley in LA",
-      "url": "https://www.independent.co.uk/news/world/americas/decomposed-bodies-truck-los-angeles-b3103031.html",
-      "source": "The Independent",
-      "published": "2026-12-15T15:44:36+00:00",
+      "title": "Brazil, Mexico and Canada to form group on trade and organized crime",
+      "url": "https://english.elpais.com/economy-and-business/2026-12-15/brazil-mexico-and-canada-to-form-group-on-trade-and-organized-crime.html",
+      "source": "El País",
+      "published": "2026-12-15T16:08:51+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Trump’s friendship with Putin is stopping peace in Ukraine, says UK ambassador",
-      "url": "https://www.independent.co.uk/news/world/europe/trump-putin-uk-ambassador-russia-ukraine-b3103126.html",
-      "source": "The Independent",
-      "published": "2026-12-15T15:42:13+00:00",
+      "title": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T16:01:34+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Bangladesh probes Russian nuclear worker deaths as toll tops 50 since 2018",
-      "url": "https://www.straitstimes.com/asia/bangladesh-probes-russian-nuclear-worker-deaths-as-toll-tops-50-since-2018",
-      "source": "Straits Times",
-      "published": "2026-12-15T15:41:03+00:00",
+      "title": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T16:00:07+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -885,34 +938,34 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 6944.66,
+      "price": 6967.47,
       "currency": "USD",
-      "change": -39.92,
-      "change_percent": -0.57,
+      "change": -17.11,
+      "change_percent": -0.24,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 135.66,
+      "price": 135.58,
       "currency": "GBP",
-      "change": -1.78,
-      "change_percent": -1.3,
+      "change": -1.86,
+      "change_percent": -1.35,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 23280.96,
+      "price": 23400.44,
       "currency": "USD",
-      "change": -27.79,
-      "change_percent": -0.12,
+      "change": 91.69,
+      "change_percent": 0.39,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10609.1,
+      "price": 10606.34,
       "currency": "GBP",
-      "change": -148.61,
-      "change_percent": -1.38,
+      "change": -151.37,
+      "change_percent": -1.41,
       "name": "FTSE 100"
     }
   ],
@@ -920,34 +973,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 6944.66,
+        "price": 6967.47,
         "currency": "USD",
-        "change": -39.92,
-        "change_percent": -0.57,
+        "change": -17.11,
+        "change_percent": -0.24,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10609.1,
+        "price": 10606.34,
         "currency": "GBP",
-        "change": -148.61,
-        "change_percent": -1.38,
+        "change": -151.37,
+        "change_percent": -1.41,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 47998.95,
+        "price": 48084.5,
         "currency": "USD",
-        "change": -500.6,
-        "change_percent": -1.03,
+        "change": -415.05,
+        "change_percent": -0.86,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23280.96,
+        "price": 23400.44,
         "currency": "USD",
-        "change": -27.79,
-        "change_percent": -0.12,
+        "change": 91.69,
+        "change_percent": 0.39,
         "name": "NASDAQ Composite"
       },
       {
@@ -960,52 +1013,52 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25126.83,
+        "price": 25119.65,
         "currency": "EUR",
-        "change": -231.49,
-        "change_percent": -0.91,
+        "change": -238.67,
+        "change_percent": -0.94,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8117.77,
+        "price": 8118.14,
         "currency": "EUR",
-        "change": -98.31,
-        "change_percent": -1.2,
+        "change": -97.94,
+        "change_percent": -1.19,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3720.9,
+        "price": 3722.4,
         "currency": "USD",
-        "change": 31.3,
-        "change_percent": 0.85,
+        "change": 32.8,
+        "change_percent": 0.89,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.13,
+        "price": 43.22,
         "currency": "USD",
-        "change": 1.01,
-        "change_percent": 2.4,
+        "change": 1.1,
+        "change_percent": 2.61,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 81.86,
+        "price": 81.66,
         "currency": "USD",
-        "change": -1.44,
-        "change_percent": -1.73,
+        "change": -1.64,
+        "change_percent": -1.97,
         "name": "Brent Crude"
       },
       {
         "symbol": "EURUSD=X",
-        "price": 1.07,
+        "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.03,
+        "change_percent": 0.09,
         "name": "EUR/USD"
       },
       {
@@ -1013,81 +1066,81 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.07,
+        "change_percent": -0.09,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.95,
+        "price": 161.94,
         "currency": "JPY",
-        "change": 0.24,
-        "change_percent": 0.15,
+        "change": 0.22,
+        "change_percent": 0.14,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 44867.08,
+        "price": 44796.66,
         "currency": "USD",
-        "change": -830.17,
-        "change_percent": -1.82,
+        "change": -900.59,
+        "change_percent": -1.97,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 427.8,
+        "price": 427.3,
         "currency": "USD",
-        "change": -0.39,
-        "change_percent": -0.09,
+        "change": -0.89,
+        "change_percent": -0.21,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 328.56,
+        "price": 330.89,
         "currency": "USD",
-        "change": -4.11,
-        "change_percent": -1.23,
+        "change": -1.78,
+        "change_percent": -0.53,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 120.72,
+        "price": 121.51,
         "currency": "USD",
-        "change": -2.9,
-        "change_percent": -2.35,
+        "change": -2.11,
+        "change_percent": -1.71,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 265.36,
+        "price": 266.36,
         "currency": "USD",
-        "change": -1.23,
-        "change_percent": -0.46,
+        "change": -0.23,
+        "change_percent": -0.09,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 254.09,
+        "price": 254.84,
         "currency": "USD",
-        "change": 0.81,
-        "change_percent": 0.32,
+        "change": 1.56,
+        "change_percent": 0.62,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 367.42,
+        "price": 369.34,
         "currency": "USD",
-        "change": 4.85,
-        "change_percent": 1.34,
+        "change": 6.77,
+        "change_percent": 1.87,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 668.27,
+        "price": 672.46,
         "currency": "USD",
-        "change": 9.13,
-        "change_percent": 1.39,
+        "change": 13.32,
+        "change_percent": 2.02,
         "name": "Meta"
       }
     ]
@@ -1124,6 +1177,12 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "Book reviews: Coffee-table fare: Six great gift ideas",
+          "url": "https://theweek.com/culture-life/books/book-reviews-coffee-table-fare-six-great-gift-ideas",
+          "published": "2026-12-15T16:10:43+00:00",
+          "snippet": "This highly recommended coffee table books are perfect for the holiday season"
+        },
+        {
           "title": "Does Britain have the patience for Burnham’s 10-year plan?",
           "url": "https://theweek.com/politics/does-britain-have-the-patience-for-burnhams-10-year-plan",
           "published": "2026-12-15T14:08:40+00:00",
@@ -1134,12 +1193,6 @@
           "url": "https://theweek.com/world-news/how-nigeria-became-the-worlds-second-deadliest-country",
           "published": "2026-12-15T13:43:15+00:00",
           "snippet": "New report points to overlapping security threats of jihadist insurgencies, mass kidnappings and armed gangs"
-        },
-        {
-          "title": "Winter concert tours to get you through the cold",
-          "url": "https://theweek.com/culture-life/music/winter-concert-tours-2026-bone-thugs-n-harmony-the-eagles-gracie-abrams-the-roots",
-          "published": "2026-12-15T07:00:00+00:00",
-          "snippet": "Get ready for some great live music this winter!"
         }
       ]
     },
@@ -1200,6 +1253,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Trump-Xi bonhomie conceals deep US-China tensions",
+          "url": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
+          "published": "2026-12-15T16:04:23+00:00",
+          "snippet": "Historic four meetings in 12 months produce plenty of pomp but little substance"
+        },
+        {
           "title": "UK regulator ditches £9.1bn car finance compensation scheme",
           "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
           "published": "2026-12-15T14:26:08+00:00",
@@ -1210,12 +1269,6 @@
           "url": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
           "published": "2026-12-15T14:01:14+00:00",
           "snippet": "Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was ‘misaligned’"
-        },
-        {
-          "title": "Putin steals Trump’s thunder in Miami",
-          "url": "https://www.ft.com/content/b72c579c-a827-40da-ba04-028646159bb4?syn-25a6b1a6=1",
-          "published": "2026-12-15T14:00:03+00:00",
-          "snippet": "Also in today’s newsletter: a Trump merger success and the winning streak for US banks fades"
         }
       ]
     },
@@ -1225,22 +1278,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "The Man Who Saved France From American Bullying",
+          "title": "How to End the Tech Oligarchy",
+          "url": "https://www.theatlantic.com/podcasts/2026/12/how-to-end-the-tech-oligarchy/689771/?utm_source=feed",
+          "published": "2026-12-15T16:00:00+00:00",
+          "snippet": "Can the new Congress place the national interest over the interests of Silicon Valley billionaires?"
+        },
+        {
+          "title": "The Least Heroic Form of Government",
           "url": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/?utm_source=feed",
           "published": "2026-12-15T14:00:00+00:00",
-          "snippet": "Charles de Gaulle gets the blockbuster treatment."
+          "snippet": "Before Charles de Gaulle was an airport, he was a scrappy underdog."
         },
         {
           "title": "Winners of the 2026 International Landscape Photographer of the Year",
           "url": "https://www.theatlantic.com/photography/2026/12/winners-2026-international-landscape-photographer-year/689779/?utm_source=feed",
           "published": "2026-12-15T13:00:00+00:00",
           "snippet": "A collection of winners and selected images from the competition’s “Top 101” group, chosen from more than 3,700 entries by professional and amateur..."
-        },
-        {
-          "title": "Is This Book Trying to Trick Me?",
-          "url": "https://www.theatlantic.com/culture/2026/12/ai-reading-paranoia/689770/?utm_source=feed",
-          "published": "2026-12-15T12:30:00+00:00",
-          "snippet": "Readers can no longer assume that a piece of text was written by humans, marking a revolution in our relationship with language."
         }
       ]
     },
@@ -1323,16 +1376,23 @@
   "web": {
     "tech": [
       {
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "score": 147,
+        "source": "Hacker News",
+        "published": "2026-12-15T16:03:32+00:00"
+      },
+      {
         "title": "Ask HN: How do I stop getting dumber",
         "url": "https://news.ycombinator.com/item?id=50906074",
-        "score": 13,
+        "score": 66,
         "source": "Hacker News",
         "published": "2026-12-15T15:26:14+00:00"
       },
       {
         "title": "Perplexity: The Browser in the Agent API",
         "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-        "score": 21,
+        "score": 36,
         "source": "Hacker News",
         "published": "2026-12-15T15:13:59+00:00"
       },
@@ -1347,7 +1407,7 @@
       {
         "title": "This Weight Does Not Spark Joy",
         "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-        "score": 13,
+        "score": 24,
         "source": "Hacker News",
         "published": "2026-12-15T14:54:02+00:00"
       },
@@ -1379,21 +1439,21 @@
         "title": "MNT Research: AI Policy",
         "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
         "comments_url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
-        "score": 20,
+        "score": 23,
         "source": "Lobste.rs",
         "published": "2026-12-15T13:21:48.154000+00:00"
       },
       {
         "title": "Principles of Loop Engineering",
         "url": "https://jonathannen.com/principles-of-loop-engineering/",
-        "score": 296,
+        "score": 334,
         "source": "Hacker News",
         "published": "2026-12-15T11:35:41+00:00"
       },
       {
         "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
         "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-        "score": 64,
+        "score": 68,
         "source": "Hacker News",
         "published": "2026-12-15T11:12:29+00:00"
       },
@@ -1401,7 +1461,7 @@
         "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
         "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
         "comments_url": "https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-15T09:34:54.291000+00:00"
       },
@@ -1425,17 +1485,9 @@
         "title": "The Apparent End Of The Road For Oracle VirtualBox",
         "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
         "comments_url": "https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox",
-        "score": 62,
+        "score": 63,
         "source": "Lobste.rs",
         "published": "2026-12-15T04:13:52.135000+00:00"
-      },
-      {
-        "title": "Website written in both server-side and client-side TorqueScript",
-        "url": "https://serifs.website/posts/making_of.cs",
-        "comments_url": "https://lobste.rs/s/sqcdg0/website_written_both_server_side_client",
-        "score": 1,
-        "source": "Lobste.rs",
-        "published": "2026-12-15T04:00:32.134000+00:00"
       }
     ],
     "reddit": [

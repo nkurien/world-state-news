@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-15T03:01:05.707129+00:00",
+  "last_updated": "2026-12-15T03:30:52.808888+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 374
+      "ms": 180
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 266
+      "ms": 136
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 175
+      "ms": 147
     },
     "BBC News": {
       "ok": true,
-      "count": 27,
+      "count": 29,
       "error": null,
-      "ms": 186
+      "ms": 196
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 165
+      "ms": 140
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 287
+      "ms": 245
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 569
+      "ms": 665
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 329
+      "ms": 255
     },
     "Euronews": {
-      "ok": true,
-      "count": 43,
-      "error": null,
-      "ms": 150
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3124
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 141
+      "ms": 135
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 881
+      "ms": 422
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 625
+      "ms": 302
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 224
+      "ms": 80
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 131
+      "ms": 106
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 185
+      "ms": 182
     },
     "RNZ": {
       "ok": true,
       "count": 48,
       "error": null,
-      "ms": 232
+      "ms": 354
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 850
+      "ms": 528
     },
     "Semafor": {
       "ok": true,
       "count": 222,
       "error": null,
-      "ms": 409
+      "ms": 365
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 593
+      "ms": 558
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 362
+      "ms": 298
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3176
+      "ms": 3257
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 164
+      "ms": 191
     },
     "The Independent": {
       "ok": true,
       "count": 62,
       "error": null,
-      "ms": 218
+      "ms": 181
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 190
+      "ms": 168
     }
   },
   "breaking": [
@@ -175,6 +175,28 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "Morocco appoints its first ever ambassador to Israel",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/morocco-first-israel-ambassador/",
+      "source": "Japan Times",
+      "published": "2026-12-15T02:56:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+          "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+          "published": "2026-12-14T22:17:46+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+          "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+          "published": "2026-12-14T20:14:38+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Judge tosses DOJ leak case against ex-FBI chief James Comey",
@@ -221,28 +243,6 @@
       "consensus": 3.5
     },
     {
-      "title": "European leaders confront Putin over Ukraine war at G20 summit",
-      "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
-      "source": "France24",
-      "published": "2026-12-15T00:55:58+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/putin-tells-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard/article71815561.ece",
-          "title": "Putin tells G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
-          "published": "2026-12-14T20:35:49+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit",
-          "title": "Putin draws sharp rebuke from European leaders at G20 after claiming Ukraine was not invaded",
-          "published": "2026-12-14T20:27:14+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Nvidia CEO Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny",
       "url": "https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny",
       "source": "SCMP",
@@ -275,94 +275,59 @@
       "consensus": 2.5
     },
     {
-      "title": "A year on, Australia remembers victims of Bondi Beach shooting",
-      "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/australia-bondi-shooting-antisemitism/",
-      "source": "Japan Times",
-      "published": "2026-12-15T02:16:00+00:00",
+      "title": "India, U.S. announce ‘substantial conclusion in the negotiations for an interim trade deal’",
+      "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+      "source": "The Hindu",
+      "published": "2026-12-15T00:51:36+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/crowds-fall-silent-on-australias-bondi-beach-to-remember-mass-shooting-one-year-on",
-          "title": "Crowds fall silent on Australia's Bondi Beach to remember mass shooting one year on",
-          "published": "2026-12-14T08:35:35+00:00"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+          "title": "US and India announce trade deal at G20 summit",
+          "published": "2026-12-14T21:47:25+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Mexican influencer shot dead during livestream",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T01:32:11+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/mexico-social-media-influencer-dead-facebook-livestream-b3102654.html",
-          "title": "Mexican social media influencer shot dead during Facebook livestream",
-          "published": "2026-12-14T21:32:58+00:00"
-        }
-      ],
-      "consensus": 2.5
+      "title": "Fiji town records no November rain for first time in 100 years",
+      "url": "https://www.straitstimes.com/asia/australianz/fiji-town-records-no-november-rain-for-first-time-in-100-years",
+      "source": "Straits Times",
+      "published": "2026-12-15T03:24:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "world": [
     {
-      "title": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
-      "url": "https://www.euronews.com/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi",
-      "source": "Euronews",
-      "published": "2026-12-14T15:30:22+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "published": "2026-12-14T15:03:43+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-          "published": "2026-12-14T06:46:24+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/earthquake-in-northwest-china-kills-39-trapping-dozens",
-          "title": "Earthquake in northwest China kills at least 62, damages thousands of houses",
-          "published": "2026-12-14T03:12:39+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Rescuers race to reach 50 miners feared trapped after Indian coal mine explosion",
-      "url": "https://www.rnz.co.nz/news/world/3213036/rescue-teams-race-to-reach-50-miners-feared-trapped-after-coal-mine-explosion-in-eastern-india",
-      "source": "RNZ",
-      "published": "2026-12-14T19:49:10+00:00",
+      "title": "Ukraine and Russia agree to pause fighting over Christmas and New Year",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights",
+      "source": "SCMP",
+      "published": "2026-12-14T18:34:30+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
-          "title": "Rescuers race to reach more than 50 workers feared trapped after India mine blast",
-          "published": "2026-12-14T17:19:09+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "published": "2026-12-14T16:23:19+00:00"
         },
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/rescuers-battle-toxic-gas-to-reach-48-feared-trapped-in-india-mine",
-          "title": "Rescuers battle toxic gas to reach 48 feared trapped in India mine",
-          "published": "2026-12-14T09:05:00+00:00"
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/14/2026/ukraine-and-russia-agreed-a-us-brokered-christmas-ceasefire",
+          "title": "Ukraine and Russia agree to Christmas ceasefire",
+          "published": "2026-12-14T11:59:54+00:00"
         }
       ],
       "consensus": 4.0
     },
     {
-      "title": "Teen accused of killing Chinese chef Jacky Liang in New York to be tried in adult court",
-      "url": "https://www.channelnewsasia.com/world/jacky-liang-murder-acccused-plead-not-guilty-new-york-6715886",
-      "source": "CNA",
-      "published": "2026-12-14T19:12:00+00:00",
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-14T22:25:15+00:00",
       "score": 3,
       "other_sources": [
         {
@@ -376,28 +341,6 @@
           "url": "https://english.elpais.com/usa/2026-12-14/fear-spreads-in-the-new-york-subway-after-the-brutal-beating-of-a-chinese-chef.html",
           "title": "Fear spreads in the New York subway after the brutal beating of a Chinese chef",
           "published": "2026-12-14T13:11:13+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Peru declares national health emergency as El Nino heatwave fuels dengue outbreak",
-      "url": "https://www.independent.co.uk/news/world/americas/peru-dengue-el-nino-heatwave-national-emergency-b3102598.html",
-      "source": "The Independent",
-      "published": "2026-12-14T18:52:51+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece",
-          "title": "Ecuador declares 90-day national emergency over El Nino",
-          "published": "2026-12-14T11:52:57+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage",
-          "title": "Ecuador declares 90-day national emergency over El Niño-related storm damage",
-          "published": "2026-12-14T06:08:46+00:00"
         }
       ],
       "consensus": 3.5
@@ -447,61 +390,49 @@
       "consensus": 3.5
     },
     {
-      "title": "Nigeria ranked second deadliest conflict-hit country in 2026: report",
-      "url": "http://www.africanews.com/2026/12/14/nigeria-ranked-second-deadliest-conflict-hit-country-in-2026-report/",
-      "source": "Africanews",
-      "published": "2026-12-14T15:32:13+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/africa/article/3378029/nigeria-becomes-deadliest-conflict-hit-country-after-ukraine",
-          "title": "Nigeria becomes deadliest conflict-hit country after Ukraine",
-          "published": "2026-12-14T11:01:02+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
-          "title": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
-          "published": "2026-12-14T10:27:39+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
-      "title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
-      "url": "http://www.africanews.com/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit/",
-      "source": "Africanews",
-      "published": "2026-12-14T09:21:30+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit",
-          "title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
-          "published": "2026-12-14T09:21:24+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/miami-steps-up-security-as-world-leaders-gather-for-g20-summit/article71811833.ece",
-          "title": "Miami steps up security as world leaders gather for G20 summit",
-          "published": "2026-12-13T20:42:29+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
-      "title": "India, U.S. announce ‘substantial conclusion in the negotiations for an interim trade deal’",
-      "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
-      "source": "The Hindu",
-      "published": "2026-12-15T00:51:36+00:00",
+      "title": "G20 summit puts Putin on defensive over Ukraine war",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/g20-summit-putin-defensive-ukraine-war/",
+      "source": "Japan Times",
+      "published": "2026-12-15T03:17:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-          "title": "US and India announce trade deal at G20 summit",
-          "published": "2026-12-14T21:47:25+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+          "title": "European leaders confront Putin over Ukraine war at G20 summit",
+          "published": "2026-12-15T00:55:58+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Social media influencer shot dead during live stream in Mexico",
+      "url": "https://www.scmp.com/news/world/americas/article/3378070/social-media-influencer-shot-dead-during-live-stream-mexico",
+      "source": "SCMP",
+      "published": "2026-12-14T21:45:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/mexico-social-media-influencer-dead-facebook-livestream-b3102654.html",
+          "title": "Mexican social media influencer shot dead during Facebook livestream",
+          "published": "2026-12-14T21:32:58+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Rescuers race to reach 50 miners feared trapped after Indian coal mine explosion",
+      "url": "https://www.rnz.co.nz/news/world/3213036/rescue-teams-race-to-reach-50-miners-feared-trapped-after-coal-mine-explosion-in-eastern-india",
+      "source": "RNZ",
+      "published": "2026-12-14T19:49:10+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india",
+          "title": "Rescuers race to reach at least 50 miners after blast at mine in eastern India",
+          "published": "2026-12-14T06:14:43+00:00"
         }
       ],
       "consensus": 2.5
@@ -523,17 +454,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Russia announces 3 holiday ceasefires in Ukraine, warns it will respond if Kyiv fights on",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights",
-      "source": "SCMP",
-      "published": "2026-12-14T18:34:30+00:00",
+      "title": "Peru declares national health emergency as El Nino heatwave fuels dengue outbreak",
+      "url": "https://www.independent.co.uk/news/world/americas/peru-dengue-el-nino-heatwave-national-emergency-b3102598.html",
+      "source": "The Independent",
+      "published": "2026-12-14T18:52:51+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
-          "title": "Russia confirms three holiday ceasefires in Ukraine",
-          "published": "2026-12-14T15:12:51+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece",
+          "title": "Ecuador declares 90-day national emergency over El Nino",
+          "published": "2026-12-14T11:52:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -571,22 +502,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Russia claims it will observe Christmas ceasefire with Ukraine",
-      "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-ceasefire-christmas-russia-b3102371.html",
-      "source": "The Independent",
-      "published": "2026-12-14T17:44:59+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/14/2026/ukraine-and-russia-agreed-a-us-brokered-christmas-ceasefire",
-          "title": "Ukraine and Russia agree to Christmas ceasefire",
-          "published": "2026-12-14T11:59:54+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "French Greens back France Unbowed Mélenchon for president",
       "url": "https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president",
       "source": "France24",
@@ -603,33 +518,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
-      "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
-      "source": "The Hindu",
-      "published": "2026-12-14T15:51:16+00:00",
+      "title": "Nigeria ranked second deadliest conflict-hit country in 2026: report",
+      "url": "http://www.africanews.com/2026/12/14/nigeria-ranked-second-deadliest-conflict-hit-country-in-2026-report/",
+      "source": "Africanews",
+      "published": "2026-12-14T15:32:13+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
-          "title": "Kuwait slams 'dangerous escalation' after Iranian drone attack",
-          "published": "2026-12-14T04:48:24+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
-      "url": "https://www.france24.com/en/video/20261214-world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom",
-      "source": "France24",
-      "published": "2026-12-14T14:53:17+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece",
-          "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
-          "published": "2026-12-14T03:39:26+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/africa/article/3378029/nigeria-becomes-deadliest-conflict-hit-country-after-ukraine",
+          "title": "Nigeria becomes deadliest conflict-hit country after Ukraine",
+          "published": "2026-12-14T11:01:02+00:00"
         }
       ],
       "consensus": 2.5
@@ -651,22 +550,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump urges respect for Putin as UK vows to 'call out' Russia at G20",
-      "url": "http://www.africanews.com/2026/12/14/trump-urges-respect-for-putin-as-uk-vows-to-call-out-russia-at-g20/",
-      "source": "Africanews",
-      "published": "2026-12-14T11:15:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-president-donald-trump-urges-respect-for-vladimir-putin-as-uk-vows-to-call-out-russia-at-g20/article71812611.ece",
-          "title": "U.S. President Donald Trump urges respect for Vladimir Putin as U.K. vows to ‘call out’ Russia at G20",
-          "published": "2026-12-14T01:04:02+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Nithya Raman, the socialist immigrant taking on ICE, becomes mayor of Los Angeles",
       "url": "https://english.elpais.com/usa/2026-12-14/nithya-raman-the-socialist-immigrant-taking-on-ice-becomes-mayor-of-los-angeles.html",
       "source": "El País",
@@ -678,6 +561,22 @@
           "url": "https://www.thehindu.com/news/international/indian-born-nithya-raman-sworn-in-as-los-angeles-mayor/article71812730.ece",
           "title": "India-born Nithya Raman sworn in as Los Angeles Mayor",
           "published": "2026-12-14T08:47:33+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
+      "url": "http://www.africanews.com/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit/",
+      "source": "Africanews",
+      "published": "2026-12-14T09:21:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/miami-steps-up-security-as-world-leaders-gather-for-g20-summit/article71811833.ece",
+          "title": "Miami steps up security as world leaders gather for G20 summit",
+          "published": "2026-12-13T20:42:29+00:00"
         }
       ],
       "consensus": 2.5
@@ -715,49 +614,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Donald Trump floats daughter Ivanka as next ambassador to the UN, she declines",
-      "url": "https://www.euronews.com/2026/12/14/donald-trump-floats-daughter-ivanka-as-next-ambassador-to-the-un-she-declines",
-      "source": "Euronews",
-      "published": "2026-12-14T06:55:55+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-president-donald-trump-floats-ivanka-as-next-un-ambassador-she-declines/article71812748.ece",
-          "title": "U.S. President Donald Trump floats Ivanka as next UN Ambassador, she declines",
-          "published": "2026-12-14T04:01:58+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump and Kim both 'feel the need' to meet again, South Korea's Lee says",
-      "url": "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
-      "source": "Euronews",
-      "published": "2026-12-14T06:18:56+00:00",
+      "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "source": "NPR World",
+      "published": "2026-12-14T06:46:24+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/trump-and-north-koreas-kim-both-feel-the-need-to-meet-again-says-south-korea-president-lee",
-          "title": "Trump and North Korea’s Kim both ‘feel the need’ to meet again, says South Korea President Lee",
-          "published": "2026-12-14T03:26:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "New Israeli government approves official inquiry into Oct. 7 security failures. Here's what it could mean",
-      "url": "https://www.cbc.ca/news/world/inquiry-oct-7-security-failures-eisenkot-9.7460055?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-13T21:26:02+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/eisenkot-announces-israeli-inquiry-into-october-7-security-failures/article71811643.ece",
-          "title": "Eisenkot announces Israeli inquiry into October 7 security failures",
-          "published": "2026-12-13T17:14:44+00:00"
+          "url": "https://www.straitstimes.com/asia/earthquake-in-northwest-china-kills-39-trapping-dozens",
+          "title": "Earthquake in northwest China kills at least 62, damages thousands of houses",
+          "published": "2026-12-14T03:12:39+00:00"
         }
       ],
       "consensus": 2.5
@@ -811,22 +678,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-14T22:17:46+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
-          "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-          "published": "2026-12-14T20:14:38+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
       "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
       "source": "France24",
@@ -854,22 +705,6 @@
           "url": "https://www.straitstimes.com/asia/chinas-xi-says-eus-trade-diversification-push-should-not-mean-excluding-china",
           "title": "China's Xi says EU's trade diversification push should not mean excluding China",
           "published": "2026-12-14T03:07:04+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-14T16:03:02+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
-          "title": "Israel's government backs state inquiry into 7 October 2023 security failures",
-          "published": "2026-12-14T10:56:58+00:00"
         }
       ],
       "consensus": 2.0
@@ -939,58 +774,109 @@
       "consensus": 2.0
     },
     {
-      "title": "UK: IKEA's Croydon store hosts an unusual indoor marathon for charity",
-      "url": "http://www.africanews.com/2026/12/14/uk-ikeas-croydon-store-hosts-an-unusual-indoor-marathon-for-charity/",
-      "source": "Africanews",
-      "published": "2026-12-14T16:54:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/14/uk-ikeas-croydon-store-hosts-an-unusual-indoor-marathon-for-charity",
-          "title": "UK: IKEA's Croydon store hosts an unusual indoor marathon for charity",
-          "published": "2026-12-14T16:54:48+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
+      "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
+      "source": "SCMP",
+      "published": "2026-12-15T03:29:24+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
-      "url": "http://www.africanews.com/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric/",
-      "source": "Africanews",
-      "published": "2026-12-14T13:11:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric",
-          "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
-          "published": "2026-12-14T13:11:36+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Mizuho CEO targets 16% ROE to join ranks of top global banks",
+      "url": "https://www.japantimes.co.jp/business/2026/12/15/companies/mizuho-ceo-global-investment-banking/",
+      "source": "Japan Times",
+      "published": "2026-12-15T03:28:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
-      "url": "http://www.africanews.com/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia/",
-      "source": "Africanews",
-      "published": "2026-12-14T12:01:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia",
-          "title": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
-          "published": "2026-12-14T12:01:00+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Turkey offloads Russian missiles, winning F-35 pledge from Trump",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/turkey-russian-missiles-f-35-trump/",
+      "source": "Japan Times",
+      "published": "2026-12-15T03:23:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Lisnard’s French election surge swamps his tiny campaign team",
-      "url": "https://www.politico.eu/article/david-lisnard-campaign-struggles-manage-rapid-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-12-15T03:00:00+00:00",
+      "title": "China’s economy limps towards year end as trade risks mount",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinas-economy-limps-towards-year-end-as-trade-risks-mount",
+      "source": "Straits Times",
+      "published": "2026-12-15T03:15:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Australians will soon have access to home testing kits for cervical cancer",
+      "url": "https://www.abc.net.au/news/2026-12-15/cervical-cancer-home-screening-option/107500974",
+      "source": "ABC Australia",
+      "published": "2026-12-15T03:10:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Earthquake kills 62 and injures over 140 people in China’s freezing northwest",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
+      "source": "Japan Times",
+      "published": "2026-12-15T03:10:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump gives Xi VIP treatment on opening day of divided G20: our takeaways",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3378089/trump-gives-xi-vip-treatment-opening-day-divided-g20-our-takeaways",
+      "source": "SCMP",
+      "published": "2026-12-15T03:08:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Europeans to allocate first funds for own space programme",
+      "url": "https://www.channelnewsasia.com/world/europeans-allocate-first-funds-own-space-programme-6716576",
+      "source": "CNA",
+      "published": "2026-12-15T03:06:29+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
+      "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
+      "source": "France24",
+      "published": "2026-12-15T03:05:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Sailor probably died days after video message to son, coroner finds",
+      "url": "https://www.abc.net.au/news/2026-12-15/coroner-report-missing-person-peter-baggenstos/107501166",
+      "source": "ABC Australia",
+      "published": "2026-12-15T03:05:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine-Russia war latest: Burnham defends ‘firm line’ towards Putin after Johnson criticism of G20 speech",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html",
+      "source": "The Independent",
+      "published": "2026-12-15T03:05:10+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Narita Airport operator files for forcible land acquisition for runway",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/japan/narita-runway-land-acquisition/",
+      "source": "Japan Times",
+      "published": "2026-12-15T03:05:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1092,26 +978,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3712.6,
+        "price": 3716.5,
         "currency": "USD",
-        "change": 23.0,
-        "change_percent": 0.62,
+        "change": 26.9,
+        "change_percent": 0.73,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.53,
+        "price": 42.57,
         "currency": "USD",
-        "change": 0.42,
-        "change_percent": 0.99,
+        "change": 0.45,
+        "change_percent": 1.07,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 84.74,
+        "price": 84.51,
         "currency": "USD",
-        "change": -0.04,
-        "change_percent": -0.05,
+        "change": -0.27,
+        "change_percent": -0.32,
         "name": "Brent Crude"
       },
       {
@@ -1119,7 +1005,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.08,
+        "change_percent": -0.04,
         "name": "EUR/USD"
       },
       {
@@ -1127,7 +1013,7 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.1,
+        "change_percent": -0.05,
         "name": "GBP/USD"
       },
       {
@@ -1140,10 +1026,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 45162.2,
+        "price": 45197.79,
         "currency": "USD",
-        "change": -535.05,
-        "change_percent": -1.17,
+        "change": -499.46,
+        "change_percent": -1.09,
         "name": "Bitcoin"
       }
     ],
@@ -1314,22 +1200,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+          "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+          "published": "2026-12-15T03:20:46+00:00",
+          "snippet": "Russian president’s hardline comments condemned by European leaders"
+        },
+        {
+          "title": "The defence show open to the US, North Korea and Iran",
+          "url": "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1",
+          "published": "2026-12-15T03:06:19+00:00",
+          "snippet": "Event in Vietnam underscores ruling Communist Party’s deft balancing act as global geopolitical rivalries intensify"
+        },
+        {
           "title": "Sajjan Jindal’s big bet on cars",
           "url": "https://www.ft.com/content/839bc893-fff3-4b97-9483-04cfc49af1f0?syn-25a6b1a6=1",
           "published": "2026-12-15T01:30:07+00:00",
           "snippet": "Also, are retail investors quitting equities?"
-        },
-        {
-          "title": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
-          "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
-          "published": "2026-12-15T01:03:07+00:00",
-          "snippet": "Russian president’s hardline comments condemned by European leaders"
-        },
-        {
-          "title": "UK government must start ‘afresh’ on social care, says Louise Casey",
-          "url": "https://www.ft.com/content/d579b8ed-77db-4843-a1ef-f46a816d35c5?syn-25a6b1a6=1",
-          "published": "2026-12-15T00:01:07+00:00",
-          "snippet": "Interim report prepares the case for potentially costly recommendations on reform due next year"
         }
       ]
     },
@@ -1448,7 +1334,7 @@
         "title": "apfmt: A Pretty Expressive Rust formatter",
         "url": "https://spirali.github.io/blog/apfmt/",
         "comments_url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
-        "score": 1,
+        "score": 0,
         "source": "Lobste.rs",
         "published": "2026-12-15T02:49:59.857000+00:00"
       },
@@ -1461,16 +1347,23 @@
         "published": "2026-12-15T02:29:31.564000+00:00"
       },
       {
+        "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+        "url": "https://taggart-tech.com/edge/",
+        "score": 26,
+        "source": "Hacker News",
+        "published": "2026-12-15T01:44:10+00:00"
+      },
+      {
         "title": "Haiku Activity and Contract Report, November 2026",
         "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-        "score": 18,
+        "score": 28,
         "source": "Hacker News",
         "published": "2026-12-15T01:41:33+00:00"
       },
       {
         "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
         "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-        "score": 180,
+        "score": 224,
         "source": "Hacker News",
         "published": "2026-12-15T00:41:50+00:00"
       },
@@ -1494,21 +1387,21 @@
         "title": "Kill Your Darlings: Your Network Edge Needs to Go",
         "url": "https://taggart-tech.com/edge/",
         "comments_url": "https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-14T22:52:24.861000+00:00"
       },
       {
         "title": "Unauthorized access to the information system of France's Ministry of Finance",
         "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-        "score": 143,
+        "score": 150,
         "source": "Hacker News",
         "published": "2026-12-14T21:12:33+00:00"
       },
       {
         "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
         "url": "https://github.com/ds-kimi/keytremor",
-        "score": 205,
+        "score": 216,
         "source": "Hacker News",
         "published": "2026-12-14T20:43:21+00:00"
       },
@@ -1516,7 +1409,7 @@
         "title": "RFD 801 Technical Review at Oxide",
         "url": "https://rfd.shared.oxide.computer/rfd/0801",
         "comments_url": "https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide",
-        "score": 19,
+        "score": 20,
         "source": "Lobste.rs",
         "published": "2026-12-14T20:18:12.796000+00:00"
       },
@@ -1531,23 +1424,16 @@
       {
         "title": "Technical Review at Oxide",
         "url": "https://rfd.shared.oxide.computer/rfd/0801",
-        "score": 214,
+        "score": 234,
         "source": "Hacker News",
         "published": "2026-12-14T19:25:33+00:00"
       },
       {
         "title": "I got hacked and now treat local security with more care",
         "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-        "score": 194,
+        "score": 204,
         "source": "Hacker News",
         "published": "2026-12-14T19:14:50+00:00"
-      },
-      {
-        "title": "Skydive",
-        "url": "https://openai.com/index/meet-skydive/",
-        "score": 1121,
-        "source": "Hacker News",
-        "published": "2026-12-14T19:02:44+00:00"
       }
     ],
     "reddit": [

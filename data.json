@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-15T02:01:06.077590+00:00",
+  "last_updated": "2026-12-15T02:31:00.958943+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 336
+      "ms": 279
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 203
+      "ms": 293
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 182
+      "ms": 55
     },
     "BBC News": {
       "ok": true,
       "count": 27,
       "error": null,
-      "ms": 108
+      "ms": 61
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 334
+      "ms": 130
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 368
+      "ms": 92
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 552
+      "ms": 45
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 393
+      "ms": 389
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 114
+      "ms": 96
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 163
+      "ms": 86
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 883
+      "ms": 336
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 201
+      "ms": 217
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 354
+      "ms": 68
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 147
+      "ms": 121
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 170
+      "ms": 89
     },
     "RNZ": {
       "ok": true,
       "count": 48,
       "error": null,
-      "ms": 322
+      "ms": 215
     },
     "SCMP": {
-      "ok": true,
-      "count": 50,
-      "error": null,
-      "ms": 596
+      "ok": false,
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed/",
+      "ms": 3868
     },
     "Semafor": {
       "ok": true,
       "count": 222,
       "error": null,
-      "ms": 453
+      "ms": 393
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 601
+      "ms": 315
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 316
+      "ms": 323
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3183
+      "ms": 3057
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 237
+      "ms": 283
     },
     "The Independent": {
       "ok": true,
       "count": 62,
       "error": null,
-      "ms": 507
+      "ms": 328
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 213
+      "ms": 180
     }
   },
   "breaking": [
@@ -177,50 +177,6 @@
       "consensus": 5.0
     },
     {
-      "title": "Judge tosses DOJ leak case against ex-FBI chief James Comey",
-      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/",
-      "source": "Japan Times",
-      "published": "2026-12-15T01:11:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
-          "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
-          "published": "2026-12-14T23:33:57+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378069/us-judge-dismisses-justice-departments-latest-prosecution-ex-fbi-chief-james-comey",
-          "title": "US judge dismisses Justice Department’s latest prosecution of ex-FBI chief James Comey",
-          "published": "2026-12-14T21:04:50+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "North Korea blames US, South Korea, Japan for nuclear posture reset",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset",
-      "source": "SCMP",
-      "published": "2026-12-15T00:56:56+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
-          "title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-          "published": "2026-12-15T00:30:51+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target",
-          "title": "North Korea to revise nuclear buildup plans, names Japan as target",
-          "published": "2026-12-14T22:22:27+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "European leaders confront Putin over Ukraine war at G20 summit",
       "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
       "source": "France24",
@@ -243,10 +199,58 @@
       "consensus": 3.5
     },
     {
-      "title": "G20 summit LIVE: India and U.S. issue joint statement on trade deal",
-      "url": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece",
+      "title": "A year on, Australia remembers victims of Bondi Beach shooting",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/australia-bondi-shooting-antisemitism/",
+      "source": "Japan Times",
+      "published": "2026-12-15T02:16:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/14/crowds-fall-silent-on-australias-bondi-beach-to-remember-mass-shooting-one-year-on",
+          "title": "Crowds fall silent on Australia's Bondi Beach to remember mass shooting one year on",
+          "published": "2026-12-14T08:35:35+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Mexican influencer shot dead during livestream",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T01:32:11+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/mexico-social-media-influencer-dead-facebook-livestream-b3102654.html",
+          "title": "Mexican social media influencer shot dead during Facebook livestream",
+          "published": "2026-12-14T21:32:58+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Judge tosses DOJ leak case against ex-FBI chief James Comey",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/",
+      "source": "Japan Times",
+      "published": "2026-12-15T01:11:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
+          "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+          "published": "2026-12-14T23:33:57+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "India, U.S. announce ‘substantial conclusion in the negotiations for an interim trade deal’",
+      "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
       "source": "The Hindu",
-      "published": "2026-12-15T00:59:25+00:00",
+      "published": "2026-12-15T00:51:36+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -259,35 +263,26 @@
       "consensus": 2.5
     },
     {
-      "title": "Deliberate or accidental? Serbian officials probe devastating munitions factory blasts",
-      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/",
-      "source": "Japan Times",
-      "published": "2026-12-15T01:30:00+00:00",
+      "title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+      "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+      "source": "France24",
+      "published": "2026-12-15T00:30:51+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/serbia-blast-investigation-factory-killed-14-6715626",
-          "title": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
-          "published": "2026-12-14T16:16:00+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target",
+          "title": "North Korea says US, South Korea, Japan threats prompt nuclear posture reset",
+          "published": "2026-12-14T22:22:27+00:00"
         }
       ],
-      "consensus": 2.0
+      "consensus": 2.5
     },
     {
-      "title": "China law firm claims lawyer died of exhaustion after months of AI-fuelled client harassment",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378049/china-law-firm-claims-lawyer-died-exhaustion-after-months-ai-fuelled-client-harassment",
-      "source": "SCMP",
-      "published": "2026-12-15T02:00:17+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Breaking: Child seriously injured at Wollongong childcare centre",
-      "url": "https://www.abc.net.au/news/2026-12-15/child-seriously-injured-at-wollongong-child-care/107501616",
-      "source": "ABC Australia",
-      "published": "2026-12-15T01:54:03+00:00",
+      "title": "G20 summit LIVE: Agreement with U.S. will be a game changer in India’s journey to Viksit Bharat, says Goyal",
+      "url": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece",
+      "source": "The Hindu",
+      "published": "2026-12-15T02:25:20+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -345,28 +340,6 @@
       "consensus": 4.0
     },
     {
-      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-14T22:25:15+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378060/teen-pleads-not-guilty-murder-new-york-subway-beating-chinese-chef-jacky-liang",
-          "title": "Teen pleads not guilty to murder in New York subway beating of Chinese chef Jacky Liang",
-          "published": "2026-12-14T18:00:48+00:00"
-        },
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/usa/2026-12-14/fear-spreads-in-the-new-york-subway-after-the-brutal-beating-of-a-chinese-chef.html",
-          "title": "Fear spreads in the New York subway after the brutal beating of a Chinese chef",
-          "published": "2026-12-14T13:11:13+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Peru declares national health emergency as El Nino heatwave fuels dengue outbreak",
       "url": "https://www.independent.co.uk/news/world/americas/peru-dengue-el-nino-heatwave-national-emergency-b3102598.html",
       "source": "The Independent",
@@ -384,28 +357,6 @@
           "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage",
           "title": "Ecuador declares 90-day national emergency over El Niño-related storm damage",
           "published": "2026-12-14T06:08:46+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "US Supreme Court upholds requirement to display the Ten Commandments in public schools",
-      "url": "https://english.elpais.com/usa/2026-12-14/us-supreme-court-upholds-requirement-to-display-the-ten-commandments-in-public-schools.html",
-      "source": "El País",
-      "published": "2026-12-14T18:45:01+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378058/us-supreme-court-leaves-texas-and-louisiana-ten-commandments-school-display-laws-intact",
-          "title": "US Supreme Court leaves Texas and Louisiana Ten Commandments school display laws intact",
-          "published": "2026-12-14T17:22:10+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/scotus-ten-commandments-classroom-texas-louisiana-b3102470.html",
-          "title": "Supreme Court allows Ten Commandments to be displayed in public schools",
-          "published": "2026-12-14T15:59:18+00:00"
         }
       ],
       "consensus": 3.5
@@ -433,28 +384,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Nigeria ranked second deadliest conflict-hit country in 2026: report",
-      "url": "http://www.africanews.com/2026/12/14/nigeria-ranked-second-deadliest-conflict-hit-country-in-2026-report/",
-      "source": "Africanews",
-      "published": "2026-12-14T15:32:13+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/africa/article/3378029/nigeria-becomes-deadliest-conflict-hit-country-after-ukraine",
-          "title": "Nigeria becomes deadliest conflict-hit country after Ukraine",
-          "published": "2026-12-14T11:01:02+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
-          "title": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
-          "published": "2026-12-14T10:27:39+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
       "title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
       "url": "http://www.africanews.com/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit/",
       "source": "Africanews",
@@ -477,54 +406,6 @@
       "consensus": 3.0
     },
     {
-      "title": "17-year-old suspect in Jacky Liang’s subway killing to be tried as an adult, judge rules",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-naizaya-gaddist-court-subway-killing-b3102522.html",
-      "source": "The Independent",
-      "published": "2026-12-14T21:46:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/jacky-liang-murder-acccused-plead-not-guilty-new-york-6715886",
-          "title": "Judge rules that 17-year-old charged in Brooklyn subway killing should be tried in adult court",
-          "published": "2026-12-14T19:12:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Social media influencer shot dead during live stream in Mexico",
-      "url": "https://www.scmp.com/news/world/americas/article/3378070/social-media-influencer-shot-dead-during-live-stream-mexico",
-      "source": "SCMP",
-      "published": "2026-12-14T21:45:30+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/mexico-social-media-influencer-dead-facebook-livestream-b3102654.html",
-          "title": "Mexican social media influencer shot dead during Facebook livestream",
-          "published": "2026-12-14T21:32:58+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Amazon chief Raoni Metuktire, fierce defender of indigenous lands, dies at 94",
-      "url": "https://www.scmp.com/news/world/americas/article/3378063/amazon-chief-raoni-metuktire-fierce-defender-indigenous-lands-dies-94",
-      "source": "SCMP",
-      "published": "2026-12-14T19:33:25+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
-          "title": "🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
-          "published": "2026-12-14T18:28:26+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
       "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
       "source": "Al Jazeera",
@@ -536,22 +417,6 @@
           "url": "https://www.channelnewsasia.com/world/meta-facebook-instagram-whatsapp-service-outage-6714266",
           "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
           "published": "2026-12-14T04:59:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Russia announces 3 holiday ceasefires in Ukraine, warns it will respond if Kyiv fights on",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378061/russia-announces-3-holiday-ceasefires-ukraine-warns-it-will-respond-if-kyiv-fights",
-      "source": "SCMP",
-      "published": "2026-12-14T18:34:30+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
-          "title": "Russia confirms three holiday ceasefires in Ukraine",
-          "published": "2026-12-14T15:12:51+00:00"
         }
       ],
       "consensus": 2.5
@@ -653,22 +518,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Pope Leo XIV announces seven new cardinals, including two from Africa",
-      "url": "http://www.africanews.com/2026/12/14/pope-leo-xiv-announces-seven-new-cardinals-including-two-from-africa/",
-      "source": "Africanews",
-      "published": "2026-12-14T14:03:50+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article71810970.ece",
-          "title": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church",
-          "published": "2026-12-13T14:35:23+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
       "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
       "source": "NPR World",
@@ -680,22 +529,6 @@
           "url": "https://www.channelnewsasia.com/world/israel-hamas-attack-oct-7-inquiry-eisenkot-netanyahu-6715096",
           "title": "New Israel government approves state inquiry into Oct 7 failures",
           "published": "2026-12-14T12:33:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump urges respect for Putin as UK vows to 'call out' Russia at G20",
-      "url": "http://www.africanews.com/2026/12/14/trump-urges-respect-for-putin-as-uk-vows-to-call-out-russia-at-g20/",
-      "source": "Africanews",
-      "published": "2026-12-14T11:15:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-president-donald-trump-urges-respect-for-vladimir-putin-as-uk-vows-to-call-out-russia-at-g20/article71812611.ece",
-          "title": "U.S. President Donald Trump urges respect for Vladimir Putin as U.K. vows to ‘call out’ Russia at G20",
-          "published": "2026-12-14T01:04:02+00:00"
         }
       ],
       "consensus": 2.5
@@ -797,20 +630,20 @@
       "consensus": 2.5
     },
     {
-      "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
-      "url": "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece",
-      "source": "The Hindu",
-      "published": "2026-12-13T12:45:47+00:00",
+      "title": "Deliberate or accidental? Serbian officials probe devastating munitions factory blasts",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/serbia-probe-munitions-factory-blast/",
+      "source": "Japan Times",
+      "published": "2026-12-15T01:30:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
-          "title": "Rallies for and against Israel's new government sweep Tel Aviv",
-          "published": "2026-12-13T08:07:57+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/serbia-blast-investigation-factory-killed-14-6715626",
+          "title": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast",
+          "published": "2026-12-14T16:16:00+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 2.0
     },
     {
       "title": "UK 'almost certain' Russia responsible for cyberattack, Burnham says",
@@ -861,6 +694,38 @@
       "consensus": 2.0
     },
     {
+      "title": "US Supreme Court upholds requirement to display the Ten Commandments in public schools",
+      "url": "https://english.elpais.com/usa/2026-12-14/us-supreme-court-upholds-requirement-to-display-the-ten-commandments-in-public-schools.html",
+      "source": "El País",
+      "published": "2026-12-14T18:45:01+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/scotus-ten-commandments-classroom-texas-louisiana-b3102470.html",
+          "title": "Supreme Court allows Ten Commandments to be displayed in public schools",
+          "published": "2026-12-14T15:59:18+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-14T16:23:19+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+          "title": "Russia confirms three holiday ceasefires in Ukraine",
+          "published": "2026-12-14T15:12:51+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "China's Xi says EU's trade diversification push should not mean excluding China",
       "url": "https://www.thehindu.com/news/international/chinas-xi-says-eus-trade-diversification-push-should-not-mean-excluding-china/article71815132.ece",
       "source": "The Hindu",
@@ -888,22 +753,6 @@
           "url": "https://www.euronews.com/2026/12/14/israels-government-backs-state-inquiry-into-october-7-security-failures",
           "title": "Israel's government backs state inquiry into 7 October 2023 security failures",
           "published": "2026-12-14T10:56:58+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Australia remembers Bondi attack, promises to curb antisemitism",
-      "url": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
-      "source": "SCMP",
-      "published": "2026-12-14T12:14:48+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/australia-vows-to-stamp-out-anti-semitism-one-year-after-bondi-shootings",
-          "title": "Australia remembers Bondi shooting, vows to curb anti-Semitism",
-          "published": "2026-12-13T18:16:57+00:00"
         }
       ],
       "consensus": 2.0
@@ -987,6 +836,106 @@
         }
       ],
       "consensus": 1.5
+    },
+    {
+      "title": "Nigeria ranked second deadliest conflict-hit country in 2026: report",
+      "url": "http://www.africanews.com/2026/12/14/nigeria-ranked-second-deadliest-conflict-hit-country-in-2026-report/",
+      "source": "Africanews",
+      "published": "2026-12-14T15:32:13+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
+          "title": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
+          "published": "2026-12-14T10:27:39+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
+      "url": "http://www.africanews.com/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric/",
+      "source": "Africanews",
+      "published": "2026-12-14T13:11:42+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/14/serbia-scenes-of-devastation-as-residents-return-to-blast-hit-baric",
+          "title": "Serbia: Scenes of devastation as residents return to blast-hit Barič",
+          "published": "2026-12-14T13:11:36+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
+      "url": "http://www.africanews.com/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia/",
+      "source": "Africanews",
+      "published": "2026-12-14T12:01:08+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/14/us-20000-teddy-bears-symbolise-ukrainian-children-taken-by-russia",
+          "title": "US: 20,000 teddy bears symbolise Ukrainian children taken by Russia",
+          "published": "2026-12-14T12:01:00+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Denmark: Floating lights and choirs celebrate Saint Lucia Day",
+      "url": "http://www.africanews.com/2026/12/14/denmark-floating-lights-and-choirs-celebrate-saint-lucia-day/",
+      "source": "Africanews",
+      "published": "2026-12-14T10:27:26+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/14/denmark-floating-lights-and-choirs-celebrate-saint-lucia-day",
+          "title": "Denmark: Floating lights and choirs celebrate Saint Lucia Day",
+          "published": "2026-12-14T10:27:20+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Trump’s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
+      "url": "https://www.thehindu.com/business/Industry/trumps-media-firm-shifts-focus-again-this-time-to-nuclear-fusion-after-huge-drop-in-stock/article71816370.ece",
+      "source": "The Hindu",
+      "published": "2026-12-15T02:24:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Entire police force in rural US town resigns after 70yo tasered three times",
+      "url": "https://www.abc.net.au/news/2026-12-15/howe-oklahoma-police-force-resigns/107501076",
+      "source": "ABC Australia",
+      "published": "2026-12-15T02:15:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Man nabbed after allegedly staying with woman’s corpse in Pattaya condo for over two weeks",
+      "url": "https://www.straitstimes.com/asia/se-asia/man-nabbed-after-allegedly-staying-with-womans-corpse-in-pattaya-condo-for-over-two-weeks",
+      "source": "Straits Times",
+      "published": "2026-12-15T02:15:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Vietnam says trade talks with U.S. concluded, joint statement signed",
+      "url": "https://www.thehindu.com/news/international/vietnam-says-trade-talks-with-us-concluded-joint-statement-signed/article71816371.ece",
+      "source": "The Hindu",
+      "published": "2026-12-15T02:14:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "tickers": [
@@ -1059,10 +1008,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 58189.04,
+        "price": 58077.46,
         "currency": "JPY",
-        "change": -494.52,
-        "change_percent": -0.84,
+        "change": -606.1,
+        "change_percent": -1.03,
         "name": "Nikkei 225"
       },
       {
@@ -1085,26 +1034,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3695.4,
+        "price": 3693.8,
         "currency": "USD",
-        "change": 5.8,
-        "change_percent": 0.16,
+        "change": 4.2,
+        "change_percent": 0.11,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.19,
+        "price": 42.09,
         "currency": "USD",
-        "change": 0.07,
-        "change_percent": 0.17,
+        "change": -0.03,
+        "change_percent": -0.08,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 84.83,
+        "price": 84.52,
         "currency": "USD",
-        "change": 0.05,
-        "change_percent": 0.06,
+        "change": -0.26,
+        "change_percent": -0.31,
         "name": "Brent Crude"
       },
       {
@@ -1120,23 +1069,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.07,
+        "change_percent": -0.06,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.78,
+        "price": 161.83,
         "currency": "JPY",
-        "change": 0.06,
-        "change_percent": 0.04,
+        "change": 0.11,
+        "change_percent": 0.07,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45562.59,
+        "price": 45623.73,
         "currency": "USD",
-        "change": -134.66,
-        "change_percent": -0.29,
+        "change": -73.52,
+        "change_percent": -0.16,
         "name": "Bitcoin"
       }
     ],
@@ -1430,24 +1379,39 @@
   "web": {
     "tech": [
       {
-        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-        "score": 77,
-        "source": "Hacker News",
-        "published": "2026-12-15T00:41:50+00:00"
+        "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+        "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+        "comments_url": "https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-15T02:29:31.564000+00:00"
       },
       {
-        "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-        "score": 37,
+        "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+        "url": "https://taggart-tech.com/edge/",
+        "score": 12,
         "source": "Hacker News",
-        "published": "2026-12-15T00:05:28+00:00"
+        "published": "2026-12-15T01:44:10+00:00"
+      },
+      {
+        "title": "Haiku Activity and Contract Report, November 2026",
+        "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+        "score": 9,
+        "source": "Hacker News",
+        "published": "2026-12-15T01:41:33+00:00"
+      },
+      {
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "score": 125,
+        "source": "Hacker News",
+        "published": "2026-12-15T00:41:50+00:00"
       },
       {
         "title": "Haiku Activity & Contract Report, November 2026",
         "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
         "comments_url": "https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november",
-        "score": 7,
+        "score": 10,
         "source": "Lobste.rs",
         "published": "2026-12-14T23:59:53.362000+00:00"
       },
@@ -1463,21 +1427,21 @@
         "title": "Kill Your Darlings: Your Network Edge Needs to Go",
         "url": "https://taggart-tech.com/edge/",
         "comments_url": "https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-14T22:52:24.861000+00:00"
       },
       {
         "title": "Unauthorized access to the information system of France's Ministry of Finance",
         "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-        "score": 129,
+        "score": 135,
         "source": "Hacker News",
         "published": "2026-12-14T21:12:33+00:00"
       },
       {
         "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
         "url": "https://github.com/ds-kimi/keytremor",
-        "score": 181,
+        "score": 192,
         "source": "Hacker News",
         "published": "2026-12-14T20:43:21+00:00"
       },
@@ -1485,7 +1449,7 @@
         "title": "RFD 801 Technical Review at Oxide",
         "url": "https://rfd.shared.oxide.computer/rfd/0801",
         "comments_url": "https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide",
-        "score": 16,
+        "score": 18,
         "source": "Lobste.rs",
         "published": "2026-12-14T20:18:12.796000+00:00"
       },
@@ -1493,28 +1457,28 @@
         "title": "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
         "url": "https://emacsconf.org/2026/talks/canvas/",
         "comments_url": "https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs",
-        "score": 10,
+        "score": 11,
         "source": "Lobste.rs",
         "published": "2026-12-14T19:51:49.314000+00:00"
       },
       {
         "title": "Technical Review at Oxide",
         "url": "https://rfd.shared.oxide.computer/rfd/0801",
-        "score": 184,
+        "score": 199,
         "source": "Hacker News",
         "published": "2026-12-14T19:25:33+00:00"
       },
       {
         "title": "I got hacked and now treat local security with more care",
         "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-        "score": 171,
+        "score": 182,
         "source": "Hacker News",
         "published": "2026-12-14T19:14:50+00:00"
       },
       {
         "title": "Skydive",
         "url": "https://openai.com/index/meet-skydive/",
-        "score": 1063,
+        "score": 1098,
         "source": "Hacker News",
         "published": "2026-12-14T19:02:44+00:00"
       },
@@ -1522,23 +1486,9 @@
         "title": "UTF-8 vs. ASCII validation in Rust",
         "url": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
         "comments_url": "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust",
-        "score": 8,
+        "score": 9,
         "source": "Lobste.rs",
         "published": "2026-12-14T18:37:49.762000+00:00"
-      },
-      {
-        "title": "Permission received from Arm to keep running this site",
-        "url": "https://arm.jonpalmisc.com/?date=20261214",
-        "score": 696,
-        "source": "Hacker News",
-        "published": "2026-12-14T18:28:49+00:00"
-      },
-      {
-        "title": "No home",
-        "url": "https://ethanmarcotte.com/wrote/no-home/",
-        "score": 326,
-        "source": "Hacker News",
-        "published": "2026-12-14T18:15:13+00:00"
       }
     ],
     "reddit": [

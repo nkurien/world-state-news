@@ -1,153 +1,181 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-15T15:30:56.470699+00:00",
+  "last_updated": "2026-12-15T16:01:08.678915+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 356
+      "ms": 604
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 210
+      "ms": 526
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 286
+      "ms": 222
     },
     "BBC News": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 232
+      "ms": 260
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 385
+      "ms": 157
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 309
+      "ms": 213
     },
     "Deutsche Welle": {
       "ok": true,
-      "count": 13,
+      "count": 12,
       "error": null,
-      "ms": 1795
+      "ms": 441
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 284
+      "ms": 219
     },
     "Euronews": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 279
+      "ms": 117
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 400
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+      "ms": 3160
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 377
+      "ms": 526
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 281
+      "ms": 406
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 149
+      "ms": 356
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 113
+      "ms": 330
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 258
+      "ms": 235
     },
     "RNZ": {
       "ok": true,
-      "count": 45,
+      "count": 47,
       "error": null,
-      "ms": 318
+      "ms": 261
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 1395
+      "ms": 816
     },
     "Semafor": {
       "ok": true,
       "count": 243,
       "error": null,
-      "ms": 428
+      "ms": 950
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 635
+      "ms": 532
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 246
+      "ms": 276
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3194
+      "ms": 3090
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 169
+      "ms": 313
     },
     "The Independent": {
       "ok": true,
-      "count": 72,
+      "count": 74,
       "error": null,
-      "ms": 340
+      "ms": 162
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 241
+      "ms": 373
     }
   },
   "breaking": [
+    {
+      "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T13:59:00+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/international/2026-12-15/chief-raoni-metuktire-the-voice-of-the-amazon-and-a-historic-leader-of-the-indigenous-cause-has-died.html",
+          "title": "Chief Raoni Metuktire, the voice of the Amazon and a historic leader of the Indigenous cause, dies at 94",
+          "published": "2026-12-15T09:51:16+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "published": "2026-12-15T04:14:31+00:00"
+        },
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+          "published": "2026-12-14T19:04:49+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
     {
       "title": "'A few of them I don't respect even in the slightest,' Trump says of G20 leaders",
       "url": "https://www.euronews.com/2026/12/15/a-few-of-them-i-dont-respect-even-in-the-slightest-trump-says-of-g20-leaders",
@@ -177,45 +205,17 @@
       "consensus": 4.5
     },
     {
-      "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T13:59:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-          "published": "2026-12-15T04:14:31+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-          "published": "2026-12-14T19:04:49+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
       "title": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
       "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
       "source": "Euronews",
       "published": "2026-12-15T15:00:23+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
         {
           "source": "RFI English",
           "url": "https://www.rfi.fr/en/international/20261215-icc-urges-eu-to-act-now-to-protect-it-against-us-sanctions",
           "title": "ICC urges EU to act 'now' to protect it against US sanctions",
           "published": "2026-12-15T12:49:54+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
-          "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
-          "published": "2026-12-15T12:49:28+00:00"
         },
         {
           "source": "CNA",
@@ -271,18 +271,12 @@
       "consensus": 3.5
     },
     {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-15T15:28:02+00:00",
-      "score": 3,
+      "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's invasion",
+      "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+      "source": "ABC Australia",
+      "published": "2026-12-15T15:40:31+00:00",
+      "score": 2,
       "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
-          "title": "Russia and Ukraine begin largest prisoner swap of war",
-          "published": "2026-12-15T14:38:06+00:00"
-        },
         {
           "source": "The Moscow Times",
           "url": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524",
@@ -290,7 +284,7 @@
           "published": "2026-12-15T08:37:37+00:00"
         }
       ],
-      "consensus": 3.0
+      "consensus": 2.5
     },
     {
       "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
@@ -309,45 +303,23 @@
       "consensus": 2.5
     },
     {
-      "title": "G20 summit live: Trump–Xi talks among Day 2 highlights",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T13:57:49+00:00",
+      "title": "Perú declares national emergency over dengue outbreak",
+      "url": "https://www.semafor.com/article/12/15/2026/per-declares-national-emergency-over-dengue-outbreak",
+      "source": "Semafor",
+      "published": "2026-12-15T13:44:14+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
-          "title": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
-          "published": "2026-12-15T08:57:31+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/peru-dengue-el-nino-heatwave-national-emergency-b3102598.html",
+          "title": "Peru declares national health emergency as El Nino heatwave fuels dengue outbreak",
+          "published": "2026-12-14T18:52:51+00:00"
         }
       ],
       "consensus": 2.5
     }
   ],
   "world": [
-    {
-      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
-      "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T12:18:24+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
-          "title": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
-          "published": "2026-12-15T04:26:12+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
-          "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-          "published": "2026-12-14T20:14:38+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
     {
       "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
       "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
@@ -393,22 +365,6 @@
       "consensus": 3.0
     },
     {
-      "title": "Perú declares national emergency over dengue outbreak",
-      "url": "https://www.semafor.com/article/12/15/2026/per-declares-national-emergency-over-dengue-outbreak",
-      "source": "Semafor",
-      "published": "2026-12-15T13:44:14+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/peru-dengue-el-nino-heatwave-national-emergency-b3102598.html",
-          "title": "Peru declares national health emergency as El Nino heatwave fuels dengue outbreak",
-          "published": "2026-12-14T18:52:51+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "French troops return to Chad two years after breaking military ties",
       "url": "https://www.semafor.com/article/12/15/2026/french-troops-return-to-chad-two-years-after-breaking-military-ties",
       "source": "Semafor",
@@ -441,6 +397,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+      "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T12:18:24+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
+          "title": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
+          "published": "2026-12-15T04:26:12+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
       "source": "Al Jazeera",
@@ -452,22 +424,6 @@
           "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
           "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
           "published": "2026-12-14T12:02:02+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
-      "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T10:53:25+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/at-least-50-remain-trapped-in-indian-coal-mine-after-sunday-explosion",
-          "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
-          "published": "2026-12-15T03:40:36+00:00"
         }
       ],
       "consensus": 2.5
@@ -505,22 +461,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
-      "url": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
-      "source": "France24",
-      "published": "2026-12-15T09:46:52+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
-          "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
-          "published": "2026-12-14T18:11:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Delcy Rodríguez announces pardon for over 1,000 people ‘linked to the political conflict’ in Venezuela",
       "url": "https://english.elpais.com/international/2026-12-15/delcy-rodriguez-announces-pardon-for-over-1000-people-linked-to-the-political-conflict-in-venezuela.html",
       "source": "El País",
@@ -537,22 +477,6 @@
       "consensus": 2.5
     },
     {
-      "title": "North Korea to revise nuclear buildup plans, citing Japan as key target",
-      "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/",
-      "source": "Japan Times",
-      "published": "2026-12-15T07:02:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
-          "title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-          "published": "2026-12-15T00:30:51+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Putin tells G20 the war in Ukraine is 'not an illegal invasion'",
       "url": "https://en.mercopress.com/2026/12/14/putin-tells-g20-the-war-in-ukraine-is-not-an-illegal-invasion?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
       "source": "MercoPress",
@@ -564,6 +488,22 @@
           "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020?cmp=rss",
           "title": "Putin tells G20 his war against Ukraine is not an invasion",
           "published": "2026-12-14T19:12:28+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
+      "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-14T18:11:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Serbian prosecutors probe deadly blast at explosives factory",
+          "published": "2026-12-13T19:29:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -631,22 +571,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Xi and Trump take centre stage on final day of G20 Miami summit",
-      "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
-      "source": "SCMP",
-      "published": "2026-12-15T14:50:51+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
-          "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
-          "published": "2026-12-15T07:08:20+00:00"
-        }
-      ],
-      "consensus": 2.0
     },
     {
       "title": "Cathay Pacific launches first direct boarding from new lounge at New York’s JFK airport",
@@ -729,22 +653,6 @@
       "consensus": 2.0
     },
     {
-      "title": "'How many more soldiers?': Merz confronts Lavrov over Ukraine war at G20 summit",
-      "url": "https://www.euronews.com/2026/12/15/how-many-more-soldiers-merz-confronts-lavrov-over-ukraine-war-at-g20-summit",
-      "source": "Euronews",
-      "published": "2026-12-15T05:13:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
-          "title": "European leaders confront Putin over Ukraine war at G20 summit",
-          "published": "2026-12-15T00:55:58+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Trump, Vietnamese President Lam sign trade document at G20 summit",
       "url": "https://www.straitstimes.com/asia/trump-vietnamese-president-lam-sign-trade-document-at-g20-summit",
       "source": "Straits Times",
@@ -772,22 +680,6 @@
           "url": "https://www.cbc.ca/news/world/u-k-burnham-russia-energy-cyberattack-9.7460350?cmp=rss",
           "title": "U.K. 'almost certain' Russia behind energy cyberattack, Burnham says",
           "published": "2026-12-14T09:35:53+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
-      "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
-      "source": "France24",
-      "published": "2026-12-14T20:07:37+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/14/putin-defends-ukraine-invasion-as-cause-for-self-determination-in-g20-speech-a812516",
-          "title": "Putin Defends Ukraine Invasion as Cause for ‘Self-Determination’ in G20 Speech",
-          "published": "2026-12-14T08:56:55+00:00"
         }
       ],
       "consensus": 2.0
@@ -873,64 +765,118 @@
       "consensus": 1.5
     },
     {
-      "title": "Trump's tenuous energy détente with China",
-      "url": "https://www.semafor.com/article/12/15/2026/trumps-tenuous-energy-detente-with-china",
-      "source": "Semafor",
-      "published": "2026-12-15T15:29:15+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Many Americans are skipping holiday travel this year due to high costs, poll finds",
-      "url": "https://www.independent.co.uk/news/world/americas/us-holiday-travel-skipping-high-costs-poll-b3103184.html",
+      "title": "Asthma may develop earlier in children than previously thought, experts warn",
+      "url": "https://www.independent.co.uk/news/health/asthma-child-health-study-wisconsin-b3103101.html",
       "source": "The Independent",
-      "published": "2026-12-15T15:22:40+00:00",
+      "published": "2026-12-15T15:56:52+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Toxic gases and 'unbearable' temperatures hamper search for Indian miners",
-      "url": "https://www.abc.net.au/news/2026-12-16/gas-and-heat-hamper-search-for-trapped-indian-mine-workers/107504440",
-      "source": "ABC Australia",
-      "published": "2026-12-15T15:22:25+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
-      "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
-      "source": "The Hindu",
-      "published": "2026-12-15T15:21:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "The man who won’t run: Vincent Bolloré’s tightening grip on French media and the presidential race",
-      "url": "https://www.france24.com/en/france/20261215-the-man-who-won-t-run-vincent-bollor%C3%A9-s-tightening-grip-on-french-media-and-the-presidential-race",
-      "source": "France24",
-      "published": "2026-12-15T15:21:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ghana passes anti-LGBTQ bill for 3rd time in huge blow to human rights",
-      "url": "https://www.independent.co.uk/news/world/africa/ghana-lgbt-rights-bill-prison-b3103163.html",
+      "title": "Locals feast on marine worms ‘like caviar’ during once-a-year mass spawning event",
+      "url": "https://www.independent.co.uk/news/world/americas/palolo-worm-america-samoa-mass-spawning-event-b3103206.html",
       "source": "The Independent",
-      "published": "2026-12-15T15:18:00+00:00",
+      "published": "2026-12-15T15:55:50+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Draft G20 declaration drops US trade push resisted by China, Brazil, developing countries",
-      "url": "https://www.scmp.com/news/us/article/3378219/draft-g20-declaration-drops-us-trade-push-resisted-china-brazil-developing-countries",
-      "source": "SCMP",
-      "published": "2026-12-15T15:15:20+00:00",
+      "title": "Seven found dead in river near Zambia’s border",
+      "url": "https://www.independent.co.uk/news/world/africa/zambia-border-botswana-migrants-deaths-b3103203.html",
+      "source": "The Independent",
+      "published": "2026-12-15T15:55:02+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Polytechnic staff gave business students qualifications they didn't deserve",
+      "url": "https://www.rnz.co.nz/news/education/3224550/polytechnic-staff-gave-business-students-qualifications-they-didn-t-deserve",
+      "source": "RNZ",
+      "published": "2026-12-15T15:45:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Crucial information about proposed LNG terminal kept hidden from public",
+      "url": "https://www.rnz.co.nz/news/environment/3224549/crucial-information-about-proposed-lng-terminal-kept-hidden-from-public",
+      "source": "RNZ",
+      "published": "2026-12-15T15:45:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Agri-tech firm Halter nears $10b value after another big capital raise",
+      "url": "https://www.rnz.co.nz/news/business/3224548/agri-tech-firm-halter-nears-10b-value-after-another-big-capital-raise",
+      "source": "RNZ",
+      "published": "2026-12-15T15:45:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Coroner criticises Health NZ for sending elderly woman back into son's care",
+      "url": "https://www.rnz.co.nz/news/health/3224547/coroner-criticises-health-nz-for-sending-elderly-woman-back-into-son-s-care",
+      "source": "RNZ",
+      "published": "2026-12-15T15:45:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "ACC using ‘Claim Compass’ AI summary tool despite concerns raised by own ethics panel",
+      "url": "https://www.rnz.co.nz/news/political/3224546/acc-using-claim-compass-ai-summary-tool-despite-concerns-raised-by-own-ethics-panel",
+      "source": "RNZ",
+      "published": "2026-12-15T15:45:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Pike River families call for justice ahead of police update",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3224545/pike-river-families-call-for-justice-ahead-of-police-update",
+      "source": "RNZ",
+      "published": "2026-12-15T15:45:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Merz trashes Putin’s G20 appearance as ‘a complete failure’",
+      "url": "https://www.politico.eu/article/germany-friedrich-merz-on-vladimir-putin-g20-appearance-failure/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-15T15:44:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Stolen truck filled with 15 decomposed bodies found abandoned down an alley in LA",
+      "url": "https://www.independent.co.uk/news/world/americas/decomposed-bodies-truck-los-angeles-b3103031.html",
+      "source": "The Independent",
+      "published": "2026-12-15T15:44:36+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump’s friendship with Putin is stopping peace in Ukraine, says UK ambassador",
+      "url": "https://www.independent.co.uk/news/world/europe/trump-putin-uk-ambassador-russia-ukraine-b3103126.html",
+      "source": "The Independent",
+      "published": "2026-12-15T15:42:13+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Bangladesh probes Russian nuclear worker deaths as toll tops 50 since 2018",
+      "url": "https://www.straitstimes.com/asia/bangladesh-probes-russian-nuclear-worker-deaths-as-toll-tops-50-since-2018",
+      "source": "Straits Times",
+      "published": "2026-12-15T15:41:03+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -939,10 +885,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 6963.86,
+      "price": 6944.66,
       "currency": "USD",
-      "change": -20.72,
-      "change_percent": -0.3,
+      "change": -39.92,
+      "change_percent": -0.57,
       "name": "S&P 500"
     },
     {
@@ -955,18 +901,18 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 23346.63,
+      "price": 23280.96,
       "currency": "USD",
-      "change": 37.88,
-      "change_percent": 0.16,
+      "change": -27.79,
+      "change_percent": -0.12,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10627.03,
+      "price": 10609.1,
       "currency": "GBP",
-      "change": -130.68,
-      "change_percent": -1.21,
+      "change": -148.61,
+      "change_percent": -1.38,
       "name": "FTSE 100"
     }
   ],
@@ -974,34 +920,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 6963.86,
+        "price": 6944.66,
         "currency": "USD",
-        "change": -20.72,
-        "change_percent": -0.3,
+        "change": -39.92,
+        "change_percent": -0.57,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10627.03,
+        "price": 10609.1,
         "currency": "GBP",
-        "change": -130.68,
-        "change_percent": -1.21,
+        "change": -148.61,
+        "change_percent": -1.38,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 48135.78,
+        "price": 47998.95,
         "currency": "USD",
-        "change": -363.77,
-        "change_percent": -0.75,
+        "change": -500.6,
+        "change_percent": -1.03,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23346.63,
+        "price": 23280.96,
         "currency": "USD",
-        "change": 37.88,
-        "change_percent": 0.16,
+        "change": -27.79,
+        "change_percent": -0.12,
         "name": "NASDAQ Composite"
       },
       {
@@ -1014,44 +960,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25114.69,
+        "price": 25126.83,
         "currency": "EUR",
-        "change": -243.63,
-        "change_percent": -0.96,
+        "change": -231.49,
+        "change_percent": -0.91,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8119.15,
+        "price": 8117.77,
         "currency": "EUR",
-        "change": -96.93,
-        "change_percent": -1.18,
+        "change": -98.31,
+        "change_percent": -1.2,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3714.2,
+        "price": 3720.9,
         "currency": "USD",
-        "change": 24.6,
-        "change_percent": 0.67,
+        "change": 31.3,
+        "change_percent": 0.85,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.01,
+        "price": 43.13,
         "currency": "USD",
-        "change": 0.89,
-        "change_percent": 2.1,
+        "change": 1.01,
+        "change_percent": 2.4,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 82.29,
+        "price": 81.86,
         "currency": "USD",
-        "change": -1.01,
-        "change_percent": -1.21,
+        "change": -1.44,
+        "change_percent": -1.73,
         "name": "Brent Crude"
       },
       {
@@ -1067,7 +1013,7 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.11,
+        "change_percent": -0.07,
         "name": "GBP/USD"
       },
       {
@@ -1080,60 +1026,60 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 44848.03,
+        "price": 44867.08,
         "currency": "USD",
-        "change": -849.22,
-        "change_percent": -1.86,
+        "change": -830.17,
+        "change_percent": -1.82,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 430.12,
+        "price": 427.8,
         "currency": "USD",
-        "change": 1.93,
-        "change_percent": 0.45,
+        "change": -0.39,
+        "change_percent": -0.09,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 329.29,
+        "price": 328.56,
         "currency": "USD",
-        "change": -3.38,
-        "change_percent": -1.02,
+        "change": -4.11,
+        "change_percent": -1.23,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 121.04,
+        "price": 120.72,
         "currency": "USD",
-        "change": -2.58,
-        "change_percent": -2.09,
+        "change": -2.9,
+        "change_percent": -2.35,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 266.23,
+        "price": 265.36,
         "currency": "USD",
-        "change": -0.36,
-        "change_percent": -0.14,
+        "change": -1.23,
+        "change_percent": -0.46,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 255.24,
+        "price": 254.09,
         "currency": "USD",
-        "change": 1.96,
-        "change_percent": 0.77,
+        "change": 0.81,
+        "change_percent": 0.32,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 370.72,
+        "price": 367.42,
         "currency": "USD",
-        "change": 8.15,
-        "change_percent": 2.25,
+        "change": 4.85,
+        "change_percent": 1.34,
         "name": "Tesla"
       },
       {
@@ -1377,9 +1323,16 @@
   "web": {
     "tech": [
       {
+        "title": "Ask HN: How do I stop getting dumber",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "score": 13,
+        "source": "Hacker News",
+        "published": "2026-12-15T15:26:14+00:00"
+      },
+      {
         "title": "Perplexity: The Browser in the Agent API",
         "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-        "score": 4,
+        "score": 21,
         "source": "Hacker News",
         "published": "2026-12-15T15:13:59+00:00"
       },
@@ -1387,30 +1340,38 @@
         "title": "Big Dumb Networks",
         "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
         "comments_url": "https://lobste.rs/s/ngnp18/big_dumb_networks",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-15T15:10:21.925000+00:00"
       },
       {
-        "title": "There's a difference between a programmer and vibecoder",
-        "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
-        "score": 26,
+        "title": "This Weight Does Not Spark Joy",
+        "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+        "score": 13,
         "source": "Hacker News",
-        "published": "2026-12-15T15:02:28+00:00"
+        "published": "2026-12-15T14:54:02+00:00"
       },
       {
         "title": "Better Software Conference 2026",
         "url": "https://bettersoftwareconference.com",
         "comments_url": "https://lobste.rs/s/0cbxbg/better_software_conference_2026",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-15T14:28:57.882000+00:00"
+      },
+      {
+        "title": "PSA: Upcoming changes to default text format in Qt",
+        "url": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
+        "comments_url": "https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format",
+        "score": 3,
+        "source": "Lobste.rs",
+        "published": "2026-12-15T13:58:30.344000+00:00"
       },
       {
         "title": "FreeBSD 15.2",
         "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
         "comments_url": "https://lobste.rs/s/1djqez/freebsd_15_2",
-        "score": 4,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-15T13:41:36.281000+00:00"
       },
@@ -1418,21 +1379,21 @@
         "title": "MNT Research: AI Policy",
         "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
         "comments_url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
-        "score": 16,
+        "score": 20,
         "source": "Lobste.rs",
         "published": "2026-12-15T13:21:48.154000+00:00"
       },
       {
         "title": "Principles of Loop Engineering",
         "url": "https://jonathannen.com/principles-of-loop-engineering/",
-        "score": 263,
+        "score": 296,
         "source": "Hacker News",
         "published": "2026-12-15T11:35:41+00:00"
       },
       {
         "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
         "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-        "score": 56,
+        "score": 64,
         "source": "Hacker News",
         "published": "2026-12-15T11:12:29+00:00"
       },
@@ -1440,7 +1401,7 @@
         "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
         "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
         "comments_url": "https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-15T09:34:54.291000+00:00"
       },
@@ -1448,7 +1409,7 @@
         "title": "I Already Had OpenSSH",
         "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
         "comments_url": "https://lobste.rs/s/ag8brs/i_already_had_openssh",
-        "score": 15,
+        "score": 17,
         "source": "Lobste.rs",
         "published": "2026-12-15T09:23:00.552000+00:00"
       },
@@ -1456,7 +1417,7 @@
         "title": "Open call: €10-€60 million programme for entrepreneurial tech and science leaders",
         "url": "https://nadi.nl/open-call",
         "comments_url": "https://lobste.rs/s/6iodxx/open_call_10_60_million_programme_for",
-        "score": 10,
+        "score": 11,
         "source": "Lobste.rs",
         "published": "2026-12-15T05:47:22.766000+00:00"
       },
@@ -1464,7 +1425,7 @@
         "title": "The Apparent End Of The Road For Oracle VirtualBox",
         "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
         "comments_url": "https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox",
-        "score": 58,
+        "score": 62,
         "source": "Lobste.rs",
         "published": "2026-12-15T04:13:52.135000+00:00"
       },
@@ -1472,25 +1433,9 @@
         "title": "Website written in both server-side and client-side TorqueScript",
         "url": "https://serifs.website/posts/making_of.cs",
         "comments_url": "https://lobste.rs/s/sqcdg0/website_written_both_server_side_client",
-        "score": 9,
+        "score": 1,
         "source": "Lobste.rs",
         "published": "2026-12-15T04:00:32.134000+00:00"
-      },
-      {
-        "title": "Go Contributions in the LLM Era",
-        "url": "https://go.dev/blog/llm-era",
-        "comments_url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
-        "score": 70,
-        "source": "Lobste.rs",
-        "published": "2026-12-15T02:56:49.280000+00:00"
-      },
-      {
-        "title": "apfmt: A Pretty Expressive Rust formatter",
-        "url": "https://spirali.github.io/blog/apfmt/",
-        "comments_url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
-        "score": 21,
-        "source": "Lobste.rs",
-        "published": "2026-12-15T02:49:59.857000+00:00"
       }
     ],
     "reddit": [

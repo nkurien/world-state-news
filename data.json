@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-15T06:01:02.736224+00:00",
+  "last_updated": "2026-12-15T06:30:55.564816+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 409
+      "ms": 388
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 202
+      "ms": 331
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 301
+      "ms": 144
     },
     "BBC News": {
       "ok": true,
-      "count": 31,
+      "count": 32,
       "error": null,
-      "ms": 387
+      "ms": 364
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 190
+      "ms": 171
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 482
+      "ms": 197
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 557
+      "ms": 570
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 308
+      "ms": 472
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 169
+      "ms": 1142
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 160
+      "ms": 133
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 819
+      "ms": 395
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 211
+      "ms": 393
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 282
+      "ms": 158
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 94
+      "ms": 253
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 134
+      "ms": 148
     },
     "RNZ": {
       "ok": true,
       "count": 48,
       "error": null,
-      "ms": 210
+      "ms": 365
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 648
+      "ms": 739
     },
     "Semafor": {
       "ok": true,
       "count": 222,
       "error": null,
-      "ms": 461
+      "ms": 538
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 673
+      "ms": 830
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 304
+      "ms": 418
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3222
+      "ms": 3220
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 142
+      "ms": 197
     },
     "The Independent": {
       "ok": true,
       "count": 65,
       "error": null,
-      "ms": 264
+      "ms": 209
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 148
+      "ms": 240
     }
   },
   "breaking": [
@@ -153,8 +153,14 @@
       "url": "https://www.abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546",
       "source": "ABC Australia",
       "published": "2026-12-15T05:21:39+00:00",
-      "score": 6,
+      "score": 7,
       "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+          "title": "Judge throws out classified leak case against former FBI boss James Comey",
+          "published": "2026-12-15T02:06:56+00:00"
+        },
         {
           "source": "Japan Times",
           "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/",
@@ -186,7 +192,7 @@
           "published": "2026-12-14T21:03:38+00:00"
         }
       ],
-      "consensus": 7.5
+      "consensus": 8.5
     },
     {
       "title": "Teenager charged with killing Chinese immigrant chef on New York subway pleads not guilty",
@@ -267,7 +273,7 @@
       "consensus": 4.0
     },
     {
-      "title": "At least 50 remain trapped in Indian coal mine after Dec 13 explosion",
+      "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
       "url": "https://www.straitstimes.com/asia/south-asia/at-least-50-remain-trapped-in-indian-coal-mine-after-sunday-explosion",
       "source": "Straits Times",
       "published": "2026-12-15T03:40:36+00:00",
@@ -289,26 +295,36 @@
       "consensus": 4.0
     },
     {
-      "title": "Trump, Vietnamese President Lam sign trade document at G20 summit",
-      "url": "https://www.straitstimes.com/asia/trump-vietnamese-president-lam-sign-trade-document-at-g20-summit",
-      "source": "Straits Times",
-      "published": "2026-12-15T03:29:23+00:00",
-      "score": 3,
+      "title": "G20 summit opens with leaders split on trade, conflicts and AI risks",
+      "url": "https://www.abc.net.au/news/2026-12-15/g20-summit-leaders-split-on-trade-conflicts-ai/107503158",
+      "source": "ABC Australia",
+      "published": "2026-12-15T06:20:37+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+          "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+          "published": "2026-12-15T05:57:44+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T06:15:15+00:00",
+      "score": 2,
       "other_sources": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-vietnamese-president-lam-sign-trade-agreement/article71815570.ece",
-          "title": "Trump, Vietnamese President Lam sign trade agreement",
-          "published": "2026-12-15T02:12:21+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/12/15/trump-vietnam-to-lam-trade-g20/",
-          "title": "Trump and Vietnam’s Lam sign trade document at Florida G20 summit",
-          "published": "2026-12-15T01:28:00+00:00"
+          "url": "https://www.thehindu.com/news/international/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-president/article71816367.ece",
+          "title": "Colombia severs diplomatic ties with Cuba and Nicaragua: President",
+          "published": "2026-12-15T02:44:05+00:00"
         }
       ],
-      "consensus": 3.0
+      "consensus": 2.5
     },
     {
       "title": "Colombia plans to extradite four suspects to US over plot against president",
@@ -322,22 +338,6 @@
           "url": "https://www.thehindu.com/news/international/colombia-seeks-to-extradite-suspects-to-us-over-alleged-plot-to-kill-president/article71815548.ece",
           "title": "Colombia seeks to extradite suspects to U.S. over alleged plot to kill president",
           "published": "2026-12-14T20:00:58+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "India and US sign $500bn trade deal",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T04:58:19+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
-          "title": "India, U.S. announce ‘substantial conclusion’ of interim trade deal",
-          "published": "2026-12-15T04:15:06+00:00"
         }
       ],
       "consensus": 2.5
@@ -521,6 +521,28 @@
       "consensus": 3.0
     },
     {
+      "title": "Trump, Vietnamese President Lam sign trade document at G20 summit",
+      "url": "https://www.straitstimes.com/asia/trump-vietnamese-president-lam-sign-trade-document-at-g20-summit",
+      "source": "Straits Times",
+      "published": "2026-12-15T03:29:23+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-vietnamese-president-lam-sign-trade-agreement/article71815570.ece",
+          "title": "Trump, Vietnamese President Lam sign trade agreement",
+          "published": "2026-12-15T02:12:21+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/15/trump-vietnam-to-lam-trade-g20/",
+          "title": "Trump and Vietnam’s Lam sign trade document at Florida G20 summit",
+          "published": "2026-12-15T01:28:00+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
       "title": "US: Oxfam activists mock world leaders ahead of Miami G20 summit",
       "url": "http://www.africanews.com/2026/12/14/us-oxfam-activists-mock-world-leaders-ahead-of-miami-g20-summit/",
       "source": "Africanews",
@@ -554,6 +576,22 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
           "title": "Entire police department resigns after 70-year-old woman is tasered",
           "published": "2026-12-15T03:37:37+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "India and US sign $500bn trade deal",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T04:58:19+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+          "title": "India, U.S. announce ‘substantial conclusion’ of interim trade deal",
+          "published": "2026-12-15T04:15:06+00:00"
         }
       ],
       "consensus": 2.5
@@ -783,22 +821,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump and Kim both 'feel the need' to meet again, South Korea's Lee says",
-      "url": "https://www.euronews.com/2026/12/14/trump-and-kim-both-feel-the-need-to-meet-again-south-koreas-lee-says",
-      "source": "Euronews",
-      "published": "2026-12-14T06:18:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/trump-and-north-koreas-kim-both-feel-the-need-to-meet-again-says-south-korea-president-lee",
-          "title": "Trump and North Korea’s Kim both ‘feel the need’ to meet again, says South Korea President Lee",
-          "published": "2026-12-14T03:26:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -813,6 +835,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Oh deer: Australian far-right leader Pauline Hanson feeds reindeer Guinness",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3378120/oh-deer-australian-far-right-leader-pauline-hanson-feeds-reindeer-guinness",
+      "source": "SCMP",
+      "published": "2026-12-15T06:15:03+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/australian-far-right-leader-pauline-hanson-feeds-reindeer-a-pint-at-christmas-photo-op",
+          "title": "Australian far-right leader Pauline Hanson feeds reindeer a pint at Christmas photo-op",
+          "published": "2026-12-15T06:02:26+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Australian supermarket giant Woolworths says supplies disrupted after cyberattack",
@@ -1005,24 +1043,6 @@
         }
       ],
       "consensus": 1.5
-    },
-    {
-      "title": "Target firms, not couriers, in crackdown on parcels in streets, representatives say",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378116/target-firms-not-couriers-crackdown-parcels-streets-representatives-say",
-      "source": "SCMP",
-      "published": "2026-12-15T05:57:20+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Jaguars rout Steelers to move closer to division crown",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/15/more-sports/jaguars-steelers-home-rout/",
-      "source": "Japan Times",
-      "published": "2026-12-15T05:50:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "tickers": [
@@ -1095,10 +1115,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 58295.11,
+        "price": 58267.74,
         "currency": "JPY",
-        "change": -388.45,
-        "change_percent": -0.66,
+        "change": -415.82,
+        "change_percent": -0.71,
         "name": "Nikkei 225"
       },
       {
@@ -1121,26 +1141,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3720.7,
+        "price": 3715.9,
         "currency": "USD",
-        "change": 31.1,
-        "change_percent": 0.84,
+        "change": 26.3,
+        "change_percent": 0.71,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.8,
+        "price": 42.6,
         "currency": "USD",
-        "change": 0.69,
-        "change_percent": 1.63,
+        "change": 0.49,
+        "change_percent": 1.15,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 85.09,
+        "price": 84.96,
         "currency": "USD",
-        "change": 0.31,
-        "change_percent": 0.37,
+        "change": 0.18,
+        "change_percent": 0.21,
         "name": "Brent Crude"
       },
       {
@@ -1148,7 +1168,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.07,
+        "change_percent": -0.13,
         "name": "EUR/USD"
       },
       {
@@ -1156,23 +1176,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.03,
+        "change_percent": -0.09,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.81,
+        "price": 161.89,
         "currency": "JPY",
-        "change": 0.09,
-        "change_percent": 0.06,
+        "change": 0.18,
+        "change_percent": 0.11,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 44289.6,
+        "price": 44062.26,
         "currency": "USD",
-        "change": -1407.65,
-        "change_percent": -3.08,
+        "change": -1634.99,
+        "change_percent": -3.58,
         "name": "Bitcoin"
       }
     ],
@@ -1469,7 +1489,7 @@
         "title": "Open call: €10-€60 million programme for entrepreneurial tech and science leaders",
         "url": "https://nadi.nl/open-call",
         "comments_url": "https://lobste.rs/s/6iodxx/open_call_10_60_million_programme_for",
-        "score": 1,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-15T05:47:22.766000+00:00"
       },
@@ -1477,7 +1497,7 @@
         "title": "The Apparent End Of The Road For Oracle VirtualBox",
         "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
         "comments_url": "https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox",
-        "score": 9,
+        "score": 10,
         "source": "Lobste.rs",
         "published": "2026-12-15T04:13:52.135000+00:00"
       },
@@ -1501,7 +1521,7 @@
         "title": "apfmt: A Pretty Expressive Rust formatter",
         "url": "https://spirali.github.io/blog/apfmt/",
         "comments_url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-15T02:49:59.857000+00:00"
       },
@@ -1509,35 +1529,35 @@
         "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
         "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
         "comments_url": "https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-15T02:29:31.564000+00:00"
       },
       {
         "title": "Kill Your Darlings: Your Network Edge Needs to Go",
         "url": "https://taggart-tech.com/edge/",
-        "score": 55,
+        "score": 60,
         "source": "Hacker News",
         "published": "2026-12-15T01:44:10+00:00"
       },
       {
         "title": "Haiku Activity and Contract Report, November 2026",
         "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-        "score": 55,
+        "score": 59,
         "source": "Hacker News",
         "published": "2026-12-15T01:41:33+00:00"
       },
       {
         "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
         "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-        "score": 395,
+        "score": 431,
         "source": "Hacker News",
         "published": "2026-12-15T00:41:50+00:00"
       },
       {
         "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
         "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-        "score": 77,
+        "score": 83,
         "source": "Hacker News",
         "published": "2026-12-15T00:05:28+00:00"
       },
@@ -1545,7 +1565,7 @@
         "title": "Haiku Activity & Contract Report, November 2026",
         "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
         "comments_url": "https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november",
-        "score": 15,
+        "score": 16,
         "source": "Lobste.rs",
         "published": "2026-12-14T23:59:53.362000+00:00"
       },
@@ -1568,14 +1588,14 @@
       {
         "title": "Unauthorized access to the information system of France's Ministry of Finance",
         "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-        "score": 177,
+        "score": 182,
         "source": "Hacker News",
         "published": "2026-12-14T21:12:33+00:00"
       },
       {
         "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
         "url": "https://github.com/ds-kimi/keytremor",
-        "score": 259,
+        "score": 272,
         "source": "Hacker News",
         "published": "2026-12-14T20:43:21+00:00"
       }

@@ -1,153 +1,187 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-15T19:01:16.367129+00:00",
+  "last_updated": "2026-12-15T19:30:58.276213+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 438
+      "ms": 295
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 190
+      "ms": 243
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 295
+      "ms": 294
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 418
+      "ms": 293
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 356
+      "ms": 212
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 303
+      "ms": 322
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 247
+      "ms": 2893
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 319
+      "ms": 424
     },
     "Euronews": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 42
+      "ms": 61
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 85
+      "ms": 301
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 349
+      "ms": 410
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 219
+      "ms": 247
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 70
+      "ms": 206
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 104
+      "ms": 594
     },
     "RFI English": {
       "ok": true,
       "count": 23,
       "error": null,
-      "ms": 214
+      "ms": 315
     },
     "RNZ": {
       "ok": true,
       "count": 51,
       "error": null,
-      "ms": 203
+      "ms": 295
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 493
+      "ms": 660
     },
     "Semafor": {
       "ok": true,
       "count": 245,
       "error": null,
-      "ms": 449
+      "ms": 576
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 718
+      "ms": 524
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 170
+      "ms": 332
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3087
+      "ms": 3088
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 202
+      "ms": 190
     },
     "The Independent": {
       "ok": true,
-      "count": 65,
+      "count": 66,
       "error": null,
-      "ms": 174
+      "ms": 140
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 170
+      "ms": 202
     }
   },
   "breaking": [
+    {
+      "title": "Three injured after two planes collide at JFK International Airport",
+      "url": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
+      "source": "Euronews",
+      "published": "2026-12-15T17:53:02+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+          "title": "Planes collide at JFK Airport, injuring three",
+          "published": "2026-12-15T16:06:23+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/jfk-airport-planes-collision-b3102831.html",
+          "title": "Two passenger planes collide at JFK airport in late night emergency leaving three injured",
+          "published": "2026-12-15T14:22:57+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+          "title": "Three people injured after planes clip tails at JFK airport in New York",
+          "published": "2026-12-15T12:51:18+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/two-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-report/article71817061.ece",
+          "title": "Tails of two planes collide on ground at New York’s JFK airport; three people slightly hurt",
+          "published": "2026-12-15T09:06:11+00:00"
+        }
+      ],
+      "consensus": 6.0
+    },
     {
       "title": "Russia and Ukraine begin largest prisoner exchange of the war",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
@@ -183,34 +217,6 @@
       "consensus": 6.0
     },
     {
-      "title": "Three injured after two planes collide at JFK International Airport",
-      "url": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
-      "source": "Euronews",
-      "published": "2026-12-15T17:53:02+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
-          "title": "Planes collide at JFK Airport, injuring three",
-          "published": "2026-12-15T16:06:23+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/jfk-airport-planes-collision-b3102831.html",
-          "title": "Two passenger planes collide at JFK airport in late night emergency leaving three injured",
-          "published": "2026-12-15T14:22:57+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-          "title": "Three people injured after planes clip tails at JFK airport in New York",
-          "published": "2026-12-15T12:51:18+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
       "title": "Russia, Ukraine swap 500 POWs in first part of 'largest' exchange",
       "url": "https://www.channelnewsasia.com/world/russia-ukraine-prisoner-war-swap-6718411",
       "source": "CNA",
@@ -227,20 +233,20 @@
       "consensus": 2.5
     },
     {
-      "title": "Bangladesh Probes Russian Nuclear Workers’ Deaths as Toll Tops 50 Since 2018",
-      "url": "https://www.themoscowtimes.com/2026/12/15/bangladesh-probes-russian-nuclear-workers-deaths-as-toll-tops-50-since-2018-a812532",
-      "source": "The Moscow Times",
-      "published": "2026-12-15T16:10:17+00:00",
+      "title": "Trump cashes in on G20 — right down to my $3 bottle of water",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-resort-g20-concessions-cost-b3103316.html",
+      "source": "The Independent",
+      "published": "2026-12-15T19:16:33+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/bangladesh-probes-russian-nuclear-worker-deaths-as-toll-tops-50-since-2018",
-          "title": "Bangladesh probes Russian worker deaths at nuclear plant, as toll tops 50 since 2018",
-          "published": "2026-12-15T15:41:03+00:00"
+          "source": "El País",
+          "url": "https://english.elpais.com/usa/2026-12-15/trump-cashes-in-on-g20-summit-3-water-bottles-bearing-his-name-and-8-sandwiches.html",
+          "title": "Trump cashes in on G20 summit: $3 water bottles bearing his name and $8 sandwiches",
+          "published": "2026-12-15T17:57:56+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 2.0
     },
     {
       "title": "Israel seeks reset with EU top diplomat, vows action on settlers",
@@ -259,69 +265,34 @@
       "consensus": 2.0
     },
     {
-      "title": "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York subway beating",
-      "url": "https://www.euronews.com/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s",
-      "source": "Euronews",
-      "published": "2026-12-15T16:11:57+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/usa/2026-12-14/fear-spreads-in-the-new-york-subway-after-the-brutal-beating-of-a-chinese-chef.html",
-          "title": "Fear spreads in the New York subway after the brutal beating of a Chinese chef",
-          "published": "2026-12-14T13:11:13+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Why Sheikh Hasina is risking execution to return to Bangladesh",
-      "url": "https://www.abc.net.au/news/2026-12-16/sheikh-hasina-vow-to-return-from-exile-bangladesh-death-penalty/107500134",
+      "title": "Regional centre in Victoria booms but residents are feeling the squeeze",
+      "url": "https://www.abc.net.au/news/2026-12-16/population-growth-causes-traffic-issues-in-warragul-drouin/107479252",
       "source": "ABC Australia",
-      "published": "2026-12-15T18:56:42+00:00",
+      "published": "2026-12-15T19:26:22+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Pike River families call for justice ahead of police update",
-      "url": "https://www.rnz.co.nz/news/crime-and-justice/3224545/pike-river-families-call-for-justice-ahead-of-police-update",
+      "title": "'Disgusting' dog food ad tops 2026 complaints list",
+      "url": "https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376",
+      "source": "ABC Australia",
+      "published": "2026-12-15T19:23:17+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "'Bearish' results as prices drop at final Global Dairy Trade auction of the year",
+      "url": "https://www.rnz.co.nz/news/country/3227438/bearish-results-as-prices-drop-at-final-global-dairy-trade-auction-of-the-year",
       "source": "RNZ",
-      "published": "2026-12-15T18:55:20+00:00",
+      "published": "2026-12-15T19:17:21+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
-    {
-      "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-15T13:59:00+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/international/2026-12-15/chief-raoni-metuktire-the-voice-of-the-amazon-and-a-historic-leader-of-the-indigenous-cause-has-died.html",
-          "title": "Chief Raoni Metuktire, the voice of the Amazon and a historic leader of the Indigenous cause, dies at 94",
-          "published": "2026-12-15T09:51:16+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-          "published": "2026-12-15T04:14:31+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-          "published": "2026-12-14T19:04:49+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
     {
       "title": "'A few of them I don't respect even in the slightest,' Trump says of G20 leaders",
       "url": "https://www.euronews.com/2026/12/15/a-few-of-them-i-dont-respect-even-in-the-slightest-trump-says-of-g20-leaders",
@@ -445,6 +416,28 @@
       "consensus": 3.5
     },
     {
+      "title": "Chief Raoni Metuktire, the voice of the Amazon and a historic leader of the Indigenous cause, dies at 94",
+      "url": "https://english.elpais.com/international/2026-12-15/chief-raoni-metuktire-the-voice-of-the-amazon-and-a-historic-leader-of-the-indigenous-cause-has-died.html",
+      "source": "El País",
+      "published": "2026-12-15T09:51:16+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "published": "2026-12-15T04:14:31+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+          "published": "2026-12-14T21:34:00+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
       "title": "US: Trump hosts G20 leaders for formal banquet in Palm Beach",
       "url": "http://www.africanews.com/2026/12/15/us-trump-hosts-g20-leaders-for-formal-banquet-in-palm-beach/",
       "source": "Africanews",
@@ -465,6 +458,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Bangladesh Probes Russian Nuclear Workers’ Deaths as Toll Tops 50 Since 2018",
+      "url": "https://www.themoscowtimes.com/2026/12/15/bangladesh-probes-russian-nuclear-workers-deaths-as-toll-tops-50-since-2018-a812532",
+      "source": "The Moscow Times",
+      "published": "2026-12-15T16:10:17+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/bangladesh-probes-russian-nuclear-worker-deaths-as-toll-tops-50-since-2018",
+          "title": "Bangladesh probes Russian worker deaths at nuclear plant, as toll tops 50 since 2018",
+          "published": "2026-12-15T15:41:03+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "More than 50 injured in explosion at concert in Colombia",
@@ -510,6 +519,22 @@
           "url": "http://www.africanews.com/2026/12/15/french-troops-return-to-chad-as-military-ties-resume/",
           "title": "French troops return to Chad as military ties resume",
           "published": "2026-12-15T10:45:59+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-15T11:21:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "title": "Venezuela's Delcy Rodríguez pardons more than 1,000 people linked to political conflict",
+          "published": "2026-12-15T03:48:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -563,22 +588,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Delcy Rodríguez announces pardon for over 1,000 people ‘linked to the political conflict’ in Venezuela",
-      "url": "https://english.elpais.com/international/2026-12-15/delcy-rodriguez-announces-pardon-for-over-1000-people-linked-to-the-political-conflict-in-venezuela.html",
-      "source": "El País",
-      "published": "2026-12-15T09:44:18+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "Venezuela's Delcy Rodríguez pardons more than 1,000 people linked to political conflict",
-          "published": "2026-12-15T03:48:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "North Korea to revise nuclear buildup plans, citing Japan as key target",
       "url": "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/",
       "source": "Japan Times",
@@ -627,17 +636,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Cathay Pacific launches first direct boarding from new lounge at New York’s JFK airport",
-      "url": "https://www.scmp.com/news/hong-kong/transport/article/3378202/cathay-pacific-launches-first-direct-boarding-new-lounge-new-yorks-jfk-airport",
-      "source": "SCMP",
-      "published": "2026-12-15T12:48:55+00:00",
+      "title": "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York subway beating",
+      "url": "https://www.euronews.com/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s",
+      "source": "Euronews",
+      "published": "2026-12-15T16:11:57+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/two-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-report/article71817061.ece",
-          "title": "Tails of two planes collide on ground at New York’s JFK airport; three people slightly hurt",
-          "published": "2026-12-15T09:06:11+00:00"
+          "source": "El País",
+          "url": "https://english.elpais.com/usa/2026-12-14/fear-spreads-in-the-new-york-subway-after-the-brutal-beating-of-a-chinese-chef.html",
+          "title": "Fear spreads in the New York subway after the brutal beating of a Chinese chef",
+          "published": "2026-12-14T13:11:13+00:00"
         }
       ],
       "consensus": 2.0
@@ -702,22 +711,6 @@
           "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
           "title": "European leaders confront Putin over Ukraine war at G20 summit",
           "published": "2026-12-15T00:55:58+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
-      "url": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
-      "source": "Euronews",
-      "published": "2026-12-15T04:26:12+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
-          "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-          "published": "2026-12-14T20:14:38+00:00"
         }
       ],
       "consensus": 2.0
@@ -835,91 +828,91 @@
       "consensus": 1.5
     },
     {
-      "title": "Ukraine-Russia war latest: Trump’s own ‘peace envoy’ says he hasn’t seen Putin’s statement at G20",
-      "url": "https://www.independent.co.uk/news/world/europe/g20-russia-ukraine-war-live-updates-trump-burnham-putin-b3102752.html",
-      "source": "The Independent",
-      "published": "2026-12-15T18:52:50+00:00",
+      "title": "Eviction of 91-year-old woman in Athens sparks outrage across Greece",
+      "url": "https://english.elpais.com/international/2026-12-15/eviction-of-91-year-old-woman-in-athens-sparks-outrage-across-greece.html",
+      "source": "El País",
+      "published": "2026-12-15T19:10:53+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "US trade chief dismisses UK leadership on AI at G20",
-      "url": "https://www.politico.eu/article/us-trade-chief-rejects-uk-ai-leadership-g20/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-12-15T18:52:31+00:00",
+      "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "source": "NPR World",
+      "published": "2026-12-15T19:10:20+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "32C heat, thunderstorms and widespread rain: Wednesday's weather forecast",
-      "url": "https://www.rnz.co.nz/news/weather/3227197/32c-heat-thunderstorms-and-widespread-rain-wednesday-s-weather-forecast",
+      "title": "SA businesses hunt savings with 'cheaper serviettes' and offshoring",
+      "url": "https://www.abc.net.au/news/2026-12-16/red-tape-and-consumer-thrift-challenge-sa-small-business/107502974",
+      "source": "ABC Australia",
+      "published": "2026-12-15T19:08:54+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Jacky Liang killing spurs New York to install more subway fare gates, amid safety fears",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378224/jacky-liang-killing-spurs-new-york-install-more-subway-fare-gates-amid-safety-fears",
+      "source": "SCMP",
+      "published": "2026-12-15T19:05:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Drowned man's dad says Wellington waterfront safety plan doesn't go 'anywhere near far enough'",
+      "url": "https://www.rnz.co.nz/news/regions_wellington/3226232/drowned-man-s-dad-says-wellington-waterfront-safety-plan-doesn-t-go-anywhere-near-far-enough",
       "source": "RNZ",
-      "published": "2026-12-15T18:47:41+00:00",
+      "published": "2026-12-15T19:03:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Do you really need to wait after eating to swim? (and other summer myths unpacked)",
-      "url": "https://www.rnz.co.nz/life/wellbeing/do-you-really-need-to-wait-after-eating-to-swim-and-other-summer-myths-unpacked",
+      "title": "Pike River families call for justice ahead of police update",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3224545/pike-river-families-call-for-justice-ahead-of-police-update",
       "source": "RNZ",
-      "published": "2026-12-15T18:43:07+00:00",
+      "published": "2026-12-15T19:02:16+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "PNG criticises countries who oppose decolonisation at the UN",
-      "url": "https://www.rnz.co.nz/news/pacific/3227110/png-criticises-countries-who-oppose-decolonisation-at-the-un",
+      "title": "Which region is top of the economic charts?",
+      "url": "https://www.rnz.co.nz/news/business/3224801/which-region-is-top-of-the-economic-charts",
       "source": "RNZ",
-      "published": "2026-12-15T18:37:01+00:00",
+      "published": "2026-12-15T19:01:05+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "BOM forced to expand temperature scale for warming forecast",
-      "url": "https://www.abc.net.au/news/2026-12-16/bom-adds-temperature-scale-for-tas-marine-warming-forecast/107503570",
+      "title": "Why Sheikh Hasina is risking execution to return to Bangladesh",
+      "url": "https://www.abc.net.au/news/2026-12-16/sheikh-hasina-vow-to-return-from-exile-bangladesh-death-penalty/107500134",
       "source": "ABC Australia",
-      "published": "2026-12-15T18:30:42+00:00",
+      "published": "2026-12-15T18:56:42+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "The 11 books our critics couldn't put down in 2026",
-      "url": "https://www.abc.net.au/news/2026-12-16/best-books-2026-half-his-age-jennette-mccurdy-kin-tayari-jones/107442950",
-      "source": "ABC Australia",
-      "published": "2026-12-15T18:30:00+00:00",
+      "title": "U.S. FDA approves first multi-cancer blood test",
+      "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-15T18:55:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "'Blurred lines' between baby formula and toddler milk confuse parents",
-      "url": "https://www.abc.net.au/news/health/2026-12-16/toddler-milk-formula-advertising/107469896",
-      "source": "ABC Australia",
-      "published": "2026-12-15T18:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Dune: Part Three soars visually but can't stick the landing",
-      "url": "https://www.abc.net.au/news/2026-12-16/dune-part-three-review-zendaya-timothee-chalamet/107500282",
-      "source": "ABC Australia",
-      "published": "2026-12-15T18:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Quiz: Can you conquer our trip around the world?",
-      "url": "https://www.abc.net.au/news/2026-12-16/travel-quiz-december-16/107492876",
-      "source": "ABC Australia",
-      "published": "2026-12-15T18:30:00+00:00",
+      "title": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
+      "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-15T18:54:34+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -928,10 +921,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 6929.32,
+      "price": 6944.31,
       "currency": "USD",
-      "change": -55.26,
-      "change_percent": -0.79,
+      "change": -40.27,
+      "change_percent": -0.58,
       "name": "S&P 500"
     },
     {
@@ -944,10 +937,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 23244.73,
+      "price": 23314.34,
       "currency": "USD",
-      "change": -64.02,
-      "change_percent": -0.27,
+      "change": 5.59,
+      "change_percent": 0.02,
       "name": "NASDAQ Composite"
     },
     {
@@ -963,10 +956,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 6929.32,
+        "price": 6944.31,
         "currency": "USD",
-        "change": -55.26,
-        "change_percent": -0.79,
+        "change": -40.27,
+        "change_percent": -0.58,
         "name": "S&P 500"
       },
       {
@@ -979,18 +972,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 47852.31,
+        "price": 47937.37,
         "currency": "USD",
-        "change": -647.24,
-        "change_percent": -1.33,
+        "change": -562.18,
+        "change_percent": -1.16,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23244.73,
+        "price": 23314.34,
         "currency": "USD",
-        "change": -64.02,
-        "change_percent": -0.27,
+        "change": 5.59,
+        "change_percent": 0.02,
         "name": "NASDAQ Composite"
       },
       {
@@ -1021,26 +1014,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3740.6,
+        "price": 3736.9,
         "currency": "USD",
-        "change": 51.0,
-        "change_percent": 1.38,
+        "change": 47.3,
+        "change_percent": 1.28,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.34,
+        "price": 43.32,
         "currency": "USD",
-        "change": 1.22,
-        "change_percent": 2.9,
+        "change": 1.2,
+        "change_percent": 2.85,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 81.49,
+        "price": 82.0,
         "currency": "USD",
-        "change": -1.81,
-        "change_percent": -2.17,
+        "change": -1.3,
+        "change_percent": -1.56,
         "name": "Brent Crude"
       },
       {
@@ -1048,89 +1041,89 @@
         "price": 1.08,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.23,
+        "change_percent": 0.26,
         "name": "EUR/USD"
       },
       {
         "symbol": "GBPUSD=X",
-        "price": 1.28,
+        "price": 1.29,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.02,
+        "change_percent": 0.0,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.76,
+        "price": 161.8,
         "currency": "JPY",
-        "change": 0.04,
-        "change_percent": 0.03,
+        "change": 0.09,
+        "change_percent": 0.05,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45305.16,
+        "price": 45618.27,
         "currency": "USD",
-        "change": -392.09,
-        "change_percent": -0.86,
+        "change": -78.98,
+        "change_percent": -0.17,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 421.71,
+        "price": 426.07,
         "currency": "USD",
-        "change": -6.48,
-        "change_percent": -1.51,
+        "change": -2.12,
+        "change_percent": -0.5,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 328.5,
+        "price": 330.03,
         "currency": "USD",
-        "change": -4.17,
-        "change_percent": -1.25,
+        "change": -2.64,
+        "change_percent": -0.79,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 120.44,
+        "price": 120.83,
         "currency": "USD",
-        "change": -3.19,
-        "change_percent": -2.58,
+        "change": -2.79,
+        "change_percent": -2.26,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 263.82,
+        "price": 264.23,
         "currency": "USD",
-        "change": -2.77,
-        "change_percent": -1.04,
+        "change": -2.36,
+        "change_percent": -0.89,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 253.57,
+        "price": 253.71,
         "currency": "USD",
-        "change": 0.29,
-        "change_percent": 0.11,
+        "change": 0.43,
+        "change_percent": 0.17,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 366.31,
+        "price": 367.23,
         "currency": "USD",
-        "change": 3.74,
-        "change_percent": 1.03,
+        "change": 4.66,
+        "change_percent": 1.29,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 665.84,
+        "price": 668.68,
         "currency": "USD",
-        "change": 6.7,
-        "change_percent": 1.02,
+        "change": 9.54,
+        "change_percent": 1.45,
         "name": "Meta"
       }
     ]
@@ -1243,22 +1236,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "Berlin police clash with activists during eviction of historic squat",
-          "url": "https://www.ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc?syn-25a6b1a6=1",
-          "published": "2026-12-15T17:25:55+00:00",
-          "snippet": "Rigaer Strasse 94 has become a symbol of leftwing resistance to private real estate developers"
+          "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
+          "url": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
+          "published": "2026-12-15T18:39:10+00:00",
+          "snippet": "Charter Communications, under pressure from mobile video and streaming services, threatens to pull plug on broadcast deal"
         },
         {
-          "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
-          "url": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
-          "published": "2026-12-15T17:00:25+00:00",
-          "snippet": "High Court judge dismisses trading house’s case against Baltic Exchange but says there is ‘realistically arguable’ room for appeal"
+          "title": "Giorgia Meloni’s government dilutes unpopular ‘exit tax’",
+          "url": "https://www.ft.com/content/74e50af6-c43e-48f6-be0c-379688fde6ea?syn-25a6b1a6=1",
+          "published": "2026-12-15T18:35:54+00:00",
+          "snippet": "Levy will only apply to people moving from Italy to jurisdictions on the EU’s tax blacklist such as Russia"
         },
         {
-          "title": "Trump-Xi bonhomie conceals deep US-China tensions",
-          "url": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-          "published": "2026-12-15T16:04:23+00:00",
-          "snippet": "Historic four meetings in 12 months produce plenty of pomp but little substance"
+          "title": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
+          "url": "https://www.ft.com/content/89d4acd9-e09f-41d9-8bc7-6ae5b8d41123?syn-25a6b1a6=1",
+          "published": "2026-12-15T18:25:12+00:00",
+          "snippet": "Acquisition creates an area the size of Mallorca for a group of investors as debate grows over rural land use"
         }
       ]
     },
@@ -1366,12 +1359,26 @@
   "web": {
     "tech": [
       {
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "score": 11,
+        "source": "Hacker News",
+        "published": "2026-12-15T19:14:36+00:00"
+      },
+      {
         "title": "T+973 by p01",
         "url": "http://www.p01.org/T%2B973/",
         "comments_url": "https://lobste.rs/s/dm2el7/t_973_by_p01",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-15T18:09:15.437000+00:00"
+      },
+      {
+        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+        "url": "https://news.ycombinator.com/item?id=50908326",
+        "score": 39,
+        "source": "Hacker News",
+        "published": "2026-12-15T18:02:09+00:00"
       },
       {
         "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
@@ -1384,14 +1391,14 @@
       {
         "title": "Fibmalloc, the new fastest general-purpose memory allocator",
         "url": "https://github.com/rfgplk/fibmalloc",
-        "score": 62,
+        "score": 71,
         "source": "Hacker News",
         "published": "2026-12-15T17:26:23+00:00"
       },
       {
         "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
         "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
-        "score": 17,
+        "score": 23,
         "source": "Hacker News",
         "published": "2026-12-15T17:11:48+00:00"
       },
@@ -1399,51 +1406,44 @@
         "title": "building a query system",
         "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
         "comments_url": "https://lobste.rs/s/yoxodf/building_query_system",
-        "score": 8,
+        "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-15T17:05:19.472000+00:00"
       },
       {
         "title": "Sprites 2",
         "url": "https://docs.fly.io/sprites/sprites-2/overview",
-        "score": 43,
+        "score": 56,
         "source": "Hacker News",
         "published": "2026-12-15T16:32:53+00:00"
       },
       {
         "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
         "url": "https://jo3-l.dev/posts/chonky-sdk/",
-        "score": 76,
+        "score": 86,
         "source": "Hacker News",
         "published": "2026-12-15T16:19:24+00:00"
       },
       {
         "title": "Researcher releases iOS zero-day after no response from Apple",
         "url": "https://github.com/lostfnm/hotd0g",
-        "score": 874,
+        "score": 990,
         "source": "Hacker News",
         "published": "2026-12-15T16:03:32+00:00"
       },
       {
         "title": "ZRuby: A Ruby Implementation in Zig",
         "url": "https://github.com/tenderlove/zruby",
-        "score": 91,
+        "score": 105,
         "source": "Hacker News",
         "published": "2026-12-15T15:31:05+00:00"
       },
       {
         "title": "Ask HN: How do I stop getting dumber",
         "url": "https://news.ycombinator.com/item?id=50906074",
-        "score": 294,
+        "score": 326,
         "source": "Hacker News",
         "published": "2026-12-15T15:26:14+00:00"
-      },
-      {
-        "title": "Perplexity: The Browser in the Agent API",
-        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-        "score": 65,
-        "source": "Hacker News",
-        "published": "2026-12-15T15:13:59+00:00"
       },
       {
         "title": "Big Dumb Networks",
@@ -1456,7 +1456,7 @@
       {
         "title": "This Weight Does Not Spark Joy",
         "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-        "score": 69,
+        "score": 74,
         "source": "Hacker News",
         "published": "2026-12-15T14:54:02+00:00"
       },
@@ -1464,16 +1464,9 @@
         "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
         "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
         "comments_url": "https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics",
-        "score": 6,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-15T14:53:50.296000+00:00"
-      },
-      {
-        "title": "Go Contributions in the LLM Era",
-        "url": "https://go.dev/blog/llm-era",
-        "score": 135,
-        "source": "Hacker News",
-        "published": "2026-12-15T14:53:47+00:00"
       }
     ],
     "reddit": [

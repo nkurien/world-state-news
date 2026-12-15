@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-15T01:01:02.040532+00:00",
+  "last_updated": "2026-12-15T01:30:55.849652+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 301
+      "ms": 336
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 258
+      "ms": 200
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 202
+      "ms": 264
     },
     "BBC News": {
       "ok": true,
       "count": 27,
       "error": null,
-      "ms": 136
+      "ms": 373
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 226
+      "ms": 222
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 263
+      "ms": 416
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 580
+      "ms": 561
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 350
+      "ms": 336
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 156
+      "ms": 82
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 138
+      "ms": 218
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 697
+      "ms": 387
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 175
+      "ms": 303
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 235
+      "ms": 162
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 141
+      "ms": 112
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 332
+      "ms": 454
     },
     "RNZ": {
       "ok": true,
-      "count": 44,
+      "count": 45,
       "error": null,
-      "ms": 521
+      "ms": 334
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 883
+      "ms": 461
     },
     "Semafor": {
       "ok": true,
       "count": 222,
       "error": null,
-      "ms": 460
+      "ms": 497
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 749
+      "ms": 1037
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 306
+      "ms": 308
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3154
+      "ms": 3242
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 218
+      "ms": 144
     },
     "The Independent": {
       "ok": true,
-      "count": 61,
+      "count": 62,
       "error": null,
-      "ms": 199
+      "ms": 258
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 174
+      "ms": 153
     }
   },
   "breaking": [
@@ -181,6 +181,28 @@
         }
       ],
       "consensus": 6.5
+    },
+    {
+      "title": "Judge tosses DOJ leak case against ex-FBI chief James Comey",
+      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/",
+      "source": "Japan Times",
+      "published": "2026-12-15T01:11:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
+          "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+          "published": "2026-12-14T23:33:57+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378069/us-judge-dismisses-justice-departments-latest-prosecution-ex-fbi-chief-james-comey",
+          "title": "US judge dismisses Justice Department’s latest prosecution of ex-FBI chief James Comey",
+          "published": "2026-12-14T21:04:50+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "North Korea blames US, South Korea, Japan for nuclear posture reset",
@@ -227,28 +249,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-14T22:25:15+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378060/teen-pleads-not-guilty-murder-new-york-subway-beating-chinese-chef-jacky-liang",
-          "title": "Teen pleads not guilty to murder in New York subway beating of Chinese chef Jacky Liang",
-          "published": "2026-12-14T18:00:48+00:00"
-        },
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/usa/2026-12-14/fear-spreads-in-the-new-york-subway-after-the-brutal-beating-of-a-chinese-chef.html",
-          "title": "Fear spreads in the New York subway after the brutal beating of a Chinese chef",
-          "published": "2026-12-14T13:11:13+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "G20 summit LIVE: India and U.S. sign landmark trade deal in presence of Modi and Trump",
       "url": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece",
       "source": "The Hindu",
@@ -281,19 +281,19 @@
       "consensus": 2.0
     },
     {
-      "title": "Taiwan investigates 47 rooftop navigation units, flagging potential PLA use",
-      "url": "https://www.scmp.com/news/china/politics/article/3378031/taiwan-investigates-47-rooftop-navigation-units-flagging-potential-pla-use",
+      "title": "For foreigners, the reality of China speaks louder than any headline",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3377634/foreigners-reality-china-speaks-louder-any-headline",
       "source": "SCMP",
-      "published": "2026-12-15T01:00:06+00:00",
+      "published": "2026-12-15T01:30:06+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Trump signs trade deal with India, saying it is worth $500 billion",
-      "url": "https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/",
-      "source": "Japan Times",
-      "published": "2026-12-15T00:54:00+00:00",
+      "title": "Former Manu Samoa captain and coach takes over as Lakapi Samoa president",
+      "url": "https://www.rnz.co.nz/news/pacific/3222991/former-manu-samoa-captain-and-coach-takes-over-as-lakapi-samoa-president",
+      "source": "RNZ",
+      "published": "2026-12-15T01:15:14+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -349,6 +349,28 @@
         }
       ],
       "consensus": 4.0
+    },
+    {
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-14T22:25:15+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378060/teen-pleads-not-guilty-murder-new-york-subway-beating-chinese-chef-jacky-liang",
+          "title": "Teen pleads not guilty to murder in New York subway beating of Chinese chef Jacky Liang",
+          "published": "2026-12-14T18:00:48+00:00"
+        },
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/usa/2026-12-14/fear-spreads-in-the-new-york-subway-after-the-brutal-beating-of-a-chinese-chef.html",
+          "title": "Fear spreads in the New York subway after the brutal beating of a Chinese chef",
+          "published": "2026-12-14T13:11:13+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Peru declares national health emergency as El Nino heatwave fuels dengue outbreak",
@@ -971,15 +993,6 @@
         }
       ],
       "consensus": 1.5
-    },
-    {
-      "title": "Eisenkot orders Oct. 7 probe to reverse Netanyahu’s agenda",
-      "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/eisenkot-oct-7-probe-netanyahu/",
-      "source": "Japan Times",
-      "published": "2026-12-15T00:54:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "tickers": [
@@ -1052,10 +1065,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 58275.67,
+        "price": 58236.01,
         "currency": "JPY",
-        "change": -407.89,
-        "change_percent": -0.7,
+        "change": -447.55,
+        "change_percent": -0.76,
         "name": "Nikkei 225"
       },
       {
@@ -1078,26 +1091,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3700.8,
+        "price": 3695.9,
         "currency": "USD",
-        "change": 11.2,
-        "change_percent": 0.3,
+        "change": 6.3,
+        "change_percent": 0.17,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.22,
+        "price": 42.17,
         "currency": "USD",
-        "change": 0.1,
-        "change_percent": 0.23,
+        "change": 0.06,
+        "change_percent": 0.13,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 84.54,
+        "price": 84.35,
         "currency": "USD",
-        "change": -0.24,
-        "change_percent": -0.28,
+        "change": -0.43,
+        "change_percent": -0.51,
         "name": "Brent Crude"
       },
       {
@@ -1105,7 +1118,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.05,
+        "change_percent": 0.0,
         "name": "EUR/USD"
       },
       {
@@ -1113,23 +1126,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.08,
+        "change_percent": -0.03,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.83,
+        "price": 161.87,
         "currency": "JPY",
-        "change": 0.11,
-        "change_percent": 0.07,
+        "change": 0.15,
+        "change_percent": 0.1,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45645.02,
+        "price": 45491.0,
         "currency": "USD",
-        "change": -52.23,
-        "change_percent": -0.11,
+        "change": -206.25,
+        "change_percent": -0.45,
         "name": "Bitcoin"
       }
     ],
@@ -1300,22 +1313,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+          "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+          "published": "2026-12-15T01:03:07+00:00",
+          "snippet": "Russian president’s hardline comments condemned by European leaders"
+        },
+        {
+          "title": "UK government must start ‘afresh’ on social care, says Louise Casey",
+          "url": "https://www.ft.com/content/d579b8ed-77db-4843-a1ef-f46a816d35c5?syn-25a6b1a6=1",
+          "published": "2026-12-15T00:01:07+00:00",
+          "snippet": "Interim report prepares the case for potentially costly recommendations on reform due next year"
+        },
+        {
           "title": "Oracle says it completed OpenAI project early, boosting investor outlook",
           "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
           "published": "2026-12-14T23:34:33+00:00",
           "snippet": "Database group reports better than expected revenue in the latest quarter"
-        },
-        {
-          "title": "Head of Met Police’s anti-corruption unit arrested",
-          "url": "https://www.ft.com/content/7d8d21be-53cf-4816-83b7-0b0cfe25342a?syn-25a6b1a6=1",
-          "published": "2026-12-14T23:31:08+00:00",
-          "snippet": "Officer who runs force’s Directorate of Professional Standards is one of two individuals arrested from the unit"
-        },
-        {
-          "title": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
-          "url": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
-          "published": "2026-12-14T23:13:48+00:00",
-          "snippet": "US president says Ankara will give up S-400 missiles after meeting with Recep Tayyip Erdoğan at G20 summit"
         }
       ]
     },
@@ -1423,9 +1436,16 @@
   "web": {
     "tech": [
       {
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "score": 32,
+        "source": "Hacker News",
+        "published": "2026-12-15T00:41:50+00:00"
+      },
+      {
         "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
         "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-        "score": 14,
+        "score": 29,
         "source": "Hacker News",
         "published": "2026-12-15T00:05:28+00:00"
       },
@@ -1456,14 +1476,14 @@
       {
         "title": "Unauthorized access to the information system of France's Ministry of Finance",
         "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-        "score": 110,
+        "score": 120,
         "source": "Hacker News",
         "published": "2026-12-14T21:12:33+00:00"
       },
       {
         "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
         "url": "https://github.com/ds-kimi/keytremor",
-        "score": 156,
+        "score": 173,
         "source": "Hacker News",
         "published": "2026-12-14T20:43:21+00:00"
       },
@@ -1479,57 +1499,50 @@
         "title": "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
         "url": "https://emacsconf.org/2026/talks/canvas/",
         "comments_url": "https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs",
-        "score": 9,
+        "score": 10,
         "source": "Lobste.rs",
         "published": "2026-12-14T19:51:49.314000+00:00"
       },
       {
         "title": "Technical Review at Oxide",
         "url": "https://rfd.shared.oxide.computer/rfd/0801",
-        "score": 150,
+        "score": 168,
         "source": "Hacker News",
         "published": "2026-12-14T19:25:33+00:00"
       },
       {
         "title": "I got hacked and now treat local security with more care",
         "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-        "score": 153,
+        "score": 166,
         "source": "Hacker News",
         "published": "2026-12-14T19:14:50+00:00"
       },
       {
         "title": "Skydive",
         "url": "https://openai.com/index/meet-skydive/",
-        "score": 991,
+        "score": 1030,
         "source": "Hacker News",
         "published": "2026-12-14T19:02:44+00:00"
-      },
-      {
-        "title": "Simulating iOS and Android",
-        "url": "https://peachsim.com/why",
-        "score": 144,
-        "source": "Hacker News",
-        "published": "2026-12-14T18:45:56+00:00"
       },
       {
         "title": "UTF-8 vs. ASCII validation in Rust",
         "url": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
         "comments_url": "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-14T18:37:49.762000+00:00"
       },
       {
         "title": "Permission received from Arm to keep running this site",
         "url": "https://arm.jonpalmisc.com/?date=20261214",
-        "score": 670,
+        "score": 680,
         "source": "Hacker News",
         "published": "2026-12-14T18:28:49+00:00"
       },
       {
         "title": "No home",
         "url": "https://ethanmarcotte.com/wrote/no-home/",
-        "score": 298,
+        "score": 317,
         "source": "Hacker News",
         "published": "2026-12-14T18:15:13+00:00"
       }

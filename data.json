@@ -1,193 +1,153 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-16T18:01:02.752274+00:00",
+  "last_updated": "2026-12-16T18:31:00.168127+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 217
+      "ms": 457
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 133
+      "ms": 433
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 263
+      "ms": 425
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 469
+      "ms": 349
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 292
+      "ms": 91
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 290
+      "ms": 299
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 101
+      "ms": 336
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 158
+      "ms": 699
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 146
+      "ms": 107
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 295
+      "ms": 64
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 252
+      "ms": 434
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 211
+      "ms": 343
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 384
+      "ms": 234
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 139
+      "ms": 228
     },
     "RFI English": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 305
+      "ms": 166
     },
     "RNZ": {
       "ok": true,
-      "count": 50,
+      "count": 51,
       "error": null,
-      "ms": 86
+      "ms": 384
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 849
+      "ms": 727
     },
     "Semafor": {
       "ok": true,
       "count": 271,
       "error": null,
-      "ms": 349
+      "ms": 726
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 361
+      "ms": 1085
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 318
+      "ms": 243
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3099
+      "ms": 3050
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 216
+      "ms": 393
     },
     "The Independent": {
       "ok": true,
-      "count": 57,
+      "count": 58,
       "error": null,
-      "ms": 103
+      "ms": 177
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 135
+      "ms": 359
     }
   },
   "breaking": [
-    {
-      "title": "Israeli strike on UN facility in Syria kills two peacekeepers",
-      "url": "https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646",
-      "source": "ABC Australia",
-      "published": "2026-12-16T17:24:39+00:00",
-      "score": 6,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
-          "title": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers",
-          "published": "2026-12-16T16:47:45+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-          "published": "2026-12-16T16:46:13+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-          "title": "Israeli military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
-          "published": "2026-12-16T16:24:39+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-          "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-          "published": "2026-12-16T16:20:50+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/israeli-strike-syria-kills-peacekeepers-9.7463794?cmp=rss",
-          "title": "Israeli strike on UN site in Syria kills 2 peacekeepers from Nepal",
-          "published": "2026-12-16T16:15:24+00:00"
-        }
-      ],
-      "consensus": 8.0
-    },
     {
       "title": "Nvidia CEO Jensen Huang 'acknowledged more affairs with foreigners'",
       "url": "https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628",
@@ -245,6 +205,44 @@
       "consensus": 4.5
     },
     {
+      "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-16T18:08:21+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646",
+          "title": "Israeli strike on UN facility in Syria kills two peacekeepers",
+          "published": "2026-12-16T17:24:39+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+          "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
+          "published": "2026-12-16T14:53:16+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "US states sue AI giants over 'high-risk' models",
+      "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656",
+      "source": "ABC Australia",
+      "published": "2026-12-16T17:48:32+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/article71823432.ece",
+          "title": "Four U.S. states sue American, Chinese AI giants, demand independent safety oversight",
+          "published": "2026-12-16T14:26:24+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Russia and Ukraine exchange 1,000 prisoners in largest swap of nearly five-year war",
       "url": "http://www.africanews.com/2026/12/16/russia-and-ukraine-exchange-1000-prisoners-in-largest-swap-of-nearly-five-year-war/",
       "source": "Africanews",
@@ -293,36 +291,20 @@
       "consensus": 2.5
     },
     {
-      "title": "Brazil refuses to sign G20 declaration that fails to mention climate change",
-      "url": "http://www.africanews.com/2026/12/16/brazil-refuses-to-sign-g20-declaration-that-fails-to-mention-climate-change/",
-      "source": "Africanews",
-      "published": "2026-12-16T15:03:24+00:00",
+      "title": "Israeli military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+      "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+      "source": "France24",
+      "published": "2026-12-16T16:24:39+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "Brazil refuses to sign G20 Doral Declaration as Lula says summit ignored climate",
-          "published": "2026-12-15T22:06:00+00:00"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+          "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+          "published": "2026-12-16T15:42:52+00:00"
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "World leaders chart own course, expose rifts with Trump at G-20",
-      "url": "https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece",
-      "source": "The Hindu",
-      "published": "2026-12-16T17:45:52+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/g20-leaders-chart-different-course-from-trump-on-key-issues",
-          "title": "G20 leaders chart different course from Trump on key issues",
-          "published": "2026-12-15T23:17:56+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
@@ -521,17 +503,33 @@
       "consensus": 3.5
     },
     {
-      "title": "US states sue AI giants over 'high-risk' models",
-      "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656",
-      "source": "ABC Australia",
-      "published": "2026-12-16T17:48:32+00:00",
+      "title": "Brazil refuses to sign G20 declaration that fails to mention climate change",
+      "url": "http://www.africanews.com/2026/12/16/brazil-refuses-to-sign-g20-declaration-that-fails-to-mention-climate-change/",
+      "source": "Africanews",
+      "published": "2026-12-16T15:03:24+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/article71823432.ece",
-          "title": "Four U.S. states sue American, Chinese AI giants, demand independent safety oversight",
-          "published": "2026-12-16T14:26:24+00:00"
+          "source": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/15/brazil-refuses-to-sign-g20-doral-declaration-as-lula-says-summit-ignored-climate?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "title": "Brazil refuses to sign G20 Doral Declaration as Lula says summit ignored climate",
+          "published": "2026-12-15T22:06:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+      "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-16T14:50:41+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/16/cuba-pardons-709-prisoners-for-christmas-amid-us-pressure?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "title": "Cuba pardons 709 prisoners for Christmas amid US pressure",
+          "published": "2026-12-16T04:27:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -617,22 +615,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Cuba pardons 709 prisoners amid mounting US pressure",
-      "url": "https://english.elpais.com/international/2026-12-16/cuba-pardons-709-prisoners-amid-mounting-us-pressure.html",
-      "source": "El País",
-      "published": "2026-12-16T10:12:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/16/cuba-pardons-709-prisoners-for-christmas-amid-us-pressure?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "Cuba pardons 709 prisoners for Christmas amid US pressure",
-          "published": "2026-12-16T04:27:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Cyberattack-hit Woolworths won’t resume online shopping until New Year",
       "url": "https://www.straitstimes.com/asia/australianz/cyberattack-hit-woolworths-wont-resume-online-shopping-until-new-year",
       "source": "Straits Times",
@@ -660,22 +642,6 @@
           "url": "https://www.straitstimes.com/asia/india-coal-mine-blast-death-toll-rises-to-8-army-joins-rescue-effort",
           "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
           "published": "2026-12-16T02:08:36+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Woolworths delays online shopping restart until 2027",
-      "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
-      "source": "ABC Australia",
-      "published": "2026-12-16T06:35:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
-          "title": "Australia's Woolworths says online shopping down until 2027 after hack",
-          "published": "2026-12-16T06:26:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -743,6 +709,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "World leaders chart own course, expose rifts with Trump at G-20",
+      "url": "https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece",
+      "source": "The Hindu",
+      "published": "2026-12-16T17:45:52+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/g20-leaders-chart-different-course-from-trump-on-key-issues",
+          "title": "G20 leaders chart different course from Trump on key issues",
+          "published": "2026-12-15T23:17:56+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "China, U.S. agree to cooperate on chips in Xi-Trump talks",
@@ -937,62 +919,55 @@
       "consensus": 1.5
     },
     {
-      "title": "Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv",
-      "url": "http://www.africanews.com/2026/12/16/ukraine-a-shattered-bus-stop-bears-witness-to-russias-latest-attack-on-kyiv/",
-      "source": "Africanews",
-      "published": "2026-12-16T07:27:36+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/16/ukraine-a-shattered-bus-stop-bears-witness-to-russias-latest-attack-on-kyiv",
-          "title": "Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv",
-          "published": "2026-12-16T07:27:31+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Senegal Youth Olympics workers issue deadline over unpaid salaries",
-      "url": "https://www.rfi.fr/en/sports/20261216-senegal-youth-olympics-workers-issue-deadline-over-unpaid-salaries",
-      "source": "RFI English",
-      "published": "2026-12-16T17:57:06+00:00",
+      "title": "US pilot is now first to leave US military as conscientious objector to Iran war. Hundreds could follow",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/air-force-officer-leaves-iran-war-b3103961.html",
+      "source": "The Independent",
+      "published": "2026-12-16T18:27:53+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Russia hits Ukraine with deadly strikes despite start of prisoner swap",
-      "url": "https://www.thehindu.com/news/international/russia-hits-ukraine-with-deadly-strikes-despite-start-of-prisoner-swap/article71824250.ece",
-      "source": "The Hindu",
-      "published": "2026-12-16T17:54:01+00:00",
+      "title": "Workers at major airline announce second day of strikes during Christmas period",
+      "url": "https://www.independent.co.uk/travel/news-and-advice/aer-lingus-strikes-christmas-boxing-day-b3104097.html",
+      "source": "The Independent",
+      "published": "2026-12-16T18:25:22+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Prince Harry and Meghan share relaxed family photo for the holidays",
-      "url": "https://www.cbc.ca/news/entertainment/harry-meghan-holiday-card-9.7463914?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-16T17:49:18+00:00",
+      "title": "Restaurant megadeal gets approval despite divided FTC",
+      "url": "https://www.semafor.com/article/12/16/2026/restaurant-megadeal-gets-approval-despite-divided-ftc",
+      "source": "Semafor",
+      "published": "2026-12-16T18:24:41+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-16T17:46:06+00:00",
+      "title": "Hillary Clinton uses Christmas cartoon to mock Trump’s love affair with Putin",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/hillary-clinton-trump-putin-cartoon-g20-b3103826.html",
+      "source": "The Independent",
+      "published": "2026-12-16T18:23:32+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-16T17:45:34+00:00",
+      "title": "Thursday weather's - and what Christmas day might look like",
+      "url": "https://www.rnz.co.nz/news/weather/3243756/thursday-weather-s-and-what-christmas-day-might-look-like",
+      "source": "RNZ",
+      "published": "2026-12-16T18:20:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "‘I love your country’: Meloni’s K-pop-loving daughter writes to Lee in Korean",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378380/i-love-your-country-melonis-k-pop-loving-daughter-writes-lee-korean",
+      "source": "SCMP",
+      "published": "2026-12-16T18:18:36+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1001,10 +976,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 6940.46,
+      "price": 6938.58,
       "currency": "USD",
-      "change": 47.0,
-      "change_percent": 0.68,
+      "change": 45.12,
+      "change_percent": 0.65,
       "name": "S&P 500"
     },
     {
@@ -1017,10 +992,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 23288.53,
+      "price": 23290.28,
       "currency": "USD",
-      "change": 182.1,
-      "change_percent": 0.79,
+      "change": 183.86,
+      "change_percent": 0.8,
       "name": "NASDAQ Composite"
     },
     {
@@ -1036,10 +1011,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 6940.46,
+        "price": 6938.58,
         "currency": "USD",
-        "change": 47.0,
-        "change_percent": 0.68,
+        "change": 45.12,
+        "change_percent": 0.65,
         "name": "S&P 500"
       },
       {
@@ -1052,18 +1027,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 47852.71,
+        "price": 47847.3,
         "currency": "USD",
-        "change": 139.2,
-        "change_percent": 0.29,
+        "change": 133.79,
+        "change_percent": 0.28,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 23288.53,
+        "price": 23290.28,
         "currency": "USD",
-        "change": 182.1,
-        "change_percent": 0.79,
+        "change": 183.86,
+        "change_percent": 0.8,
         "name": "NASDAQ Composite"
       },
       {
@@ -1094,26 +1069,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3644.8,
+        "price": 3637.2,
         "currency": "USD",
-        "change": -93.3,
-        "change_percent": -2.5,
+        "change": -100.9,
+        "change_percent": -2.7,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.95,
+        "price": 41.78,
         "currency": "USD",
-        "change": -1.38,
-        "change_percent": -3.19,
+        "change": -1.55,
+        "change_percent": -3.59,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 84.9,
+        "price": 84.65,
         "currency": "USD",
-        "change": 3.12,
-        "change_percent": 3.82,
+        "change": 2.87,
+        "change_percent": 3.51,
         "name": "Brent Crude"
       },
       {
@@ -1129,33 +1104,33 @@
         "price": 1.27,
         "currency": "USD",
         "change": -0.01,
-        "change_percent": -0.89,
+        "change_percent": -0.86,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.24,
+        "price": 162.2,
         "currency": "JPY",
-        "change": 0.47,
-        "change_percent": 0.29,
+        "change": 0.44,
+        "change_percent": 0.27,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 42645.3,
+        "price": 42657.0,
         "currency": "USD",
-        "change": -1593.59,
-        "change_percent": -3.6,
+        "change": -1581.89,
+        "change_percent": -3.58,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 424.81,
+        "price": 423.51,
         "currency": "USD",
-        "change": 2.53,
-        "change_percent": 0.6,
+        "change": 1.23,
+        "change_percent": 0.29,
         "name": "Microsoft"
       },
       {
@@ -1168,42 +1143,42 @@
       },
       {
         "symbol": "NVDA",
-        "price": 120.06,
+        "price": 120.52,
         "currency": "USD",
-        "change": 0.84,
-        "change_percent": 0.7,
+        "change": 1.3,
+        "change_percent": 1.09,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 263.35,
+        "price": 263.53,
         "currency": "USD",
-        "change": 0.78,
-        "change_percent": 0.3,
+        "change": 0.96,
+        "change_percent": 0.37,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 249.14,
+        "price": 248.53,
         "currency": "USD",
-        "change": -1.73,
-        "change_percent": -0.69,
+        "change": -2.34,
+        "change_percent": -0.93,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 362.05,
+        "price": 363.98,
         "currency": "USD",
-        "change": -4.13,
-        "change_percent": -1.13,
+        "change": -2.2,
+        "change_percent": -0.6,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 667.25,
+        "price": 666.29,
         "currency": "USD",
-        "change": 9.53,
-        "change_percent": 1.45,
+        "change": 8.57,
+        "change_percent": 1.3,
         "name": "Meta"
       }
     ]
@@ -1341,7 +1316,13 @@
       "column": "global",
       "entries": [
         {
-          "title": "Trump Should Stop Helping Putin",
+          "title": "How Trump Could Stop Congress From Investigating",
+          "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-jonathan-shaub-trump-stop-congress-investigating/689796/?utm_source=feed",
+          "published": "2026-12-16T18:00:00+00:00",
+          "snippet": "Jonathan Shaub on how Trump could block congressional investigations and whether impeachment is inevitable."
+        },
+        {
+          "title": "Trump Is Just Reading Putin’s Lines",
           "url": "https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/?utm_source=feed",
           "published": "2026-12-16T16:41:48+00:00",
           "snippet": "The president’s “gut” enables Russia’s continuing aggression."
@@ -1351,12 +1332,6 @@
           "url": "https://www.theatlantic.com/photography/2026/12/day-16-2026-space-telescope-advent-calendar-galactic-interior/689739/?utm_source=feed",
           "published": "2026-12-16T16:10:34+00:00",
           "snippet": "Day 16 of the 2026 Space Telescope Advent Calendar"
-        },
-        {
-          "title": "Don’t Eliminate the Filibuster—Fix It",
-          "url": "https://www.theatlantic.com/ideas/2026/12/us-senate-filibuster-legislation/689792/?utm_source=feed",
-          "published": "2026-12-16T15:05:39+00:00",
-          "snippet": "A filibuster is a valuable tool for extreme cases. But the current rule gives far too much power to the party in the minority."
         }
       ]
     },
@@ -1439,23 +1414,44 @@
   "web": {
     "tech": [
       {
-        "title": "I Believe Anthropic Is Not Trustworthy",
-        "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-        "score": 46,
+        "title": "Toronto approves one-year data centre moratorium",
+        "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+        "score": 9,
         "source": "Hacker News",
-        "published": "2026-12-16T17:29:10+00:00"
+        "published": "2026-12-16T17:53:23+00:00"
       },
       {
-        "title": "AI Undermines Decades of Research on Effective Problem Solving",
+        "title": "LoomNano: Three tiny transformers you can train from scratch",
+        "url": "https://github.com/kaicianflone/LoomNano",
+        "score": 6,
+        "source": "Hacker News",
+        "published": "2026-12-16T17:40:07+00:00"
+      },
+      {
+        "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+        "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "score": 75,
+        "source": "Hacker News",
+        "published": "2026-12-16T16:53:55+00:00"
+      },
+      {
+        "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+        "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+        "score": 90,
+        "source": "Hacker News",
+        "published": "2026-12-16T16:24:50+00:00"
+      },
+      {
+        "title": "AI undermines decades of research on effective problem solving",
         "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-        "score": 43,
+        "score": 76,
         "source": "Hacker News",
         "published": "2026-12-16T16:23:17+00:00"
       },
       {
         "title": "Allstate has been attacked almost continuously by AI tools",
         "url": "https://www.allstate.com/serviceupdate",
-        "score": 155,
+        "score": 200,
         "source": "Hacker News",
         "published": "2026-12-16T16:22:03+00:00"
       },
@@ -1463,21 +1459,21 @@
         "title": "Some final thoughts for the students in my grad PL class",
         "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
         "comments_url": "https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad",
-        "score": 19,
+        "score": 22,
         "source": "Lobste.rs",
         "published": "2026-12-16T16:05:15.037000+00:00"
       },
       {
         "title": "Gemini Titanium",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-        "score": 308,
+        "score": 377,
         "source": "Hacker News",
         "published": "2026-12-16T16:03:28+00:00"
       },
       {
         "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
         "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-        "score": 268,
+        "score": 309,
         "source": "Hacker News",
         "published": "2026-12-16T15:54:59+00:00"
       },
@@ -1492,7 +1488,7 @@
       {
         "title": "Opensky – Open-source alternative to OpenAI Skydive",
         "url": "https://github.com/saadkamal/opensky",
-        "score": 179,
+        "score": 217,
         "source": "Hacker News",
         "published": "2026-12-16T15:19:06+00:00"
       },
@@ -1508,46 +1504,23 @@
         "title": "Decoupling the Unix Dynamic Linker from the C Library",
         "url": "https://arxiv.org/abs/2612.23815",
         "comments_url": "https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-16T15:13:49.547000+00:00"
       },
       {
         "title": "Micron and Apple expand partnership with American-made memory",
         "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-        "score": 224,
+        "score": 252,
         "source": "Hacker News",
         "published": "2026-12-16T14:29:14+00:00"
       },
       {
         "title": "Decoupling the Unix Dynamic Linker from the C Library",
         "url": "https://arxiv.org/abs/2612.23815",
-        "score": 140,
+        "score": 155,
         "source": "Hacker News",
         "published": "2026-12-16T14:01:47+00:00"
-      },
-      {
-        "title": "Nftables, named sets, and counting things (some notes)",
-        "url": "https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters",
-        "comments_url": "https://lobste.rs/s/lo7f9k/nftables_named_sets_counting_things_some",
-        "score": 4,
-        "source": "Lobste.rs",
-        "published": "2026-12-16T13:05:39.877000+00:00"
-      },
-      {
-        "title": "OpenAI: Dynamic Weird Machine Programming",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-        "score": 67,
-        "source": "Hacker News",
-        "published": "2026-12-16T13:05:07+00:00"
-      },
-      {
-        "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
-        "url": "https://sigma-star.at/blog/2026/12/xenomai-intro/",
-        "comments_url": "https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle",
-        "score": 5,
-        "source": "Lobste.rs",
-        "published": "2026-12-16T12:55:53.389000+00:00"
       }
     ],
     "reddit": [

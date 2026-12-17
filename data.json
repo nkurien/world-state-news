@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-17T23:01:04.582007+00:00",
+  "last_updated": "2026-12-17T23:31:00.297029+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 432
+      "ms": 398
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 225
+      "ms": 492
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 160
+      "ms": 280
     },
     "BBC News": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 101
+      "ms": 188
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 330
+      "ms": 203
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 431
+      "ms": 222
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 2474
+      "ms": 3010
     },
     "El País": {
       "ok": true,
       "count": 62,
       "error": null,
-      "ms": 290
+      "ms": 757
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 161
+      "ms": 83
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 327
+      "ms": 269
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 669
+      "ms": 555
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 363
+      "ms": 397
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 171
+      "ms": 187
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 419
+      "ms": 156
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 288
+      "ms": 143
     },
     "RNZ": {
       "ok": true,
-      "count": 49,
+      "count": 47,
       "error": null,
-      "ms": 164
+      "ms": 495
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 639
+      "ms": 713
     },
     "Semafor": {
       "ok": true,
       "count": 271,
       "error": null,
-      "ms": 400
+      "ms": 846
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 490
+      "ms": 1350
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 289
+      "ms": 260
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3198
+      "ms": 3103
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 312
+      "ms": 357
     },
     "The Independent": {
       "ok": true,
-      "count": 75,
+      "count": 77,
       "error": null,
-      "ms": 151
+      "ms": 286
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 141
+      "ms": 415
     }
   },
   "breaking": [
@@ -273,6 +273,22 @@
       "consensus": 3.5
     },
     {
+      "title": "Netflix confirms deal for World Cup U.S. broadcasting rights",
+      "url": "https://www.thehindu.com/news/international/netflix-confirms-deal-for-world-cup-us-broadcasting-rights/article71828808.ece",
+      "source": "The Hindu",
+      "published": "2026-12-17T23:23:35+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/13/2026/netflix-nabs-rights-to-fifa-world-cup",
+          "title": "Netflix nabs rights to FIFA World Cup",
+          "published": "2026-12-13T22:28:04+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Lutnick grilled in US Senate over Nvidia scandal",
       "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
       "source": "France24",
@@ -316,22 +332,6 @@
           "url": "https://www.independent.co.uk/news/world/middle-east/israel-nepalese-un-peacekeepers-southern-syria-b3104249.html",
           "title": "Outcry as four UN peacekeepers killed in direct hit by Israeli artillery fire in Syria",
           "published": "2026-12-17T05:05:15+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-      "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T20:26:51+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
-          "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
-          "published": "2026-12-17T15:53:02+00:00"
         }
       ],
       "consensus": 2.5
@@ -431,6 +431,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+      "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T20:26:51+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
+          "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
+          "published": "2026-12-17T15:53:02+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "India and the EU sign landmark free trade agreement",
@@ -929,28 +945,10 @@
       "consensus": 1.5
     },
     {
-      "title": "Merck, Moderna tout promising trial result for cancer vaccine",
-      "url": "https://www.semafor.com/article/12/17/2026/merck-moderna-tout-promising-trial-result-for-cancer-vaccine",
-      "source": "Semafor",
-      "published": "2026-12-17T22:49:49+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Members of Cuba’s government seek US help to leave country, official says",
-      "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
-      "source": "France24",
-      "published": "2026-12-17T22:46:56+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "International force claims progress in fight against Haiti's gangs",
-      "url": "https://www.semafor.com/article/12/17/2026/international-force-claims-progress-against-haitis-gangs-as-death-toll-rises",
-      "source": "Semafor",
-      "published": "2026-12-17T22:46:42+00:00",
+      "title": "Trump moans he’s not being asked to help fight crime in LA and NYC as Epstein bill dogs him",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-crime-new-york-los-angeles-b3104941.html",
+      "source": "The Independent",
+      "published": "2026-12-17T23:24:24+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -959,16 +957,25 @@
       "title": "Family of Virginia Giuffre speak out over Epstein files bill: ‘Time for abusers to face the music’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/epstein-files-congress-trump-virginia-giuffre-b3104927.html",
       "source": "The Independent",
-      "published": "2026-12-17T22:42:00+00:00",
+      "published": "2026-12-17T23:23:04+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T22:40:03+00:00",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-17T23:22:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Kremlin to poll Russians on use of nuclear weapons in Ukraine, says report",
+      "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-nuclear-weapons-kremlin-polling-putin-b3104931.html",
+      "source": "The Independent",
+      "published": "2026-12-17T23:19:49+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1070,26 +1077,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3714.2,
+        "price": 3710.0,
         "currency": "USD",
-        "change": -20.4,
-        "change_percent": -0.55,
+        "change": -24.6,
+        "change_percent": -0.66,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.61,
+        "price": 43.48,
         "currency": "USD",
-        "change": -0.11,
-        "change_percent": -0.26,
+        "change": -0.24,
+        "change_percent": -0.55,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.46,
+        "price": 87.19,
         "currency": "USD",
-        "change": -0.25,
-        "change_percent": -0.29,
+        "change": -0.52,
+        "change_percent": -0.59,
         "name": "Brent Crude"
       },
       {
@@ -1097,7 +1104,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.01,
-        "change_percent": 0.52,
+        "change_percent": 0.53,
         "name": "EUR/USD"
       },
       {
@@ -1105,23 +1112,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.25,
+        "change_percent": 0.27,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.48,
+        "price": 161.5,
         "currency": "JPY",
-        "change": -0.67,
-        "change_percent": -0.41,
+        "change": -0.65,
+        "change_percent": -0.4,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45535.52,
+        "price": 45071.98,
         "currency": "USD",
-        "change": 1553.78,
-        "change_percent": 3.53,
+        "change": 1090.24,
+        "change_percent": 2.48,
         "name": "Bitcoin"
       }
     ],
@@ -1423,10 +1430,24 @@
         "published": "2026-12-17T22:54:07.338000+00:00"
       },
       {
+        "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+        "url": "https://github.com/FedNazar/KittenRed",
+        "score": 14,
+        "source": "Hacker News",
+        "published": "2026-12-17T22:46:15+00:00"
+      },
+      {
+        "title": "Pangram Bounty Claimed",
+        "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+        "score": 60,
+        "source": "Hacker News",
+        "published": "2026-12-17T22:46:08+00:00"
+      },
+      {
         "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
         "url": "https://go.dev/blog/go-256ecc-pqc",
         "comments_url": "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-17T22:39:30.187000+00:00"
       },
@@ -1434,7 +1455,7 @@
         "title": "5 years and 100Gb of offline web browsing",
         "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
         "comments_url": "https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-17T22:07:05.824000+00:00"
       },
@@ -1442,14 +1463,14 @@
         "title": "Advent of Kludge",
         "url": "https://aoeu.us/advent-of-kludge/",
         "comments_url": "https://lobste.rs/s/exmgsj/advent_kludge",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-17T21:36:31.709000+00:00"
       },
       {
-        "title": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)",
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-        "score": 188,
+        "score": 210,
         "source": "Hacker News",
         "published": "2026-12-17T20:44:55+00:00"
       },
@@ -1457,7 +1478,7 @@
         "title": "Magnolia, a free post-quantum CA operated in Europe",
         "url": "https://blog.magnolia-ca.eu/hello/",
         "comments_url": "https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated",
-        "score": 74,
+        "score": 82,
         "source": "Lobste.rs",
         "published": "2026-12-17T20:21:14.363000+00:00"
       },
@@ -1465,16 +1486,9 @@
         "title": "Offpunk, an offline-first command-line browser",
         "url": "https://offpunk.net/index.html",
         "comments_url": "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line",
-        "score": 6,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-17T20:06:27.244000+00:00"
-      },
-      {
-        "title": "Mojo v1.3.0",
-        "url": "https://mojolang.org/releases/v1.3.0/",
-        "score": 84,
-        "source": "Hacker News",
-        "published": "2026-12-17T19:02:31+00:00"
       },
       {
         "title": "Mojo v1.3.0",
@@ -1487,7 +1501,7 @@
       {
         "title": "Mistral 5 Nano and Flash",
         "url": "https://mistral.ai/news/mistral-5/",
-        "score": 748,
+        "score": 801,
         "source": "Hacker News",
         "published": "2026-12-17T18:33:57+00:00"
       },
@@ -1502,7 +1516,7 @@
       {
         "title": "1Password autofill leaked name, email and partial card numbers",
         "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-        "score": 238,
+        "score": 260,
         "source": "Hacker News",
         "published": "2026-12-17T17:43:42+00:00"
       },
@@ -1518,17 +1532,9 @@
         "title": "Former VirtualBox Developers Looking At Creating A Fork",
         "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
         "comments_url": "https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at",
-        "score": 24,
+        "score": 25,
         "source": "Lobste.rs",
         "published": "2026-12-17T17:19:20.807000+00:00"
-      },
-      {
-        "title": "Stable ABI for Free-Threaded Builds",
-        "url": "https://blog.python.org/2026/12/abi3t/",
-        "comments_url": "https://lobste.rs/s/x7rr1o/stable_abi_for_free_threaded_builds",
-        "score": 4,
-        "source": "Lobste.rs",
-        "published": "2026-12-17T17:13:59.481000+00:00"
       }
     ],
     "reddit": [

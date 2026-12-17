@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-17T09:01:06.346412+00:00",
+  "last_updated": "2026-12-17T09:31:01.954535+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 300
+      "ms": 239
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 436
+      "ms": 97
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 172
+      "ms": 62
     },
     "BBC News": {
       "ok": true,
-      "count": 33,
+      "count": 34,
       "error": null,
-      "ms": 113
+      "ms": 120
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 268
+      "ms": 181
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 248
+      "ms": 133
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 39
+      "ms": 111
     },
     "El País": {
       "ok": true,
       "count": 62,
       "error": null,
-      "ms": 572
+      "ms": 424
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3146
+      "ok": true,
+      "count": 44,
+      "error": null,
+      "ms": 54
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 275
+      "ms": 138
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 396
+      "ms": 269
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 369
+      "ms": 341
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 82
+      "ms": 69
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 180
+      "ms": 103
     },
     "RFI English": {
       "ok": true,
-      "count": 22,
+      "count": 20,
       "error": null,
-      "ms": 208
+      "ms": 116
     },
     "RNZ": {
       "ok": true,
       "count": 53,
       "error": null,
-      "ms": 232
+      "ms": 84
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 731
+      "ms": 663
     },
     "Semafor": {
       "ok": true,
       "count": 269,
       "error": null,
-      "ms": 695
+      "ms": 493
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 813
+      "ms": 585
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 441
+      "ms": 198
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3243
+      "ms": 3101
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 383
+      "ms": 244
     },
     "The Independent": {
       "ok": true,
-      "count": 63,
+      "count": 65,
       "error": null,
-      "ms": 271
+      "ms": 163
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 341
+      "ms": 258
     }
   },
   "breaking": [
@@ -153,8 +153,14 @@
       "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-17T08:39:29+00:00",
-      "score": 7,
+      "score": 8,
       "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
+          "title": "Trump vetoes bill forcing release of more Epstein files",
+          "published": "2026-12-17T07:27:09+00:00"
+        },
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece",
@@ -192,7 +198,29 @@
           "published": "2026-12-17T05:09:15+00:00"
         }
       ],
-      "consensus": 8.5
+      "consensus": 9.5
+    },
+    {
+      "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+      "source": "NPR World",
+      "published": "2026-12-17T09:21:11+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/international/2026-12-16/cuba-pardons-709-prisoners-amid-mounting-us-pressure.html",
+          "title": "Cuba pardons 709 prisoners amid mounting US pressure",
+          "published": "2026-12-16T10:12:56+00:00"
+        },
+        {
+          "source": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/16/cuba-pardons-709-prisoners-for-christmas-amid-us-pressure?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "title": "Cuba pardons 709 prisoners for Christmas amid US pressure",
+          "published": "2026-12-16T04:27:00+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "PSG beat Mamelodi Sundowns to win Intercontinental Cup",
@@ -223,6 +251,28 @@
       "consensus": 4.0
     },
     {
+      "title": "China and US will work to extend trade truce, Chinese ministry says",
+      "url": "https://www.straitstimes.com/asia/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says",
+      "source": "Straits Times",
+      "published": "2026-12-17T09:27:24+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
+          "title": "Beijing says US, China will continue to implement trade truce",
+          "published": "2026-12-17T07:28:44+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/16/2026/us-and-china-set-to-extend-trade-truce-after-g20-meeting",
+          "title": "US and China set to extend trade truce after G20 meeting",
+          "published": "2026-12-16T11:24:24+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
       "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -245,29 +295,7 @@
       "consensus": 3.5
     },
     {
-      "title": "India coal mine blast toll rises to 33, dozens trapped",
-      "url": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-dozens-trapped-6722036",
-      "source": "CNA",
-      "published": "2026-12-17T07:35:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
-          "title": "Death toll rises to 33 in India coal mine explosion",
-          "published": "2026-12-17T07:29:23+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/india-coal-mine-rescue-hampered-by-toxic-gas-18-dead-dozens-still-missing",
-          "title": "India coal mine blast toll rises to 33, dozens trapped",
-          "published": "2026-12-17T03:18:15+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "More votes go against Sara Duterte as Philippine Senate decides impeachment fate",
+      "title": "Philippine Senate ousts VP Sara Duterte as impeachment trial ends",
       "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
       "source": "SCMP",
       "published": "2026-12-17T07:49:32+00:00",
@@ -305,39 +333,51 @@
       "consensus": 2.5
     },
     {
-      "title": "The Bachelor star Sam Wood pleads guilty to strangling and assaulting his wife",
-      "url": "https://www.independent.co.uk/news/world/crime/sam-wood-guilty-strangling-wife-snezana-b3104306.html",
-      "source": "The Independent",
-      "published": "2026-12-17T07:59:18+00:00",
+      "title": "India coal mine blast toll rises to 33, dozens trapped",
+      "url": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-dozens-trapped-6722036",
+      "source": "CNA",
+      "published": "2026-12-17T07:35:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-          "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-          "published": "2026-12-17T02:00:49+00:00"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+          "title": "Death toll rises to 33 in India coal mine explosion",
+          "published": "2026-12-17T07:29:23+00:00"
         }
       ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Ex-US Marine Duggan extradited from Australia to face Chinese training charges",
-      "url": "https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges",
-      "source": "SCMP",
-      "published": "2026-12-17T07:37:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/ex-marine-accused-of-training-chinese-pilots-extradited-to-us-from-australia",
-          "title": "Ex-US Marine Corps pilot accused of training Chinese pilots extradited to US from Australia",
-          "published": "2026-12-17T06:52:01+00:00"
-        }
-      ],
-      "consensus": 2.0
+      "consensus": 2.5
     }
   ],
   "world": [
+    {
+      "title": "Five die in Kenya after eating anthrax-infected hippo meat",
+      "url": "https://www.channelnewsasia.com/world/hippo-meat-infection-anthrax-kenya-five-died-6721441",
+      "source": "CNA",
+      "published": "2026-12-16T20:59:19+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/africa/kilifi-kenya-hippo-anthrax-deaths-b3103880.html",
+          "title": "Five dead, including 12-year-old girl, after eating hippo meat infected with anthrax in Kenya",
+          "published": "2026-12-16T14:10:52+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
+          "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
+          "published": "2026-12-16T09:26:46+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+          "published": "2026-12-16T05:41:11+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
     {
       "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
       "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
@@ -361,23 +401,23 @@
       "consensus": 4.0
     },
     {
-      "title": "Five die in Kenya after eating anthrax-infected hippo meat",
-      "url": "https://www.channelnewsasia.com/world/hippo-meat-infection-anthrax-kenya-five-died-6721441",
-      "source": "CNA",
-      "published": "2026-12-16T20:59:19+00:00",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-17T06:22:05+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/africa/kilifi-kenya-hippo-anthrax-deaths-b3103880.html",
-          "title": "Five dead, including 12-year-old girl, after eating hippo meat infected with anthrax in Kenya",
-          "published": "2026-12-16T14:10:52+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+          "title": "EU, India sign 'mother of all trade deals'",
+          "published": "2026-12-16T21:56:57+00:00"
         },
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-          "published": "2026-12-16T05:41:11+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/india-eu-trade-sign-mother-all-deals-6721151",
+          "title": "India and the EU sign 'mother of all deals' as they build trade partnerships away from the US",
+          "published": "2026-12-16T17:58:00+00:00"
         }
       ],
       "consensus": 3.5
@@ -403,6 +443,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "With time running out, UN fails to agree on successor to Antonio Guterres for the 11th time",
+      "url": "https://www.thehindu.com/news/international/with-time-running-out-un-fails-to-agree-on-successor-to-antonio-guterres-for-the-11th-time/article71826054.ece",
+      "source": "The Hindu",
+      "published": "2026-12-17T07:00:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+          "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
+          "published": "2026-12-17T04:52:43+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
@@ -432,22 +488,6 @@
           "url": "http://www.africanews.com/2026/12/16/pix-of-the-day-16-december-2026-trump-zelenskyy-doesnt-want-peace-deal/",
           "title": "Pix of the Day; 16 December, 2026- Trump: Zelenskyy doesn’t want peace deal",
           "published": "2026-12-16T13:41:03+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "India and EU sign trade deal covering 2 billion people",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T03:35:09+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
-          "title": "EU, India sign 'mother of all trade deals'",
-          "published": "2026-12-16T21:56:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -533,17 +573,33 @@
       "consensus": 2.5
     },
     {
-      "title": "Cuba pardons 709 prisoners amid mounting US pressure",
-      "url": "https://english.elpais.com/international/2026-12-16/cuba-pardons-709-prisoners-amid-mounting-us-pressure.html",
-      "source": "El País",
-      "published": "2026-12-16T10:12:56+00:00",
+      "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
+      "url": "https://www.channelnewsasia.com/world/israel-gadi-eisenkot-crackdown-anti-government-protests-6720241",
+      "source": "CNA",
+      "published": "2026-12-16T11:02:22+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/16/cuba-pardons-709-prisoners-for-christmas-amid-us-pressure?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "Cuba pardons 709 prisoners for Christmas amid US pressure",
-          "published": "2026-12-16T04:27:00+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens",
+          "title": "Israel's PM Gadi Eisenkot vows crackdown on 'racist' violence against Arab citizens",
+          "published": "2026-12-16T08:01:20+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
+      "url": "https://www.straitstimes.com/asia/east-asia/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says",
+      "source": "Straits Times",
+      "published": "2026-12-16T09:21:16+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
+          "title": "North Korea fires multiple projectiles including ballistic missiles into sea, Seoul says",
+          "published": "2026-12-16T08:40:22+00:00"
         }
       ],
       "consensus": 2.5
@@ -560,6 +616,22 @@
           "url": "https://www.semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions",
           "title": "Nvidia CEO Jensen Huang faces US lawmakers again",
           "published": "2026-12-10T11:52:13+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+      "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+      "source": "Euronews",
+      "published": "2026-12-15T21:05:12+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754?cmp=rss",
+          "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
+          "published": "2026-12-15T20:09:05+00:00"
         }
       ],
       "consensus": 2.5
@@ -597,6 +669,38 @@
       "consensus": 2.5
     },
     {
+      "title": "The Bachelor star Sam Wood pleads guilty to strangling and assaulting his wife",
+      "url": "https://www.independent.co.uk/news/world/crime/sam-wood-guilty-strangling-wife-snezana-b3104306.html",
+      "source": "The Independent",
+      "published": "2026-12-17T07:59:18+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+          "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+          "published": "2026-12-17T02:00:49+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Ex-US Marine Duggan extradited from Australia to face Chinese training charges",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3378453/ex-us-marine-duggan-extradited-australia-face-chinese-training-charges",
+      "source": "SCMP",
+      "published": "2026-12-17T07:37:42+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/ex-marine-accused-of-training-chinese-pilots-extradited-to-us-from-australia",
+          "title": "Ex-US Marine Corps pilot accused of training Chinese pilots extradited to US from Australia",
+          "published": "2026-12-17T06:52:01+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "China hails US ties after G20 talks, despite tensions",
       "url": "https://www.channelnewsasia.com/east-asia/china-hails-us-ties-after-g20-talks-6722426",
       "source": "CNA",
@@ -608,22 +712,6 @@
           "url": "https://www.thehindu.com/news/international/china-hails-us-ties-after-g20-talks-despite-tensions/article71825749.ece",
           "title": "China hails U.S. ties after G20 talks, despite tensions",
           "published": "2026-12-17T05:48:53+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Google to pay $1 billion and let U.S. schools limit AI in searches",
-      "url": "https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/",
-      "source": "Japan Times",
-      "published": "2026-12-17T04:11:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
-          "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
-          "published": "2026-12-16T20:13:58+00:00"
         }
       ],
       "consensus": 2.0
@@ -661,109 +749,165 @@
       "consensus": 2.0
     },
     {
-      "title": "Philippine V-P Duterte ousted in impeachment trial, upending 2028 presidential race",
-      "url": "https://www.straitstimes.com/asia/philippine-v-p-duterte-ousted-in-impeachment-trial-upending-2028-presidential-race",
-      "source": "Straits Times",
-      "published": "2026-12-17T08:58:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "US citizen sentenced to 7.5 years in prison in Russia drug smuggling case",
+      "url": "https://www.euronews.com/2026/12/15/us-citizen-sentenced-to-75-years-in-prison-in-russia-in-drug-smuggling-case",
+      "source": "Euronews",
+      "published": "2026-12-15T21:38:25+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/15/american-man-jailed-7-5-years-in-russia-for-drug-smuggling-a812527",
+          "title": "American Man Jailed 7.5 Years in Russia for Drug Smuggling",
+          "published": "2026-12-15T11:18:06+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
-      "title": "Privacy Commission faces massive increase in complaints as businesses battle cyber attacks",
-      "url": "https://www.rnz.co.nz/news/business/3251068/privacy-commission-faces-massive-increase-in-complaints-as-businesses-battle-cyber-attacks",
-      "source": "RNZ",
-      "published": "2026-12-17T08:57:40+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York subway beating",
+      "url": "https://www.euronews.com/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s",
+      "source": "Euronews",
+      "published": "2026-12-15T16:11:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/usa/2026-12-14/fear-spreads-in-the-new-york-subway-after-the-brutal-beating-of-a-chinese-chef.html",
+          "title": "Fear spreads in the New York subway after the brutal beating of a Chinese chef",
+          "published": "2026-12-14T13:11:13+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
-      "title": "US bid to deny Beijing an element of surprise in Taiwan conflict stalls in Congress",
-      "url": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress",
-      "source": "SCMP",
-      "published": "2026-12-17T08:56:10+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Congo armed violence makes Ebola fight ‘nearly impossible’",
-      "url": "https://www.japantimes.co.jp/news/2026/12/17/world/congo-violence-ebola/",
-      "source": "Japan Times",
-      "published": "2026-12-17T08:56:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "EU interpreter unfazed by rise of AI machine translation",
-      "url": "https://www.japantimes.co.jp/news/2026/12/17/world/society/eu-interpreter-ai-rise/",
-      "source": "Japan Times",
-      "published": "2026-12-17T08:55:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Imperial Brands rejects third bid from Altria and Japan Tobacco",
-      "url": "https://www.japantimes.co.jp/business/2026/12/17/companies/imperial-brands-rejects-third-bid/",
-      "source": "Japan Times",
-      "published": "2026-12-17T08:53:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Carey's keeping elevates Australia when its bowling couldn't in Adelaide",
-      "url": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280",
-      "source": "ABC Australia",
-      "published": "2026-12-17T08:47:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
+      "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
+      "source": "Euronews",
+      "published": "2026-12-15T15:00:23+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261215-icc-urges-eu-to-act-now-to-protect-it-against-us-sanctions",
+          "title": "ICC urges EU to act 'now' to protect it against US sanctions",
+          "published": "2026-12-15T12:49:54+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
       "url": "http://www.africanews.com/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured/",
       "source": "Africanews",
       "published": "2026-12-17T08:44:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
+          "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+          "published": "2026-12-17T08:44:23+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "UK: A new generation of Harry Potter stars makes its debut in London",
+      "url": "http://www.africanews.com/2026/12/17/uk-a-new-generation-of-harry-potter-stars-makes-its-debut-in-london/",
+      "source": "Africanews",
+      "published": "2026-12-17T08:15:38+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/uk-a-new-generation-of-harry-potter-stars-makes-its-debut-in-london",
+          "title": "UK: A new generation of Harry Potter stars makes its debut in London",
+          "published": "2026-12-17T08:15:32+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "UK: Banksy confirms new mural on the side of a shop in Wales",
+      "url": "http://www.africanews.com/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales/",
+      "source": "Africanews",
+      "published": "2026-12-16T21:31:22+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales",
+          "title": "UK: Banksy confirms new mural on the side of a shop in Wales",
+          "published": "2026-12-16T21:31:15+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+      "url": "http://www.africanews.com/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts/",
+      "source": "Africanews",
+      "published": "2026-12-16T19:09:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+          "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+          "published": "2026-12-16T19:09:31+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Indonesia: Four-year-old girl's unusual bond with a six-metre python",
+      "url": "http://www.africanews.com/2026/12/16/indonesia-four-year-old-girls-unusual-bond-with-a-six-metre-python/",
+      "source": "Africanews",
+      "published": "2026-12-16T13:54:55+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/16/indonesia-four-year-old-girls-unusual-bond-with-a-six-metre-python",
+          "title": "Indonesia: Four-year-old girl's unusual bond with a six-metre python",
+          "published": "2026-12-16T13:54:46+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Chinese investment in East Timor declines after offshore field runs out of gas: analysts",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts",
+      "source": "SCMP",
+      "published": "2026-12-17T09:30:07+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-      "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-      "source": "RNZ",
-      "published": "2026-12-17T08:43:54+00:00",
+      "title": "U.N. Secretary-General Guterres warns of escalating conflicts in farewell speech",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081512/u-n-secretary-general-guterres-warns-of-escalating-conflicts-in-farewell-speech",
+      "source": "NPR World",
+      "published": "2026-12-17T09:21:28+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Taiwan says it reached agreement with China on new airport to ensure flight safety",
-      "url": "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety",
-      "source": "Straits Times",
-      "published": "2026-12-17T08:40:25+00:00",
+      "title": "Breaking: Philippines Senate convicts vice-president over unexplained wealth",
+      "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+      "source": "ABC Australia",
+      "published": "2026-12-17T09:15:11+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Taiwan's Kinmen islands, a Cold War relic on the frontline with China",
-      "url": "https://www.straitstimes.com/asia/taiwans-kinmen-islands-a-cold-war-relic-on-the-frontline-with-china",
-      "source": "Straits Times",
-      "published": "2026-12-17T08:40:10+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia",
-      "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/peacemakers-turned-preppers-nordics-russia/",
-      "source": "Japan Times",
-      "published": "2026-12-17T08:40:00+00:00",
+      "title": "Nobody can agree on what this New Jersey delicacy is called",
+      "url": "https://www.independent.co.uk/travel/news-and-advice/pork-roll-new-jersey-name-b3104372.html",
+      "source": "The Independent",
+      "published": "2026-12-17T09:14:45+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -772,79 +916,43 @@
       "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
       "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-17T08:37:35+00:00",
+      "published": "2026-12-17T09:14:43+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Trump defends decision to veto Epstein bill",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T08:37:10+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-      "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T08:35:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Vietnam flexes defence muscle as military spending rises, says its build-up threatens no one",
-      "url": "https://www.straitstimes.com/asia/se-asia/vietnam-flexes-defence-muscle-as-military-spending-rises-says-its-build-up-threatens-no-one",
-      "source": "Straits Times",
-      "published": "2026-12-17T08:35:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China’s carmakers are fuelling global race for the next auto champions",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3378214/chinas-carmakers-are-fuelling-global-race-next-auto-champions",
+      "title": "Hong Kong Housing Society to sell 3,200 subsidised flats in Kai Tak and Kwun Tong",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378478/hong-kong-housing-society-sell-3200-subsidised-flats-kai-tak-and-kwun-tong",
       "source": "SCMP",
-      "published": "2026-12-17T08:30:09+00:00",
+      "published": "2026-12-17T09:11:44+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "US House rejects $1.15 trillion defence bill for third time",
-      "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-17T08:28:33+00:00",
+      "title": "Water jet drenches vehicles as flushing pipe bursts in Hong Kong",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378480/water-jet-drenches-vehicles-flushing-pipe-bursts-hong-kong",
+      "source": "SCMP",
+      "published": "2026-12-17T09:08:41+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Holocaust survivor Ginette Kolinka's grandson to skip tribute over Le Pen party attendance",
-      "url": "https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance",
-      "source": "France24",
-      "published": "2026-12-17T08:27:42+00:00",
+      "title": "Drones vs depth: why the Philippines’ submarine plan could become a ‘cost-trap’",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378479/drones-vs-depth-why-philippines-submarine-plan-could-become-cost-trap",
+      "source": "SCMP",
+      "published": "2026-12-17T09:08:35+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Turning Point USA confronts midterm losses, GOP divisions and a post-Trump future at annual AmericaFest",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/turning-point-usa-charlie-kirk-americafest-phoenix-trump-b3104338.html",
+      "title": "Democrats and GOP rebels block $1.15T defense bill, raising fears of first congressional failure since 1961",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/congress-house-blocks-ndaa-bill-b3104365.html",
       "source": "The Independent",
-      "published": "2026-12-17T08:24:22+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump thanks both Putin and Zelensky for record Russia-Ukraine prisoner swap",
-      "url": "https://www.independent.co.uk/news/world/europe/trump-putin-zelensky-prisoner-swap-ukraine-b3104314.html",
-      "source": "The Independent",
-      "published": "2026-12-17T08:22:47+00:00",
+      "published": "2026-12-17T09:06:10+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -861,10 +969,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 137.54,
+      "price": 137.66,
       "currency": "GBP",
-      "change": 1.98,
-      "change_percent": 1.46,
+      "change": 2.1,
+      "change_percent": 1.55,
       "name": "FTSE All-World ETF"
     },
     {
@@ -877,10 +985,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 10523.12,
+      "price": 10520.96,
       "currency": "GBP",
-      "change": 26.51,
-      "change_percent": 0.25,
+      "change": 24.35,
+      "change_percent": 0.23,
       "name": "FTSE 100"
     }
   ],
@@ -896,10 +1004,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 10523.12,
+        "price": 10520.96,
         "currency": "GBP",
-        "change": 26.51,
-        "change_percent": 0.25,
+        "change": 24.35,
+        "change_percent": 0.23,
         "name": "FTSE 100"
       },
       {
@@ -928,44 +1036,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25121.5,
+        "price": 25068.47,
         "currency": "EUR",
-        "change": 298.13,
-        "change_percent": 1.2,
+        "change": 245.1,
+        "change_percent": 0.99,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8042.1,
+        "price": 8036.88,
         "currency": "EUR",
-        "change": 29.15,
-        "change_percent": 0.36,
+        "change": 23.93,
+        "change_percent": 0.3,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3696.1,
+        "price": 3698.6,
         "currency": "USD",
-        "change": 57.3,
-        "change_percent": 1.57,
+        "change": 59.8,
+        "change_percent": 1.64,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.34,
+        "price": 43.43,
         "currency": "USD",
-        "change": 1.57,
-        "change_percent": 3.75,
+        "change": 1.66,
+        "change_percent": 3.98,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 85.91,
+        "price": 86.0,
         "currency": "USD",
-        "change": 1.31,
-        "change_percent": 1.55,
+        "change": 1.4,
+        "change_percent": 1.65,
         "name": "Brent Crude"
       },
       {
@@ -973,7 +1081,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.26,
+        "change_percent": 0.32,
         "name": "EUR/USD"
       },
       {
@@ -981,23 +1089,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.19,
+        "change_percent": 0.24,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.08,
+        "price": 161.99,
         "currency": "JPY",
-        "change": -0.07,
-        "change_percent": -0.04,
+        "change": -0.16,
+        "change_percent": -0.1,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 44803.68,
+        "price": 44990.82,
         "currency": "USD",
-        "change": 821.94,
-        "change_percent": 1.87,
+        "change": 1009.08,
+        "change_percent": 2.29,
         "name": "Bitcoin"
       }
     ],
@@ -1092,16 +1200,16 @@
       "column": "briefings",
       "entries": [
         {
-          "title": "The best Christmas movies of all time",
-          "url": "https://theweek.com/culture-life/film/the-best-christmas-movies-of-all-time-its-a-wonderful-life-a-christmas-story-nightmare-before-christmas-the-holdovers",
-          "published": "2026-12-17T07:00:00+00:00",
-          "snippet": "These timeless classics reward annual, communal viewing"
-        },
-        {
           "title": "False god: Christian music charts are dominated by AI music",
           "url": "https://theweek.com/culture-life/music/false-god-christian-music-charts-are-dominated-by-ai-music",
           "published": "2026-12-17T07:00:00+00:00",
           "snippet": "Bad actors could be responsible"
+        },
+        {
+          "title": "The best Christmas movies of all time",
+          "url": "https://theweek.com/culture-life/film/the-best-christmas-movies-of-all-time-its-a-wonderful-life-a-christmas-story-nightmare-before-christmas-the-holdovers",
+          "published": "2026-12-17T07:00:00+00:00",
+          "snippet": "These timeless classics reward annual, communal viewing"
         },
         {
           "title": "Japan’s robot ‘surrogate children’",
@@ -1293,7 +1401,7 @@
       {
         "title": "Our buildings have grown uglier",
         "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-        "score": 18,
+        "score": 37,
         "source": "Hacker News",
         "published": "2026-12-17T08:09:41+00:00"
       },
@@ -1309,7 +1417,7 @@
         "title": "RIP, Kovacs",
         "url": "https://aphyr.com/posts/432-rip-kovacs",
         "comments_url": "https://lobste.rs/s/ofn27w/rip_kovacs",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-17T06:02:31.099000+00:00"
       },
@@ -1325,21 +1433,21 @@
         "title": "The end of Anna's Archive",
         "url": "https://annas-archive.gl/",
         "comments_url": "https://lobste.rs/s/mpr6jg/end_anna_s_archive",
-        "score": 55,
+        "score": 60,
         "source": "Lobste.rs",
         "published": "2026-12-17T02:37:41.514000+00:00"
       },
       {
         "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
         "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-        "score": 175,
+        "score": 184,
         "source": "Hacker News",
         "published": "2026-12-17T01:12:08+00:00"
       },
       {
         "title": "Linux privilege escalation on every kernel from v4.20",
         "url": "https://seclists.org/oss-sec/2026/q4/1214",
-        "score": 387,
+        "score": 405,
         "source": "Hacker News",
         "published": "2026-12-17T00:04:32+00:00"
       },
@@ -1354,7 +1462,7 @@
       {
         "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
         "url": "https://news.ycombinator.com/item?id=50927980",
-        "score": 1447,
+        "score": 1505,
         "source": "Hacker News",
         "published": "2026-12-16T23:44:46+00:00"
       },
@@ -1369,7 +1477,7 @@
       {
         "title": "Show HN: I'm 80 and built a wisdom playground with AI",
         "url": "https://wisdomtable.ai/",
-        "score": 276,
+        "score": 288,
         "source": "Hacker News",
         "published": "2026-12-16T23:02:25+00:00"
       },
@@ -1377,14 +1485,14 @@
         "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
         "url": "https://seclists.org/oss-sec/2026/q4/1214",
         "comments_url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux",
-        "score": 25,
+        "score": 26,
         "source": "Lobste.rs",
         "published": "2026-12-16T22:54:22.639000+00:00"
       },
       {
         "title": "Windscribe Is Leaving Canada",
         "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-        "score": 405,
+        "score": 428,
         "source": "Hacker News",
         "published": "2026-12-16T22:05:48+00:00"
       },
@@ -1392,7 +1500,7 @@
         "title": "X.Org Server 26.1 Released (First Major In Five Years)",
         "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
         "comments_url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five",
-        "score": 21,
+        "score": 22,
         "source": "Lobste.rs",
         "published": "2026-12-16T21:47:54.978000+00:00"
       },

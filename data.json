@@ -1,153 +1,175 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-17T04:01:01.418070+00:00",
+  "last_updated": "2026-12-17T04:30:52.280364+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 348
+      "ms": 447
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 305
+      "ms": 506
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 160
+      "ms": 227
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 126
+      "ms": 216
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 220
+      "ms": 278
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 254
+      "ms": 433
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 713
+      "ms": 341
     },
     "El País": {
       "ok": true,
       "count": 62,
       "error": null,
-      "ms": 449
+      "ms": 678
     },
     "Euronews": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 129
+      "ms": 147
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 211
+      "ms": 248
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 795
+      "ms": 426
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 256
+      "ms": 375
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 155
+      "ms": 252
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 295
+      "ms": 204
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 205
+      "ms": 130
     },
     "RNZ": {
       "ok": true,
       "count": 55,
       "error": null,
-      "ms": 338
+      "ms": 295
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 594
+      "ms": 845
     },
     "Semafor": {
       "ok": true,
       "count": 280,
       "error": null,
-      "ms": 543
+      "ms": 807
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 552
+      "ms": 648
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 418
+      "ms": 249
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3194
+      "ms": 3053
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 295
+      "ms": 320
     },
     "The Independent": {
       "ok": true,
-      "count": 62,
+      "count": 61,
       "error": null,
-      "ms": 209
+      "ms": 130
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 156
+      "ms": 328
     }
   },
   "breaking": [
+    {
+      "title": "PSG beat Sundowns to retain Intercontinental Cup title",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-17T03:48:46+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/sports/20261216-history-men-psg-beat-mamelodi-sundowns-to-retain-intercontinental-cup",
+          "title": "History men: PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
+          "published": "2026-12-16T18:46:59+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup",
+          "title": "PSG see off Sundowns to retain Intercontinental Cup",
+          "published": "2026-12-16T18:05:33+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
     {
       "title": "Security Council continues to be in deadlock over next UN chief",
       "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-xml-mrss",
@@ -213,10 +235,26 @@
       "consensus": 2.5
     },
     {
+      "title": "Google to pay $1 billion and let U.S. schools limit AI in searches",
+      "url": "https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/",
+      "source": "Japan Times",
+      "published": "2026-12-17T04:11:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
+          "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
+          "published": "2026-12-16T20:13:58+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "California police nab more than US$200 million in stolen Nvidia chips",
       "url": "https://www.channelnewsasia.com/world/california-police-nab-stolen-nvidia-chips-6720711",
       "source": "CNA",
-      "published": "2026-12-17T03:52:48+00:00",
+      "published": "2026-12-17T03:52:00+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -243,75 +281,9 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Singapore to open a high commission in Canadian capital Ottawa next year",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378392/singapore-open-high-commission-canadian-capital-ottawa-next-year",
-      "source": "SCMP",
-      "published": "2026-12-17T01:50:38+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/singapore/embassy-ottawa-canada-2027-lawrence-wong-bilateral-relations-6720266",
-          "title": "Singapore to set up high commission in Canadian capital Ottawa in 2027",
-          "published": "2026-12-17T00:15:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Canada spy chief says threats rising from Russia, Iran and China, without naming India",
-      "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/canada-spy-russia-iran-china-india/",
-      "source": "Japan Times",
-      "published": "2026-12-17T01:09:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
-          "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
-          "published": "2026-12-16T23:37:44+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
-    {
-      "title": "Five die in Kenya after eating anthrax-infected hippo meat",
-      "url": "https://www.channelnewsasia.com/world/hippo-meat-infection-anthrax-kenya-five-died-6721441",
-      "source": "CNA",
-      "published": "2026-12-16T20:59:19+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/africa/article/3378378/5-die-kenya-after-eating-anthrax-infected-hippo-meat",
-          "title": "5 die in Kenya after eating anthrax-infected hippo meat",
-          "published": "2026-12-16T17:16:40+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/africa/kilifi-kenya-hippo-anthrax-deaths-b3103880.html",
-          "title": "Five dead, including 12-year-old girl, after eating hippo meat infected with anthrax in Kenya",
-          "published": "2026-12-16T14:10:52+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
-          "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
-          "published": "2026-12-16T09:26:46+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-          "published": "2026-12-16T05:41:11+00:00"
-        }
-      ],
-      "consensus": 5.5
-    },
     {
       "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
@@ -339,6 +311,34 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "Five die in Kenya after eating anthrax-infected hippo meat",
+      "url": "https://www.channelnewsasia.com/world/hippo-meat-infection-anthrax-kenya-five-died-6721441",
+      "source": "CNA",
+      "published": "2026-12-16T20:59:19+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/africa/article/3378378/5-die-kenya-after-eating-anthrax-infected-hippo-meat",
+          "title": "5 die in Kenya after eating anthrax-infected hippo meat",
+          "published": "2026-12-16T17:16:40+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/africa/kilifi-kenya-hippo-anthrax-deaths-b3103880.html",
+          "title": "Five dead, including 12-year-old girl, after eating hippo meat infected with anthrax in Kenya",
+          "published": "2026-12-16T14:10:52+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+          "published": "2026-12-16T05:41:11+00:00"
+        }
+      ],
+      "consensus": 4.5
     },
     {
       "title": "Outrage after Israeli strike on UN facility in Syria kills four",
@@ -433,6 +433,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Israel PM vows crackdown after 'racist' anti-Arab riot",
+      "url": "https://www.thehindu.com/news/international/israel-pm-vows-crackdown-after-racist-anti-arab-riot/article71824219.ece",
+      "source": "The Hindu",
+      "published": "2026-12-16T17:08:21+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens",
+          "title": "Israel's PM Gadi Eisenkot vows crackdown on 'racist' violence against Arab citizens",
+          "published": "2026-12-16T08:01:20+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Brazil refuses to sign G20 declaration that fails to mention climate change",
       "url": "http://www.africanews.com/2026/12/16/brazil-refuses-to-sign-g20-declaration-that-fails-to-mention-climate-change/",
       "source": "Africanews",
@@ -481,22 +497,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
-      "url": "https://www.channelnewsasia.com/world/israel-gadi-eisenkot-crackdown-anti-government-protests-6720241",
-      "source": "CNA",
-      "published": "2026-12-16T11:02:22+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens",
-          "title": "Israel's PM Gadi Eisenkot vows crackdown on 'racist' violence against Arab citizens",
-          "published": "2026-12-16T08:01:20+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Two air traffic controllers fired after deadly runway crash in New York airport",
       "url": "https://www.channelnewsasia.com/world/two-air-traffic-controllers-fired-after-deadly-runway-crash-in-new-york-airport-6720231",
       "source": "CNA",
@@ -524,6 +524,22 @@
           "url": "https://en.mercopress.com/2026/12/16/cuba-pardons-709-prisoners-for-christmas-amid-us-pressure?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
           "title": "Cuba pardons 709 prisoners for Christmas amid US pressure",
           "published": "2026-12-16T04:27:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Anthrax-infected hippo meat kills 5 people, sends 23 others to hospital in Kenya",
+      "url": "https://www.thehindu.com/news/international/anthrax-infected-hippo-meat-kills-5-people-sends-23-others-to-hospital-in-kenya/article71821922.ece",
+      "source": "The Hindu",
+      "published": "2026-12-16T09:41:49+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
+          "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
+          "published": "2026-12-16T09:26:46+00:00"
         }
       ],
       "consensus": 2.5
@@ -593,22 +609,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Man charged with manslaughter over 2010 New Zealand mine explosion arrested overseas",
-      "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html",
-      "source": "The Independent",
-      "published": "2026-12-16T04:07:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/man-faces-29-manslaughter-charges-over-2010-new-zealand-mining-disaster",
-          "title": "Man faces 29 counts of manslaughter over 2010 New Zealand mining disaster",
-          "published": "2026-12-16T00:36:15+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
       "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
       "source": "Euronews",
@@ -673,6 +673,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Singapore to open a high commission in Canadian capital Ottawa next year",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378392/singapore-open-high-commission-canadian-capital-ottawa-next-year",
+      "source": "SCMP",
+      "published": "2026-12-17T01:50:38+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/embassy-ottawa-canada-2027-lawrence-wong-bilateral-relations-6720266",
+          "title": "Singapore to set up high commission in Canadian capital Ottawa in 2027",
+          "published": "2026-12-17T00:15:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Canada spy chief says threats rising from Russia, Iran and China, without naming India",
+      "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/canada-spy-russia-iran-china-india/",
+      "source": "Japan Times",
+      "published": "2026-12-17T01:09:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
+          "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+          "published": "2026-12-16T23:37:44+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
       "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -700,22 +732,6 @@
           "url": "https://www.straitstimes.com/asia/g20-leaders-chart-different-course-from-trump-on-key-issues",
           "title": "G20 leaders chart different course from Trump on key issues",
           "published": "2026-12-15T23:17:56+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "China, U.S. agree to cooperate on chips in Xi-Trump talks",
-      "url": "https://www.thehindu.com/news/international/china-us-agree-to-cooperate-on-chips-in-xi-trump-talks/article71824229.ece",
-      "source": "The Hindu",
-      "published": "2026-12-16T17:00:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-cooperation-6719536",
-          "title": "China, US agree to cooperate on chips in Xi-Trump talks",
-          "published": "2026-12-16T04:33:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -865,55 +881,46 @@
       "consensus": 1.5
     },
     {
-      "title": "J-20 designers win legal battle over vertical take-off aircraft at China’s supreme court",
-      "url": "https://www.scmp.com/news/china/science/article/3378401/j-20-designers-win-legal-battle-over-vertical-take-aircraft-chinas-supreme-court",
-      "source": "SCMP",
-      "published": "2026-12-17T04:00:17+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Scammers could monetise the Woolworths database for just $7,500",
-      "url": "https://www.abc.net.au/news/2026-12-17/inside-a-scam-monetising-woolworths-hack/107478046",
-      "source": "ABC Australia",
-      "published": "2026-12-17T03:56:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Breaking: David Jones's receivers to close more Australian stores",
-      "url": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
-      "source": "ABC Australia",
-      "published": "2026-12-17T03:52:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Kava to be legalised in remote NT region for 12-month trial",
-      "url": "https://www.abc.net.au/news/2026-12-17/yolngu-leaders-welcome-kava-trial-in-east-arnhem-land/107510704",
-      "source": "ABC Australia",
-      "published": "2026-12-17T03:51:03+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Takaichi says government aims to start commercial use of rare-earth mud in 2031",
-      "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/takaichi-rare-earth-commercial-use/",
+      "title": "Hundreds freed in second part of major Russia-Ukraine POW swap",
+      "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
       "source": "Japan Times",
-      "published": "2026-12-17T03:50:00+00:00",
+      "published": "2026-12-17T04:27:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Tokyo could see first snowfall of the season this weekend",
-      "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/potential-tokyo-snowfall/",
+      "title": "Growing list of Australian retailers affected by Yotpo cyber attack",
+      "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+      "source": "ABC Australia",
+      "published": "2026-12-17T04:25:54+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "FIFA to revamp Peace Prize after criticism of award going to Donald Trump",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/17/soccer/fifa-peace-prize-rework/",
       "source": "Japan Times",
-      "published": "2026-12-17T03:43:00+00:00",
+      "published": "2026-12-17T04:25:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Geonet apologises for 6.5 quake alert error",
+      "url": "https://www.rnz.co.nz/news/emergency/3250945/geonet-apologises-for-6-point-5-quake-alert-error",
+      "source": "RNZ",
+      "published": "2026-12-17T04:23:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Two Houthi missiles targeting kingdom shot down, says Saudi coalition",
+      "url": "https://www.thehindu.com/news/international/two-houthi-missiles-targeting-kingdom-shot-down-says-saudi-coalition/article71825617.ece",
+      "source": "The Hindu",
+      "published": "2026-12-17T04:21:46+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -989,9 +996,9 @@
       },
       {
         "symbol": "^N225",
-        "price": 59540.52,
+        "price": 59544.84,
         "currency": "JPY",
-        "change": 1507.41,
+        "change": 1511.73,
         "change_percent": 2.6,
         "name": "Nikkei 225"
       },
@@ -1015,26 +1022,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3695.3,
+        "price": 3701.9,
         "currency": "USD",
-        "change": 56.5,
-        "change_percent": 1.55,
+        "change": 63.1,
+        "change_percent": 1.73,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.95,
+        "price": 43.12,
         "currency": "USD",
-        "change": 1.18,
-        "change_percent": 2.82,
+        "change": 1.35,
+        "change_percent": 3.22,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 86.34,
+        "price": 86.41,
         "currency": "USD",
-        "change": 1.74,
-        "change_percent": 2.06,
+        "change": 1.81,
+        "change_percent": 2.14,
         "name": "Brent Crude"
       },
       {
@@ -1042,7 +1049,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.08,
+        "change_percent": 0.05,
         "name": "EUR/USD"
       },
       {
@@ -1050,7 +1057,7 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.11,
+        "change_percent": 0.07,
         "name": "GBP/USD"
       },
       {
@@ -1063,10 +1070,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 45060.98,
+        "price": 45002.61,
         "currency": "USD",
-        "change": 1079.24,
-        "change_percent": 2.45,
+        "change": 1020.87,
+        "change_percent": 2.32,
         "name": "Bitcoin"
       }
     ],
@@ -1363,21 +1370,21 @@
         "title": "The end of Anna's Archive",
         "url": "https://annas-archive.gl/",
         "comments_url": "https://lobste.rs/s/mpr6jg/end_anna_s_archive",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-17T02:37:41.514000+00:00"
       },
       {
         "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
         "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-        "score": 69,
+        "score": 82,
         "source": "Hacker News",
         "published": "2026-12-17T01:12:08+00:00"
       },
       {
         "title": "Linux privilege escalation on every kernel from v4.20",
         "url": "https://seclists.org/oss-sec/2026/q4/1214",
-        "score": 188,
+        "score": 205,
         "source": "Hacker News",
         "published": "2026-12-17T00:04:32+00:00"
       },
@@ -1392,7 +1399,7 @@
       {
         "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
         "url": "https://news.ycombinator.com/item?id=50927980",
-        "score": 659,
+        "score": 739,
         "source": "Hacker News",
         "published": "2026-12-16T23:44:46+00:00"
       },
@@ -1407,7 +1414,7 @@
       {
         "title": "Show HN: I'm 80 and built a wisdom playground with AI",
         "url": "https://wisdomtable.ai/",
-        "score": 170,
+        "score": 185,
         "source": "Hacker News",
         "published": "2026-12-16T23:02:25+00:00"
       },
@@ -1415,14 +1422,14 @@
         "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
         "url": "https://seclists.org/oss-sec/2026/q4/1214",
         "comments_url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux",
-        "score": 12,
+        "score": 13,
         "source": "Lobste.rs",
         "published": "2026-12-16T22:54:22.639000+00:00"
       },
       {
         "title": "Windscribe Is Leaving Canada",
         "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-        "score": 129,
+        "score": 157,
         "source": "Hacker News",
         "published": "2026-12-16T22:05:48+00:00"
       },
@@ -1430,7 +1437,7 @@
         "title": "X.Org Server 26.1 Released (First Major In Five Years)",
         "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
         "comments_url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five",
-        "score": 14,
+        "score": 17,
         "source": "Lobste.rs",
         "published": "2026-12-16T21:47:54.978000+00:00"
       },
@@ -1454,21 +1461,21 @@
         "title": "Termina: a lightweight Warp-style terminal",
         "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
         "comments_url": "https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal",
-        "score": 6,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-16T20:35:15.872000+00:00"
       },
       {
         "title": "Gemini Live 1 and Gemini Live Duplex 1",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "score": 255,
+        "score": 262,
         "source": "Hacker News",
         "published": "2026-12-16T20:07:25+00:00"
       },
       {
         "title": "Own Your Phone",
         "url": "https://www.ownyourphone.org/",
-        "score": 812,
+        "score": 835,
         "source": "Hacker News",
         "published": "2026-12-16T19:58:25+00:00"
       }

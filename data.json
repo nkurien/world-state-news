@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-18T07:30:55.689812+00:00",
+  "last_updated": "2026-12-18T08:01:31.766068+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 359
+      "ms": 227
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 318
+      "ms": 200
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 127
+      "ms": 86
     },
     "BBC News": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 65
+      "ms": 137
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 142
+      "ms": 416
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 482
+      "ms": 134
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 566
+      "ms": 287
     },
     "El País": {
       "ok": true,
       "count": 62,
       "error": null,
-      "ms": 473
+      "ms": 349
     },
     "Euronews": {
       "ok": true,
-      "count": 43,
+      "count": 44,
       "error": null,
-      "ms": 150
+      "ms": 47
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 136
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+      "ms": 3202
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 520
+      "ms": 490
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 223
+      "ms": 271
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 342
+      "ms": 175
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 207
+      "ms": 130
     },
     "RFI English": {
-      "ok": true,
-      "count": 22,
-      "error": null,
-      "ms": 282
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.rfi.fr/en/rss",
+      "ms": 3219
     },
     "RNZ": {
       "ok": true,
       "count": 49,
       "error": null,
-      "ms": 211
+      "ms": 238
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 597
+      "ms": 475
     },
     "Semafor": {
       "ok": true,
       "count": 271,
       "error": null,
-      "ms": 588
+      "ms": 450
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 473
+      "ms": 560
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 428
+      "ms": 216
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3049
+      "ms": 3095
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 263
+      "ms": 148
     },
     "The Independent": {
       "ok": true,
-      "count": 77,
+      "count": 78,
       "error": null,
-      "ms": 115
+      "ms": 168
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 151
+      "ms": 115
     }
   },
   "breaking": [
@@ -193,6 +193,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+      "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
+      "source": "The Hindu",
+      "published": "2026-12-18T07:18:22+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-ceo-america-new-york-b3105006.html",
+          "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+          "published": "2026-12-18T06:01:06+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
       "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -220,22 +236,6 @@
           "url": "https://www.straitstimes.com/asia/ukraines-zelenskiy-says-he-discussed-peace-efforts-with-indias-modi",
           "title": "Ukraine's Zelenskiy says he discussed peace efforts with India's Modi",
           "published": "2026-12-18T00:26:32+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
-      "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
-      "source": "The Hindu",
-      "published": "2026-12-18T06:40:29+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-ceo-america-new-york-b3105006.html",
-          "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
-          "published": "2026-12-18T06:01:06+00:00"
         }
       ],
       "consensus": 2.5
@@ -273,10 +273,10 @@
       "consensus": 2.0
     },
     {
-      "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
+      "title": "Philippines races to solve mass sea turtle deaths before clues fade",
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3378601/philippines-races-solve-mass-sea-turtle-deaths-clues-fade",
       "source": "SCMP",
-      "published": "2026-12-18T07:30:08+00:00",
+      "published": "2026-12-18T08:00:54+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -288,7 +288,7 @@
       "url": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
       "source": "Japan Times",
       "published": "2026-12-18T01:29:00+00:00",
-      "score": 7,
+      "score": 6,
       "other_sources": [
         {
           "source": "The Independent",
@@ -315,19 +315,13 @@
           "published": "2026-12-17T18:35:00+00:00"
         },
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
-          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
-          "published": "2026-12-17T16:42:54+00:00"
-        },
-        {
           "source": "Euronews",
           "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
           "title": "US Congress overrides Trump veto to force release of more files on Jeffrey Epstein",
           "published": "2026-12-17T07:27:09+00:00"
         }
       ],
-      "consensus": 8.0
+      "consensus": 7.0
     },
     {
       "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
@@ -425,42 +419,10 @@
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
-          "title": "US Congress override veto of Epstein bill",
-          "published": "2026-12-17T21:59:01+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
-      "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
-      "source": "France24",
-      "published": "2026-12-18T01:12:50+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/17/ukraine-zelensky-accuses-trump-of-siding-with-russia/",
-          "title": "Ukraine: Zelensky accuses Trump of siding with Russia",
-          "published": "2026-12-17T11:07:46+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Republicans defy Trump and override veto to release Epstein files",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T01:01:40+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
-          "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
-          "published": "2026-12-17T18:49:19+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
+          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
+          "published": "2026-12-17T16:42:54+00:00"
         }
       ],
       "consensus": 2.5
@@ -610,22 +572,6 @@
       "consensus": 2.5
     },
     {
-      "title": "PSG beat Mamelodi Sundowns to win Intercontinental Cup",
-      "url": "http://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/",
-      "source": "Africanews",
-      "published": "2026-12-17T07:47:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/sports/20261216-history-men-psg-beat-mamelodi-sundowns-to-retain-intercontinental-cup",
-          "title": "History men: PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
-          "published": "2026-12-16T18:46:59+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
       "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
       "source": "Euronews",
@@ -706,22 +652,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Spanish police raid Vox headquarters in EU fraud investigation",
-      "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
-      "source": "France24",
-      "published": "2026-12-17T22:24:15+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/spain/2026-12-17/police-descend-on-spanish-far-right-party-voxs-headquarters-in-eu-fraud-probe.html",
-          "title": "Police descend on Spanish far-right party Vox’s headquarters in EU fraud probe",
-          "published": "2026-12-17T14:47:30+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Burnham unveils 10-year plan to reset Britain with AI and political reform",
       "url": "https://www.channelnewsasia.com/world/burnham-unveils-10-year-plan-reset-britain-ai-and-political-reform-6723446",
       "source": "CNA",
@@ -749,22 +679,6 @@
           "url": "https://www.straitstimes.com/asia/south-asia/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria",
           "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
           "published": "2026-12-17T05:49:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "India mine blast kills 36, prospects dim for about two dozen trapped miners",
-      "url": "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-dozens-trapped-6722036",
-      "source": "CNA",
-      "published": "2026-12-17T07:35:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/india-coal-mine-rescue-hampered-by-toxic-gas-18-dead-dozens-still-missing",
-          "title": "India mine blast kills 36, prospects dim for about two dozen trapped miners",
-          "published": "2026-12-17T03:18:15+00:00"
         }
       ],
       "consensus": 2.0
@@ -850,73 +764,125 @@
       "consensus": 1.5
     },
     {
-      "title": "Malaysia's UMNO says it will stay in unity government, backs PM",
-      "url": "https://www.straitstimes.com/asia/malaysias-umno-says-it-will-stay-in-unity-government-backs-pm",
-      "source": "Straits Times",
-      "published": "2026-12-18T07:27:01+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
+      "url": "http://www.africanews.com/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium/",
+      "source": "Africanews",
+      "published": "2026-12-17T12:01:31+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium",
+          "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
+          "published": "2026-12-17T12:01:23+00:00"
+        }
+      ],
+      "consensus": 1.5
     },
     {
-      "title": "Aussie surfer faces off against son's babysitter at Pipe Masters",
-      "url": "https://www.abc.net.au/news/2026-12-18/jack-robinson-beats-kanoa-igarashi-after-babysitting-son/107518618",
-      "source": "ABC Australia",
-      "published": "2026-12-18T07:25:20+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T07:20:47+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Japan aims to give evacuees access to bathing facilities within 48 hours of disaster",
-      "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/disaster-bathing-access/",
-      "source": "Japan Times",
-      "published": "2026-12-18T07:20:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ukraine-Russia war latest: Crimea Bridge ‘under attack again’ as Kyiv targets Putin’s prized structure",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
-      "source": "The Independent",
-      "published": "2026-12-18T07:19:08+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Heavy rain collapses roof awning in Whangārei",
-      "url": "https://www.rnz.co.nz/news/weather/3268514/heavy-rain-collapses-roof-awning-in-whangarei",
-      "source": "RNZ",
-      "published": "2026-12-18T07:10:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Watchdog finds WA Police response to Kalgoorlie tasering inadequate",
-      "url": "https://www.abc.net.au/news/2026-12-18/ccc-review-kalgoorlie-taser-incident-finds-response-inadequate/107517724",
-      "source": "ABC Australia",
-      "published": "2026-12-18T07:10:20+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Lion dance, dim sum and Cantopop: IShowSpeed’s whirlwind return to Hong Kong",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378592/lion-dance-dim-sum-and-cantopop-ishowspeeds-whirlwind-return-hong-kong",
+      "title": "Chinese scientists create edible noodle-like battery to power implants",
+      "url": "https://www.scmp.com/news/china/science/article/3378582/chinese-scientists-create-edible-noodle-battery-power-implants",
       "source": "SCMP",
-      "published": "2026-12-18T07:08:36+00:00",
+      "published": "2026-12-18T08:00:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Breaking: Nearly 5,000 people affected by AMP Bank cyber attack",
+      "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
+      "source": "ABC Australia",
+      "published": "2026-12-18T07:58:55+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Kosovo parliament scuffle triggers protests in the capital",
+      "url": "https://www.euronews.com/video/2026/12/18/kosovo-parliament-scuffle-triggers-protests-in-the-capital",
+      "source": "Euronews",
+      "published": "2026-12-18T07:54:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Thailand swelters in ‘El Nino-linked’ warm winter",
+      "url": "https://www.straitstimes.com/asia/se-asia/thailand-swelters-in-el-nino-linked-warm-winter",
+      "source": "Straits Times",
+      "published": "2026-12-18T07:49:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Teen accused of street racing over crash that killed pregnant woman",
+      "url": "https://www.abc.net.au/news/2026-12-18/narre-warren-further-charges-fatal-crash-pregnant-woman/107518688",
+      "source": "ABC Australia",
+      "published": "2026-12-18T07:48:21+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Proposed university protest ban a flashpoint in royal commission findings",
+      "url": "https://www.abc.net.au/news/2026-12-18/antisemitism-royal-commission-universities-findings/107518792",
+      "source": "ABC Australia",
+      "published": "2026-12-18T07:46:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
+      "url": "https://www.straitstimes.com/asia/east-asia/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says",
+      "source": "Straits Times",
+      "published": "2026-12-18T07:45:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "AI talking toys land on US retailers’ naughty list for sex chats, dangerous advice",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378597/ai-talking-toys-land-us-retailers-naughty-list-sex-talk-dangerous-advice",
+      "source": "SCMP",
+      "published": "2026-12-18T07:42:25+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Texas Tech QB Thomas Castellanos cleared to play in College Football Playoff",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/",
+      "source": "Japan Times",
+      "published": "2026-12-18T07:42:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Koizumi fends off questions on death of GSDF officer following unofficial training",
+      "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/koizumi-gsdf-deaths/",
+      "source": "Japan Times",
+      "published": "2026-12-18T07:37:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Key moments in Japan’s historic military build-up",
+      "url": "https://www.straitstimes.com/asia/east-asia/key-moments-in-japans-historic-military-buildup",
+      "source": "Straits Times",
+      "published": "2026-12-18T07:32:36+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Japan’s biggest postwar military build-up reaches factories and homes",
+      "url": "https://www.straitstimes.com/asia/east-asia/japans-biggest-postwar-military-buildup-reaches-factories-and-homes",
+      "source": "Straits Times",
+      "published": "2026-12-18T07:32:20+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1018,26 +984,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3686.9,
+        "price": 3688.8,
         "currency": "USD",
-        "change": -47.7,
-        "change_percent": -1.28,
+        "change": -45.8,
+        "change_percent": -1.23,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
         "price": 42.88,
         "currency": "USD",
-        "change": -0.85,
-        "change_percent": -1.94,
+        "change": -0.84,
+        "change_percent": -1.93,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.46,
+        "price": 87.4,
         "currency": "USD",
-        "change": -0.25,
-        "change_percent": -0.29,
+        "change": -0.31,
+        "change_percent": -0.35,
         "name": "Brent Crude"
       },
       {
@@ -1045,7 +1011,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.03,
+        "change_percent": -0.06,
         "name": "EUR/USD"
       },
       {
@@ -1053,23 +1019,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.09,
+        "change_percent": -0.02,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.21,
+        "price": 161.17,
         "currency": "JPY",
-        "change": -0.25,
-        "change_percent": -0.15,
+        "change": -0.28,
+        "change_percent": -0.18,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 44745.5,
+        "price": 44765.95,
         "currency": "USD",
-        "change": -23.97,
-        "change_percent": -0.05,
+        "change": -3.52,
+        "change_percent": -0.01,
         "name": "Bitcoin"
       }
     ],
@@ -1363,30 +1329,23 @@
   "web": {
     "tech": [
       {
-        "title": "The Hacker News Field Sabotage Manual",
-        "url": "https://ajaychavda.com/blog/hacker-news-field-sabotage-manual",
-        "score": 15,
-        "source": "Hacker News",
-        "published": "2026-12-18T06:51:13+00:00"
-      },
-      {
         "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
         "url": "https://github.com/jonathanmuller/NoModem",
-        "score": 60,
+        "score": 96,
         "source": "Hacker News",
         "published": "2026-12-18T05:40:48+00:00"
       },
       {
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
         "url": "https://github.com/web-casa/divemakeup",
-        "score": 43,
+        "score": 59,
         "source": "Hacker News",
         "published": "2026-12-18T05:30:04+00:00"
       },
       {
         "title": "The Hacker News community in your city",
         "url": "https://meet.hn",
-        "score": 186,
+        "score": 238,
         "source": "Hacker News",
         "published": "2026-12-18T04:55:30+00:00"
       },
@@ -1401,14 +1360,14 @@
       {
         "title": "Formally Verifying Signal's Security at the Machine-Code Level",
         "url": "https://arxiv.org/abs/2612.26424",
-        "score": 61,
+        "score": 67,
         "source": "Hacker News",
         "published": "2026-12-18T02:53:49+00:00"
       },
       {
         "title": "Mathocalypse Tracker",
         "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-        "score": 130,
+        "score": 134,
         "source": "Hacker News",
         "published": "2026-12-18T00:33:39+00:00"
       },
@@ -1424,7 +1383,7 @@
         "title": "Renovate celebrates its 10th anniversary",
         "url": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
         "comments_url": "https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-17T22:54:07.338000+00:00"
       },
@@ -1432,7 +1391,7 @@
         "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
         "url": "https://go.dev/blog/go-256ecc-pqc",
         "comments_url": "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography",
-        "score": 7,
+        "score": 9,
         "source": "Lobste.rs",
         "published": "2026-12-17T22:39:30.187000+00:00"
       },
@@ -1440,7 +1399,7 @@
         "title": "5 years and 100Gb of offline web browsing",
         "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
         "comments_url": "https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing",
-        "score": 12,
+        "score": 14,
         "source": "Lobste.rs",
         "published": "2026-12-17T22:07:05.824000+00:00"
       },
@@ -1448,7 +1407,7 @@
         "title": "macOS securityd hands the System keychain master key to any process",
         "url": "https://seriot.ch/security/macos_securityd_system.html",
         "comments_url": "https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain",
-        "score": 14,
+        "score": 15,
         "source": "Lobste.rs",
         "published": "2026-12-17T22:02:08.841000+00:00"
       },
@@ -1456,23 +1415,31 @@
         "title": "Advent of Kludge",
         "url": "https://aoeu.us/advent-of-kludge/",
         "comments_url": "https://lobste.rs/s/exmgsj/advent_kludge",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-17T21:36:31.709000+00:00"
       },
       {
         "title": "Keycloak authentication bypass/account takeover vulnerability",
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-        "score": 346,
+        "score": 352,
         "source": "Hacker News",
         "published": "2026-12-17T20:44:55+00:00"
       },
       {
         "title": "Magnolia, a free post-quantum CA operated in Europe",
         "url": "https://blog.magnolia-ca.eu/hello/",
-        "score": 264,
+        "score": 282,
         "source": "Hacker News",
         "published": "2026-12-17T20:30:57+00:00"
+      },
+      {
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "url": "https://blog.magnolia-ca.eu/hello/",
+        "comments_url": "https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated",
+        "score": 122,
+        "source": "Lobste.rs",
+        "published": "2026-12-17T20:21:14.363000+00:00"
       }
     ],
     "reddit": [

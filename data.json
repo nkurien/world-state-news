@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-18T20:30:58.498149+00:00",
+  "last_updated": "2026-12-18T21:01:03.027674+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 348
+      "ms": 242
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 436
+      "ms": 187
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 210
+      "ms": 129
     },
     "BBC News": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 106
+      "ms": 325
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 291
+      "ms": 220
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 178
+      "ms": 351
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 3527
+      "ms": 2138
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 590
+      "ms": 456
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 82
+      "ms": 71
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 288
+      "ms": 260
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 329
+      "ms": 462
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 310
+      "ms": 301
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 159
+      "ms": 247
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 170
+      "ms": 144
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 84
+      "ms": 293
     },
     "RNZ": {
       "ok": true,
       "count": 49,
       "error": null,
-      "ms": 284
+      "ms": 250
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 741
+      "ms": 875
     },
     "Semafor": {
       "ok": true,
       "count": 261,
       "error": null,
-      "ms": 690
+      "ms": 544
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 688
+      "ms": 523
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 341
+      "ms": 357
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3288
+      "ms": 3097
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 378
+      "ms": 224
     },
     "The Independent": {
       "ok": true,
-      "count": 80,
+      "count": 81,
       "error": null,
-      "ms": 234
+      "ms": 505
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 306
+      "ms": 172
     }
   },
   "breaking": [
@@ -195,6 +195,22 @@
       "consensus": 8.0
     },
     {
+      "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+      "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
+      "source": "The Hindu",
+      "published": "2026-12-18T20:28:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
+          "title": "Magnitude 7.2 earthquake strikes off northern Japan",
+          "published": "2026-12-18T14:50:55+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Justin Timberlake reveals he was sexually abused as a toddler",
       "url": "https://www.abc.net.au/news/2026-12-19/justin-timberlake-sexually-abused/107519496",
       "source": "ABC Australia",
@@ -227,22 +243,6 @@
       "consensus": 2.5
     },
     {
-      "title": "US farm bill passes Senate, heads to Trump for signature",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T17:58:07+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/farm-bill-passes-senate-trump-e15-beef-labels-b3105412.html",
-          "title": "US Senate passes farm bill and sends it to Trump’s desk",
-          "published": "2026-12-18T16:58:29+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
       "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
       "source": "CNA",
@@ -259,28 +259,28 @@
       "consensus": 2.0
     },
     {
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T20:23:54+00:00",
+      "title": "Luigi Mangione blasts idea he is a ‘hero’ for shooting healthcare CEO as he address judge before sentencing",
+      "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html",
+      "source": "The Independent",
+      "published": "2026-12-18T20:52:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Don Jr demands young Republicans take back the party - which his dad has run for a decade",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-jr-republicans-turning-point-conference-b3105492.html",
-      "source": "The Independent",
-      "published": "2026-12-18T20:17:35+00:00",
+      "title": "French government passes 2027 budget after surviving all no-confidence votes",
+      "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+      "source": "France24",
+      "published": "2026-12-18T20:50:07+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "US lawmakers demand answers from Fifa over Netflix’s $3.75 billion World Cup deal",
-      "url": "https://www.independent.co.uk/sport/football/netflix-world-cup-rights-deal-fifa-us-congress-b3105509.html",
+      "title": "‘Bags of money’ unaccounted for from Kristi Noem’s $900M DHS self-deport contract: whistleblower",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/kristi-noem-whistleblower-self-deport-contract-b3105501.html",
       "source": "The Independent",
-      "published": "2026-12-18T20:15:37+00:00",
+      "published": "2026-12-18T20:47:03+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -336,6 +336,22 @@
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "US farm bill passes Senate, heads to Trump for signature",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T17:58:07+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/farm-bill-passes-senate-trump-e15-beef-labels-b3105412.html",
+          "title": "US Senate passes farm bill and sends it to Trump’s desk",
+          "published": "2026-12-18T16:58:29+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station",
@@ -413,22 +429,6 @@
           "url": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
           "published": "2026-12-18T14:32:11+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-      "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-      "source": "Euronews",
-      "published": "2026-12-18T14:50:55+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/tsunami-threat-lifted-after-magnitude-7-1-earthquake-strikes-near-hokkaido-japan",
-          "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
-          "published": "2026-12-18T14:30:06+00:00"
         }
       ],
       "consensus": 2.5
@@ -594,22 +594,6 @@
       "consensus": 2.5
     },
     {
-      "title": "PSG beat Mamelodi Sundowns to win Intercontinental Cup",
-      "url": "http://www.africanews.com/2026/12/17/psg-beat-mamelodi-sundowns-to-win-intercontinental-cup/",
-      "source": "Africanews",
-      "published": "2026-12-17T07:47:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/sports/20261216-history-men-psg-beat-mamelodi-sundowns-to-retain-intercontinental-cup",
-          "title": "History men: PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
-          "published": "2026-12-16T18:46:59+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
       "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
       "source": "The Moscow Times",
@@ -754,6 +738,85 @@
       "consensus": 1.5
     },
     {
+      "title": "China: Mr Doodle unveils his largest outdoor artwork in Shanghai",
+      "url": "http://www.africanews.com/2026/12/17/china-mr-doodle-unveils-his-largest-outdoor-artwork-in-shanghai/",
+      "source": "Africanews",
+      "published": "2026-12-17T10:02:41+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/china-mr-doodle-unveils-his-largest-outdoor-artwork-in-shanghai",
+          "title": "China: Mr Doodle unveils his largest outdoor artwork in Shanghai",
+          "published": "2026-12-17T09:43:15+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Putin outlines ambitious military modernization plans and vows to achieve goals in Ukraine",
+      "url": "https://www.independent.co.uk/news/world/europe/vladimir-putin-ukraine-moscow-nato-europe-b3104797.html",
+      "source": "The Independent",
+      "published": "2026-12-18T20:46:31+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Democrats lay out ambitious agenda for first 100 hours of the new Congress",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/congress-first-100-hours-trump-medicaid-iran-war-tariffs-b3105516.html",
+      "source": "The Independent",
+      "published": "2026-12-18T20:42:37+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
+      "url": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
+      "source": "France24",
+      "published": "2026-12-18T20:40:53+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "At least 3 infants in Gaza have died from extreme cold since winter began, officials say",
+      "url": "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-18T20:36:16+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Murdered NSW woman's loved ones question slow police response",
+      "url": "https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040",
+      "source": "ABC Australia",
+      "published": "2026-12-18T20:30:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "France passes 2027 budget, but specter of financial crisis remains",
+      "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "Politico EU",
+      "published": "2026-12-18T20:29:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-18T20:23:54+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI",
       "url": "https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542",
       "source": "ABC Australia",
@@ -797,78 +860,15 @@
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
-    },
-    {
-      "title": "Ukraine-Russia war latest: Kyiv’s ambassador to the UK hands in resignation unexpectedly",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
-      "source": "The Independent",
-      "published": "2026-12-18T19:58:58+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "5 key moments from Chinese subway attack victim Jacky Liang’s New York funeral",
-      "url": "https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral",
-      "source": "SCMP",
-      "published": "2026-12-18T19:58:16+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T19:57:35+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T19:55:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Serbia raises death toll from arms factory explosions to 16 people",
-      "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T19:47:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Luigi Mangione sent ‘apology letter’ to Brian Thompson’s family, tearful relatives reveal during murder sentencing",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html",
-      "source": "The Independent",
-      "published": "2026-12-18T19:42:38+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Wine drinkers rethink their festive pour as low-alcohol options gain popularity",
-      "url": "https://www.abc.net.au/news/2026-12-19/sales-of-no-or-low-alcohol-wine-increase-christmas/107510606",
-      "source": "ABC Australia",
-      "published": "2026-12-18T19:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7297.22,
+      "price": 7301.7,
       "currency": "USD",
-      "change": 100.62,
-      "change_percent": 1.4,
+      "change": 105.1,
+      "change_percent": 1.46,
       "name": "S&P 500"
     },
     {
@@ -881,10 +881,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 24812.23,
+      "price": 24888.18,
       "currency": "USD",
-      "change": 392.05,
-      "change_percent": 1.61,
+      "change": 468.0,
+      "change_percent": 1.92,
       "name": "NASDAQ Composite"
     },
     {
@@ -900,10 +900,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7297.22,
+        "price": 7301.7,
         "currency": "USD",
-        "change": 100.62,
-        "change_percent": 1.4,
+        "change": 105.1,
+        "change_percent": 1.46,
         "name": "S&P 500"
       },
       {
@@ -916,18 +916,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49641.38,
+        "price": 49575.55,
         "currency": "USD",
-        "change": 667.59,
-        "change_percent": 1.36,
+        "change": 601.76,
+        "change_percent": 1.23,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24812.23,
+        "price": 24888.18,
         "currency": "USD",
-        "change": 392.05,
-        "change_percent": 1.61,
+        "change": 468.0,
+        "change_percent": 1.92,
         "name": "NASDAQ Composite"
       },
       {
@@ -958,34 +958,34 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3672.4,
+        "price": 3668.5,
         "currency": "USD",
-        "change": -62.2,
-        "change_percent": -1.67,
+        "change": -66.1,
+        "change_percent": -1.77,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.06,
+        "price": 42.95,
         "currency": "USD",
-        "change": -0.66,
-        "change_percent": -1.51,
+        "change": -0.78,
+        "change_percent": -1.78,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.93,
+        "price": 88.15,
         "currency": "USD",
-        "change": 0.22,
-        "change_percent": 0.25,
+        "change": 0.44,
+        "change_percent": 0.5,
         "name": "Brent Crude"
       },
       {
         "symbol": "EURUSD=X",
         "price": 1.07,
         "currency": "USD",
-        "change": 0.0,
-        "change_percent": -0.43,
+        "change": -0.01,
+        "change_percent": -0.6,
         "name": "EUR/USD"
       },
       {
@@ -993,22 +993,22 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.05,
+        "change_percent": -0.21,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.71,
+        "price": 161.86,
         "currency": "JPY",
-        "change": 0.25,
-        "change_percent": 0.16,
+        "change": 0.4,
+        "change_percent": 0.25,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45612.91,
+        "price": 45612.02,
         "currency": "USD",
-        "change": 843.44,
+        "change": 842.55,
         "change_percent": 1.88,
         "name": "Bitcoin"
       }
@@ -1016,58 +1016,58 @@
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 452.67,
+        "price": 452.74,
         "currency": "USD",
-        "change": 13.47,
-        "change_percent": 3.07,
+        "change": 13.54,
+        "change_percent": 3.08,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 336.94,
+        "price": 337.76,
         "currency": "USD",
-        "change": 8.21,
-        "change_percent": 2.5,
+        "change": 9.03,
+        "change_percent": 2.75,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 139.98,
+        "price": 141.22,
         "currency": "USD",
-        "change": 2.21,
-        "change_percent": 1.6,
+        "change": 3.45,
+        "change_percent": 2.5,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 282.86,
+        "price": 282.65,
         "currency": "USD",
-        "change": 2.94,
-        "change_percent": 1.05,
+        "change": 2.73,
+        "change_percent": 0.98,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 265.15,
+        "price": 264.38,
         "currency": "USD",
-        "change": 5.72,
-        "change_percent": 2.2,
+        "change": 4.95,
+        "change_percent": 1.91,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 389.12,
+        "price": 393.33,
         "currency": "USD",
-        "change": 13.09,
-        "change_percent": 3.48,
+        "change": 17.3,
+        "change_percent": 4.6,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 713.76,
+        "price": 712.46,
         "currency": "USD",
-        "change": 9.97,
-        "change_percent": 1.42,
+        "change": 8.66,
+        "change_percent": 1.23,
         "name": "Meta"
       }
     ]
@@ -1303,30 +1303,44 @@
   "web": {
     "tech": [
       {
+        "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+        "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+        "score": 58,
+        "source": "Hacker News",
+        "published": "2026-12-18T20:30:37+00:00"
+      },
+      {
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "score": 35,
+        "source": "Hacker News",
+        "published": "2026-12-18T19:57:18+00:00"
+      },
+      {
         "title": "M 7.1 – East of Hokkaido, Japan",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-        "score": 102,
+        "score": 111,
         "source": "Hacker News",
         "published": "2026-12-18T18:48:12+00:00"
       },
       {
         "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
         "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-        "score": 147,
+        "score": 182,
         "source": "Hacker News",
         "published": "2026-12-18T18:20:59+00:00"
       },
       {
         "title": "Anna's Archive Torrent Swarm Triage",
         "url": "https://project-elyx.github.io/ATor/",
-        "score": 473,
+        "score": 539,
         "source": "Hacker News",
         "published": "2026-12-18T18:06:01+00:00"
       },
       {
         "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
         "url": "https://github.com/emberian/swarmholler",
-        "score": 69,
+        "score": 101,
         "source": "Hacker News",
         "published": "2026-12-18T18:04:36+00:00"
       },
@@ -1334,81 +1348,68 @@
         "title": "Git prepares for its 3.0 release",
         "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
         "comments_url": "https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-18T17:15:24.848000+00:00"
       },
       {
-        "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-        "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-        "score": 26,
-        "source": "Hacker News",
-        "published": "2026-12-18T16:48:29+00:00"
-      },
-      {
         "title": "Gemini Helium",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "score": 433,
+        "score": 452,
         "source": "Hacker News",
         "published": "2026-12-18T16:33:12+00:00"
       },
       {
         "title": "Anthropic's Rattle Language",
         "url": "https://github.com/anthropics/rattle",
-        "score": 395,
+        "score": 421,
         "source": "Hacker News",
         "published": "2026-12-18T16:15:01+00:00"
       },
       {
         "title": "GPT‑Live‑1.2 with full-duplex video",
         "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-        "score": 307,
+        "score": 322,
         "source": "Hacker News",
         "published": "2026-12-18T16:04:39+00:00"
       },
       {
         "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
         "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-        "score": 105,
+        "score": 112,
         "source": "Hacker News",
         "published": "2026-12-18T14:57:47+00:00"
       },
       {
         "title": "The Future of Libjpeg-Turbo",
         "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-        "score": 170,
+        "score": 183,
         "source": "Hacker News",
         "published": "2026-12-18T14:18:32+00:00"
-      },
-      {
-        "title": "Contabo got pwned. How bad is it? They'd like to know too",
-        "url": "https://chalmovsky.com/posts/contabo",
-        "score": 281,
-        "source": "Hacker News",
-        "published": "2026-12-18T14:10:45+00:00"
       },
       {
         "title": "The irony behind Anna's Archive shutdown",
         "url": "https://carette.xyz/posts/money_vs_justice/",
         "comments_url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
-        "score": 90,
+        "score": 94,
         "source": "Lobste.rs",
         "published": "2026-12-18T13:50:31.976000+00:00"
-      },
-      {
-        "title": "Long Live Anna's Archive",
-        "url": "https://murugappan.com/long-live-annas-archive/",
-        "score": 1008,
-        "source": "Hacker News",
-        "published": "2026-12-18T13:33:32+00:00"
       },
       {
         "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
         "url": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
         "comments_url": "https://lobste.rs/s/tftalh/advancing_catalink_verifiable_secure",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-18T13:25:10.852000+00:00"
+      },
+      {
+        "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+        "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+        "comments_url": "https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic",
+        "score": 7,
+        "source": "Lobste.rs",
+        "published": "2026-12-18T13:07:48.375000+00:00"
       }
     ],
     "reddit": [

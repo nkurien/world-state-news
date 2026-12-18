@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-18T21:01:03.027674+00:00",
+  "last_updated": "2026-12-18T21:30:56.401889+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 242
+      "ms": 252
     },
     "Africanews": {
       "ok": true,
@@ -18,133 +18,133 @@
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 129
+      "ms": 197
     },
     "BBC News": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 325
+      "ms": 222
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 220
+      "ms": 641
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 351
+      "ms": 388
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 2138
+      "ms": 608
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 456
+      "ms": 332
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 71
+      "ms": 111
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 260
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss-feeds",
+      "ms": 3318
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 462
+      "ms": 443
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 301
+      "ms": 828
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 247
+      "ms": 336
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 144
+      "ms": 167
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 293
+      "ms": 204
     },
     "RNZ": {
       "ok": true,
       "count": 49,
       "error": null,
-      "ms": 250
+      "ms": 317
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 875
+      "ms": 816
     },
     "Semafor": {
       "ok": true,
       "count": 261,
       "error": null,
-      "ms": 544
+      "ms": 521
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 523
+      "ms": 578
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 357
+      "ms": 742
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3097
+      "ms": 3134
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 224
+      "ms": 131
     },
     "The Independent": {
       "ok": true,
       "count": 81,
       "error": null,
-      "ms": 505
+      "ms": 259
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 172
+      "ms": 170
     }
   },
   "breaking": [
@@ -156,12 +156,6 @@
       "score": 7,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
-          "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-          "published": "2026-12-18T15:48:57+00:00"
-        },
-        {
           "source": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-act-veto-congress-b3105078.html",
           "title": "Trump insists he has ‘nothing to hide’ after Congress overrides Epstein bill veto",
@@ -172,6 +166,12 @@
           "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
           "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "published": "2026-12-18T05:01:08+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
+          "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
+          "published": "2026-12-18T04:22:59+00:00"
         },
         {
           "source": "Japan Times",
@@ -193,6 +193,28 @@
         }
       ],
       "consensus": 8.0
+    },
+    {
+      "title": "Luigi Mangione to be sentenced in killing of UnitedHealthcare CEO",
+      "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-18T21:25:34+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-manhattan-new-york-pennsylvania-b3105311.html",
+          "title": "The Latest: Luigi Mangione will be sentenced in killing of UnitedHealthcare CEO Brian Thompson",
+          "published": "2026-12-18T14:29:13+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
+          "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+          "published": "2026-12-18T07:18:22+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
@@ -246,7 +268,7 @@
       "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
       "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
       "source": "CNA",
-      "published": "2026-12-18T20:17:06+00:00",
+      "published": "2026-12-18T20:17:00+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -259,28 +281,19 @@
       "consensus": 2.0
     },
     {
-      "title": "Luigi Mangione blasts idea he is a ‘hero’ for shooting healthcare CEO as he address judge before sentencing",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html",
-      "source": "The Independent",
-      "published": "2026-12-18T20:52:00+00:00",
+      "title": "Jacky Liang is laid to rest as family and officials mourn his death",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death",
+      "source": "SCMP",
+      "published": "2026-12-18T21:23:04+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "French government passes 2027 budget after surviving all no-confidence votes",
-      "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-      "source": "France24",
-      "published": "2026-12-18T20:50:07+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "‘Bags of money’ unaccounted for from Kristi Noem’s $900M DHS self-deport contract: whistleblower",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/kristi-noem-whistleblower-self-deport-contract-b3105501.html",
+      "title": "High-level security clearances were sold to over 1,000 people in ‘massive breach,’ DOJ says",
+      "url": "https://www.independent.co.uk/news/world/americas/crime/security-clearance-scheme-charges-arrests-us-b3105520.html",
       "source": "The Independent",
-      "published": "2026-12-18T20:47:03+00:00",
+      "published": "2026-12-18T21:21:21+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -370,54 +383,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Ukraine, Moldova take new step in EU accession bids",
-      "url": "https://www.thehindu.com/news/international/ukraine-moldova-take-new-step-in-eu-accession-bids/article71832515.ece",
-      "source": "The Hindu",
-      "published": "2026-12-18T16:56:45+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
-          "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-          "published": "2026-12-18T13:58:32+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "UK PM Burnham denies rift with King Charles over House of Lords overhaul",
-      "url": "https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446",
-      "source": "ABC Australia",
-      "published": "2026-12-18T16:21:26+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
-          "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
-          "published": "2026-12-18T14:46:44+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-      "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-      "source": "France24",
-      "published": "2026-12-18T15:55:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis/article71830892.ece",
-          "title": "Japan overhauls defence strategy citing ‘strong sense of crisis’",
-          "published": "2026-12-18T11:58:01+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Trump-led 'Board of Peace' says Egypt to help train Gaza police",
       "url": "https://www.thehindu.com/news/international/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police/article71832116.ece",
       "source": "The Hindu",
@@ -429,6 +394,22 @@
           "url": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
           "published": "2026-12-18T14:32:11+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
+      "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+      "source": "SCMP",
+      "published": "2026-12-18T14:46:44+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/17/2026/uk-prime-minister-andy-burnham-unveils-plan-to-abolish-house-of-lords",
+          "title": "UK Prime Minister Andy Burnham unveils plan to abolish House of Lords",
+          "published": "2026-12-17T22:34:49+00:00"
         }
       ],
       "consensus": 2.5
@@ -450,38 +431,6 @@
       "consensus": 2.5
     },
     {
-      "title": "The Latest: Luigi Mangione will be sentenced in killing of UnitedHealthcare CEO Brian Thompson",
-      "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-manhattan-new-york-pennsylvania-b3105311.html",
-      "source": "The Independent",
-      "published": "2026-12-18T14:29:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
-          "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
-          "published": "2026-12-18T07:18:22+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction, alleges jury didn't see everything related to case",
-      "url": "https://www.cbc.ca/news/world/elizabeth-holmes-seeks-overturn-conviction-9.7466987?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-18T13:11:51+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-          "published": "2026-12-18T07:48:21+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "ICC targets Venezuelan officials for crimes against humanity",
       "url": "https://www.semafor.com/article/12/18/2026/icc-targets-venezuelan-officials-for-crimes-against-humanity",
       "source": "Semafor",
@@ -493,22 +442,6 @@
           "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
           "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
           "published": "2026-12-17T18:46:39+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Epstein records bill becomes law as Congress overrides Trump’s veto",
-      "url": "http://www.africanews.com/2026/12/18/epstein-records-bill-becomes-law-as-congress-overrides-trumps-veto/",
-      "source": "Africanews",
-      "published": "2026-12-18T11:08:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
-          "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
-          "published": "2026-12-18T04:22:59+00:00"
         }
       ],
       "consensus": 2.5
@@ -621,6 +554,22 @@
           "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
           "title": "German states approve step toward possible ban of far-right AfD",
           "published": "2026-12-18T12:25:32+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "At least 35 Thais recruited in Russia's war with Ukraine, Foreign Minister says",
+      "url": "https://www.thehindu.com/news/international/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says/article71832217.ece",
+      "source": "The Hindu",
+      "published": "2026-12-18T15:34:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says",
+          "title": "At least 35 Thais recruited in Russia’s war with Ukraine, foreign minister says",
+          "published": "2026-12-18T09:35:26+00:00"
         }
       ],
       "consensus": 2.0
@@ -754,109 +703,152 @@
       "consensus": 1.5
     },
     {
-      "title": "Putin outlines ambitious military modernization plans and vows to achieve goals in Ukraine",
-      "url": "https://www.independent.co.uk/news/world/europe/vladimir-putin-ukraine-moscow-nato-europe-b3104797.html",
-      "source": "The Independent",
-      "published": "2026-12-18T20:46:31+00:00",
+      "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+      "url": "http://www.africanews.com/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured/",
+      "source": "Africanews",
+      "published": "2026-12-17T08:44:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
+          "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+          "published": "2026-12-17T08:44:23+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
+      "url": "https://www.channelnewsasia.com/world/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council-6726326",
+      "source": "CNA",
+      "published": "2026-12-18T21:18:25+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Democrats lay out ambitious agenda for first 100 hours of the new Congress",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/congress-first-100-hours-trump-medicaid-iran-war-tariffs-b3105516.html",
-      "source": "The Independent",
-      "published": "2026-12-18T20:42:37+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
-      "url": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
-      "source": "France24",
-      "published": "2026-12-18T20:40:53+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "At least 3 infants in Gaza have died from extreme cold since winter began, officials say",
-      "url": "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-18T20:36:16+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Murdered NSW woman's loved ones question slow police response",
-      "url": "https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040",
-      "source": "ABC Australia",
-      "published": "2026-12-18T20:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "France passes 2027 budget, but specter of financial crisis remains",
-      "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-12-18T20:29:27+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-18T20:23:54+00:00",
+      "published": "2026-12-18T21:18:24+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI",
-      "url": "https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542",
+      "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
+      "url": "https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878",
       "source": "ABC Australia",
-      "published": "2026-12-18T20:14:22+00:00",
+      "published": "2026-12-18T21:15:31+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "How tricky will it be to scrap the House of Lords?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T20:08:53+00:00",
+      "title": "Putin humiliated again after Ukraine strikes key bridge to Crimea",
+      "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-crimea-bridge-strike-b3105500.html",
+      "source": "The Independent",
+      "published": "2026-12-18T21:15:08+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T20:06:49+00:00",
+      "title": "Christmas dishes that are better to prep ahead",
+      "url": "https://www.rnz.co.nz/life/Christmas/christmas-dishes-that-are-better-to-prep-ahead",
+      "source": "RNZ",
+      "published": "2026-12-18T21:13:47+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T20:06:01+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Rain cools off Queensland this weekend, uncertainty around tropical low",
-      "url": "https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994",
+      "title": "Qld health minister accused of being 'tricky' on voluntary assisted dying review",
+      "url": "https://www.abc.net.au/news/2026-12-19/qld-voluntary-assisted-dying-review/107517824",
       "source": "ABC Australia",
-      "published": "2026-12-18T20:00:00+00:00",
+      "published": "2026-12-18T21:09:53+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "The cost of the Hobart stadium: The knowns and unknowns",
+      "url": "https://www.abc.net.au/news/2026-12-19/macquarie-point-stadium-costs-what-we-know/107515808",
+      "source": "ABC Australia",
+      "published": "2026-12-18T21:09:45+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Gun control row rumbles on despite royal commission vindicating PM's stance",
+      "url": "https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144",
+      "source": "ABC Australia",
+      "published": "2026-12-18T21:09:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "LNP's 'code' to One Nation voters dressed up as community consultation",
+      "url": "https://www.abc.net.au/news/2026-12-19/kgari-fraser-island-naming-lnp-one-nation-voters/107512052",
+      "source": "ABC Australia",
+      "published": "2026-12-18T21:06:55+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Canberrans are being generous ahead of holidays despite rising costs",
+      "url": "https://www.abc.net.au/news/2026-12-19/rampant-cost-of-living-creating-higher-demand-for-act-charities/107484644",
+      "source": "ABC Australia",
+      "published": "2026-12-18T21:06:31+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Luigi Mangione blasts idea he is a ‘hero’ for shooting healthcare CEO as he addresses judge before sentencing",
+      "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html",
+      "source": "The Independent",
+      "published": "2026-12-18T21:05:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T20:53:31+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T20:47:45+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T20:47:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "‘Bags of money’ unaccounted for from Kristi Noem’s $900M DHS self-deport contract: whistleblower",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/kristi-noem-whistleblower-self-deport-contract-b3105501.html",
+      "source": "The Independent",
+      "published": "2026-12-18T20:47:03+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -865,9 +857,9 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7301.7,
+      "price": 7301.33,
       "currency": "USD",
-      "change": 105.1,
+      "change": 104.73,
       "change_percent": 1.46,
       "name": "S&P 500"
     },
@@ -900,9 +892,9 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7301.7,
+        "price": 7301.33,
         "currency": "USD",
-        "change": 105.1,
+        "change": 104.73,
         "change_percent": 1.46,
         "name": "S&P 500"
       },
@@ -916,9 +908,9 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49575.55,
+        "price": 49574.63,
         "currency": "USD",
-        "change": 601.76,
+        "change": 600.84,
         "change_percent": 1.23,
         "name": "Dow Jones"
       },
@@ -966,18 +958,18 @@
       },
       {
         "symbol": "SI=F",
-        "price": 42.95,
+        "price": 42.92,
         "currency": "USD",
-        "change": -0.78,
-        "change_percent": -1.78,
+        "change": -0.8,
+        "change_percent": -1.82,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.15,
+        "price": 88.13,
         "currency": "USD",
-        "change": 0.44,
-        "change_percent": 0.5,
+        "change": 0.42,
+        "change_percent": 0.48,
         "name": "Brent Crude"
       },
       {
@@ -985,7 +977,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": -0.01,
-        "change_percent": -0.6,
+        "change_percent": -0.58,
         "name": "EUR/USD"
       },
       {
@@ -993,33 +985,33 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.21,
+        "change_percent": -0.16,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.86,
+        "price": 161.8,
         "currency": "JPY",
-        "change": 0.4,
-        "change_percent": 0.25,
+        "change": 0.35,
+        "change_percent": 0.22,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45612.02,
+        "price": 45541.86,
         "currency": "USD",
-        "change": 842.55,
-        "change_percent": 1.88,
+        "change": 772.39,
+        "change_percent": 1.73,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 452.74,
+        "price": 452.15,
         "currency": "USD",
-        "change": 13.54,
-        "change_percent": 3.08,
+        "change": 12.95,
+        "change_percent": 2.95,
         "name": "Microsoft"
       },
       {
@@ -1040,10 +1032,10 @@
       },
       {
         "symbol": "GOOGL",
-        "price": 282.65,
+        "price": 282.49,
         "currency": "USD",
-        "change": 2.73,
-        "change_percent": 0.98,
+        "change": 2.57,
+        "change_percent": 0.92,
         "name": "Alphabet"
       },
       {
@@ -1180,21 +1172,21 @@
       "column": "global",
       "entries": [
         {
-          "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-          "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
-          "published": "2026-12-18T20:10:32+00:00",
-          "snippet": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings"
+          "title": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
+          "url": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
+          "published": "2026-12-18T21:19:26+00:00",
+          "snippet": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year"
         },
         {
-          "title": "Ukraine’s ambassador to UK resigns from high-profile post",
-          "url": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
-          "published": "2026-12-18T19:36:08+00:00",
-          "snippet": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and former wartime commander"
+          "title": "France adopts pre-election budget, warding off market backlash",
+          "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+          "published": "2026-12-18T21:17:08+00:00",
+          "snippet": "Prime minister’s minority government survives confidence votes in the National Assembly after agreeing to more generous state pensions"
         },
         {
           "title": "US stocks extend gains after one-day surge",
           "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-          "published": "2026-12-18T19:30:23+00:00",
+          "published": "2026-12-18T21:06:15+00:00",
           "snippet": "Wall Street reverses early losses to add to Thursday’s big rally"
         }
       ]
@@ -1303,44 +1295,67 @@
   "web": {
     "tech": [
       {
-        "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-        "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-        "score": 58,
+        "title": "It took me 13 years to build a successor to Excel VBA",
+        "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+        "comments_url": "https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-18T21:14:25.742000+00:00"
+      },
+      {
+        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "score": 23,
         "source": "Hacker News",
-        "published": "2026-12-18T20:30:37+00:00"
+        "published": "2026-12-18T20:56:56+00:00"
+      },
+      {
+        "title": "New versions of CockroachDB are going to be closed source",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "score": 26,
+        "source": "Hacker News",
+        "published": "2026-12-18T20:50:26+00:00"
+      },
+      {
+        "title": "The Yugo Programming Language",
+        "url": "https://serjective.org/yugo/",
+        "comments_url": "https://lobste.rs/s/ooq2m6/yugo_programming_language",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-18T20:39:40.141000+00:00"
       },
       {
         "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
         "url": "https://github.com/V3sr/chonk.cpp",
-        "score": 35,
+        "score": 74,
         "source": "Hacker News",
         "published": "2026-12-18T19:57:18+00:00"
       },
       {
         "title": "M 7.1 – East of Hokkaido, Japan",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-        "score": 111,
+        "score": 124,
         "source": "Hacker News",
         "published": "2026-12-18T18:48:12+00:00"
       },
       {
         "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
         "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-        "score": 182,
+        "score": 227,
         "source": "Hacker News",
         "published": "2026-12-18T18:20:59+00:00"
       },
       {
         "title": "Anna's Archive Torrent Swarm Triage",
         "url": "https://project-elyx.github.io/ATor/",
-        "score": 539,
+        "score": 599,
         "source": "Hacker News",
         "published": "2026-12-18T18:06:01+00:00"
       },
       {
         "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
         "url": "https://github.com/emberian/swarmholler",
-        "score": 101,
+        "score": 121,
         "source": "Hacker News",
         "published": "2026-12-18T18:04:36+00:00"
       },
@@ -1348,68 +1363,44 @@
         "title": "Git prepares for its 3.0 release",
         "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
         "comments_url": "https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-18T17:15:24.848000+00:00"
       },
       {
         "title": "Gemini Helium",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "score": 452,
+        "score": 484,
         "source": "Hacker News",
         "published": "2026-12-18T16:33:12+00:00"
       },
       {
         "title": "Anthropic's Rattle Language",
         "url": "https://github.com/anthropics/rattle",
-        "score": 421,
+        "score": 446,
         "source": "Hacker News",
         "published": "2026-12-18T16:15:01+00:00"
       },
       {
         "title": "GPT‑Live‑1.2 with full-duplex video",
         "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-        "score": 322,
+        "score": 335,
         "source": "Hacker News",
         "published": "2026-12-18T16:04:39+00:00"
       },
       {
         "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
         "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-        "score": 112,
+        "score": 125,
         "source": "Hacker News",
         "published": "2026-12-18T14:57:47+00:00"
       },
       {
         "title": "The Future of Libjpeg-Turbo",
         "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-        "score": 183,
+        "score": 200,
         "source": "Hacker News",
         "published": "2026-12-18T14:18:32+00:00"
-      },
-      {
-        "title": "The irony behind Anna's Archive shutdown",
-        "url": "https://carette.xyz/posts/money_vs_justice/",
-        "comments_url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
-        "score": 94,
-        "source": "Lobste.rs",
-        "published": "2026-12-18T13:50:31.976000+00:00"
-      },
-      {
-        "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
-        "url": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
-        "comments_url": "https://lobste.rs/s/tftalh/advancing_catalink_verifiable_secure",
-        "score": 6,
-        "source": "Lobste.rs",
-        "published": "2026-12-18T13:25:10.852000+00:00"
-      },
-      {
-        "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
-        "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
-        "comments_url": "https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic",
-        "score": 7,
-        "source": "Lobste.rs",
-        "published": "2026-12-18T13:07:48.375000+00:00"
       }
     ],
     "reddit": [

@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-18T17:01:29.227562+00:00",
+  "last_updated": "2026-12-18T17:30:55.253979+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 220
+      "ms": 445
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 281
+      "ms": 364
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 147
+      "ms": 251
     },
     "BBC News": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 316
+      "ms": 397
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 125
+      "ms": 152
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 224
+      "ms": 252
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 130
+      "ms": 482
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 410
+      "ms": 683
     },
     "Euronews": {
       "ok": true,
-      "count": 44,
+      "count": 43,
       "error": null,
-      "ms": 48
+      "ms": 217
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 127
+      "ms": 71
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 490
+      "ms": 448
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 326
+      "ms": 421
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 163
+      "ms": 317
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 120
+      "ms": 138
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 136
+      "ms": 258
     },
     "RNZ": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 65
+      "ms": 606
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 476
+      "ms": 827
     },
     "Semafor": {
       "ok": true,
-      "count": 260,
+      "count": 261,
       "error": null,
-      "ms": 474
+      "ms": 873
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 556
+      "ms": 594
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 200
+      "ms": 338
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3094
+      "ms": 3190
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 282
+      "ms": 296
     },
     "The Independent": {
       "ok": true,
       "count": 83,
       "error": null,
-      "ms": 198
+      "ms": 327
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 208
+      "ms": 331
     }
   },
   "breaking": [
@@ -193,6 +193,38 @@
         }
       ],
       "consensus": 8.0
+    },
+    {
+      "title": "Mourners gather for funeral of Chinese man beaten in NYC subway station",
+      "url": "https://www.cbc.ca/news/world/new-york-subway-attack-jacky-liang-9.7467144?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-18T17:17:04+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/liang-jiecai-funeral-family-new-york-killing-6726031",
+          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station",
+          "published": "2026-12-18T17:05:07+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Ukraine, Moldova take new step in EU accession bids",
+      "url": "https://www.thehindu.com/news/international/ukraine-moldova-take-new-step-in-eu-accession-bids/article71832515.ece",
+      "source": "The Hindu",
+      "published": "2026-12-18T16:56:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
+          "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
+          "published": "2026-12-18T13:58:32+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "UK PM Burnham denies rift with King Charles over House of Lords overhaul",
@@ -273,38 +305,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "The Latest: Luigi Mangione will be sentenced in killing of UnitedHealthcare CEO Brian Thompson",
-      "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-manhattan-new-york-pennsylvania-b3105311.html",
-      "source": "The Independent",
-      "published": "2026-12-18T14:29:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
-          "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
-          "published": "2026-12-18T07:18:22+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T15:51:58+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Politico EU",
-          "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "title": "German states approve step toward possible ban of far-right AfD",
-          "published": "2026-12-18T12:25:32+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
@@ -379,6 +379,22 @@
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "The Latest: Luigi Mangione will be sentenced in killing of UnitedHealthcare CEO Brian Thompson",
+      "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-manhattan-new-york-pennsylvania-b3105311.html",
+      "source": "The Independent",
+      "published": "2026-12-18T14:29:13+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
+          "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+          "published": "2026-12-18T07:18:22+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Elizabeth Holmes seeks to overturn fraud conviction, alleges jury didn't see everything related to case",
@@ -605,6 +621,22 @@
       "consensus": 2.5
     },
     {
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-18T15:51:58+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Politico EU",
+          "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "title": "German states approve step toward possible ban of far-right AfD",
+          "published": "2026-12-18T12:25:32+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "At least 35 Thais recruited in Russia's war with Ukraine, Foreign Minister says",
       "url": "https://www.thehindu.com/news/international/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says/article71832217.ece",
       "source": "The Hindu",
@@ -717,10 +749,109 @@
       "consensus": 1.5
     },
     {
-      "title": "US Senate passes farm bill and sends it to Trump’s desk",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/farm-bill-passes-senate-trump-e15-beef-labels-b3105412.html",
+      "title": "Kodiak AI launches first driverless truck with Ikea",
+      "url": "https://www.semafor.com/article/12/18/2026/kodiak-ai-launches-first-driverless-truck-with-ikea",
+      "source": "Semafor",
+      "published": "2026-12-18T17:25:01+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+      "source": "SCMP",
+      "published": "2026-12-18T17:24:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Who pays when a neighbor’s tree falls on your house? Homeowners in North Carolina hit with $21,000 bill",
+      "url": "https://www.independent.co.uk/news/world/americas/north-carolina-neighbor-tree-fall-b3105399.html",
       "source": "The Independent",
-      "published": "2026-12-18T16:58:29+00:00",
+      "published": "2026-12-18T17:22:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Husted weighs another Senate bid against Brown",
+      "url": "https://www.semafor.com/article/12/18/2026/husted-weighs-another-senate-bid-against-brown",
+      "source": "Semafor",
+      "published": "2026-12-18T17:15:17+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "CEOs give their IT teams blank checks for cybersecurity",
+      "url": "https://www.semafor.com/article/12/18/2026/ceos-give-their-it-teams-blank-checks-for-cybersecurity",
+      "source": "Semafor",
+      "published": "2026-12-18T17:12:53+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump ‘team’ was thrown under the bus by Howard Lutnick. Did he seal his fate?",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-testimony-nvidia-trump-blame-b3104857.html",
+      "source": "The Independent",
+      "published": "2026-12-18T17:05:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Lutnick survived US Senate hearing, but his chips deals might not",
+      "url": "https://www.semafor.com/article/12/18/2026/lutnicks-way-of-working-isnt-long-for-this-world",
+      "source": "Semafor",
+      "published": "2026-12-18T17:04:25+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Belgian forgery investigators seize thousands of artworks",
+      "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T17:04:16+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "What's next for southern Lebanon after nearly 50 years of UN peacekeeping?",
+      "url": "https://www.rfi.fr/en/international/20261218-what-next-for-southern-lebanon-after-nearly-50-years-of-un-peacekeeping-unifil",
+      "source": "RFI English",
+      "published": "2026-12-18T17:02:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Denmark in talks with Afghanistan over forced returns, says immigration ministry",
+      "url": "https://www.euronews.com/2026/12/18/denmark-in-talks-with-afghanistan-over-forced-returns-says-immigration-ministry",
+      "source": "Euronews",
+      "published": "2026-12-18T17:02:11+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Richard Allen’s Delphi murder convictions and 130-year sentence overturned",
+      "url": "https://www.independent.co.uk/news/world/americas/crime/richard-allen-convictions-overturned-delphi-murders-b3105372.html",
+      "source": "The Independent",
+      "published": "2026-12-18T17:01:29+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Shootout in Glenville: Uncovered",
+      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T17:00:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -742,132 +873,15 @@
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
-    },
-    {
-      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T16:34:30+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US aircraft carrier has deployment extended for third time as families told Iran mission will continue",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/uss-george-hw-bush-deployment-extension-iran-b3105378.html",
-      "source": "The Independent",
-      "published": "2026-12-18T16:27:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T16:25:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T16:24:32+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Diplomats pour doubt on Andy Burnham’s ‘new options’ for EU relationship",
-      "url": "https://www.politico.eu/article/diplomats-doubt-andy-burnham-new-option-eu-relationship/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-12-18T16:22:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout",
-      "url": "https://www.themoscowtimes.com/2026/12/18/wildberries-moves-into-tanzania-hiring-after-ethiopia-rollout-a812570",
-      "source": "The Moscow Times",
-      "published": "2026-12-18T16:22:04+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Florida woman arrested 56 years after her husband’s beheaded body was found along a road",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/florida-woman-arrest-husband-beheaded-body-b3105304.html",
-      "source": "The Independent",
-      "published": "2026-12-18T16:20:49+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T16:17:39+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump ‘team’ thrown under the bus by Howard Lutnick. Did he spread the Nvidia cancer in White House?",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-testimony-nvidia-trump-blame-b3104857.html",
-      "source": "The Independent",
-      "published": "2026-12-18T16:11:44+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Guitarricadelafuente, Jordan Firstman and that conversation about anal sex: Breaking a taboo or going too far?",
-      "url": "https://english.elpais.com/people/2026-12-18/guitarricadelafuente-jordan-firstman-and-that-conversation-about-anal-sex-breaking-a-taboo-or-going-too-far.html",
-      "source": "El País",
-      "published": "2026-12-18T16:10:22+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-      "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
-      "source": "France24",
-      "published": "2026-12-18T16:10:16+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Haiti: Gangs under pressure, residents still at their mercy",
-      "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
-      "source": "France24",
-      "published": "2026-12-18T16:09:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
-      "url": "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing",
-      "source": "France24",
-      "published": "2026-12-18T15:50:58+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7310.03,
+      "price": 7312.64,
       "currency": "USD",
-      "change": 113.43,
-      "change_percent": 1.58,
+      "change": 116.04,
+      "change_percent": 1.61,
       "name": "S&P 500"
     },
     {
@@ -880,10 +894,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 24798.9,
+      "price": 24812.17,
       "currency": "USD",
-      "change": 378.72,
-      "change_percent": 1.55,
+      "change": 391.99,
+      "change_percent": 1.61,
       "name": "NASDAQ Composite"
     },
     {
@@ -899,10 +913,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7310.03,
+        "price": 7312.64,
         "currency": "USD",
-        "change": 113.43,
-        "change_percent": 1.58,
+        "change": 116.04,
+        "change_percent": 1.61,
         "name": "S&P 500"
       },
       {
@@ -915,18 +929,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49798.43,
+        "price": 49818.42,
         "currency": "USD",
-        "change": 824.64,
-        "change_percent": 1.68,
+        "change": 844.63,
+        "change_percent": 1.72,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24798.9,
+        "price": 24812.17,
         "currency": "USD",
-        "change": 378.72,
-        "change_percent": 1.55,
+        "change": 391.99,
+        "change_percent": 1.61,
         "name": "NASDAQ Composite"
       },
       {
@@ -957,26 +971,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3668.0,
+        "price": 3664.0,
         "currency": "USD",
-        "change": -66.6,
-        "change_percent": -1.78,
+        "change": -70.6,
+        "change_percent": -1.89,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.02,
+        "price": 42.92,
         "currency": "USD",
-        "change": -0.71,
-        "change_percent": -1.62,
+        "change": -0.8,
+        "change_percent": -1.83,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.71,
+        "price": 87.91,
         "currency": "USD",
-        "change": 0.0,
-        "change_percent": 0.0,
+        "change": 0.2,
+        "change_percent": 0.23,
         "name": "Brent Crude"
       },
       {
@@ -984,7 +998,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.34,
+        "change_percent": -0.42,
         "name": "EUR/USD"
       },
       {
@@ -992,81 +1006,81 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.05,
+        "change_percent": -0.1,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.67,
+        "price": 161.68,
         "currency": "JPY",
-        "change": 0.21,
-        "change_percent": 0.13,
+        "change": 0.22,
+        "change_percent": 0.14,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45443.66,
+        "price": 45254.47,
         "currency": "USD",
-        "change": 674.19,
-        "change_percent": 1.51,
+        "change": 485.0,
+        "change_percent": 1.08,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 449.58,
+        "price": 450.12,
         "currency": "USD",
-        "change": 10.38,
-        "change_percent": 2.36,
+        "change": 10.92,
+        "change_percent": 2.49,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 337.62,
+        "price": 337.96,
         "currency": "USD",
-        "change": 8.88,
-        "change_percent": 2.7,
+        "change": 9.23,
+        "change_percent": 2.81,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 138.68,
+        "price": 139.41,
         "currency": "USD",
-        "change": 0.91,
-        "change_percent": 0.66,
+        "change": 1.63,
+        "change_percent": 1.19,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 281.61,
+        "price": 282.19,
         "currency": "USD",
-        "change": 1.69,
-        "change_percent": 0.6,
+        "change": 2.27,
+        "change_percent": 0.81,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 265.84,
+        "price": 266.07,
         "currency": "USD",
-        "change": 6.41,
-        "change_percent": 2.47,
+        "change": 6.64,
+        "change_percent": 2.56,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 391.3,
+        "price": 391.88,
         "currency": "USD",
-        "change": 15.27,
-        "change_percent": 4.06,
+        "change": 15.85,
+        "change_percent": 4.21,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 714.04,
+        "price": 714.76,
         "currency": "USD",
-        "change": 10.25,
-        "change_percent": 1.46,
+        "change": 10.97,
+        "change_percent": 1.56,
         "name": "Meta"
       }
     ]
@@ -1204,6 +1218,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "A Shining Protoplanetary Disk",
+          "url": "https://www.theatlantic.com/photography/2026/12/day-18-2026-space-telescope-advent-calendar-shining-protoplanetary-disk/689741/?utm_source=feed",
+          "published": "2026-12-18T16:52:15+00:00",
+          "snippet": "Day 18 of the 2026 Space Telescope Advent Calendar"
+        },
+        {
           "title": "Why There’s No ICE Body-Cam Footage",
           "url": "https://www.theatlantic.com/politics/2026/12/ice-dhs-body-cameras/689826/?utm_source=feed",
           "published": "2026-12-18T15:14:17+00:00",
@@ -1214,12 +1234,6 @@
           "url": "https://www.theatlantic.com/national-security/2026/12/china-spying-difficulty-huang/689818/?utm_source=feed",
           "published": "2026-12-18T14:11:16+00:00",
           "snippet": "The uncertainty around Alice Huang is a reminder of America’s difficulties deciphering what’s happening in Beijing."
-        },
-        {
-          "title": "Photos of the Week: Heart Rock, Fish Glasses, Cave Performance",
-          "url": "https://www.theatlantic.com/photography/2026/12/photos-of-the-week-heart-rock-fish-glasses-cave-performance/689813/?utm_source=feed",
-          "published": "2026-12-18T14:00:00+00:00",
-          "snippet": "New Year’s Eve preparations in New York, ice castles in northern China, traditional Christmas celebrations across Europe, downhill skiing in Italy, and much..."
         }
       ]
     },
@@ -1302,44 +1316,58 @@
   "web": {
     "tech": [
       {
+        "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+        "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+        "score": 5,
+        "source": "Hacker News",
+        "published": "2026-12-18T17:14:45+00:00"
+      },
+      {
         "title": "Gemini Helium",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "score": 107,
+        "score": 190,
         "source": "Hacker News",
         "published": "2026-12-18T16:33:12+00:00"
       },
       {
         "title": "Anthropic's Rattle Language",
         "url": "https://github.com/anthropics/rattle",
-        "score": 113,
+        "score": 179,
         "source": "Hacker News",
         "published": "2026-12-18T16:15:01+00:00"
       },
       {
         "title": "GPT‑Live‑1.2 with full-duplex video",
         "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-        "score": 133,
+        "score": 162,
         "source": "Hacker News",
         "published": "2026-12-18T16:04:39+00:00"
       },
       {
+        "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+        "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+        "score": 20,
+        "source": "Hacker News",
+        "published": "2026-12-18T14:57:47+00:00"
+      },
+      {
         "title": "The Future of Libjpeg-Turbo",
         "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-        "score": 66,
+        "score": 81,
         "source": "Hacker News",
         "published": "2026-12-18T14:18:32+00:00"
       },
       {
         "title": "Contabo got pwned. How bad is it? They'd like to know too",
         "url": "https://chalmovsky.com/posts/contabo",
-        "score": 181,
+        "score": 198,
         "source": "Hacker News",
         "published": "2026-12-18T14:10:45+00:00"
       },
       {
         "title": "Using Apple's foundation models in Wolfram Language sessions",
         "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-        "score": 52,
+        "score": 53,
         "source": "Hacker News",
         "published": "2026-12-18T13:52:56+00:00"
       },
@@ -1347,14 +1375,14 @@
         "title": "The irony behind Anna's Archive shutdown",
         "url": "https://carette.xyz/posts/money_vs_justice/",
         "comments_url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
-        "score": 54,
+        "score": 59,
         "source": "Lobste.rs",
         "published": "2026-12-18T13:50:31.976000+00:00"
       },
       {
         "title": "Long Live Anna's Archive",
         "url": "https://murugappan.com/long-live-annas-archive/",
-        "score": 603,
+        "score": 681,
         "source": "Hacker News",
         "published": "2026-12-18T13:33:32+00:00"
       },
@@ -1370,14 +1398,14 @@
         "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
         "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
         "comments_url": "https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic",
-        "score": 4,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-18T13:07:48.375000+00:00"
       },
       {
         "title": "Ask HN: Should HN have its own /meet page?",
         "url": "https://news.ycombinator.com/item?id=50950472",
-        "score": 185,
+        "score": 193,
         "source": "Hacker News",
         "published": "2026-12-18T12:25:18+00:00"
       },
@@ -1385,32 +1413,16 @@
         "title": "The ADHD simulator",
         "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
         "comments_url": "https://lobste.rs/s/2epvs0/adhd_simulator",
-        "score": 32,
+        "score": 33,
         "source": "Lobste.rs",
         "published": "2026-12-18T11:40:34.844000+00:00"
       },
       {
         "title": "IP address retention by ISPs approved in Germany",
         "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-        "score": 365,
+        "score": 375,
         "source": "Hacker News",
         "published": "2026-12-18T11:30:32+00:00"
-      },
-      {
-        "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-        "url": "https://arxiv.org/abs/2612.26424",
-        "comments_url": "https://lobste.rs/s/oqgcfc/formally_verifying_signal_s_security_at",
-        "score": 3,
-        "source": "Lobste.rs",
-        "published": "2026-12-18T10:58:13.580000+00:00"
-      },
-      {
-        "title": "The resurrection of StaLIN",
-        "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
-        "comments_url": "https://lobste.rs/s/09vro8/resurrection_stalin",
-        "score": 6,
-        "source": "Lobste.rs",
-        "published": "2026-12-18T10:45:21.803000+00:00"
       }
     ],
     "reddit": [

@@ -1,153 +1,255 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-18T14:01:18.541590+00:00",
+  "last_updated": "2026-12-18T14:30:57.066146+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 100
+      "ms": 360
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 102
+      "ms": 349
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 84
+      "ms": 171
     },
     "BBC News": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 29
+      "ms": 504
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 142
+      "ms": 395
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 102
+      "ms": 262
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 75
+      "ms": 541
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 226
+      "ms": 574
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 42
+      "ms": 245
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 74
+      "ms": 235
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 283
+      "ms": 526
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 226
+      "ms": 392
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 55
+      "ms": 308
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 190
+      "ms": 239
     },
     "RFI English": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 65
+      "ms": 322
     },
     "RNZ": {
       "ok": true,
       "count": 49,
       "error": null,
-      "ms": 133
+      "ms": 305
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
-      "ms": 3167
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 683
     },
     "Semafor": {
       "ok": true,
       "count": 263,
       "error": null,
-      "ms": 545
+      "ms": 728
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 339
+      "ms": 474
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 141
+      "ms": 359
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3054
+      "ms": 3115
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 187
+      "ms": 305
     },
     "The Independent": {
       "ok": true,
-      "count": 77,
+      "count": 76,
       "error": null,
-      "ms": 142
+      "ms": 156
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 162
+      "ms": 257
     }
   },
   "breaking": [
+    {
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction, alleges jury didn't see everything related to case",
+      "url": "https://www.cbc.ca/news/world/elizabeth-holmes-seeks-overturn-conviction-9.7466987?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-18T13:11:51+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "published": "2026-12-18T07:48:21+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "ICC targets Venezuelan officials for crimes against humanity",
+      "url": "https://www.semafor.com/article/12/18/2026/icc-targets-venezuelan-officials-for-crimes-against-humanity",
+      "source": "Semafor",
+      "published": "2026-12-18T12:06:06+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+          "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
+          "published": "2026-12-17T18:46:39+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-18T14:08:20+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+          "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
+          "published": "2026-12-18T06:57:24+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "German states back commission to assess possible AfD ban",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-18T14:01:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Politico EU",
+          "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "title": "German states approve step toward possible ban of far-right AfD",
+          "published": "2026-12-18T12:25:32+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Father and brother: family prepares to bid farewell to Jacky Liang Jiecai",
+      "url": "https://www.scmp.com/news/us/article/3378669/father-and-brother-family-prepares-bid-farewell-jacky-liang-jiecai",
+      "source": "SCMP",
+      "published": "2026-12-18T14:30:15+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Will Philippines’ Marcos pick vice-president who won’t ‘outshine’ him?",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378667/will-philippines-marcos-pick-vice-president-who-wont-outshine-him",
+      "source": "SCMP",
+      "published": "2026-12-18T14:23:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Argentine court orders removal of Cristina Kirchner's electronic ankle tag",
+      "url": "https://en.mercopress.com/2026/12/18/argentine-court-orders-removal-of-cristina-kirchner-s-electronic-ankle-tag?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "MercoPress",
+      "published": "2026-12-18T14:19:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
+      "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
+      "source": "France24",
+      "published": "2026-12-18T13:58:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    }
+  ],
+  "world": [
     {
       "title": "Epstein records bill becomes law as Congress overrides Trump’s veto",
       "url": "http://www.africanews.com/2026/12/18/epstein-records-bill-becomes-law-as-congress-overrides-trumps-veto/",
@@ -211,103 +313,6 @@
       "consensus": 5.0
     },
     {
-      "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
-      "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
-      "source": "France24",
-      "published": "2026-12-18T11:08:17+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
-          "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
-          "published": "2026-12-18T03:14:00+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report",
-          "title": "Jewish Australians still at risk after Bondi attack, inquiry finds",
-          "published": "2026-12-18T00:48:22+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction, alleges jury didn't see everything related to case",
-      "url": "https://www.cbc.ca/news/world/elizabeth-holmes-seeks-overturn-conviction-9.7466987?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-18T13:11:51+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-          "published": "2026-12-18T07:48:21+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "ICC targets Venezuelan officials for crimes against humanity",
-      "url": "https://www.semafor.com/article/12/18/2026/icc-targets-venezuelan-officials-for-crimes-against-humanity",
-      "source": "Semafor",
-      "published": "2026-12-18T12:06:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
-          "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
-          "published": "2026-12-17T18:46:39+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T13:12:29+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
-          "title": "Live: Ukraine attacks Russia’s bridge to Crimea, Moscow-installed official says",
-          "published": "2026-12-18T06:57:24+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T13:07:59+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-brian-thompson-sentencing-b3105092.html",
-          "title": "Luigi Mangione faces life at sentencing today with a New York murder trial still looming",
-          "published": "2026-12-18T09:23:43+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Paris luxury hotels offer discounts as unrest drives tourists away",
-      "url": "https://www.channelnewsasia.com/world/paris-protests-luxury-hotels-losses-holiday-discounts-tourists-cancellations-6725801",
-      "source": "CNA",
-      "published": "2026-12-18T13:53:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    }
-  ],
-  "world": [
-    {
       "title": "Netflix confirms deal for World Cup U.S. broadcasting rights",
       "url": "https://www.thehindu.com/news/international/netflix-confirms-deal-for-world-cup-us-broadcasting-rights/article71828808.ece",
       "source": "The Hindu",
@@ -334,6 +339,28 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+      "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
+      "source": "France24",
+      "published": "2026-12-18T11:08:17+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/18/world/crime-legal/bondi-attacks-inquiry/",
+          "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+          "published": "2026-12-18T03:14:00+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report",
+          "title": "Jewish Australians still at risk after Bondi attack, inquiry finds",
+          "published": "2026-12-18T00:48:22+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
@@ -636,17 +663,17 @@
       "consensus": 2.5
     },
     {
-      "title": "German states back commission to assess possible AfD ban",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-18T12:44:35+00:00",
+      "published": "2026-12-18T13:07:59+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Politico EU",
-          "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "title": "German states approve step toward possible ban of far-right AfD",
-          "published": "2026-12-18T12:25:32+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-brian-thompson-sentencing-b3105092.html",
+          "title": "Luigi Mangione faces life at sentencing today with a New York murder trial still looming",
+          "published": "2026-12-18T09:23:43+00:00"
         }
       ],
       "consensus": 2.0
@@ -780,26 +807,37 @@
       "consensus": 1.5
     },
     {
-      "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
-      "url": "http://www.africanews.com/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium/",
-      "source": "Africanews",
-      "published": "2026-12-17T12:01:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium",
-          "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
-          "published": "2026-12-17T12:01:23+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Work begins on mother ship for underwater ‘space station’ in South China Sea",
+      "url": "https://www.scmp.com/news/china/science/article/3378650/work-begins-mother-ship-underwater-space-station-south-china-sea",
+      "source": "SCMP",
+      "published": "2026-12-18T14:00:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-      "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
-      "source": "France24",
-      "published": "2026-12-18T13:58:32+00:00",
+      "title": "Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats",
+      "url": "https://www.independent.co.uk/news/world/europe/berlin-interior-ministry-cabinet-roman-hesse-b3105280.html",
+      "source": "The Independent",
+      "published": "2026-12-18T13:56:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T13:54:52+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Paris luxury hotels offer discounts as unrest drives tourists away",
+      "url": "https://www.channelnewsasia.com/world/paris-protests-luxury-hotels-losses-holiday-discounts-tourists-cancellations-6725801",
+      "source": "CNA",
+      "published": "2026-12-18T13:53:31+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -814,10 +852,10 @@
       "consensus": 1.0
     },
     {
-      "title": "Mauritius PM says roadmap agreed for Chagos solution within two months",
-      "url": "https://www.straitstimes.com/asia/mauritius-pm-says-roadmap-agreed-for-chagos-solution-within-two-months",
-      "source": "Straits Times",
-      "published": "2026-12-18T13:42:04+00:00",
+      "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-18T13:45:57+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -841,55 +879,10 @@
       "consensus": 1.0
     },
     {
-      "title": "Sara Duterte's ouster: What it means for Philippine politics",
-      "url": "https://www.dw.com/en/sara-duterte-s-ouster-what-it-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-xml-mrss",
+      "title": "What Sara Duterte's ouster means for Philippine politics",
+      "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
       "published": "2026-12-18T13:35:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "UN races to replace Guterres as deadline to appoint new leader looms",
-      "url": "https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms",
-      "source": "France24",
-      "published": "2026-12-18T13:31:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "How Japan’s updated security strategy rewrites its postwar role in Asia",
-      "url": "https://www.straitstimes.com/asia/east-asia/how-japans-updated-security-strategy-rewrites-its-postwar-role-in-asia",
-      "source": "Straits Times",
-      "published": "2026-12-18T13:30:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Africa health chief blames ‘smear campaign’ on rivals eyeing his job",
-      "url": "https://www.semafor.com/article/12/14/2026/africa-health-chief-blames-smear-campaign-on-rivals-eyeing-his-job",
-      "source": "Semafor",
-      "published": "2026-12-18T13:29:53+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-      "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-      "source": "Euronews",
-      "published": "2026-12-18T13:29:15+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "7.2-magnitude quake shakes eastern Hokkaido; no tsunami warnings",
-      "url": "https://www.straitstimes.com/asia/east-asia/7-2-magnitude-quake-shakes-eastern-hokkaido-no-tsunami-warnings",
-      "source": "Straits Times",
-      "published": "2026-12-18T13:28:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -898,34 +891,34 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7196.6,
+      "price": 7204.25,
       "currency": "USD",
-      "change": 222.52,
-      "change_percent": 3.19,
+      "change": 7.65,
+      "change_percent": 0.11,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 139.36,
+      "price": 139.66,
       "currency": "GBP",
-      "change": -0.2,
-      "change_percent": -0.14,
+      "change": 0.1,
+      "change_percent": 0.07,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 24420.18,
+      "price": 24398.26,
       "currency": "USD",
-      "change": 971.68,
-      "change_percent": 4.14,
+      "change": -21.92,
+      "change_percent": -0.09,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10627.1,
+      "price": 10634.15,
       "currency": "GBP",
-      "change": 30.85,
-      "change_percent": 0.29,
+      "change": 37.9,
+      "change_percent": 0.36,
       "name": "FTSE 100"
     }
   ],
@@ -933,34 +926,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7196.6,
+        "price": 7204.25,
         "currency": "USD",
-        "change": 222.52,
-        "change_percent": 3.19,
+        "change": 7.65,
+        "change_percent": 0.11,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10627.1,
+        "price": 10634.15,
         "currency": "GBP",
-        "change": 30.85,
-        "change_percent": 0.29,
+        "change": 37.9,
+        "change_percent": 0.36,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 48973.79,
+        "price": 49194.89,
         "currency": "USD",
-        "change": 1057.39,
-        "change_percent": 2.21,
+        "change": 221.1,
+        "change_percent": 0.45,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24420.18,
+        "price": 24398.26,
         "currency": "USD",
-        "change": 971.68,
-        "change_percent": 4.14,
+        "change": -21.92,
+        "change_percent": -0.09,
         "name": "NASDAQ Composite"
       },
       {
@@ -973,44 +966,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 25295.52,
+        "price": 25330.54,
         "currency": "EUR",
-        "change": 120.01,
-        "change_percent": 0.48,
+        "change": 155.03,
+        "change_percent": 0.62,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8109.14,
+        "price": 8110.74,
         "currency": "EUR",
-        "change": 34.69,
-        "change_percent": 0.43,
+        "change": 36.29,
+        "change_percent": 0.45,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3656.3,
+        "price": 3658.9,
         "currency": "USD",
-        "change": -78.3,
-        "change_percent": -2.1,
+        "change": -75.7,
+        "change_percent": -2.03,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.53,
+        "price": 42.45,
         "currency": "USD",
-        "change": -1.19,
-        "change_percent": -2.71,
+        "change": -1.27,
+        "change_percent": -2.9,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.97,
+        "price": 88.1,
         "currency": "USD",
-        "change": 0.26,
-        "change_percent": 0.3,
+        "change": 0.39,
+        "change_percent": 0.44,
         "name": "Brent Crude"
       },
       {
@@ -1018,7 +1011,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.35,
+        "change_percent": -0.4,
         "name": "EUR/USD"
       },
       {
@@ -1026,81 +1019,81 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.07,
+        "change_percent": -0.01,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.68,
+        "price": 161.63,
         "currency": "JPY",
-        "change": 0.22,
-        "change_percent": 0.14,
+        "change": 0.18,
+        "change_percent": 0.11,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 44039.38,
+        "price": 44255.31,
         "currency": "USD",
-        "change": -730.09,
-        "change_percent": -1.63,
+        "change": -514.16,
+        "change_percent": -1.15,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 439.2,
+        "price": 445.81,
         "currency": "USD",
-        "change": 16.91,
-        "change_percent": 4.0,
+        "change": 6.61,
+        "change_percent": 1.51,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 328.73,
+        "price": 332.0,
         "currency": "USD",
-        "change": 2.16,
-        "change_percent": 0.66,
+        "change": 3.27,
+        "change_percent": 0.99,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 137.77,
+        "price": 136.92,
         "currency": "USD",
-        "change": 14.49,
-        "change_percent": 11.75,
+        "change": -0.85,
+        "change_percent": -0.62,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 279.92,
+        "price": 278.9,
         "currency": "USD",
-        "change": 13.92,
-        "change_percent": 5.23,
+        "change": -1.02,
+        "change_percent": -0.36,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 259.43,
+        "price": 261.61,
         "currency": "USD",
-        "change": 9.14,
-        "change_percent": 3.65,
+        "change": 2.18,
+        "change_percent": 0.84,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 376.03,
+        "price": 376.94,
         "currency": "USD",
-        "change": 12.47,
-        "change_percent": 3.43,
+        "change": 0.91,
+        "change_percent": 0.24,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 703.8,
+        "price": 713.35,
         "currency": "USD",
-        "change": 25.89,
-        "change_percent": 3.82,
+        "change": 9.55,
+        "change_percent": 1.36,
         "name": "Meta"
       }
     ]
@@ -1238,22 +1231,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "Why It’s So Hard to Spy on China",
+          "url": "https://www.theatlantic.com/national-security/2026/12/china-spying-difficulty-huang/689818/?utm_source=feed",
+          "published": "2026-12-18T14:11:16+00:00",
+          "snippet": "The uncertainty around Alice Huang is a reminder of America’s difficulties deciphering what’s happening in Beijing."
+        },
+        {
+          "title": "Photos of the Week: Heart Rock, Fish Glasses, Cave Performance",
+          "url": "https://www.theatlantic.com/photography/2026/12/photos-of-the-week-heart-rock-fish-glasses-cave-performance/689813/?utm_source=feed",
+          "published": "2026-12-18T14:00:00+00:00",
+          "snippet": "New Year’s Eve preparations in New York, ice castles in northern China, traditional Christmas celebrations across Europe, downhill skiing in Italy, and much..."
+        },
+        {
           "title": "Elon Musk Says He Isn’t MAGA. He’s Worse.",
           "url": "https://www.theatlantic.com/ideas/2026/12/musk-trump-maga-democracy/689814/?utm_source=feed",
           "published": "2026-12-18T13:11:42+00:00",
           "snippet": "The richest man in history thinks that monarchy is “starting to look better all the time.”"
-        },
-        {
-          "title": "What Putin Really Fears Is Europe",
-          "url": "https://www.theatlantic.com/international/2026/12/putin-russia-fears-europe/689831/?utm_source=feed",
-          "published": "2026-12-18T12:58:51+00:00",
-          "snippet": "Moscow would rather deal with Washington than with Ukraine’s more steadfast—and ever stronger—friends."
-        },
-        {
-          "title": "Now Everyone Talks Like Trump",
-          "url": "https://www.theatlantic.com/ideas/2026/12/trump-dialect-washington-spread/689824/?utm_source=feed",
-          "published": "2026-12-18T12:00:00+00:00",
-          "snippet": "The president’s peculiar dialect is on its way to becoming Washington’s lingua franca."
         }
       ]
     },
@@ -1288,6 +1281,12 @@
       "column": "tech",
       "entries": [
         {
+          "title": "Why won’t California burn?",
+          "url": "https://www.worksinprogress.news/p/why-wont-california-burn",
+          "published": "2026-12-18T14:09:53+00:00",
+          "snippet": "The only way to have fewer catastrophic fires is to start many more small ones, but the state won’t do it."
+        },
+        {
           "title": "Our buildings really have grown uglier",
           "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
           "published": "2026-12-16T11:13:52+00:00",
@@ -1298,12 +1297,6 @@
           "url": "https://www.worksinprogress.news/p/give-the-gift-of-progress",
           "published": "2026-12-12T17:01:45+00:00",
           "snippet": "Not everyone wants to spend Christmas reading about the daily routines of Victorian aristocrats or the genetics of thoroughbred racehorses."
-        },
-        {
-          "title": "Gigawatts for Europe",
-          "url": "https://www.worksinprogress.news/p/gigawatts-for-europe",
-          "published": "2026-12-11T17:48:47+00:00",
-          "snippet": "How Europe’s nations can break the gridlock and unleash an AI infrastructure boom"
         }
       ]
     },
@@ -1336,39 +1329,46 @@
   "web": {
     "tech": [
       {
+        "title": "Using Apple's foundation models in Wolfram Language sessions",
+        "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+        "score": 7,
+        "source": "Hacker News",
+        "published": "2026-12-18T13:52:56+00:00"
+      },
+      {
         "title": "The irony behind Anna's Archive shutdown",
         "url": "https://carette.xyz/posts/money_vs_justice/",
         "comments_url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
-        "score": 4,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-18T13:50:31.976000+00:00"
       },
       {
         "title": "Long Live Anna's Archive",
         "url": "https://murugappan.com/long-live-annas-archive/",
-        "score": 12,
+        "score": 92,
         "source": "Hacker News",
         "published": "2026-12-18T13:33:32+00:00"
       },
       {
-        "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
-        "url": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
-        "comments_url": "https://lobste.rs/s/tftalh/advancing_catalink_verifiable_secure",
-        "score": 1,
+        "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+        "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+        "comments_url": "https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic",
+        "score": 2,
         "source": "Lobste.rs",
-        "published": "2026-12-18T13:25:10.852000+00:00"
+        "published": "2026-12-18T13:07:48.375000+00:00"
       },
       {
         "title": "Ask HN: Should HN have its own /meet page?",
         "url": "https://news.ycombinator.com/item?id=50950472",
-        "score": 56,
+        "score": 91,
         "source": "Hacker News",
         "published": "2026-12-18T12:25:18+00:00"
       },
       {
         "title": "Show HN: Everything Is Shit Now",
         "url": "https://enshittification.peng.ly/",
-        "score": 360,
+        "score": 502,
         "source": "Hacker News",
         "published": "2026-12-18T12:24:05+00:00"
       },
@@ -1376,14 +1376,14 @@
         "title": "The ADHD simulator",
         "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
         "comments_url": "https://lobste.rs/s/2epvs0/adhd_simulator",
-        "score": 14,
+        "score": 18,
         "source": "Lobste.rs",
         "published": "2026-12-18T11:40:34.844000+00:00"
       },
       {
         "title": "IP address retention by ISPs approved in Germany",
         "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-        "score": 240,
+        "score": 272,
         "source": "Hacker News",
         "published": "2026-12-18T11:30:32+00:00"
       },
@@ -1399,7 +1399,7 @@
         "title": "The resurrection of StaLIN",
         "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
         "comments_url": "https://lobste.rs/s/09vro8/resurrection_stalin",
-        "score": 3,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-18T10:45:21.803000+00:00"
       },
@@ -1407,7 +1407,7 @@
         "title": "Virtualization Research on Microkernels",
         "url": "https://pooladkhay.com/posts/virtualization-research-on-microkernels/",
         "comments_url": "https://lobste.rs/s/rpzl1n/virtualization_research_on",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-18T10:19:46.720000+00:00"
       },
@@ -1422,7 +1422,7 @@
       {
         "title": "Lies, Damned Lies, and AI Benchmarks",
         "url": "https://hamel.dev/blog/posts/benchmarks/",
-        "score": 206,
+        "score": 229,
         "source": "Hacker News",
         "published": "2026-12-18T08:44:07+00:00"
       },
@@ -1430,7 +1430,7 @@
         "title": "With Zen 6, AMD remains the memory-level parallelism champion",
         "url": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
         "comments_url": "https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-18T08:12:37.875000+00:00"
       },
@@ -1438,16 +1438,9 @@
         "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
         "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
         "comments_url": "https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me",
-        "score": 20,
+        "score": 21,
         "source": "Lobste.rs",
         "published": "2026-12-18T08:06:49.695000+00:00"
-      },
-      {
-        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-        "url": "https://github.com/jonathanmuller/NoModem",
-        "score": 390,
-        "source": "Hacker News",
-        "published": "2026-12-18T05:40:48+00:00"
       }
     ],
     "reddit": [

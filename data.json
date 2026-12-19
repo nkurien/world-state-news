@@ -1,181 +1,159 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-19T23:30:56.594038+00:00",
+  "last_updated": "2026-12-19T23:35:31.847653+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 464
+      "ms": 153
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 345
+      "ms": 162
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 239
+      "ms": 74
     },
     "BBC News": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 158
+      "ms": 45
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 260
+      "ms": 88
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 2975
+      "ms": 139
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 600
+      "ms": 354
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 593
+      "ms": 287
     },
     "Euronews": {
-      "ok": true,
-      "count": 42,
-      "error": null,
-      "ms": 111
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3136
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 148
+      "ms": 121
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 474
+      "ms": 300
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 281
+      "ms": 594
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 117
+      "ms": 53
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 248
+      "ms": 165
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 274
+      "ms": 92
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 32,
       "error": null,
-      "ms": 221
+      "ms": 408
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 725
+      "ms": 566
     },
     "Semafor": {
       "ok": true,
       "count": 234,
       "error": null,
-      "ms": 682
+      "ms": 337
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 726
+      "ms": 637
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 318
+      "ms": 92
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3123
+      "ms": 3052
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 258
+      "ms": 238
     },
     "The Independent": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 187
+      "ms": 142
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 269
+      "ms": 131
     }
   },
   "breaking": [
-    {
-      "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
-      "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
-      "source": "The Hindu",
-      "published": "2026-12-19T22:10:09+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-          "title": "Three survivors rescued after US boat strike in Pacific",
-          "published": "2026-12-19T21:10:29+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
-          "title": "Three people killed in latest US military strike on boat accused of smuggling drugs in the Caribbean Sea",
-          "published": "2026-12-18T05:07:24+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
     {
       "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
       "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
       "source": "CBC World",
       "published": "2026-12-19T21:43:58+00:00",
-      "score": 3,
+      "score": 4,
       "other_sources": [
         {
           "source": "ABC Australia",
@@ -188,9 +166,15 @@
           "url": "https://www.channelnewsasia.com/world/romania-accuses-russia-black-sea-attack-6727316",
           "title": "Romania accuses Russia over Black Sea drone attacks on ships",
           "published": "2026-12-19T17:05:00+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+          "published": "2026-12-19T15:39:29+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 5.0
     },
     {
       "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
@@ -209,17 +193,17 @@
       "consensus": 2.5
     },
     {
-      "title": "North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports",
-      "url": "https://www.straitstimes.com/asia/north-korean-leader-kim-makes-important-speech-at-plenary-meeting-kcna-reports",
-      "source": "Straits Times",
-      "published": "2026-12-19T21:35:09+00:00",
+      "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
+      "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+      "source": "The Hindu",
+      "published": "2026-12-19T22:10:09+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year",
-          "title": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
-          "published": "2026-12-19T08:00:36+00:00"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+          "title": "Three survivors rescued after US boat strike in Pacific",
+          "published": "2026-12-19T21:10:29+00:00"
         }
       ],
       "consensus": 2.5
@@ -273,6 +257,15 @@
       "consensus": 2.0
     },
     {
+      "title": "Japanese craft beer is in a ‘golden age’",
+      "url": "https://www.japantimes.co.jp/life/2026/12/20/food-drink/japan-craft-beer-industry-progress/",
+      "source": "Japan Times",
+      "published": "2026-12-19T23:30:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Last-ball drama as Thunder upsets Sixers in BBL derby",
       "url": "https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018",
       "source": "ABC Australia",
@@ -288,14 +281,8 @@
       "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
       "source": "France24",
       "published": "2026-12-19T13:52:17+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
-          "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-          "published": "2026-12-19T06:45:39+00:00"
-        },
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
@@ -315,91 +302,29 @@
           "published": "2026-12-18T21:25:34+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 5.0
     },
     {
-      "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
-      "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
-      "source": "Euronews",
-      "published": "2026-12-19T11:00:30+00:00",
-      "score": 4,
+      "title": "US army soldier convicted of wire fraud over Maduro downfall betting",
+      "url": "https://www.independent.co.uk/news/world/americas/nicolas-maduro-us-soldier-wire-fraud-polymarket-bets-b3105685.html",
+      "source": "The Independent",
+      "published": "2026-12-19T13:54:19+00:00",
+      "score": 3,
       "other_sources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
-          "title": "Trump ties future of US troops in South Korea to trade deficit",
-          "published": "2026-12-19T05:18:42+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
-          "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
-          "published": "2026-12-19T04:30:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
-          "title": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
-          "published": "2026-12-18T22:20:06+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
-      "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
-      "source": "Euronews",
-      "published": "2026-12-19T10:22:41+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
-          "title": "U.S. approves $6 billion in arms sales to Israel",
-          "published": "2026-12-19T07:36:37+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
-          "title": "US approves US$6 billion in arms sales to Israel",
-          "published": "2026-12-19T07:02:46+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
-          "title": "United States approves US$6 billion in arms sales to Israel",
-          "published": "2026-12-19T06:31:38+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-18T19:17:00+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "published": "2026-12-18T05:01:08+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/17/2026/congress-overrides-trump-veto-of-epstein-files-bill",
-          "title": "Congress overrides Trump veto of Epstein files bill",
-          "published": "2026-12-17T20:49:01+00:00"
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
+          "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
+          "published": "2026-12-19T13:31:03+00:00"
         },
         {
           "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
-          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
-          "published": "2026-12-17T16:42:54+00:00"
+          "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
+          "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
+          "published": "2026-12-18T23:48:26+00:00"
         }
       ],
-      "consensus": 4.5
+      "consensus": 4.0
     },
     {
       "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
@@ -419,28 +344,6 @@
           "url": "https://www.straitstimes.com/asia/nepalis-protest-at-israeli-embassy-against-strike-that-killed-peacekeepers",
           "title": "Nepalis protest at Israeli embassy against strike that killed peacekeepers",
           "published": "2026-12-18T06:14:58+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-      "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
-      "source": "The Independent",
-      "published": "2026-12-19T17:36:44+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
-          "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
-          "published": "2026-12-19T16:52:57+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-          "published": "2026-12-19T15:39:29+00:00"
         }
       ],
       "consensus": 3.5
@@ -490,6 +393,28 @@
       "consensus": 3.5
     },
     {
+      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-18T19:17:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/17/2026/congress-overrides-trump-veto-of-epstein-files-bill",
+          "title": "Congress overrides Trump veto of Epstein files bill",
+          "published": "2026-12-17T20:49:01+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
+          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
+          "published": "2026-12-17T16:42:54+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Death toll in Lampedusa shipwreck rises to 19",
       "url": "https://www.channelnewsasia.com/world/italy-lampedusa-shipwreck-migrants-death-toll-19-6727236",
       "source": "CNA",
@@ -507,6 +432,50 @@
           "url": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
           "title": "Italy death toll in migrant shipwreck rises to 17, all women and children",
           "published": "2026-12-19T12:02:47+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
+      "title": "U.S. approves $6 billion in arms sales to Israel",
+      "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
+      "source": "The Hindu",
+      "published": "2026-12-19T07:36:37+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
+          "title": "US approves US$6 billion in arms sales to Israel",
+          "published": "2026-12-19T07:02:46+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
+          "title": "United States approves US$6 billion in arms sales to Israel",
+          "published": "2026-12-19T06:31:38+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
+      "title": "Trump ties future of US troops in South Korea to trade deficit",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+      "source": "SCMP",
+      "published": "2026-12-19T05:18:42+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+          "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+          "published": "2026-12-19T04:30:00+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+          "title": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
+          "published": "2026-12-18T22:20:06+00:00"
         }
       ],
       "consensus": 3.0
@@ -544,6 +513,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+      "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+      "source": "The Independent",
+      "published": "2026-12-19T17:36:44+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+          "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+          "published": "2026-12-19T16:52:57+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "France deploys 70,000 police and imposes restrictions on cost of living",
       "url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
       "source": "France24",
@@ -571,22 +556,6 @@
           "url": "https://www.thehindu.com/news/international/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/article71832823.ece",
           "title": "‘Bibles, babies, borders and bullets’: Hegseth’s campaign-style speech at AmericaFest",
           "published": "2026-12-19T05:02:07+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T15:11:18+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
-          "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
-          "published": "2026-12-18T23:48:26+00:00"
         }
       ],
       "consensus": 2.5
@@ -624,22 +593,6 @@
       "consensus": 2.5
     },
     {
-      "title": "US army soldier convicted of wire fraud over Maduro downfall betting",
-      "url": "https://www.independent.co.uk/news/world/americas/nicolas-maduro-us-soldier-wire-fraud-polymarket-bets-b3105685.html",
-      "source": "The Independent",
-      "published": "2026-12-19T13:54:19+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
-          "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-          "published": "2026-12-19T13:31:03+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Drought-hit Fiji extends state of disaster by 30 days",
       "url": "https://www.straitstimes.com/asia/australianz/drought-hit-fiji-extends-state-of-disaster-by-30-days",
       "source": "Straits Times",
@@ -656,22 +609,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-      "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
-      "source": "The Hindu",
-      "published": "2026-12-18T20:28:57+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-          "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-          "published": "2026-12-18T14:50:55+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Trump-led 'Board of Peace' says Egypt to help train Gaza police",
       "url": "https://www.thehindu.com/news/international/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police/article71832116.ece",
       "source": "The Hindu",
@@ -683,22 +620,6 @@
           "url": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
           "published": "2026-12-18T14:32:11+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "ICC targets Venezuelan officials for crimes against humanity",
-      "url": "https://www.semafor.com/article/12/18/2026/icc-targets-venezuelan-officials-for-crimes-against-humanity",
-      "source": "Semafor",
-      "published": "2026-12-18T12:06:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
-          "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
-          "published": "2026-12-17T18:46:39+00:00"
         }
       ],
       "consensus": 2.5
@@ -848,70 +769,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
-      "url": "http://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/",
-      "source": "Africanews",
-      "published": "2026-12-17T18:36:17+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
-          "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
-          "published": "2026-12-17T18:35:37+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Gaza: Displaced families struggle to keep their belongings dry",
-      "url": "http://www.africanews.com/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry/",
-      "source": "Africanews",
-      "published": "2026-12-17T17:38:29+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry",
-          "title": "Gaza: Displaced families struggle to keep their belongings dry",
-          "published": "2026-12-17T16:27:39+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
-      "url": "http://www.africanews.com/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts/",
-      "source": "Africanews",
-      "published": "2026-12-17T16:22:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts",
-          "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
-          "published": "2026-12-17T16:22:15+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
-      "url": "http://www.africanews.com/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium/",
-      "source": "Africanews",
-      "published": "2026-12-17T12:01:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium",
-          "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
-          "published": "2026-12-17T12:01:23+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
       "title": "Trump blasted for ‘troubling’ comments referring to Taiwan as China",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-taiwan-china-comments-chips-b3105774.html",
       "source": "The Independent",
@@ -961,6 +818,69 @@
       "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378729/east-timor-took-precautions-over-asean-linked-hong-kong-centre-after-report-gusmao",
       "source": "SCMP",
       "published": "2026-12-19T23:00:10+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "When Christmas means spreading love and joy to those who need it most",
+      "url": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092",
+      "source": "ABC Australia",
+      "published": "2026-12-19T23:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "How the adzuki bean saved Christmas",
+      "url": "https://www.japantimes.co.jp/life/2026/12/20/food-drink/red-bean-velvet-cake-recipe/",
+      "source": "Japan Times",
+      "published": "2026-12-19T23:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Eleven-year-old boy hailed a hero after saving dad's life",
+      "url": "https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904",
+      "source": "ABC Australia",
+      "published": "2026-12-19T22:56:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ruapehu and Whanganui District Councils sign documents for new jointly-owned water services",
+      "url": "https://www.rnz.co.nz/news/community/3279854/ruapehu-and-whanganui-district-councils-sign-documents-for-new-jointly-owned-water-services",
+      "source": "RNZ",
+      "published": "2026-12-19T22:45:02+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Fence installed around historic cathedral in Darwin over crime concerns",
+      "url": "https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252",
+      "source": "ABC Australia",
+      "published": "2026-12-19T22:41:43+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Experts warn of privacy concerns with AI toys targeted at children",
+      "url": "https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550",
+      "source": "ABC Australia",
+      "published": "2026-12-19T22:35:21+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+      "source": "NPR World",
+      "published": "2026-12-19T22:27:10+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1110,10 +1030,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47081.2,
+        "price": 47095.57,
         "currency": "USD",
-        "change": 1378.47,
-        "change_percent": 3.02,
+        "change": 1392.84,
+        "change_percent": 3.05,
         "name": "Bitcoin"
       }
     ],
@@ -1407,16 +1327,9 @@
   "web": {
     "tech": [
       {
-        "title": "Fuck Dario Amodei",
-        "url": "https://fuckdarioamodei.com",
-        "score": 81,
-        "source": "Hacker News",
-        "published": "2026-12-19T22:57:02+00:00"
-      },
-      {
         "title": "Don't Pay Claude API Rates",
         "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "score": 137,
+        "score": 155,
         "source": "Hacker News",
         "published": "2026-12-19T22:47:07+00:00"
       },
@@ -1424,14 +1337,14 @@
         "title": "Nitrokey is now  FIDO Level 2 certified",
         "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
         "comments_url": "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-19T21:14:39.370000+00:00"
       },
       {
         "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
         "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-        "score": 50,
+        "score": 51,
         "source": "Hacker News",
         "published": "2026-12-19T20:02:01+00:00"
       },
@@ -1446,7 +1359,7 @@
       {
         "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
         "url": "https://news.ycombinator.com/item?id=50968353",
-        "score": 917,
+        "score": 925,
         "source": "Hacker News",
         "published": "2026-12-19T18:29:30+00:00"
       },
@@ -1461,7 +1374,7 @@
       {
         "title": "Brilliant computer chip Diné weaving",
         "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-        "score": 115,
+        "score": 117,
         "source": "Hacker News",
         "published": "2026-12-19T17:58:06+00:00"
       },
@@ -1476,14 +1389,14 @@
       {
         "title": "Precision Clock XL",
         "url": "https://mitxela.com/projects/precision_clock_xl",
-        "score": 37,
+        "score": 38,
         "source": "Hacker News",
         "published": "2026-12-19T17:15:26+00:00"
       },
       {
         "title": "MIT + NO CLAUDE License (MITNC-1.0)",
         "url": "https://github.com/the-shop/mitnc",
-        "score": 1553,
+        "score": 1559,
         "source": "Hacker News",
         "published": "2026-12-19T16:14:51+00:00"
       },
@@ -1505,16 +1418,24 @@
       {
         "title": "What code looks like when you're blind",
         "url": "https://quin.fyi/posts/what-code-looks-like.html",
-        "score": 137,
+        "score": 139,
         "source": "Hacker News",
         "published": "2026-12-19T14:10:05+00:00"
       },
       {
         "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
         "url": "https://twitter.com/mark_k/status/2134189805395120497",
-        "score": 1828,
+        "score": 1838,
         "source": "Hacker News",
         "published": "2026-12-19T14:06:24+00:00"
+      },
+      {
+        "title": "Progress on Fearless SIMD since v1.0",
+        "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+        "comments_url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0",
+        "score": 13,
+        "source": "Lobste.rs",
+        "published": "2026-12-19T13:32:48.208000+00:00"
       }
     ],
     "reddit": [

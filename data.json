@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-19T21:01:13.845417+00:00",
+  "last_updated": "2026-12-19T21:30:55.979884+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 307
+      "ms": 385
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 429
+      "ms": 337
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 175
+      "ms": 232
     },
     "BBC News": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 67
+      "ms": 601
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 182
+      "ms": 2125
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 218
+      "ms": 119
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 59
+      "ms": 651
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 688
+      "ms": 630
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3166
+      "ok": true,
+      "count": 42,
+      "error": null,
+      "ms": 183
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 123
+      "ms": 140
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 382
+      "ms": 344
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 10942
+      "ms": 268
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 155
+      "ms": 218
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 674
+      "ms": 151
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 194
+      "ms": 201
     },
     "RNZ": {
       "ok": true,
-      "count": 35,
+      "count": 34,
       "error": null,
-      "ms": 239
+      "ms": 166
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 723
+      "ms": 769
     },
     "Semafor": {
       "ok": true,
       "count": 234,
       "error": null,
-      "ms": 659
+      "ms": 682
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1025
+      "ms": 502
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 259
+      "ms": 348
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3062
+      "ms": 3056
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 341
+      "ms": 210
     },
     "The Independent": {
       "ok": true,
-      "count": 37,
+      "count": 36,
       "error": null,
-      "ms": 114
+      "ms": 175
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 313
+      "ms": 216
     }
   },
   "breaking": [
@@ -237,6 +237,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+      "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+      "source": "France24",
+      "published": "2026-12-19T20:17:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/netanyahu-israel-protest-eisenkot-fight-everywhere-6727456",
+          "title": "Netanyahu tells protesters to fight new Israeli govt 'everywhere'",
+          "published": "2026-12-19T20:16:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "US believes Russia was behind Serbia explosives factory blast: NY Times",
+      "url": "https://www.channelnewsasia.com/world/us-believes-russia-responsible-serbia-factory-blast-6727501",
+      "source": "CNA",
+      "published": "2026-12-19T21:05:15+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "published": "2026-12-19T20:19:05+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Ukraine-Russia war latest: Russia behind drone attack on cargo ships near Nato waters, Romania claims",
       "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
       "source": "The Independent",
@@ -253,28 +285,10 @@
       "consensus": 2.0
     },
     {
-      "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
-      "url": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
-      "source": "ABC Australia",
-      "published": "2026-12-19T20:54:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-      "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-19T20:47:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-19T20:38:17+00:00",
+      "title": "Hong Kong is back. But it’s a reinvention, not a return",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378372/hong-kong-back-its-reinvention-not-return",
+      "source": "SCMP",
+      "published": "2026-12-19T21:30:05+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -286,13 +300,19 @@
       "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
       "source": "The Hindu",
       "published": "2026-12-19T10:08:36+00:00",
-      "score": 5,
+      "score": 6,
       "other_sources": [
         {
           "source": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-north-korea-kim-meeting-seoul-b3105619.html",
           "title": "Trump says he hopes to meet Kim Jong Un next year despite North Korean leader snubbing previous meeting",
           "published": "2026-12-19T09:33:45+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year",
+          "title": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
+          "published": "2026-12-19T08:00:36+00:00"
         },
         {
           "source": "Japan Times",
@@ -313,15 +333,21 @@
           "published": "2026-12-18T21:52:10+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 6.5
     },
     {
       "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
       "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
       "source": "France24",
       "published": "2026-12-19T13:52:17+00:00",
-      "score": 4,
+      "score": 5,
       "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
+          "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+          "published": "2026-12-19T06:45:39+00:00"
+        },
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
@@ -341,29 +367,91 @@
           "published": "2026-12-18T21:25:34+00:00"
         }
       ],
-      "consensus": 5.0
+      "consensus": 6.0
     },
     {
-      "title": "US army soldier convicted of wire fraud over Maduro downfall betting",
-      "url": "https://www.independent.co.uk/news/world/americas/nicolas-maduro-us-soldier-wire-fraud-polymarket-bets-b3105685.html",
-      "source": "The Independent",
-      "published": "2026-12-19T13:54:19+00:00",
-      "score": 3,
+      "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+      "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+      "source": "Euronews",
+      "published": "2026-12-19T11:00:30+00:00",
+      "score": 4,
       "other_sources": [
         {
           "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
-          "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-          "published": "2026-12-19T13:31:03+00:00"
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+          "title": "Trump ties future of US troops in South Korea to trade deficit",
+          "published": "2026-12-19T05:18:42+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+          "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+          "published": "2026-12-19T04:30:00+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+          "title": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
+          "published": "2026-12-18T22:20:06+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
+      "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
+      "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
+      "source": "Euronews",
+      "published": "2026-12-19T10:22:41+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
+          "title": "U.S. approves $6 billion in arms sales to Israel",
+          "published": "2026-12-19T07:36:37+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
+          "title": "US approves US$6 billion in arms sales to Israel",
+          "published": "2026-12-19T07:02:46+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
+          "title": "United States approves US$6 billion in arms sales to Israel",
+          "published": "2026-12-19T06:31:38+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
+      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-18T19:17:00+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "published": "2026-12-18T05:01:08+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/17/2026/congress-overrides-trump-veto-of-epstein-files-bill",
+          "title": "Congress overrides Trump veto of Epstein files bill",
+          "published": "2026-12-17T20:49:01+00:00"
         },
         {
           "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
-          "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
-          "published": "2026-12-18T23:48:26+00:00"
+          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
+          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
+          "published": "2026-12-17T16:42:54+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 4.5
     },
     {
       "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
@@ -383,28 +471,6 @@
           "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
           "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
           "published": "2026-12-19T12:16:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-18T19:17:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/17/2026/congress-overrides-trump-veto-of-epstein-files-bill",
-          "title": "Congress overrides Trump veto of Epstein files bill",
-          "published": "2026-12-17T20:49:01+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
-          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
-          "published": "2026-12-17T16:42:54+00:00"
         }
       ],
       "consensus": 3.5
@@ -432,50 +498,6 @@
       "consensus": 3.0
     },
     {
-      "title": "U.S. approves $6 billion in arms sales to Israel",
-      "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
-      "source": "The Hindu",
-      "published": "2026-12-19T07:36:37+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
-          "title": "US approves US$6 billion in arms sales to Israel",
-          "published": "2026-12-19T07:02:46+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
-          "title": "United States approves US$6 billion in arms sales to Israel",
-          "published": "2026-12-19T06:31:38+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
-      "title": "Trump ties future of US troops in South Korea to trade deficit",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
-      "source": "SCMP",
-      "published": "2026-12-19T05:18:42+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
-          "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
-          "published": "2026-12-19T04:30:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
-          "title": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
-          "published": "2026-12-18T22:20:06+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
       "title": "France deploys 70,000 police and imposes restrictions on cost of living",
       "url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
       "source": "France24",
@@ -492,22 +514,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Cambridge University chancellor denies misconduct allegations",
-      "url": "https://www.channelnewsasia.com/world/cambridge-university-chancellor-denies-misconduct-allegation-6727291",
-      "source": "CNA",
-      "published": "2026-12-19T16:23:49+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492",
-          "title": "Cambridge chancellor denies misconduct allegations over kiss with student",
-          "published": "2026-12-19T11:55:17+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Pete Hegseth promotes ‘Bibles, babies, borders and bullets’ in bizarre rally-style Turning Point speech",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/hegseth-turning-point-speech-conference-b3105704.html",
       "source": "The Independent",
@@ -519,6 +525,22 @@
           "url": "https://www.thehindu.com/news/international/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/article71832823.ece",
           "title": "‘Bibles, babies, borders and bullets’: Hegseth’s campaign-style speech at AmericaFest",
           "published": "2026-12-19T05:02:07+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T15:11:18+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
+          "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
+          "published": "2026-12-18T23:48:26+00:00"
         }
       ],
       "consensus": 2.5
@@ -556,6 +578,22 @@
       "consensus": 2.5
     },
     {
+      "title": "US army soldier convicted of wire fraud over Maduro downfall betting",
+      "url": "https://www.independent.co.uk/news/world/americas/nicolas-maduro-us-soldier-wire-fraud-polymarket-bets-b3105685.html",
+      "source": "The Independent",
+      "published": "2026-12-19T13:54:19+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
+          "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
+          "published": "2026-12-19T13:31:03+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Release of new Epstein files faces long legal battle despite veto override",
       "url": "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
       "source": "MercoPress",
@@ -567,38 +605,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
           "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
           "published": "2026-12-19T03:33:24+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "China cancels Dune screenings after Dalai Lama cited as costume inspiration",
-      "url": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502",
-      "source": "ABC Australia",
-      "published": "2026-12-19T11:37:12+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link",
-          "title": "China cancels premiere, early screenings of Dune: Part Three over reported Dalai Lama link",
-          "published": "2026-12-19T10:10:05+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-      "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-      "source": "France24",
-      "published": "2026-12-19T10:34:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis/article71830892.ece",
-          "title": "Japan overhauls defence strategy citing ‘strong sense of crisis’",
-          "published": "2026-12-18T11:58:01+00:00"
         }
       ],
       "consensus": 2.5
@@ -636,6 +642,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+      "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
+      "source": "The Hindu",
+      "published": "2026-12-18T20:28:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
+          "title": "Magnitude 7.2 earthquake strikes off northern Japan",
+          "published": "2026-12-18T14:50:55+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Trump-led 'Board of Peace' says Egypt to help train Gaza police",
       "url": "https://www.thehindu.com/news/international/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police/article71832116.ece",
       "source": "The Hindu",
@@ -647,6 +669,22 @@
           "url": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
           "published": "2026-12-18T14:32:11+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "ICC targets Venezuelan officials for crimes against humanity",
+      "url": "https://www.semafor.com/article/12/18/2026/icc-targets-venezuelan-officials-for-crimes-against-humanity",
+      "source": "Semafor",
+      "published": "2026-12-18T12:06:06+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+          "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
+          "published": "2026-12-17T18:46:39+00:00"
         }
       ],
       "consensus": 2.5
@@ -732,7 +770,7 @@
       "consensus": 2.0
     },
     {
-      "title": "Clashes between ex-PM Hasina supporters, police kill four in Bangladesh",
+      "title": "Clashes between ex-PM Hasina supporters, police kill at least four in Bangladesh",
       "url": "https://www.straitstimes.com/asia/south-asia/clashes-between-ex-pm-hasina-supporters-police-kill-four-in-bangladesh",
       "source": "Straits Times",
       "published": "2026-12-19T16:05:32+00:00",
@@ -796,37 +834,101 @@
       "consensus": 2.0
     },
     {
-      "title": "Diver leaves wine bottles to age offshore in DIY project",
-      "url": "https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374",
-      "source": "ABC Australia",
-      "published": "2026-12-19T20:42:04+00:00",
+      "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
+      "url": "http://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/",
+      "source": "Africanews",
+      "published": "2026-12-17T18:36:17+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
+          "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
+          "published": "2026-12-17T18:35:37+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Gaza: Displaced families struggle to keep their belongings dry",
+      "url": "http://www.africanews.com/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry/",
+      "source": "Africanews",
+      "published": "2026-12-17T17:38:29+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry",
+          "title": "Gaza: Displaced families struggle to keep their belongings dry",
+          "published": "2026-12-17T16:27:39+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
+      "url": "http://www.africanews.com/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts/",
+      "source": "Africanews",
+      "published": "2026-12-17T16:22:27+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts",
+          "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
+          "published": "2026-12-17T16:22:15+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
+      "url": "http://www.africanews.com/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium/",
+      "source": "Africanews",
+      "published": "2026-12-17T12:01:31+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium",
+          "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
+          "published": "2026-12-17T12:01:23+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Nigeria faces widespread electricity outage",
+      "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+      "source": "France24",
+      "published": "2026-12-19T21:17:44+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "New Zealand privacy laws 'lagging behind' in face of cyber breaches, experts say",
-      "url": "https://www.rnz.co.nz/news/business/3278555/new-zealand-privacy-laws-lagging-behind-in-face-of-cyber-breaches-experts-say",
+      "title": "One dead, four injured after jetboat flips on North Canterbury river",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3279214/one-dead-four-injured-after-jetboat-flips-on-north-canterbury-river",
       "source": "RNZ",
-      "published": "2026-12-19T20:31:41+00:00",
+      "published": "2026-12-19T21:14:25+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Severe storm threatens to cause Christmas travel chaos for eastern half of US",
-      "url": "https://www.independent.co.uk/news/world/americas/storm-weather-christmas-travel-eastern-usa-b3105782.html",
-      "source": "The Independent",
-      "published": "2026-12-19T20:28:15+00:00",
+      "title": "'End of an era' as suburban David Jones stores begin to empty",
+      "url": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
+      "source": "ABC Australia",
+      "published": "2026-12-19T21:13:55+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-      "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-      "source": "SCMP",
-      "published": "2026-12-19T20:19:05+00:00",
+      "title": "Three survivors rescued after US boat strike in Pacific",
+      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T21:10:29+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -835,70 +937,34 @@
       "title": "JD Vance yells over jeering crowd during Turning Point speech: ‘Get your a** up here and speak for yourself’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/vance-turning-point-speech-crowd-reaction-b3105776.html",
       "source": "The Independent",
-      "published": "2026-12-19T20:18:45+00:00",
+      "published": "2026-12-19T21:07:59+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Prosecco recalled after it was wrongly labelled alcohol-free",
-      "url": "https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930",
+      "title": "Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'",
+      "url": "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978",
       "source": "ABC Australia",
-      "published": "2026-12-19T20:16:17+00:00",
+      "published": "2026-12-19T21:06:19+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Netanyahu tells protesters to fight new Israeli govt 'everywhere'",
-      "url": "https://www.channelnewsasia.com/world/netanyahu-israel-protest-eisenkot-fight-everywhere-6727456",
-      "source": "CNA",
-      "published": "2026-12-19T20:16:00+00:00",
+      "title": "Parenting, poverty, boredom behind kids roaming the streets at night",
+      "url": "https://www.abc.net.au/news/2026-12-20/night-patrol-amoonguna-nt-communities-children-wandering-streets/107344456",
+      "source": "ABC Australia",
+      "published": "2026-12-19T21:04:49+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Google rocked as second engineer quits and issues stark warning: ‘AI is going too fast’",
-      "url": "https://www.independent.co.uk/news/world/americas/google-engineer-quits-neel-nanda-ai-safety-b3105781.html",
-      "source": "The Independent",
-      "published": "2026-12-19T20:14:28+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T20:02:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Spotify Wrapped: How much does it know about you?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T20:00:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T19:53:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Why does London say Wallahi?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T19:52:46+00:00",
+      "title": "Israel decries 'mob attacks' against Arabs as anti-government unrest intensifies",
+      "url": "https://www.cbc.ca/news/world/israel-protests-arabs-government-netanyahu-9.7468973?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-19T21:00:21+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1048,10 +1114,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 46954.57,
+        "price": 47175.43,
         "currency": "USD",
-        "change": 1251.84,
-        "change_percent": 2.74,
+        "change": 1472.7,
+        "change_percent": 3.22,
         "name": "Bitcoin"
       }
     ],
@@ -1345,16 +1411,17 @@
   "web": {
     "tech": [
       {
-        "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-        "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-        "score": 60,
-        "source": "Hacker News",
-        "published": "2026-12-19T19:26:41+00:00"
+        "title": "Nitrokey is now  FIDO Level 2 certified",
+        "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+        "comments_url": "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-19T21:14:39.370000+00:00"
       },
       {
         "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
         "url": "https://news.ycombinator.com/item?id=50968901",
-        "score": 125,
+        "score": 181,
         "source": "Hacker News",
         "published": "2026-12-19T19:18:21+00:00"
       },
@@ -1369,7 +1436,7 @@
       {
         "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
         "url": "https://news.ycombinator.com/item?id=50968353",
-        "score": 505,
+        "score": 624,
         "source": "Hacker News",
         "published": "2026-12-19T18:29:30+00:00"
       },
@@ -1382,9 +1449,9 @@
         "published": "2026-12-19T17:59:56.415000+00:00"
       },
       {
-        "title": "Brilliant Computer Chip Diné Weaving",
+        "title": "Brilliant computer chip Diné weaving",
         "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-        "score": 82,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-19T17:58:06+00:00"
       },
@@ -1392,37 +1459,30 @@
         "title": "Are we over Electron yet?",
         "url": "https://areweoverelectronyet.com",
         "comments_url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
-        "score": 9,
+        "score": 11,
         "source": "Lobste.rs",
         "published": "2026-12-19T17:56:52.295000+00:00"
       },
       {
         "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
         "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-        "score": 40,
+        "score": 43,
         "source": "Hacker News",
         "published": "2026-12-19T17:41:33+00:00"
       },
       {
         "title": "Low Tech Webring Directory",
         "url": "https://emreed.net/LowTech_Directory",
-        "score": 72,
+        "score": 76,
         "source": "Hacker News",
         "published": "2026-12-19T16:16:56+00:00"
       },
       {
         "title": "MIT + NO CLAUDE License (MITNC-1.0)",
         "url": "https://github.com/the-shop/mitnc",
-        "score": 1288,
+        "score": 1371,
         "source": "Hacker News",
         "published": "2026-12-19T16:14:51+00:00"
-      },
-      {
-        "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-        "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-        "score": 231,
-        "source": "Hacker News",
-        "published": "2026-12-19T15:58:33+00:00"
       },
       {
         "title": "Semantic Versioning is Dead",
@@ -1435,24 +1495,31 @@
       {
         "title": "1Password to stop using Linux devices after fake job interview led to breach",
         "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-        "score": 143,
+        "score": 167,
         "source": "Hacker News",
         "published": "2026-12-19T15:15:45+00:00"
       },
       {
-        "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
-        "url": "https://arxiv.org/abs/2612.22869",
-        "comments_url": "https://lobste.rs/s/gigi1h/shigure_connecting_software",
-        "score": 1,
-        "source": "Lobste.rs",
-        "published": "2026-12-19T14:36:44.422000+00:00"
-      },
-      {
         "title": "What code looks like when you're blind",
         "url": "https://quin.fyi/posts/what-code-looks-like.html",
-        "score": 13,
+        "score": 41,
         "source": "Hacker News",
         "published": "2026-12-19T14:10:05+00:00"
+      },
+      {
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "url": "https://twitter.com/mark_k/status/2134189805395120497",
+        "score": 1575,
+        "source": "Hacker News",
+        "published": "2026-12-19T14:06:24+00:00"
+      },
+      {
+        "title": "Progress on Fearless SIMD since v1.0",
+        "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+        "comments_url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0",
+        "score": 12,
+        "source": "Lobste.rs",
+        "published": "2026-12-19T13:32:48.208000+00:00"
       }
     ],
     "reddit": [

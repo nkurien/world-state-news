@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-19T00:01:08.187818+00:00",
+  "last_updated": "2026-12-19T00:30:55.655741+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 624
+      "ms": 397
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 112
+      "ms": 234
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 237
+      "ms": 154
     },
     "BBC News": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 253
+      "ms": 144
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 136
+      "ms": 250
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 536
+      "ms": 271
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 675
+      "ms": 580
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 316
+      "ms": 364
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 90
+      "ms": 125
     },
     "France24": {
-      "ok": false,
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss-feeds",
-      "ms": 3428
+      "ok": true,
+      "count": 24,
+      "error": null,
+      "ms": 173
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 661
+      "ms": 355
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 468
+      "ms": 227
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 215
+      "ms": 174
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 575
+      "ms": 628
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 221
+      "ms": 210
     },
     "RNZ": {
       "ok": true,
-      "count": 46,
+      "count": 45,
       "error": null,
-      "ms": 74
+      "ms": 277
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 843
+      "ms": 603
     },
     "Semafor": {
       "ok": true,
       "count": 252,
       "error": null,
-      "ms": 499
+      "ms": 477
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 524
+      "ms": 752
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 459
+      "ms": 412
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3258
+      "ms": 3134
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 168
+      "ms": 203
     },
     "The Independent": {
       "ok": true,
-      "count": 80,
+      "count": 79,
       "error": null,
-      "ms": 199
+      "ms": 211
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 135
+      "ms": 170
     }
   },
   "breaking": [
@@ -168,10 +168,10 @@
           "published": "2026-12-18T21:45:52+00:00"
         },
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-          "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-          "published": "2026-12-18T21:38:49+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+          "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+          "published": "2026-12-18T21:37:37+00:00"
         },
         {
           "source": "El País",
@@ -198,7 +198,23 @@
           "published": "2026-12-18T18:11:00+00:00"
         }
       ],
-      "consensus": 10.0
+      "consensus": 9.5
+    },
+    {
+      "title": "NY judge sentences Mangione to 35 years in prison in health exec killing",
+      "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
+      "source": "The Hindu",
+      "published": "2026-12-18T22:07:44+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+          "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+          "published": "2026-12-18T21:38:49+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Commentary: The UN can’t agree on a new secretary general – that deadlock matters for the world",
@@ -265,28 +281,19 @@
       "consensus": 2.0
     },
     {
-      "title": "China’s C919 jet expands network outside mainland China with Macau flights",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378646/chinas-c919-jet-expands-network-outside-mainland-china-macau-flights",
-      "source": "SCMP",
-      "published": "2026-12-19T00:00:25+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Southeast Asia’s haze isn’t inevitable. So why won’t it end?",
-      "url": "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end",
-      "source": "SCMP",
-      "published": "2026-12-19T00:00:20+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-18T23:55:21+00:00",
+      "published": "2026-12-19T00:28:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Live: Head eyeing another Adelaide Oval ton as Aussies resume on day three",
+      "url": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
+      "source": "ABC Australia",
+      "published": "2026-12-19T00:07:50+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -298,8 +305,14 @@
       "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
       "published": "2026-12-18T19:17:00+00:00",
-      "score": 5,
+      "score": 7,
       "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+          "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
+          "published": "2026-12-18T15:48:57+00:00"
+        },
         {
           "source": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-act-veto-congress-b3105078.html",
@@ -311,6 +324,12 @@
           "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
           "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "published": "2026-12-18T05:01:08+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
+          "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
+          "published": "2026-12-18T04:22:59+00:00"
         },
         {
           "source": "Semafor",
@@ -325,7 +344,7 @@
           "published": "2026-12-17T16:42:54+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 8.0
     },
     {
       "title": "Netflix confirms deal for World Cup U.S. broadcasting rights",
@@ -436,6 +455,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Ukraine, Moldova take new step in EU accession bids",
+      "url": "https://www.thehindu.com/news/international/ukraine-moldova-take-new-step-in-eu-accession-bids/article71832515.ece",
+      "source": "The Hindu",
+      "published": "2026-12-18T16:56:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
+          "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
+          "published": "2026-12-18T13:58:32+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+      "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+      "source": "France24",
+      "published": "2026-12-18T15:55:31+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis/article71830892.ece",
+          "title": "Japan overhauls defence strategy citing ‘strong sense of crisis’",
+          "published": "2026-12-18T11:58:01+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Trump-led 'Board of Peace' says Egypt to help train Gaza police",
       "url": "https://www.thehindu.com/news/international/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police/article71832116.ece",
       "source": "The Hindu",
@@ -495,22 +546,6 @@
           "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
           "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
           "published": "2026-12-17T18:46:39+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Epstein records bill becomes law as Congress overrides Trump’s veto",
-      "url": "http://www.africanews.com/2026/12/18/epstein-records-bill-becomes-law-as-congress-overrides-trumps-veto/",
-      "source": "Africanews",
-      "published": "2026-12-18T11:08:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
-          "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
-          "published": "2026-12-18T04:22:59+00:00"
         }
       ],
       "consensus": 2.5
@@ -607,22 +642,6 @@
           "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
           "title": "German states approve step toward possible ban of far-right AfD",
           "published": "2026-12-18T12:25:32+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "At least 35 Thais recruited in Russia's war with Ukraine, Foreign Minister says",
-      "url": "https://www.thehindu.com/news/international/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says/article71832217.ece",
-      "source": "The Hindu",
-      "published": "2026-12-18T15:34:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says",
-          "title": "At least 35 Thais recruited in Russia’s war with Ukraine, foreign minister says",
-          "published": "2026-12-18T09:35:26+00:00"
         }
       ],
       "consensus": 2.0
@@ -740,6 +759,94 @@
       "consensus": 1.5
     },
     {
+      "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+      "url": "http://www.africanews.com/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured/",
+      "source": "Africanews",
+      "published": "2026-12-17T08:44:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
+          "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+          "published": "2026-12-17T08:44:23+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Broken water main causes large sinkhole in Brooklyn, New York, leading to building evacuations",
+      "url": "https://www.channelnewsasia.com/world/sinkhole-brooklyn-new-york-evacuations-6726456",
+      "source": "CNA",
+      "published": "2026-12-19T00:26:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-19T00:25:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-19T00:12:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine-Russia war latest: Kyiv’s ambassador to the UK hands in resignation unexpectedly",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-crimea-bridge-b3105004.html",
+      "source": "The Independent",
+      "published": "2026-12-19T00:06:17+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Man with disability homeless after prison release",
+      "url": "https://www.abc.net.au/news/2026-12-19/man-with-disability-homeless-broome-wa/107516238",
+      "source": "ABC Australia",
+      "published": "2026-12-19T00:02:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Why do single people get less pension? - Ask Susan",
+      "url": "https://www.rnz.co.nz/news/personal-finance/3273026/why-do-single-people-get-less-pension-ask-susan",
+      "source": "RNZ",
+      "published": "2026-12-19T00:01:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "China’s C919 jet expands network outside mainland China with Macau flights",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378646/chinas-c919-jet-expands-network-outside-mainland-china-macau-flights",
+      "source": "SCMP",
+      "published": "2026-12-19T00:00:25+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Southeast Asia’s haze isn’t inevitable. So why won’t it end?",
+      "url": "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end",
+      "source": "SCMP",
+      "published": "2026-12-19T00:00:20+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
       "url": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
       "source": "SCMP",
@@ -780,87 +887,6 @@
       "url": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
       "source": "SCMP",
       "published": "2026-12-18T23:40:22+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Rider dies, 15yo passenger injured in motorbike and bus collision",
-      "url": "https://www.abc.net.au/news/2026-12-19/teenager-injured-21yo-dead-fatal-motorbike-crash-herdsmans-cove/107519696",
-      "source": "ABC Australia",
-      "published": "2026-12-18T23:37:41+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "What Texans can tell us about the data centre boom coming to country Australia",
-      "url": "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102",
-      "source": "ABC Australia",
-      "published": "2026-12-18T23:31:44+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Drones hit three ships off Romania, leaving one captain missing",
-      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-18T23:24:58+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T23:17:49+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
-      "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy",
-      "source": "SCMP",
-      "published": "2026-12-18T23:17:34+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US stocks close higher for third day but Micron weighs on chip rally",
-      "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
-      "source": "CNA",
-      "published": "2026-12-18T23:11:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Distance stars cap breakout seasons with Aus Athletics awards",
-      "url": "https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660",
-      "source": "ABC Australia",
-      "published": "2026-12-18T23:09:33+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Strong Hokkaido quake prompts rare advisory for subsequent temblor",
-      "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
-      "source": "Japan Times",
-      "published": "2026-12-18T23:02:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-18T23:01:59+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1010,10 +1036,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 45735.92,
+        "price": 45780.08,
         "currency": "USD",
-        "change": 966.45,
-        "change_percent": 2.16,
+        "change": 77.35,
+        "change_percent": 0.17,
         "name": "Bitcoin"
       }
     ],
@@ -1209,6 +1235,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Democrats Are Backing a Reform That Could Make Politics Worse",
+          "url": "https://www.theatlantic.com/newsletters/2026/12/democratic-majority-mistake-term-limits/689872/?utm_source=feed",
+          "published": "2026-12-18T23:52:00+00:00",
+          "snippet": "The decision to enact term limits for congressional-committee chairs sounds good, but it may actually worsen everything voters hate about the system."
+        },
+        {
           "title": "He Died in 1960. His New Show Just Dropped.",
           "url": "https://www.theatlantic.com/culture/2026/12/ai-clark-gable-king-of-hollywood/689859/?utm_source=feed",
           "published": "2026-12-18T19:20:00+00:00",
@@ -1219,12 +1251,6 @@
           "url": "https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833/?utm_source=feed",
           "published": "2026-12-18T19:06:00+00:00",
           "snippet": "If tech leaders want to sell the promise of AI, they need to find a good message—and a good messenger."
-        },
-        {
-          "title": "Thrift Stores Are Drowning in Fast Fashion",
-          "url": "https://www.theatlantic.com/health/2026/12/thrift-stores-fast-fashion/689825/?utm_source=feed",
-          "published": "2026-12-18T18:01:35+00:00",
-          "snippet": "The quality clothes that were once the best bargains are getting harder to find there."
         }
       ]
     },
@@ -1307,6 +1333,14 @@
   "web": {
     "tech": [
       {
+        "title": "byhand.website",
+        "url": "https://byhand.website/",
+        "comments_url": "https://lobste.rs/s/vm4z4s/byhand_website",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-19T00:18:44.826000+00:00"
+      },
+      {
         "title": "A Cascaded Approach to Duplex Problems",
         "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
         "comments_url": "https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems",
@@ -1318,14 +1352,14 @@
         "title": "Three bugs in Anthropic's verified Rattle parser",
         "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
         "comments_url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
-        "score": 4,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-18T23:19:45.451000+00:00"
       },
       {
         "title": "Three bugs in Anthropic's verified Rattle parser",
         "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-        "score": 58,
+        "score": 118,
         "source": "Hacker News",
         "published": "2026-12-18T23:17:24+00:00"
       },
@@ -1333,17 +1367,23 @@
         "title": "What code looks like when you're blind",
         "url": "https://quin.fyi/posts/what-code-looks-like.html",
         "comments_url": "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind",
-        "score": 5,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-18T23:15:58.132000+00:00"
       },
       {
-        "title": "Precision Clock XL",
-        "url": "https://mitxela.com/projects/precision_clock_xl",
-        "comments_url": "https://lobste.rs/s/fqvidf/precision_clock_xl",
-        "score": 1,
-        "source": "Lobste.rs",
-        "published": "2026-12-18T23:03:05.595000+00:00"
+        "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+        "url": "https://arxiv.org/abs/2612.14168",
+        "score": 12,
+        "source": "Hacker News",
+        "published": "2026-12-18T23:14:46+00:00"
+      },
+      {
+        "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+        "url": "https://arxiv.org/abs/2612.28930",
+        "score": 17,
+        "source": "Hacker News",
+        "published": "2026-12-18T22:32:29+00:00"
       },
       {
         "title": "Ultra-Portable Data Center: Part Three",
@@ -1356,28 +1396,21 @@
       {
         "title": "Immich v4.0",
         "url": "https://immich.app/blog/v4.0.0-release",
-        "score": 93,
+        "score": 116,
         "source": "Hacker News",
         "published": "2026-12-18T21:51:46+00:00"
       },
       {
         "title": "GTA VI Now Playable at 30 FPS on Linux",
         "url": "https://portwatch-vi.xyz/",
-        "score": 132,
+        "score": 161,
         "source": "Hacker News",
         "published": "2026-12-18T21:47:17+00:00"
       },
       {
-        "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-        "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
-        "score": 188,
-        "source": "Hacker News",
-        "published": "2026-12-18T21:27:37+00:00"
-      },
-      {
         "title": "Muse Glimmer 1.5",
         "url": "https://dev.meta.ai/models/muse-glimmer",
-        "score": 223,
+        "score": 248,
         "source": "Hacker News",
         "published": "2026-12-18T21:24:54+00:00"
       },
@@ -1392,30 +1425,24 @@
       {
         "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
         "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-        "score": 135,
+        "score": 148,
         "source": "Hacker News",
         "published": "2026-12-18T20:56:56+00:00"
       },
       {
         "title": "New versions of CockroachDB are going to be closed source",
         "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-        "score": 161,
+        "score": 182,
         "source": "Hacker News",
         "published": "2026-12-18T20:50:26+00:00"
       },
       {
-        "title": "Bongo Cat",
-        "url": "https://bongo.cat/",
-        "score": 87,
-        "source": "Hacker News",
-        "published": "2026-12-18T20:06:49+00:00"
-      },
-      {
-        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-        "url": "https://github.com/V3sr/chonk.cpp",
-        "score": 171,
-        "source": "Hacker News",
-        "published": "2026-12-18T19:57:18+00:00"
+        "title": "The Yugo Programming Language",
+        "url": "https://serjective.org/yugo/",
+        "comments_url": "https://lobste.rs/s/ooq2m6/yugo_programming_language",
+        "score": 3,
+        "source": "Lobste.rs",
+        "published": "2026-12-18T20:39:40.141000+00:00"
       }
     ],
     "reddit": [

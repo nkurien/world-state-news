@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-19T14:01:21.441987+00:00",
+  "last_updated": "2026-12-19T14:31:15.641079+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 188
+      "ms": 269
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 201
+      "ms": 184
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 80
+      "ms": 184
     },
     "BBC News": {
       "ok": true,
-      "count": 22,
+      "count": 24,
       "error": null,
-      "ms": 62
+      "ms": 161
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 243
+      "ms": 384
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 83
+      "ms": 209
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 45
+      "ms": 613
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 187
+      "ms": 361
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 44
+      "ms": 61
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 82
+      "ms": 154
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 237
+      "ms": 323
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 212
+      "ms": 245
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 94
+      "ms": 149
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 164
+      "ms": 106
     },
     "RFI English": {
       "ok": true,
-      "count": 22,
+      "count": 21,
       "error": null,
-      "ms": 81
+      "ms": 162
     },
     "RNZ": {
       "ok": true,
       "count": 38,
       "error": null,
-      "ms": 81
+      "ms": 174
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
-      "ms": 3119
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 445
     },
     "Semafor": {
       "ok": true,
-      "count": 252,
+      "count": 234,
       "error": null,
-      "ms": 535
+      "ms": 458
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 266
+      "ms": 605
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 123
+      "ms": 153
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3058
+      "ms": 3105
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 155
+      "ms": 244
     },
     "The Independent": {
       "ok": true,
-      "count": 58,
+      "count": 59,
       "error": null,
-      "ms": 123
+      "ms": 147
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 166
+      "ms": 196
     }
   },
   "breaking": [
@@ -153,7 +153,7 @@
       "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
       "source": "France24",
       "published": "2026-12-19T13:52:17+00:00",
-      "score": 8,
+      "score": 9,
       "other_sources": [
         {
           "source": "Euronews",
@@ -180,6 +180,12 @@
           "published": "2026-12-18T23:54:54+00:00"
         },
         {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+          "published": "2026-12-18T21:45:52+00:00"
+        },
+        {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss",
           "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
@@ -198,7 +204,73 @@
           "published": "2026-12-18T14:29:13+00:00"
         }
       ],
-      "consensus": 9.0
+      "consensus": 10.0
+    },
+    {
+      "title": "US army soldier convicted of wire fraud over Maduro downfall betting",
+      "url": "https://www.independent.co.uk/news/world/americas/nicolas-maduro-us-soldier-wire-fraud-polymarket-bets-b3105685.html",
+      "source": "The Independent",
+      "published": "2026-12-19T13:54:19+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
+          "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
+          "published": "2026-12-19T13:31:03+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
+          "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
+          "published": "2026-12-18T23:48:26+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+      "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+      "source": "France24",
+      "published": "2026-12-19T14:15:42+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
+          "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+          "published": "2026-12-18T23:00:18+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future/article71832249.ece",
+          "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+          "published": "2026-12-18T16:00:00+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+      "url": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
+      "source": "The Hindu",
+      "published": "2026-12-19T14:04:35+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+          "title": "Hamas accuses Israeli PM Eisenkot of 'blatant disregard' for Gaza ceasefire",
+          "published": "2026-12-19T13:03:35+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
+          "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+          "published": "2026-12-19T12:16:00+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Release of new Epstein files faces long legal battle despite veto override",
@@ -249,37 +321,10 @@
       "consensus": 2.5
     },
     {
-      "title": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
-      "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
-      "source": "The Moscow Times",
-      "published": "2026-12-19T13:54:15+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Fresh nationwide protests in France, thousands of police officers deployed",
-      "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
-      "source": "France24",
-      "published": "2026-12-19T13:47:07+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Crewed spaceflight is ‘well within Europe's reach’, says space chief",
-      "url": "https://www.rfi.fr/en/international/20261219-crewed-spaceflight-is-well-within-europe-s-reach-says-space-chief",
-      "source": "RFI English",
-      "published": "2026-12-19T13:42:41+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T13:41:45+00:00",
+      "title": "WHO boss again visits Ebola-hit DRC as violence hinders response",
+      "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
+      "source": "SCMP",
+      "published": "2026-12-19T14:28:39+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -291,7 +336,7 @@
       "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
       "source": "The Hindu",
       "published": "2026-12-19T10:08:36+00:00",
-      "score": 6,
+      "score": 7,
       "other_sources": [
         {
           "source": "The Independent",
@@ -318,26 +363,38 @@
           "published": "2026-12-19T01:30:18+00:00"
         },
         {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+          "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
+          "published": "2026-12-18T22:22:20+00:00"
+        },
+        {
           "source": "Straits Times",
           "url": "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-convened-key-party-plenary-meeting",
           "title": "North Korean leader Kim Jong Un chairs key party meeting to set 2027 agenda",
           "published": "2026-12-18T21:52:10+00:00"
         }
       ],
-      "consensus": 6.5
+      "consensus": 7.5
     },
     {
       "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
       "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
       "source": "Euronews",
       "published": "2026-12-19T11:00:30+00:00",
-      "score": 4,
+      "score": 5,
       "other_sources": [
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
           "title": "Trump threatens to pull US troops from South Korea over trade deficit",
           "published": "2026-12-19T08:55:02+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+          "title": "Trump ties future of US troops in South Korea to trade deficit",
+          "published": "2026-12-19T05:18:42+00:00"
         },
         {
           "source": "Japan Times",
@@ -352,7 +409,35 @@
           "published": "2026-12-18T22:20:06+00:00"
         }
       ],
-      "consensus": 5.0
+      "consensus": 6.0
+    },
+    {
+      "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
+      "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
+      "source": "Euronews",
+      "published": "2026-12-19T10:22:41+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
+          "title": "U.S. approves $6 billion in arms sales to Israel",
+          "published": "2026-12-19T07:36:37+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
+          "title": "US approves US$6 billion in arms sales to Israel",
+          "published": "2026-12-19T07:02:46+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
+          "title": "United States approves US$6 billion in arms sales to Israel",
+          "published": "2026-12-19T06:31:38+00:00"
+        }
+      ],
+      "consensus": 4.5
     },
     {
       "title": "What will happen to Epstein files after Congress overrides Trump veto?",
@@ -381,28 +466,6 @@
         }
       ],
       "consensus": 4.5
-    },
-    {
-      "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T10:17:20+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/powerful-floods-leave-11-dead-12-missing-in-ecuador/article71834147.ece",
-          "title": "Powerful floods leave 11 dead, 12 missing in Ecuador",
-          "published": "2026-12-19T06:06:32+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
-          "title": "Several dead and many missing after floods in Ecuador",
-          "published": "2026-12-19T05:58:46+00:00"
-        }
-      ],
-      "consensus": 4.0
     },
     {
       "title": "Netflix confirms deal for World Cup U.S. broadcasting rights",
@@ -449,26 +512,36 @@
       "consensus": 3.5
     },
     {
-      "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
-      "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
-      "source": "Euronews",
-      "published": "2026-12-19T10:22:41+00:00",
-      "score": 3,
+      "title": "In Cuba, solar power drive accelerates in face of US oil blockade",
+      "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
+      "source": "France24",
+      "published": "2026-12-19T14:20:32+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
-          "title": "U.S. approves $6 billion in arms sales to Israel",
-          "published": "2026-12-19T07:36:37+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/us-approves-arms-sales-israel-6726891",
-          "title": "US approves US$6 billion in arms sales to Israel",
-          "published": "2026-12-19T07:02:46+00:00"
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/",
+          "title": "Cuba’s solar power drive gains momentum amid US oil blockade",
+          "published": "2026-12-19T09:24:25+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 2.5
+    },
+    {
+      "title": "France deploys police and imposes restrictions ahead of cost of living protests",
+      "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+      "source": "France24",
+      "published": "2026-12-19T14:08:11+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+          "title": "France deploys police nationwide ahead of cost-of-living protests",
+          "published": "2026-12-19T13:26:57+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "France faces a new day of protests amid Christmas shopping rush",
@@ -482,6 +555,22 @@
           "url": "https://www.channelnewsasia.com/world/france-protests-christmas-shopping-yellow-vests-movement-students-6726766",
           "title": "France faces fresh protests amid Christmas shopping rush",
           "published": "2026-12-19T04:02:32+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T10:17:20+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/powerful-floods-leave-11-dead-12-missing-in-ecuador/article71834147.ece",
+          "title": "Powerful floods leave 11 dead, 12 missing in Ecuador",
+          "published": "2026-12-19T06:06:32+00:00"
         }
       ],
       "consensus": 2.5
@@ -546,22 +635,6 @@
           "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
           "title": "Magnitude 7.2 earthquake strikes off northern Japan",
           "published": "2026-12-18T14:50:55+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station",
-      "url": "https://www.cbc.ca/news/world/new-york-subway-attack-jacky-liang-9.7467144?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-18T17:17:04+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/liang-jiecai-funeral-family-new-york-killing-6726031",
-          "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station",
-          "published": "2026-12-18T17:05:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -661,22 +734,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-      "url": "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
-      "source": "CNA",
-      "published": "2026-12-18T23:00:18+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future/article71832249.ece",
-          "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-          "published": "2026-12-18T16:00:00+00:00"
-        }
-      ],
-      "consensus": 2.0
     },
     {
       "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
@@ -791,118 +848,118 @@
       "consensus": 1.5
     },
     {
-      "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-      "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+      "title": "Spain's rail operator hit by cyberattack",
+      "url": "https://www.channelnewsasia.com/world/spain-renfe-cyberattack-state-rail-operator-6727191",
+      "source": "CNA",
+      "published": "2026-12-19T14:21:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "The silver-lining lending playbook",
+      "url": "https://www.semafor.com/article/12/18/2026/the-silver-lining-lending-playbook",
+      "source": "Semafor",
+      "published": "2026-12-19T14:15:22+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "DC needs a playbook for frontier AI lab financial distress",
+      "url": "https://www.semafor.com/article/12/18/2026/dc-needs-a-playbook-for-frontier-ai-lab-financial-distress",
+      "source": "Semafor",
+      "published": "2026-12-19T14:15:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "2027 is the year the can-kicking will stop",
+      "url": "https://www.semafor.com/article/12/18/2026/the-year-the-can-kicking-will-stop",
+      "source": "Semafor",
+      "published": "2026-12-19T14:15:05+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Russia is preparing for war with Nato, Estonian defence minister claims",
+      "url": "https://www.independent.co.uk/news/world/europe/estonia-defence-minister-russia-war-nato-b3105675.html",
+      "source": "The Independent",
+      "published": "2026-12-19T14:12:24+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-19T14:07:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "War in Gaza: Displaced families face flooding and risk of disease",
+      "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
       "source": "France24",
-      "published": "2026-12-19T13:42:54+00:00",
+      "published": "2026-12-19T14:03:30+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+      "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
+      "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
+      "source": "SCMP",
+      "published": "2026-12-19T14:00:10+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
+      "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
+      "source": "The Moscow Times",
+      "published": "2026-12-19T13:54:15+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+      "source": "SCMP",
+      "published": "2026-12-19T13:49:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Fresh nationwide protests in France, thousands of police officers deployed",
+      "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
+      "source": "France24",
+      "published": "2026-12-19T13:47:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Crewed spaceflight is 'well within Europe's reach', says space chief",
+      "url": "https://www.rfi.fr/en/international/20261219-crewed-spaceflight-is-well-within-europe-s-reach-says-space-chief",
+      "source": "RFI English",
+      "published": "2026-12-19T13:42:41+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-19T13:33:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T13:29:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "France deploys police nationwide ahead of cost-of-living protests",
-      "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T13:26:57+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water",
-      "url": "https://www.independent.co.uk/news/world/americas/donald-trump-water-sharks-calvin-coolidge-florida-b3105683.html",
-      "source": "The Independent",
-      "published": "2026-12-19T13:24:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-      "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T13:21:25+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ancap races against clock to save Uruguay's 2027 hydrocarbon exploration",
-      "url": "https://en.mercopress.com/2026/12/19/ancap-races-against-clock-to-save-uruguay-s-2027-hydrocarbon-exploration?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "published": "2026-12-19T13:20:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Royals could visit Australia for Prince William's environmental prize",
-      "url": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
-      "source": "ABC Australia",
-      "published": "2026-12-19T13:01:16+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Mysterious ‘blue goo’ threatens to cause engine failure in thousands of planes above the US",
-      "url": "https://www.independent.co.uk/news/world/americas/planes-engine-failure-mysterious-substance-b3104065.html",
-      "source": "The Independent",
-      "published": "2026-12-19T13:00:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-19T12:58:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Former Man United player Antony charged with assaulting girlfriend while in UK",
-      "url": "https://www.independent.co.uk/sport/football/antony-charged-assault-girlfriend-brazil-man-united-b3105657.html",
-      "source": "The Independent",
-      "published": "2026-12-19T12:38:03+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-19T12:37:58+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
-      "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-19T12:34:00+00:00",
+      "published": "2026-12-19T13:41:45+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1052,10 +1109,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47294.44,
+        "price": 47235.77,
         "currency": "USD",
-        "change": 1591.71,
-        "change_percent": 3.48,
+        "change": 1533.04,
+        "change_percent": 3.35,
         "name": "Bitcoin"
       }
     ],
@@ -1226,22 +1283,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+          "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+          "published": "2026-12-19T14:25:15+00:00",
+          "snippet": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid"
+        },
+        {
+          "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+          "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+          "published": "2026-12-19T14:00:00+00:00",
+          "snippet": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration"
+        },
+        {
           "title": "China pulls first screenings of ‘Dune: Part Three’",
           "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
           "published": "2026-12-19T11:39:02+00:00",
           "snippet": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes"
-        },
-        {
-          "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-          "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-          "published": "2026-12-19T11:00:00+00:00",
-          "snippet": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic"
-        },
-        {
-          "title": "From the archive: ‘Tell them I’m not a bad guy’",
-          "url": "https://www.ft.com/content/5905c640-2359-11e0-8389-00144feab49a",
-          "published": "2026-12-19T09:01:02+00:00",
-          "snippet": "The penitent forger who fooled museums across America. First published in 2011"
         }
       ]
     },
@@ -1263,10 +1320,10 @@
           "snippet": "Fewer than half of Americans may go to a party this season—and even fewer plan to host one."
         },
         {
-          "title": "What the Most Popular Film in America Misses About Christmas",
+          "title": "<em>Zero A.D.: The Birth of Christ </em>Has Nothing on the Gospel of Luke",
           "url": "https://www.theatlantic.com/culture/2026/12/zero-ad-movie-christmas/689869/?utm_source=feed",
           "published": "2026-12-19T12:00:00+00:00",
-          "snippet": "Zero A.D.: The Birth of Christ sidelines the quiet richness of the Bible’s story."
+          "snippet": "In trying to deliver spectacle, the surprise box-office hit sidelines the quiet richness of the Bible’s Christmas story."
         }
       ]
     },
@@ -1349,17 +1406,24 @@
   "web": {
     "tech": [
       {
+        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "score": 16,
+        "source": "Hacker News",
+        "published": "2026-12-19T13:39:22+00:00"
+      },
+      {
         "title": "Progress on Fearless SIMD since v1.0",
         "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
         "comments_url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-19T13:32:48.208000+00:00"
       },
       {
         "title": "The Wastefulness of Tech",
         "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-        "score": 25,
+        "score": 79,
         "source": "Hacker News",
         "published": "2026-12-19T13:30:02+00:00"
       },
@@ -1367,7 +1431,7 @@
         "title": "Now you can change GNOME default terminal",
         "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
         "comments_url": "https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-19T11:16:40.355000+00:00"
       },
@@ -1375,7 +1439,7 @@
         "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
         "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
         "comments_url": "https://lobste.rs/s/iz3or3/concurrency_linux_ip_stack_using_rss_ip",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-19T11:09:47.066000+00:00"
       },
@@ -1390,7 +1454,7 @@
       {
         "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
         "url": "https://news.ycombinator.com/item?id=50962809",
-        "score": 498,
+        "score": 541,
         "source": "Hacker News",
         "published": "2026-12-19T08:04:59+00:00"
       },
@@ -1398,7 +1462,7 @@
         "title": "The internet didn't get worse, you just got old",
         "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
         "comments_url": "https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-19T07:54:43.395000+00:00"
       },
@@ -1413,14 +1477,14 @@
       {
         "title": "Gitlab.com now supports post-quantum SSH keys",
         "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-        "score": 162,
+        "score": 175,
         "source": "Hacker News",
         "published": "2026-12-19T03:32:27+00:00"
       },
       {
         "title": "Ask HN: How can one help improve open models?",
         "url": "https://news.ycombinator.com/item?id=50960937",
-        "score": 312,
+        "score": 321,
         "source": "Hacker News",
         "published": "2026-12-19T03:07:18+00:00"
       },
@@ -1443,7 +1507,7 @@
       {
         "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
         "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-        "score": 314,
+        "score": 322,
         "source": "Hacker News",
         "published": "2026-12-19T01:31:44+00:00"
       },
@@ -1451,17 +1515,9 @@
         "title": "byhand.website",
         "url": "https://byhand.website/",
         "comments_url": "https://lobste.rs/s/vm4z4s/byhand_website",
-        "score": 8,
+        "score": 10,
         "source": "Lobste.rs",
         "published": "2026-12-19T00:18:44.826000+00:00"
-      },
-      {
-        "title": "I think City Wikis could make the internet kinda fun again",
-        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-        "comments_url": "https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet",
-        "score": 21,
-        "source": "Lobste.rs",
-        "published": "2026-12-18T23:51:53.519000+00:00"
       }
     ],
     "reddit": [

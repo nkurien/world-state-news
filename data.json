@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-20T11:01:01.052387+00:00",
+  "last_updated": "2026-12-20T11:30:51.773676+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 235
+      "ms": 314
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 174
+      "ms": 283
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 273
+      "ms": 188
     },
     "BBC News": {
       "ok": true,
-      "count": 23,
+      "count": 24,
       "error": null,
-      "ms": 111
+      "ms": 252
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 173
+      "ms": 345
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 283
+      "ms": 233
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 409
+      "ms": 800
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 258
+      "ms": 385
     },
     "Euronews": {
       "ok": true,
-      "count": 41,
+      "count": 40,
       "error": null,
-      "ms": 118
+      "ms": 78
     },
     "France24": {
-      "ok": false,
-      "count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
-      "ms": 3227
+      "ok": true,
+      "count": 24,
+      "error": null,
+      "ms": 208
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 445
+      "ms": 301
     },
     "MercoPress": {
       "ok": true,
-      "count": 0,
+      "count": 10,
       "error": null,
-      "ms": 238
+      "ms": 230
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 414
+      "ms": 152
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 168
+      "ms": 131
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 298
+      "ms": 239
     },
     "RNZ": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 135
+      "ms": 343
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 592
+      "ms": 611
     },
     "Semafor": {
       "ok": true,
       "count": 234,
       "error": null,
-      "ms": 418
+      "ms": 486
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 631
+      "ms": 618
     },
     "Straits Times": {
       "ok": true,
-      "count": 49,
+      "count": 47,
       "error": null,
-      "ms": 298
+      "ms": 311
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3195
+      "ms": 3246
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 146
+      "ms": 209
     },
     "The Independent": {
       "ok": true,
       "count": 31,
       "error": null,
-      "ms": 85
+      "ms": 145
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 159
+      "ms": 196
     }
   },
   "breaking": [
@@ -189,6 +189,34 @@
       "consensus": 7.0
     },
     {
+      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+      "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+      "source": "France24",
+      "published": "2026-12-20T10:02:02+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+          "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+          "published": "2026-12-19T17:36:44+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+          "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+          "published": "2026-12-19T16:52:57+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+          "published": "2026-12-19T15:39:29+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
       "title": "Families wait for worst as India mine rescue enters final push",
       "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
       "source": "SCMP",
@@ -211,6 +239,60 @@
       "consensus": 3.5
     },
     {
+      "title": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+      "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+      "source": "France24",
+      "published": "2026-12-20T10:10:31+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-believes-russia-responsible-serbia-factory-blast-6727501",
+          "title": "US believes Russia was behind Serbia explosives factory blast: New York Times",
+          "published": "2026-12-19T21:05:00+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "published": "2026-12-19T20:19:05+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Nepal demands probe and ‘full accountability’ over Israel’s killing of four peacekeepers",
+      "url": "https://www.independent.co.uk/asia/south-asia/israel-syria-nepal-peacekeeper-un-attack-b3105863.html",
+      "source": "The Independent",
+      "published": "2026-12-20T11:19:38+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/nepal-demand-accountability-peacekeeper-killing-syria-6727356",
+          "title": "Nepal FM demands 'full accountability' for peacekeepers' killing",
+          "published": "2026-12-19T18:15:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-20T11:14:22+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+          "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+          "published": "2026-12-19T22:07:15+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Hundreds arrested as France cracks down on cost-of-living protests",
       "url": "https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040",
       "source": "ABC Australia",
@@ -222,22 +304,6 @@
           "url": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html",
           "title": "Hundreds arrested as cost-of-living protesters and police clash in France",
           "published": "2026-12-19T21:30:09+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Pakistan and India summon diplomats over border incident",
-      "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T10:38:22+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/india-and-pakistan-summon-diplomats-over-border-gunfire-incident",
-          "title": "India and Pakistan summon diplomats over border gunfire incident",
-          "published": "2026-12-20T10:22:59+00:00"
         }
       ],
       "consensus": 2.5
@@ -257,47 +323,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-20T09:24:29+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-          "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-          "published": "2026-12-19T22:07:15+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Israel PM vows no 'surrender' after violent anti-government protests",
-      "url": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
-      "source": "CNA",
-      "published": "2026-12-20T09:13:49+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
-          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
-          "published": "2026-12-20T08:37:55+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "‘I no longer feel safe’: tighter security urged after unauthorised ATM withdrawals",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378758/i-no-longer-feel-safe-tighter-security-urged-after-unauthorised-atm-withdrawals",
-      "source": "SCMP",
-      "published": "2026-12-20T10:44:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -396,28 +421,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
-      "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-19T21:43:58+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/romania-accuses-russia-black-sea-attack-6727316",
-          "title": "Romania accuses Russia over Black Sea drone attacks on ships",
-          "published": "2026-12-19T17:05:00+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-          "published": "2026-12-19T15:39:29+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
       "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
       "source": "The Hindu",
@@ -484,6 +487,44 @@
       "consensus": 3.0
     },
     {
+      "title": "Bangladesh deploys thousands of security personnel after protest deaths",
+      "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
+      "source": "France24",
+      "published": "2026-12-20T10:28:20+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-deploys-security-personnel-after-protest-deaths",
+          "title": "Bangladesh deploys security personnel after protest deaths",
+          "published": "2026-12-20T08:00:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+      "url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+      "source": "France24",
+      "published": "2026-12-20T09:52:08+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
+          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+          "published": "2026-12-20T09:13:49+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261220-israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+          "published": "2026-12-20T08:37:55+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
       "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
       "source": "NPR World",
@@ -516,6 +557,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+      "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-19T21:43:58+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/romania-accuses-russia-black-sea-attack-6727316",
+          "title": "Romania accuses Russia over Black Sea drone attacks on ships",
+          "published": "2026-12-19T17:05:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
       "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss",
       "source": "CBC World",
@@ -532,17 +589,33 @@
       "consensus": 2.5
     },
     {
-      "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
-      "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
-      "source": "The Independent",
-      "published": "2026-12-19T17:36:44+00:00",
+      "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+      "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+      "source": "France24",
+      "published": "2026-12-19T20:17:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/netanyahu-israel-protest-eisenkot-fight-everywhere-6727456",
+          "title": "Netanyahu tells protesters to fight new Israeli govt 'everywhere'",
+          "published": "2026-12-19T20:16:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+      "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+      "source": "France24",
+      "published": "2026-12-19T18:57:38+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
-          "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
-          "published": "2026-12-19T16:52:57+00:00"
+          "url": "https://www.thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece",
+          "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+          "published": "2026-12-19T16:01:02+00:00"
         }
       ],
       "consensus": 2.5
@@ -692,6 +765,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Migrants found on remote Thai island prompt human trafficking probe",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe",
+      "source": "SCMP",
+      "published": "2026-12-20T11:17:44+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-sparking-human-trafficking-probe",
+          "title": "Over 120 migrants from Myanmar, Bangladesh found on Thai island, sparking human trafficking probe",
+          "published": "2026-12-20T10:16:19+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+      "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+      "source": "The Independent",
+      "published": "2026-12-20T09:45:07+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+          "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+          "published": "2026-12-20T05:19:35+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments",
       "url": "https://www.thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece",
       "source": "The Hindu",
@@ -735,22 +840,6 @@
           "url": "https://www.straitstimes.com/asia/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link",
           "title": "China cancels premiere, early screenings of Dune: Part Three over reported Dalai Lama link",
           "published": "2026-12-19T10:10:05+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "US believes Russia was behind Serbia explosives factory blast: New York Times",
-      "url": "https://www.channelnewsasia.com/world/us-believes-russia-responsible-serbia-factory-blast-6727501",
-      "source": "CNA",
-      "published": "2026-12-19T21:05:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
-          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-          "published": "2026-12-19T20:19:05+00:00"
         }
       ],
       "consensus": 2.0
@@ -852,82 +941,46 @@
       "consensus": 1.5
     },
     {
-      "title": "Putin’s history of breaking ceasefires as Ukrainians doubt Trump’s Christmas truce will hold",
-      "url": "https://www.independent.co.uk/news/world/europe/ceasefire-ukraine-russia-christmas-b3102938.html",
-      "source": "The Independent",
-      "published": "2026-12-20T10:37:09+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "JD Vance booed and heckled at conservative conference in Arizona",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T10:34:46+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "French police keep tight grip on protests during Christmas rush",
-      "url": "https://www.rfi.fr/en/france/20261220-french-police-keep-tight-grip-on-protests-during-christmas-rush",
-      "source": "RFI English",
-      "published": "2026-12-20T10:32:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "4 dead and dozens injured following Russian strikes on Ukrainian city",
-      "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-12-20T10:21:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Hong Kong plans stricter safety rules for workers after 24 industrial deaths",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378756/hong-kong-plans-stricter-safety-rules-workers-after-24-industrial-deaths",
-      "source": "SCMP",
-      "published": "2026-12-20T10:18:54+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Over 120 migrants from Myanmar, Bangladesh found on Thai island, sparking human trafficking probe",
-      "url": "https://www.straitstimes.com/asia/se-asia/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-sparking-human-trafficking-probe",
-      "source": "Straits Times",
-      "published": "2026-12-20T10:16:19+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Winter adds to hardships facing thousands of displaced Palestinian families",
-      "url": "http://www.africanews.com/2026/12/20/winter-adds-to-hardships-facing-thousands-of-displaced-palestinian-families/",
+      "title": "23 members of Gambia's opposition arrested at rally",
+      "url": "http://www.africanews.com/2026/12/20/23-members-of-gambias-opposition-arrested-at-rally/",
       "source": "Africanews",
-      "published": "2026-12-20T10:15:36+00:00",
+      "published": "2026-12-20T11:21:26+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Trump just can’t stop talking about the water and his hatred for sharks",
-      "url": "https://www.independent.co.uk/news/world/americas/donald-trump-sharks-sea-scallops-b3105854.html",
-      "source": "The Independent",
-      "published": "2026-12-20T10:12:28+00:00",
+      "title": "Central Tokyo observes first snow of season",
+      "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/tokyo-first-snow/",
+      "source": "Japan Times",
+      "published": "2026-12-20T11:05:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Watch: Reporter’s phone snatched from her during live broadcast",
-      "url": "https://www.independent.co.uk/tv/news/brazil-bruna-carvalho-reporter-phone-stolen-video-b3105860.html",
-      "source": "The Independent",
-      "published": "2026-12-20T10:10:04+00:00",
+      "title": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+      "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+      "source": "France24",
+      "published": "2026-12-20T11:00:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "New Zealand eye drought-breaking victory in second Test against Australia",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T10:59:25+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Jordan executes three men over deadly church shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-20T10:57:22+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1077,10 +1130,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 46341.81,
+        "price": 46468.3,
         "currency": "USD",
-        "change": -696.26,
-        "change_percent": -1.48,
+        "change": -569.77,
+        "change_percent": -1.21,
         "name": "Bitcoin"
       }
     ],
@@ -1376,7 +1429,7 @@
       {
         "title": "Show HN: A web browser for going down rabbit holes",
         "url": "https://news.ycombinator.com/item?id=50975131",
-        "score": 16,
+        "score": 52,
         "source": "Hacker News",
         "published": "2026-12-20T09:50:06+00:00"
       },
@@ -1384,14 +1437,14 @@
         "title": "Pwning the Wii: Contentbomb",
         "url": "https://layle.me/posts/contentbomb/",
         "comments_url": "https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-20T08:49:29.883000+00:00"
       },
       {
         "title": "TypeScript's new Content Mapper API is a big deal",
         "url": "https://colinhacks.com/essays/typescript-content-mappers",
-        "score": 163,
+        "score": 192,
         "source": "Hacker News",
         "published": "2026-12-20T07:48:49+00:00"
       },
@@ -1415,28 +1468,28 @@
         "title": "Adobe Must Die",
         "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
         "comments_url": "https://lobste.rs/s/r0swnt/adobe_must_die",
-        "score": 31,
+        "score": 32,
         "source": "Lobste.rs",
         "published": "2026-12-20T04:13:26.955000+00:00"
       },
       {
         "title": "AMD's Venice SoC: Navigating the Data Canals",
         "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-        "score": 68,
+        "score": 70,
         "source": "Hacker News",
         "published": "2026-12-20T03:36:13+00:00"
       },
       {
         "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
         "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-        "score": 428,
+        "score": 440,
         "source": "Hacker News",
         "published": "2026-12-20T02:44:21+00:00"
       },
       {
         "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
         "url": "https://github.com/gianklug/esp-dect",
-        "score": 95,
+        "score": 100,
         "source": "Hacker News",
         "published": "2026-12-20T02:43:03+00:00"
       },
@@ -1444,14 +1497,14 @@
         "title": "Is this a pigeon? (×300)",
         "url": "https://johnlian.net/posts/wingdex/",
         "comments_url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
-        "score": 10,
+        "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-20T02:30:47.427000+00:00"
       },
       {
         "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
         "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-        "score": 271,
+        "score": 275,
         "source": "Hacker News",
         "published": "2026-12-20T00:59:15+00:00"
       },
@@ -1459,14 +1512,14 @@
         "title": "Brilliant Computer Chip Diné Weaving",
         "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
         "comments_url": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
-        "score": 19,
+        "score": 20,
         "source": "Lobste.rs",
         "published": "2026-12-20T00:07:26.216000+00:00"
       },
       {
         "title": "Don't pay Claude API rates",
         "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "score": 793,
+        "score": 803,
         "source": "Hacker News",
         "published": "2026-12-19T22:47:07+00:00"
       },

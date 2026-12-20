@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-20T08:46:10.368870+00:00",
+  "last_updated": "2026-12-20T09:01:02.575207+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 377
+      "ms": 353
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 418
+      "ms": 224
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 70
+      "ms": 218
     },
     "BBC News": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 251
+      "ms": 216
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 697
+      "ms": 442
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 257
+      "ms": 274
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 40
+      "ms": 558
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 771
+      "ms": 338
     },
     "Euronews": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 148
+      "ms": 162
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 112
+      "ms": 160
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 487
+      "ms": 650
     },
     "MercoPress": {
       "ok": true,
-      "count": 10,
+      "count": 0,
       "error": null,
-      "ms": 384
+      "ms": 248
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 164
+      "ms": 215
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 757
+      "ms": 125
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 108
+      "ms": 125
     },
     "RNZ": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 368
+      "ms": 344
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 827
+      "ms": 544
     },
     "Semafor": {
       "ok": true,
       "count": 234,
       "error": null,
-      "ms": 624
+      "ms": 444
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 902
+      "ms": 682
     },
     "Straits Times": {
       "ok": true,
-      "count": 50,
+      "count": 49,
       "error": null,
-      "ms": 282
+      "ms": 303
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3058
+      "ms": 3171
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 312
+      "ms": 150
     },
     "The Independent": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 181
+      "ms": 149
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 266
+      "ms": 167
     }
   },
   "breaking": [
@@ -181,16 +181,22 @@
       "url": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
       "source": "The Hindu",
       "published": "2026-12-20T07:04:54+00:00",
-      "score": 2,
+      "score": 3,
       "other_sources": [
         {
           "source": "France24",
           "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
           "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
           "published": "2026-12-19T13:03:35+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
+          "title": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+          "published": "2026-12-19T12:16:00+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 3.5
     },
     {
       "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
@@ -225,6 +231,24 @@
       "consensus": 2.0
     },
     {
+      "title": "Black Caps deservedly in the box seat against injury-ravaged Australia",
+      "url": "https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882",
+      "source": "ABC Australia",
+      "published": "2026-12-20T08:52:30+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Nearly half of cyberattacks on Philippine companies are AI-amplified, study finds",
+      "url": "https://www.straitstimes.com/asia/se-asia/nearly-half-of-cyberattacks-on-philippine-companies-are-ai-amplified-study-finds",
+      "source": "Straits Times",
+      "published": "2026-12-20T08:49:46+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
       "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
       "source": "Politico EU",
@@ -238,24 +262,6 @@
       "url": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
       "source": "The Moscow Times",
       "published": "2026-12-20T08:39:51+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
-      "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
-      "source": "CNA",
-      "published": "2026-12-20T08:39:27+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
-      "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
-      "source": "Euronews",
-      "published": "2026-12-20T08:35:38+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -725,17 +731,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Israeli forces kill 11 in Gaza, winter cold-related death toll increases",
-      "url": "https://www.thehindu.com/news/international/israeli-forces-kill-11-in-gaza-winter-cold-related-death-toll-increases/article71837458.ece",
+      "title": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments",
+      "url": "https://www.thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece",
       "source": "The Hindu",
-      "published": "2026-12-20T05:22:23+00:00",
+      "published": "2026-12-20T04:28:30+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
-          "title": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-          "published": "2026-12-19T12:16:00+00:00"
+          "url": "https://www.channelnewsasia.com/world/cuba-leader-vows-hell-earth-trump-comment-6727406",
+          "title": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
+          "published": "2026-12-19T19:27:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -917,6 +923,24 @@
       "consensus": 1.5
     },
     {
+      "title": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
+      "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
+      "source": "CNA",
+      "published": "2026-12-20T08:39:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
+      "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+      "source": "Euronews",
+      "published": "2026-12-20T08:35:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Quick hits: Unknown faces in the field as Aussies drop like flies",
       "url": "https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162",
       "source": "ABC Australia",
@@ -930,24 +954,6 @@
       "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
       "source": "SCMP",
       "published": "2026-12-20T08:30:07+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
-      "url": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
-      "source": "The Moscow Times",
-      "published": "2026-12-20T08:22:32+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Boy, 4, critical after consuming hazardous substance in Sydney's south",
-      "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
-      "source": "ABC Australia",
-      "published": "2026-12-20T08:20:23+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1097,10 +1103,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 46540.6,
+        "price": 46580.27,
         "currency": "USD",
-        "change": -497.47,
-        "change_percent": -1.06,
+        "change": -457.8,
+        "change_percent": -0.97,
         "name": "Bitcoin"
       }
     ],
@@ -1394,9 +1400,17 @@
   "web": {
     "tech": [
       {
+        "title": "Pwning the Wii: Contentbomb",
+        "url": "https://layle.me/posts/contentbomb/",
+        "comments_url": "https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-20T08:49:29.883000+00:00"
+      },
+      {
         "title": "TypeScript's new Content Mapper API is a big deal",
         "url": "https://colinhacks.com/essays/typescript-content-mappers",
-        "score": 6,
+        "score": 34,
         "source": "Hacker News",
         "published": "2026-12-20T07:48:49+00:00"
       },
@@ -1412,7 +1426,7 @@
         "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
         "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
         "comments_url": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version",
-        "score": 1,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-20T05:42:33.240000+00:00"
       },
@@ -1420,28 +1434,28 @@
         "title": "Adobe Must Die",
         "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
         "comments_url": "https://lobste.rs/s/r0swnt/adobe_must_die",
-        "score": 17,
+        "score": 18,
         "source": "Lobste.rs",
         "published": "2026-12-20T04:13:26.955000+00:00"
       },
       {
         "title": "AMD's Venice SoC: Navigating the Data Canals",
         "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-        "score": 55,
+        "score": 56,
         "source": "Hacker News",
         "published": "2026-12-20T03:36:13+00:00"
       },
       {
         "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
         "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-        "score": 348,
+        "score": 361,
         "source": "Hacker News",
         "published": "2026-12-20T02:44:21+00:00"
       },
       {
         "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
         "url": "https://github.com/gianklug/esp-dect",
-        "score": 68,
+        "score": 70,
         "source": "Hacker News",
         "published": "2026-12-20T02:43:03+00:00"
       },
@@ -1456,7 +1470,7 @@
       {
         "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
         "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-        "score": 243,
+        "score": 247,
         "source": "Hacker News",
         "published": "2026-12-20T00:59:15+00:00"
       },
@@ -1464,14 +1478,14 @@
         "title": "Brilliant Computer Chip Diné Weaving",
         "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
         "comments_url": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
-        "score": 14,
+        "score": 15,
         "source": "Lobste.rs",
         "published": "2026-12-20T00:07:26.216000+00:00"
       },
       {
         "title": "Don't pay Claude API rates",
         "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "score": 734,
+        "score": 743,
         "source": "Hacker News",
         "published": "2026-12-19T22:47:07+00:00"
       },
@@ -1479,7 +1493,7 @@
         "title": "Nitrokey is now  FIDO Level 2 certified",
         "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
         "comments_url": "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified",
-        "score": 15,
+        "score": 16,
         "source": "Lobste.rs",
         "published": "2026-12-19T21:14:39.370000+00:00"
       },
@@ -1487,24 +1501,16 @@
         "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
         "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
         "comments_url": "https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific",
-        "score": 13,
+        "score": 14,
         "source": "Lobste.rs",
         "published": "2026-12-19T19:15:33.259000+00:00"
       },
       {
         "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
         "url": "https://news.ycombinator.com/item?id=50968353",
-        "score": 1431,
+        "score": 1439,
         "source": "Hacker News",
         "published": "2026-12-19T18:29:30+00:00"
-      },
-      {
-        "title": "Linear scan register allocation in Datalog",
-        "url": "https://bernsteinbear.com/blog/lsra-datalog/",
-        "comments_url": "https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog",
-        "score": 12,
-        "source": "Lobste.rs",
-        "published": "2026-12-19T17:59:56.415000+00:00"
       }
     ],
     "reddit": [

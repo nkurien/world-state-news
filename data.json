@@ -1,175 +1,153 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-20T08:01:03.996540+00:00",
+  "last_updated": "2026-12-20T08:30:54.157479+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 248
+      "ms": 188
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 225
+      "ms": 113
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 195
+      "ms": 87
     },
     "BBC News": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 97
+      "ms": 60
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 108
+      "ms": 152
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 264
+      "ms": 178
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 223
+      "ms": 483
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 299
+      "ms": 245
     },
     "Euronews": {
-      "ok": true,
-      "count": 41,
-      "error": null,
-      "ms": 77
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3113
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 126
+      "ms": 381
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 336
+      "ms": 711
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 276
+      "ms": 208
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 323
+      "ms": 63
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 529
+      "ms": 117
     },
     "RFI English": {
       "ok": true,
-      "count": 21,
+      "count": 22,
       "error": null,
-      "ms": 308
+      "ms": 168
     },
     "RNZ": {
       "ok": true,
-      "count": 30,
+      "count": 0,
       "error": null,
-      "ms": 1910
+      "ms": 159
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 743
+      "ms": 619
     },
     "Semafor": {
       "ok": true,
       "count": 234,
       "error": null,
-      "ms": 399
+      "ms": 317
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 506
+      "ms": 540
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 309
+      "ms": 240
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3058
+      "ms": 3036
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 246
+      "ms": 138
     },
     "The Independent": {
       "ok": true,
       "count": 29,
       "error": null,
-      "ms": 101
+      "ms": 42
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 185
+      "ms": 108
     }
   },
   "breaking": [
-    {
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-20T05:26:43+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-          "title": "Australia’s Department of Home Affairs hit by cyberattack",
-          "published": "2026-12-20T03:55:02+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/australianz/australias-home-affairs-hit-by-cyberattack-on-online-services",
-          "title": "Australia’s Home Affairs hit by cyberattack on online services",
-          "published": "2026-12-20T02:01:35+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
     {
       "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
       "url": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
@@ -231,112 +209,52 @@
       "consensus": 2.5
     },
     {
-      "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
-      "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
-      "source": "Euronews",
-      "published": "2026-12-20T07:53:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "title": "Dozens injured as Israel anti-government protests turn violent",
-          "published": "2026-12-20T05:48:41+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Japan’s Don Quijote operator reports data leak affecting over 748,000 customers",
-      "url": "https://www.straitstimes.com/asia/east-asia/japans-don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
-      "source": "Straits Times",
-      "published": "2026-12-20T07:55:00+00:00",
+      "title": "How many more data breaches before companies in Hong Kong act?",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
+      "source": "SCMP",
+      "published": "2026-12-20T08:30:07+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "British universities can no longer take international students for granted",
-      "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-20T07:47:06+00:00",
+      "title": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
+      "url": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
+      "source": "The Moscow Times",
+      "published": "2026-12-20T08:22:32+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "India probes opposition’s Sonia Gandhi over alleged 1980 voter roll violation",
-      "url": "https://www.straitstimes.com/asia/south-asia/india-probes-oppositions-sonia-gandhi-over-voter-roll-claim",
-      "source": "Straits Times",
-      "published": "2026-12-20T07:45:00+00:00",
+      "title": "Boy, 4, critical after consuming hazardous substance in Sydney's south",
+      "url": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+      "source": "ABC Australia",
+      "published": "2026-12-20T08:20:23+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Russian drones turn Ukrainian city into kill zone",
+      "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
+      "source": "France24",
+      "published": "2026-12-20T08:11:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Austrian aid group supports Romania's poorest children",
+      "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-20T08:07:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
-    {
-      "title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
-      "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
-      "source": "The Hindu",
-      "published": "2026-12-19T10:08:36+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-north-korea-kim-meeting-seoul-b3105619.html",
-          "title": "Trump says he hopes to meet Kim Jong Un next year despite North Korean leader snubbing previous meeting",
-          "published": "2026-12-19T09:33:45+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year",
-          "title": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
-          "published": "2026-12-19T08:00:36+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
-          "title": "Trump says to meet North Korea’s Kim ‘sometime next year’",
-          "published": "2026-12-19T04:55:00+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-convened-key-party-plenary-meeting",
-          "title": "North Korean leader Kim Jong Un chairs key party meeting to set 2027 agenda",
-          "published": "2026-12-18T21:52:10+00:00"
-        }
-      ],
-      "consensus": 5.5
-    },
-    {
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
-      "source": "France24",
-      "published": "2026-12-19T13:52:17+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
-          "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-          "published": "2026-12-19T06:45:39+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
-          "title": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson",
-          "published": "2026-12-19T04:48:31+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-          "published": "2026-12-18T21:25:34+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
     {
       "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
       "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
@@ -366,32 +284,54 @@
       "consensus": 4.5
     },
     {
-      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-18T19:17:00+00:00",
+      "title": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
+      "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
+      "source": "The Hindu",
+      "published": "2026-12-19T10:08:36+00:00",
       "score": 4,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "published": "2026-12-18T05:01:08+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-north-korea-kim-meeting-seoul-b3105619.html",
+          "title": "Trump says he hopes to meet Kim Jong Un next year despite North Korean leader snubbing previous meeting",
+          "published": "2026-12-19T09:33:45+00:00"
         },
         {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/17/2026/congress-overrides-trump-veto-of-epstein-files-bill",
-          "title": "Congress overrides Trump veto of Epstein files bill",
-          "published": "2026-12-17T20:49:01+00:00"
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
+          "title": "Trump says to meet North Korea’s Kim ‘sometime next year’",
+          "published": "2026-12-19T04:55:00+00:00"
         },
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
-          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
-          "published": "2026-12-17T16:42:54+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-convened-key-party-plenary-meeting",
+          "title": "North Korean leader Kim Jong Un chairs key party meeting to set 2027 agenda",
+          "published": "2026-12-18T21:52:10+00:00"
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-20T05:26:43+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+          "title": "Australia’s Department of Home Affairs hit by cyberattack",
+          "published": "2026-12-20T03:55:02+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/australianz/australias-home-affairs-hit-by-cyberattack-on-online-services",
+          "title": "Australia’s Home Affairs hit by cyberattack on online services",
+          "published": "2026-12-20T02:01:35+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "US army soldier convicted of wire fraud over Maduro downfall betting",
@@ -411,6 +351,28 @@
           "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
           "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
           "published": "2026-12-18T23:48:26+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+      "source": "France24",
+      "published": "2026-12-19T13:52:17+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
+          "title": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson",
+          "published": "2026-12-19T04:48:31+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "published": "2026-12-18T21:25:34+00:00"
         }
       ],
       "consensus": 4.0
@@ -438,23 +400,23 @@
       "consensus": 3.5
     },
     {
-      "title": "Trump administration moves to send Israel nearly $7 billion in arms",
-      "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/",
-      "source": "Japan Times",
-      "published": "2026-12-19T22:57:00+00:00",
+      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-18T19:17:00+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
-          "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
-          "published": "2026-12-19T10:22:41+00:00"
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/17/2026/congress-overrides-trump-veto-of-epstein-files-bill",
+          "title": "Congress overrides Trump veto of Epstein files bill",
+          "published": "2026-12-17T20:49:01+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
-          "title": "U.S. approves $6 billion in arms sales to Israel",
-          "published": "2026-12-19T07:36:37+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
+          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
+          "published": "2026-12-17T16:42:54+00:00"
         }
       ],
       "consensus": 3.5
@@ -480,38 +442,6 @@
         }
       ],
       "consensus": 3.0
-    },
-    {
-      "title": "Ukraine launches fresh attack on Crimea bridge: Russia",
-      "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
-      "source": "The Hindu",
-      "published": "2026-12-20T07:29:19+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
-          "title": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
-          "published": "2026-12-20T06:45:19+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
-      "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
-      "source": "The Hindu",
-      "published": "2026-12-19T22:10:09+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
-          "title": "Three people killed in latest US military strike on boat accused of smuggling drugs in the Caribbean Sea",
-          "published": "2026-12-18T05:07:24+00:00"
-        }
-      ],
-      "consensus": 2.5
     },
     {
       "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
@@ -610,22 +540,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
-      "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
-      "source": "Euronews",
-      "published": "2026-12-19T11:00:30+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
-          "title": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
-          "published": "2026-12-18T22:20:06+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Drought-hit Fiji extends state of disaster by 30 days",
       "url": "https://www.straitstimes.com/asia/australianz/drought-hit-fiji-extends-state-of-disaster-by-30-days",
       "source": "Straits Times",
@@ -642,22 +556,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-      "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
-      "source": "The Hindu",
-      "published": "2026-12-18T20:28:57+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-          "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-          "published": "2026-12-18T14:50:55+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Trump-led 'Board of Peace' says Egypt to help train Gaza police",
       "url": "https://www.thehindu.com/news/international/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police/article71832116.ece",
       "source": "The Hindu",
@@ -669,22 +567,6 @@
           "url": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
           "published": "2026-12-18T14:32:11+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "ICC targets Venezuelan officials for crimes against humanity",
-      "url": "https://www.semafor.com/article/12/18/2026/icc-targets-venezuelan-officials-for-crimes-against-humanity",
-      "source": "Semafor",
-      "published": "2026-12-18T12:06:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
-          "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
-          "published": "2026-12-17T18:46:39+00:00"
         }
       ],
       "consensus": 2.5
@@ -736,6 +618,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments",
+      "url": "https://www.thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece",
+      "source": "The Hindu",
+      "published": "2026-12-20T04:28:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/cuba-leader-vows-hell-earth-trump-comment-6727406",
+          "title": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
+          "published": "2026-12-19T19:27:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
@@ -834,6 +732,22 @@
       "consensus": 2.0
     },
     {
+      "title": "At least 35 Thais recruited in Russia's war with Ukraine, Foreign Minister says",
+      "url": "https://www.thehindu.com/news/international/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says/article71832217.ece",
+      "source": "The Hindu",
+      "published": "2026-12-18T15:34:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says",
+          "title": "At least 35 Thais recruited in Russia’s war with Ukraine, foreign minister says",
+          "published": "2026-12-18T09:35:26+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
       "source": "NPR World",
@@ -850,68 +764,67 @@
       "consensus": 2.0
     },
     {
-      "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
-      "url": "http://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/",
-      "source": "Africanews",
-      "published": "2026-12-17T18:36:17+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
-          "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
-          "published": "2026-12-17T18:35:37+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+      "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
+      "source": "The Hindu",
+      "published": "2026-12-20T08:21:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Gaza: Displaced families struggle to keep their belongings dry",
-      "url": "http://www.africanews.com/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry/",
-      "source": "Africanews",
-      "published": "2026-12-17T17:38:29+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry",
-          "title": "Gaza: Displaced families struggle to keep their belongings dry",
-          "published": "2026-12-17T16:27:39+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Hiker, 68, rescued in Hong Kong after 10-hour search amid plunge in temperatures",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3378747/hiker-68-rescued-hong-kong-after-10-hour-search-amid-plunge-temperatures",
+      "source": "SCMP",
+      "published": "2026-12-20T08:03:46+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
-      "url": "http://www.africanews.com/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts/",
-      "source": "Africanews",
-      "published": "2026-12-17T16:22:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts",
-          "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
-          "published": "2026-12-17T16:22:15+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "How 'Santa's secretaries' became part of France's postal service",
+      "url": "https://www.rfi.fr/en/france/20261220-how-father-christmas-became-part-of-france-s-postal-service",
+      "source": "RFI English",
+      "published": "2026-12-20T08:02:28+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
-      "url": "http://www.africanews.com/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium/",
-      "source": "Africanews",
-      "published": "2026-12-17T12:01:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium",
-          "title": "South Korea: Santa and Rudolph take Christmas underwater at Seoul aquarium",
-          "published": "2026-12-17T12:01:23+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Bangladesh deploys security personnel after protest deaths",
+      "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-deploys-security-personnel-after-protest-deaths",
+      "source": "Straits Times",
+      "published": "2026-12-20T08:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Japan’s Don Quijote operator reports data leak affecting over 748,000 customers",
+      "url": "https://www.straitstimes.com/asia/east-asia/japans-don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
+      "source": "Straits Times",
+      "published": "2026-12-20T07:55:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "British universities can no longer take international students for granted",
+      "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-20T07:47:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "India probes opposition’s Sonia Gandhi over alleged 1980 voter roll violation",
+      "url": "https://www.straitstimes.com/asia/south-asia/india-probes-oppositions-sonia-gandhi-over-voter-roll-claim",
+      "source": "Straits Times",
+      "published": "2026-12-20T07:45:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "Travis Head offered record $15m deal by PSL’s Multan Sultans – reports",
@@ -950,10 +863,10 @@
       "consensus": 1.0
     },
     {
-      "title": "Jog, snack and play: 1km West Kowloon waterfront walkway to open next week",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378746/jog-snack-and-play-1km-west-kowloon-waterfront-walkway-open-next-week",
-      "source": "SCMP",
-      "published": "2026-12-20T07:10:08+00:00",
+      "title": "Violence and insecurity driving Ebola outbreak, WHO chief warns",
+      "url": "http://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
+      "source": "Africanews",
+      "published": "2026-12-20T07:17:38+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1103,10 +1016,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 46501.9,
+        "price": 46586.81,
         "currency": "USD",
-        "change": -536.17,
-        "change_percent": -1.14,
+        "change": -451.26,
+        "change_percent": -0.96,
         "name": "Bitcoin"
       }
     ],
@@ -1201,22 +1114,22 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "Cooking with mangoes in Chhattisgarh",
+          "url": "https://theweek.com/culture-life/travel/cooking-with-mangoes-in-chhattisgarh",
+          "published": "2026-12-20T08:00:00+00:00",
+          "snippet": "Delight in India’s ‘king of fruits’ against a backdrop of vibrant markets and undiscovered temples"
+        },
+        {
+          "title": "A pristine paradise in the South Pacific",
+          "url": "https://theweek.com/culture-life/travel/a-pristine-paradise-in-the-south-pacific",
+          "published": "2026-12-20T08:00:00+00:00",
+          "snippet": "Plus fine dining in the Norwegian Arctic, and another side of the Wirral"
+        },
+        {
           "title": "Where Warren Buffett’s Giving Pledge stands today",
           "url": "https://theweek.com/business/wall-street/business-warren-buffett-giving-pledge-finance",
           "published": "2026-12-18T19:42:39+00:00",
           "snippet": "Buffett pledged to give away over 99% of his wealth during his life —and even beyond it"
-        },
-        {
-          "title": "The best homes of the year",
-          "url": "https://theweek.com/culture-life/property/the-best-homes-of-the-year",
-          "published": "2026-12-18T18:57:21+00:00",
-          "snippet": "2026’s greatest hits"
-        },
-        {
-          "title": "The Trump administration is squeezing Cuba’s Communist government",
-          "url": "https://theweek.com/politics/the-trump-administration-is-squeezing-cubas-communist-government",
-          "published": "2026-12-18T18:36:50+00:00",
-          "snippet": "The US could invade Cuba. Or the regime could collapse."
         }
       ]
     },
@@ -1419,28 +1332,28 @@
         "title": "Adobe Must Die",
         "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
         "comments_url": "https://lobste.rs/s/r0swnt/adobe_must_die",
-        "score": 15,
+        "score": 17,
         "source": "Lobste.rs",
         "published": "2026-12-20T04:13:26.955000+00:00"
       },
       {
         "title": "AMD's Venice SoC: Navigating the Data Canals",
         "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-        "score": 46,
+        "score": 55,
         "source": "Hacker News",
         "published": "2026-12-20T03:36:13+00:00"
       },
       {
         "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
         "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-        "score": 307,
+        "score": 334,
         "source": "Hacker News",
         "published": "2026-12-20T02:44:21+00:00"
       },
       {
         "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
         "url": "https://github.com/gianklug/esp-dect",
-        "score": 54,
+        "score": 62,
         "source": "Hacker News",
         "published": "2026-12-20T02:43:03+00:00"
       },
@@ -1453,16 +1366,9 @@
         "published": "2026-12-20T02:30:47.427000+00:00"
       },
       {
-        "title": "Claudnt: A chatbot that refuses every request",
-        "url": "https://www.daniellitt.com/research-preview/",
-        "score": 260,
-        "source": "Hacker News",
-        "published": "2026-12-20T02:16:33+00:00"
-      },
-      {
         "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
         "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-        "score": 225,
+        "score": 239,
         "source": "Hacker News",
         "published": "2026-12-20T00:59:15+00:00"
       },
@@ -1477,7 +1383,7 @@
       {
         "title": "Don't pay Claude API rates",
         "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "score": 707,
+        "score": 727,
         "source": "Hacker News",
         "published": "2026-12-19T22:47:07+00:00"
       },
@@ -1500,7 +1406,7 @@
       {
         "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
         "url": "https://news.ycombinator.com/item?id=50968353",
-        "score": 1381,
+        "score": 1418,
         "source": "Hacker News",
         "published": "2026-12-19T18:29:30+00:00"
       },
@@ -1511,6 +1417,14 @@
         "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-19T17:59:56.415000+00:00"
+      },
+      {
+        "title": "Are we over Electron yet?",
+        "url": "https://areweoverelectronyet.com",
+        "comments_url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
+        "score": 29,
+        "source": "Lobste.rs",
+        "published": "2026-12-19T17:56:52.295000+00:00"
       }
     ],
     "reddit": [

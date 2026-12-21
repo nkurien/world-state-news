@@ -1,153 +1,175 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-21T18:30:58.753797+00:00",
+  "last_updated": "2026-12-21T19:01:09.422568+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 340
+      "ms": 260
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 179
+      "ms": 225
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 105
+      "ms": 190
     },
     "BBC News": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 115
+      "ms": 546
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 201
+      "ms": 134
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 299
+      "ms": 317
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 452
+      "ms": 470
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 352
+      "ms": 477
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3120
+      "ok": true,
+      "count": 40,
+      "error": null,
+      "ms": 108
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 219
+      "ms": 149
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 422
+      "ms": 396
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 331
+      "ms": 325
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 92
+      "ms": 210
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 150
+      "ms": 579
     },
     "RFI English": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 143
+      "ms": 332
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 40,
       "error": null,
-      "ms": 210
+      "ms": 373
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 546
+      "ms": 849
     },
     "Semafor": {
       "ok": true,
       "count": 197,
       "error": null,
-      "ms": 411
+      "ms": 549
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 758
+      "ms": 518
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 392
+      "ms": 291
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3127
+      "ms": 3149
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 193
+      "ms": 259
     },
     "The Independent": {
       "ok": true,
-      "count": 51,
+      "count": 52,
       "error": null,
-      "ms": 194
+      "ms": 178
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 222
+      "ms": 224
     }
   },
   "breaking": [
+    {
+      "title": "France’s foreign minister briefly visits Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-21T16:47:53+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid",
+          "title": "French foreign minister briefly enters Gaza to help deliver aid",
+          "published": "2026-12-21T15:14:16+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
+          "title": "French foreign minister Barrot briefly enters Gaza",
+          "published": "2026-12-21T13:29:45+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
     {
       "title": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast",
       "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece",
@@ -169,6 +191,22 @@
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Greenland made plan for possible kidnapping of PM during US tensions",
+      "url": "https://www.channelnewsasia.com/world/greenland-nielsen-us-trump-capture-operation-6730461",
+      "source": "CNA",
+      "published": "2026-12-21T18:57:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+          "title": "Greenland's PM says plan made in case he was seized by US",
+          "published": "2026-12-21T16:47:35+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "China vows 'resolute measures' if US tightens AI chip export laws",
@@ -203,22 +241,6 @@
       "consensus": 2.5
     },
     {
-      "title": "France’s foreign minister briefly visits Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-21T16:47:53+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
-          "title": "French foreign minister Barrot briefly enters Gaza",
-          "published": "2026-12-21T13:29:45+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Lance Henriksen, star of Aliens and The Terminator, dead at 86",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86",
       "source": "SCMP",
@@ -235,35 +257,26 @@
       "consensus": 2.5
     },
     {
-      "title": "Saddam Haftar named eastern Libya’s army chief, replacing his father",
-      "url": "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/",
-      "source": "Africanews",
-      "published": "2026-12-21T15:35:59+00:00",
+      "title": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
+      "url": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
+      "source": "France24",
+      "published": "2026-12-21T16:54:03+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/saddam-haftar-take-over-his-father-libyas-eastern-military-chief-6730101",
-          "title": "Saddam Haftar to take over from his father as Libya's eastern military chief",
-          "published": "2026-12-21T14:18:43+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/thailand-finds-240-migrants-on-uninhabited-islands-amid-human-trafficking-probe",
+          "title": "Thailand finds 240 migrants on uninhabited islands amid human trafficking probe",
+          "published": "2026-12-21T14:20:08+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 2.0
     },
     {
-      "title": "German carolers won’t sing for new far-right leader",
-      "url": "https://www.politico.eu/article/german-carol-singers-wont-sing-for-new-far-right-leader/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "Politico EU",
-      "published": "2026-12-21T18:18:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Fire crews ready as Tasmanian temperatures set to soar",
-      "url": "https://www.abc.net.au/news/2026-12-22/heatwave-and-fire-warnings-tasmania/107523328",
+      "title": "Families fear 'blanket' visitor visa refusals keeping them apart",
+      "url": "https://www.abc.net.au/news/2026-12-22/visitor-visas-refused-to-family-members-in-iran/107507564",
       "source": "ABC Australia",
-      "published": "2026-12-21T18:13:27+00:00",
+      "published": "2026-12-21T18:54:03+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -271,39 +284,11 @@
   ],
   "world": [
     {
-      "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-      "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
-      "source": "France24",
-      "published": "2026-12-21T09:50:19+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
-          "published": "2026-12-21T03:09:00+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls",
-          "title": "US Senate unanimously passes bill tightening AI export controls",
-          "published": "2026-12-20T22:28:53+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-          "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-          "published": "2026-12-20T17:05:31+00:00"
-        }
-      ],
-      "consensus": 5.5
-    },
-    {
       "title": "Four Seasons singer Frankie Valli dies aged 92",
       "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-21T13:26:08+00:00",
-      "score": 4,
+      "score": 5,
       "other_sources": [
         {
           "source": "France24",
@@ -318,13 +303,47 @@
           "published": "2026-12-21T06:20:20+00:00"
         },
         {
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/life/people/celebrity/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92",
+          "title": "Frankie Valli, lead singer of The Four Seasons, dies aged 92",
+          "published": "2026-12-21T05:01:52+00:00"
+        },
+        {
           "source": "CNA",
           "url": "https://www.channelnewsasia.com/lifestyle/entertainment/frankie-valli-four-seasons-dead-6728996",
           "title": "Frankie Valli, Four Seasons leader with enduring falsetto and Jersey Boys inspiration, dies at 92",
           "published": "2026-12-21T04:56:00+00:00"
         }
       ],
-      "consensus": 4.5
+      "consensus": 6.0
+    },
+    {
+      "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+      "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+      "source": "France24",
+      "published": "2026-12-21T09:50:19+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls",
+          "title": "US Senate unanimously passes bill tightening AI export controls",
+          "published": "2026-12-20T22:28:53+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+          "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+          "published": "2026-12-20T21:44:04+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+          "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+          "published": "2026-12-20T17:05:31+00:00"
+        }
+      ],
+      "consensus": 5.0
     },
     {
       "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
@@ -347,6 +366,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Saddam Haftar named eastern Libya’s army chief, replacing his father",
+      "url": "http://www.africanews.com/2026/12/21/saddam-haftar-named-eastern-libyas-army-chief-replacing-his-father/",
+      "source": "Africanews",
+      "published": "2026-12-21T15:35:59+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/saddam-haftar-take-over-his-father-libyas-eastern-military-chief-6730101",
+          "title": "Saddam Haftar to take over from his father as Libya's eastern military chief",
+          "published": "2026-12-21T14:18:43+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Andrew Mountbatten-Windsor says he feared alleged attacker was 'hostile threat'",
@@ -413,6 +448,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Congress set to impose new chip export controls",
+      "url": "https://www.semafor.com/article/12/21/2026/congress-set-to-impose-new-chip-export-controls",
+      "source": "Semafor",
+      "published": "2026-12-21T10:11:04+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
+          "published": "2026-12-21T03:09:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "3 people survive U.S. strike on boat in Eastern Pacific",
       "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
       "source": "NPR World",
@@ -424,6 +475,22 @@
           "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
           "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
           "published": "2026-12-19T22:10:09+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Families demand answers week after deadly coal mine blast in east India killed 42",
+      "url": "https://www.euronews.com/2026/12/21/families-demand-answers-week-after-deadly-coal-mine-blast-in-east-india-killed-42",
+      "source": "Euronews",
+      "published": "2026-12-21T09:11:47+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/families-demand-answers-after-deadly-india-mine-blast",
+          "title": "Families demand answers after deadly India mine blast",
+          "published": "2026-12-21T08:30:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -477,6 +544,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
+      "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
+      "source": "Euronews",
+      "published": "2026-12-20T16:42:17+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-sparking-human-trafficking-probe",
+          "title": "Over 120 migrants from Myanmar, Bangladesh found on Thai island, sparking human trafficking probe",
+          "published": "2026-12-20T10:16:19+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Jordan executes nine people convicted in church attack",
+      "url": "https://www.thehindu.com/news/international/jordan-executes-nine-people-convicted-in-church-attack/article71837992.ece",
+      "source": "The Hindu",
+      "published": "2026-12-20T13:16:28+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
+          "title": "Jordan executes nine people convicted of terrorism offences",
+          "published": "2026-12-20T11:48:45+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
       "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss",
       "source": "CBC World",
@@ -493,6 +592,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
+      "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
+      "source": "Euronews",
+      "published": "2026-12-19T06:45:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "published": "2026-12-18T21:25:34+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "What will happen to Epstein files after Congress overrides Trump veto?",
       "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
@@ -504,22 +619,6 @@
           "url": "https://www.semafor.com/article/12/17/2026/congress-overrides-trump-veto-of-epstein-files-bill",
           "title": "Congress overrides Trump veto of Epstein files bill",
           "published": "2026-12-17T20:49:01+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "TikTok faces record $2 billion EU fine",
-      "url": "https://www.semafor.com/article/12/17/2026/tiktok-faces-record-2-billion-eu-fine",
-      "source": "Semafor",
-      "published": "2026-12-17T22:37:29+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/17/eu-hits-tiktok-with-record-19-billion-fine-over-addictive-design/",
-          "title": "EU hits TikTok with record €1.9 billion fine over 'addictive design'",
-          "published": "2026-12-17T20:48:44+00:00"
         }
       ],
       "consensus": 2.5
@@ -605,6 +704,38 @@
       "consensus": 2.0
     },
     {
+      "title": "Ukraine stages new attack on Crimea bridge",
+      "url": "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146",
+      "source": "CNA",
+      "published": "2026-12-21T06:51:11+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+          "title": "Ukraine launches fresh attack on Crimea bridge: Russia",
+          "published": "2026-12-20T08:20:55+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
+      "url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+      "source": "Euronews",
+      "published": "2026-12-21T05:31:37+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/el-nino-ecuador-quito-orlando-pacific-b3106045.html",
+          "title": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19",
+          "published": "2026-12-20T21:42:15+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Air India reports staff to police over theft of plane parts",
       "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
       "source": "SCMP",
@@ -653,170 +784,107 @@
       "consensus": 2.0
     },
     {
-      "title": "Total fire ban as Victoria swelters through summer solstice scorcher",
-      "url": "https://www.abc.net.au/news/2026-12-22/victoria-swelters-through-first-summer-heatwave-total-fire-ban/107524490",
-      "source": "ABC Australia",
-      "published": "2026-12-21T18:09:03+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China is a trading powerhouse, but its domestic economy is on the ropes",
-      "url": "https://www.abc.net.au/news/2026-12-22/can-china-rescue-its-flagging-domestic-economy/107523786",
-      "source": "ABC Australia",
-      "published": "2026-12-21T18:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Collapsed sunscreen maker Wild Child facing $20m in creditor claims",
-      "url": "https://www.abc.net.au/news/2026-12-22/wild-child-sunscreen-manufacturer-faces-millions-creditor-claims/107393730",
-      "source": "ABC Australia",
-      "published": "2026-12-21T18:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "'Utterly ridiculous': Family's pain at wait for coronial inquest",
-      "url": "https://www.abc.net.au/news/2026-12-22/queensland-coroner-nitrous-oxide-deaths-investigation/107508524",
-      "source": "ABC Australia",
-      "published": "2026-12-21T18:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Rising Aussie teen tennis star eyeing off big things",
-      "url": "https://www.abc.net.au/news/2026-12-22/rising-aussie-teen-tennis-star-emerson-jones/107515508",
-      "source": "ABC Australia",
-      "published": "2026-12-21T18:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Netanyahu says attack on Iran scrapped, successor's party calls him liar",
-      "url": "https://www.channelnewsasia.com/world/israel-netanyahu-iran-attack-eisenkot-6730416",
-      "source": "CNA",
-      "published": "2026-12-21T17:52:40+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "ECB warns people to keep emergency cash at home as cyberattacks surge",
-      "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
-      "source": "France24",
-      "published": "2026-12-21T17:50:09+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-21T17:47:35+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "MAGA Rep-elect challenges Thomas Massie to boxing match over his Melania Trump and Epstein comments",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/thomas-massie-boxing-match-melania-trump-epstein-b3106571.html",
-      "source": "The Independent",
-      "published": "2026-12-21T17:47:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump savaged online after ‘graveyard’ post that mocks Republican senator with terminal stage-4 cancer",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-republicans-impeachment-graveyard-meme-b3106213.html",
-      "source": "The Independent",
-      "published": "2026-12-21T17:45:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Lebanon begins legal action against ex-president Michel Aoun over 2020 port blast",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
-      "source": "SCMP",
-      "published": "2026-12-21T17:38:11+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Lebanon: Macron visits French peacekeepers",
-      "url": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
-      "source": "France24",
-      "published": "2026-12-21T17:34:46+00:00",
+      "published": "2026-12-20T16:23:27+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261221-macron-in-lebanon-to-celebrate-christmas-with-french-peacekeepers",
-          "title": "Macron in Lebanon to celebrate Christmas with French peacekeepers",
-          "published": "2026-12-21T16:13:53+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
+          "title": "Fire breaks out near Lebanese government HQ as Hezbollah supporters protest in Beirut",
+          "published": "2026-12-18T14:57:44+00:00"
         }
       ],
-      "consensus": 1.0
+      "consensus": 2.0
     },
     {
-      "title": "Wall Street rises as megacaps extend rally, offset chip weakness",
-      "url": "https://www.channelnewsasia.com/world/wall-street-stocks-megacaps-ai-chip-nvidia-huang-6730376",
-      "source": "CNA",
-      "published": "2026-12-21T17:33:00+00:00",
+      "title": "‘Looksmaxxing’ influencer Clavicular pleads not guilty to rape of 17-year-old",
+      "url": "https://www.independent.co.uk/news/world/americas/crime/clavicular-court-appearance-looksmaxxing-charges-b3106633.html",
+      "source": "The Independent",
+      "published": "2026-12-21T18:51:16+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Sudan gold mine collapse kills at least 30 people",
-      "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+      "title": "The hidden business of collecting and selling your personal data",
+      "url": "https://www.abc.net.au/news/2026-12-22/how-your-personal-data-is-collected-sold-data-brokers/107516290",
+      "source": "ABC Australia",
+      "published": "2026-12-21T18:51:02+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "The tiny part of Russia becoming a rising military threat for Europe",
+      "url": "https://www.abc.net.au/news/2026-12-22/russian-kaliningrad-tensions-explainer/107509650",
+      "source": "ABC Australia",
+      "published": "2026-12-21T18:49:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Iraq car attack kills Kata'ib Hezbollah commander: report",
+      "url": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report",
+      "source": "Euronews",
+      "published": "2026-12-21T18:47:22+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "AU, IGAD and UN step up peace efforts in South Sudan ahead of 2027 elections",
+      "url": "http://www.africanews.com/2026/12/21/au-igad-and-un-step-up-peace-efforts-in-south-sudan-ahead-of-2027-elections/",
+      "source": "Africanews",
+      "published": "2026-12-21T18:45:15+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "One dead in Hamilton motorcycle crash",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3309196/one-dead-in-hamilton-motorcycle-crash",
+      "source": "RNZ",
+      "published": "2026-12-21T18:45:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Algeria says 6 Chinese nationals freed after Mali kidnapping",
+      "url": "https://www.scmp.com/news/china/article/3378900/algeria-says-6-chinese-nationals-freed-after-mali-kidnapping",
+      "source": "SCMP",
+      "published": "2026-12-21T18:44:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Will Benjamin Netanyahu be able to make a comeback?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-21T17:32:06+00:00",
+      "published": "2026-12-21T18:41:17+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Beyond Jane Austen: Rediscovering the forgotten women writers of the 19th century",
-      "url": "https://www.france24.com/en/beyond-jane-austen-rediscovering-the-forgotten-women-writers-of-the-19th-century",
-      "source": "France24",
-      "published": "2026-12-21T17:30:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Elías Pino Iturrieta, historian: ‘María Corina Machado must understand that the Republic has no prophets’",
-      "url": "https://english.elpais.com/international/2026-12-21/elias-pino-iturrieta-historian-maria-corina-machado-must-understand-that-the-republic-has-no-prophets.html",
-      "source": "El País",
-      "published": "2026-12-21T17:25:54+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Mysterious 3,200 year-old coffins linked to Moses’ nemesis unearthed in Egypt",
-      "url": "https://www.independent.co.uk/news/world/africa/moses-ramses-burial-ground-egypt-giza-b3106553.html",
+      "title": "Trump store operator launches GoFundMe to keep business open because nobody is buying merchandise",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-store-illinois-gofundme-b3106618.html",
       "source": "The Independent",
-      "published": "2026-12-21T17:16:03+00:00",
+      "published": "2026-12-21T18:39:05+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Dozens of Palestinians killed and violent anti-government protests: Eisenkot’s first week as Israeli prime minister",
-      "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-israel-netanyahu-palestine-gaza-b3105266.html",
-      "source": "The Independent",
-      "published": "2026-12-21T17:10:50+00:00",
+      "title": "How well do you know Christmas food traditions around the world?",
+      "url": "https://www.abc.net.au/news/2026-12-22/quiz-christmas-food-traditions-around-world/107442878",
+      "source": "ABC Australia",
+      "published": "2026-12-21T18:30:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -825,10 +893,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7333.55,
+      "price": 7335.06,
       "currency": "USD",
-      "change": 32.22,
-      "change_percent": 0.44,
+      "change": 33.73,
+      "change_percent": 0.46,
       "name": "S&P 500"
     },
     {
@@ -841,10 +909,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 24951.22,
+      "price": 24948.68,
       "currency": "USD",
-      "change": 63.04,
-      "change_percent": 0.25,
+      "change": 60.5,
+      "change_percent": 0.24,
       "name": "NASDAQ Composite"
     },
     {
@@ -860,10 +928,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7333.55,
+        "price": 7335.06,
         "currency": "USD",
-        "change": 32.22,
-        "change_percent": 0.44,
+        "change": 33.73,
+        "change_percent": 0.46,
         "name": "S&P 500"
       },
       {
@@ -876,18 +944,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49711.94,
+        "price": 49729.18,
         "currency": "USD",
-        "change": 137.31,
-        "change_percent": 0.28,
+        "change": 154.55,
+        "change_percent": 0.31,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24951.22,
+        "price": 24948.68,
         "currency": "USD",
-        "change": 63.04,
-        "change_percent": 0.25,
+        "change": 60.5,
+        "change_percent": 0.24,
         "name": "NASDAQ Composite"
       },
       {
@@ -918,26 +986,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3631.6,
+        "price": 3639.7,
         "currency": "USD",
-        "change": -46.3,
-        "change_percent": -1.26,
+        "change": -38.2,
+        "change_percent": -1.04,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.25,
+        "price": 42.35,
         "currency": "USD",
-        "change": -0.89,
-        "change_percent": -2.06,
+        "change": -0.78,
+        "change_percent": -1.82,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.1,
+        "price": 88.26,
         "currency": "USD",
-        "change": 0.3,
-        "change_percent": 0.34,
+        "change": 0.46,
+        "change_percent": 0.52,
         "name": "Brent Crude"
       },
       {
@@ -958,76 +1026,76 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 161.63,
+        "price": 161.64,
         "currency": "JPY",
-        "change": -0.15,
-        "change_percent": -0.09,
+        "change": -0.13,
+        "change_percent": -0.08,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 44756.62,
+        "price": 44754.91,
         "currency": "USD",
-        "change": -1648.92,
-        "change_percent": -3.55,
+        "change": -1650.63,
+        "change_percent": -3.56,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 459.75,
+        "price": 459.5,
         "currency": "USD",
-        "change": 7.61,
-        "change_percent": 1.68,
+        "change": 7.35,
+        "change_percent": 1.63,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 341.08,
+        "price": 341.06,
         "currency": "USD",
-        "change": 3.32,
+        "change": 3.3,
         "change_percent": 0.98,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 141.81,
+        "price": 141.35,
         "currency": "USD",
-        "change": 0.59,
-        "change_percent": 0.42,
+        "change": 0.13,
+        "change_percent": 0.1,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 289.85,
+        "price": 289.83,
         "currency": "USD",
-        "change": 7.36,
-        "change_percent": 2.61,
+        "change": 7.34,
+        "change_percent": 2.6,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 268.21,
+        "price": 268.37,
         "currency": "USD",
-        "change": 3.83,
-        "change_percent": 1.45,
+        "change": 3.99,
+        "change_percent": 1.51,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 393.84,
+        "price": 393.57,
         "currency": "USD",
-        "change": 0.51,
-        "change_percent": 0.13,
+        "change": 0.25,
+        "change_percent": 0.06,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 723.26,
+        "price": 723.56,
         "currency": "USD",
-        "change": 10.8,
-        "change_percent": 1.52,
+        "change": 11.1,
+        "change_percent": 1.56,
         "name": "Meta"
       }
     ]
@@ -1263,114 +1331,111 @@
   "web": {
     "tech": [
       {
+        "title": "Claude sabotaged latest Strata 0.2.35 release",
+        "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+        "score": 56,
+        "source": "Hacker News",
+        "published": "2026-12-21T18:40:23+00:00"
+      },
+      {
+        "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+        "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+        "score": 49,
+        "source": "Hacker News",
+        "published": "2026-12-21T18:04:34+00:00"
+      },
+      {
         "title": "Google Antigravity on Android and iOS",
         "url": "https://antigravity.google/blog/antigravity-mobile/",
-        "score": 13,
+        "score": 58,
         "source": "Hacker News",
         "published": "2026-12-21T17:48:14+00:00"
       },
       {
+        "title": "Ask HN: So, where is all the improvement?",
+        "url": "https://news.ycombinator.com/item?id=50993690",
+        "score": 98,
+        "source": "Hacker News",
+        "published": "2026-12-21T17:27:26+00:00"
+      },
+      {
         "title": "Pi Roam",
         "url": "https://pi.dev/roam",
-        "score": 230,
+        "score": 301,
         "source": "Hacker News",
         "published": "2026-12-21T17:05:56+00:00"
       },
       {
-        "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-        "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-        "score": 47,
-        "source": "Hacker News",
-        "published": "2026-12-21T16:49:21+00:00"
-      },
-      {
-        "title": "Freedom of Association counts for your forge",
-        "url": "https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge",
-        "comments_url": "https://lobste.rs/s/o6plmd/freedom_association_counts_for_your",
-        "score": 1,
-        "source": "Lobste.rs",
-        "published": "2026-12-21T16:34:50.395000+00:00"
-      },
-      {
-        "title": "The NetBSD Underneath Xen, NVMM and ZFS",
-        "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
-        "comments_url": "https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs",
-        "score": 3,
-        "source": "Lobste.rs",
-        "published": "2026-12-21T16:32:04.672000+00:00"
-      },
-      {
         "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
         "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-        "score": 148,
+        "score": 167,
         "source": "Hacker News",
         "published": "2026-12-21T15:50:02+00:00"
       },
       {
         "title": "The Anti-Singularity",
         "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-        "score": 150,
+        "score": 163,
         "source": "Hacker News",
         "published": "2026-12-21T14:56:45+00:00"
       },
       {
         "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
         "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-        "score": 153,
+        "score": 168,
         "source": "Hacker News",
         "published": "2026-12-21T14:31:34+00:00"
       },
       {
         "title": "Darktable 5.8.0",
         "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-        "score": 165,
+        "score": 175,
         "source": "Hacker News",
         "published": "2026-12-21T14:25:54+00:00"
       },
       {
-        "title": "How well does your favorite database simplify a WHERE filter?",
-        "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
-        "comments_url": "https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database",
-        "score": 6,
-        "source": "Lobste.rs",
-        "published": "2026-12-21T14:10:09.241000+00:00"
-      },
-      {
-        "title": "OpenAI Voyager",
-        "url": "https://openai.com/index/voyager/",
-        "score": 403,
-        "source": "Hacker News",
-        "published": "2026-12-21T13:58:01+00:00"
-      },
-      {
         "title": "GPT‑Ada helps physicists make progress on decades-old problems",
         "url": "https://openai.com/index/gpt-ada-physics/",
-        "score": 243,
+        "score": 256,
         "source": "Hacker News",
         "published": "2026-12-21T13:56:21+00:00"
       },
       {
         "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
         "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-        "score": 241,
+        "score": 255,
         "source": "Hacker News",
         "published": "2026-12-21T12:54:46+00:00"
       },
       {
-        "title": "GitHub Apps now trust Actions workflows as credentials",
-        "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-        "comments_url": "https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows",
-        "score": 6,
-        "source": "Lobste.rs",
-        "published": "2026-12-21T12:23:37.471000+00:00"
+        "title": "Working on Servo and improving the web platform for everyone",
+        "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "score": 365,
+        "source": "Hacker News",
+        "published": "2026-12-21T09:47:28+00:00"
       },
       {
-        "title": "Temporal v1.0: temporal_rs is now temporal",
-        "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
-        "comments_url": "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal",
-        "score": 3,
+        "title": "Not a great way for paying back what you learned from others",
+        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "score": 1219,
+        "source": "Hacker News",
+        "published": "2026-12-21T09:32:34+00:00"
+      },
+      {
+        "title": "La Faute à L'Algo",
+        "url": "https://vimeo.com/showcase/10072326",
+        "comments_url": "https://lobste.rs/s/ch8s9i/la_faute_l_algo",
+        "score": 2,
         "source": "Lobste.rs",
-        "published": "2026-12-21T12:20:06.101000+00:00"
+        "published": "2026-12-19T16:34:31.018000+00:00"
+      },
+      {
+        "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
+        "url": "https://arxiv.org/abs/2612.22869",
+        "comments_url": "https://lobste.rs/s/gigi1h/shigure_connecting_software",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-19T14:36:44.422000+00:00"
       }
     ],
     "reddit": [

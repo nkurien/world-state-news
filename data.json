@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-21T06:31:04.970231+00:00",
+  "last_updated": "2026-12-21T07:01:09.167981+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 360
+      "ms": 255
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 333
+      "ms": 207
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 237
+      "ms": 227
     },
     "BBC News": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 267
+      "ms": 151
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 220
+      "ms": 124
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 318
+      "ms": 290
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 422
+      "ms": 294
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 637
+      "ms": 334
     },
     "Euronews": {
       "ok": true,
       "count": 40,
       "error": null,
-      "ms": 215
+      "ms": 72
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 163
+      "ms": 309
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 512
+      "ms": 348
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 11390
+      "ms": 393
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 250
+      "ms": 186
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 145
+      "ms": 465
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 501
+      "ms": 311
     },
     "RNZ": {
       "ok": true,
-      "count": 45,
+      "count": 44,
       "error": null,
-      "ms": 232
+      "ms": 306
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 690
+      "ms": 478
     },
     "Semafor": {
       "ok": true,
       "count": 196,
       "error": null,
-      "ms": 694
+      "ms": 402
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 550
+      "ms": 1225
     },
     "Straits Times": {
       "ok": true,
-      "count": 49,
+      "count": 50,
       "error": null,
-      "ms": 317
+      "ms": 256
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3278
+      "ms": 3080
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 255
+      "ms": 227
     },
     "The Independent": {
       "ok": true,
       "count": 27,
       "error": null,
-      "ms": 219
+      "ms": 166
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 256
+      "ms": 190
     }
   },
   "breaking": [
@@ -209,6 +209,50 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Ukraine stages new attack on Crimea bridge",
+      "url": "https://www.channelnewsasia.com/world/ukraine-stages-new-attack-crimea-bridge-6729146",
+      "source": "CNA",
+      "published": "2026-12-21T06:51:11+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+          "title": "Crimea bridge traffic halted after new Ukrainian drone, missile attack",
+          "published": "2026-12-20T20:36:16+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+          "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+          "published": "2026-12-20T10:45:35+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-21T06:32:34+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "published": "2026-12-20T19:04:00+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/18/ukraine-attacks-crimean-bridge-halting-traffic-a812561",
+          "title": "Ukraine Attacks Crimean Bridge, Halting Traffic",
+          "published": "2026-12-18T09:34:48+00:00"
+        }
+      ],
+      "consensus": 3.0
     },
     {
       "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
@@ -279,31 +323,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
-      "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
-      "source": "The Hindu",
-      "published": "2026-12-21T04:48:43+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president",
-          "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for vice-president",
-          "published": "2026-12-21T03:22:30+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Melbourne childcare centre shut down after child burnt, another fed allergens",
-      "url": "https://www.abc.net.au/news/2026-12-21/woodlands-st-kilda-shut-down-fter-safety-breaches/107525072",
-      "source": "ABC Australia",
-      "published": "2026-12-21T06:25:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -370,28 +389,6 @@
       "consensus": 4.5
     },
     {
-      "title": "Russia behind Serbia's deadly factory blasts, US intelligence finds",
-      "url": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
-      "source": "ABC Australia",
-      "published": "2026-12-21T00:58:53+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
-          "title": "US intelligence blames Russia in Serbia blast",
-          "published": "2026-12-20T22:35:24+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
-          "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
-          "published": "2026-12-20T09:45:07+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
       "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
       "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
       "source": "Al Jazeera",
@@ -434,6 +431,28 @@
         }
       ],
       "consensus": 4.0
+    },
+    {
+      "title": "US intelligence blames Russia in Serbia blast",
+      "url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
+      "source": "Semafor",
+      "published": "2026-12-20T22:35:24+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+          "title": "US intelligence ‘claims Russia was behind deadly Serbia explosion’ as Belgrade seeks help",
+          "published": "2026-12-20T09:45:07+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
+          "title": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
+          "published": "2026-12-20T08:22:32+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
@@ -605,22 +624,6 @@
           "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
           "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
           "published": "2026-12-20T14:28:03+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Ukraine attacks key Crimean bridge for second time in days",
-      "url": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/",
-      "source": "Japan Times",
-      "published": "2026-12-21T00:24:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/18/ukraine-attacks-crimean-bridge-halting-traffic-a812561",
-          "title": "Ukraine Attacks Crimean Bridge, Halting Traffic",
-          "published": "2026-12-18T09:34:48+00:00"
         }
       ],
       "consensus": 2.5
@@ -898,6 +901,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+      "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
+      "source": "The Hindu",
+      "published": "2026-12-21T04:48:43+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president",
+          "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for vice-president",
+          "published": "2026-12-21T03:22:30+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "U.S. Senate passes sweeping Protect College Sports Act",
       "url": "https://www.japantimes.co.jp/sports/2026/12/21/more-sports/congress-college-sports-bill/",
       "source": "Japan Times",
@@ -946,38 +965,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-20T22:19:15+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-          "published": "2026-12-20T19:04:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Twenty-nine police injured as protests against new Israeli Government turns violent",
-      "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
-      "source": "The Hindu",
-      "published": "2026-12-20T07:05:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/twenty-nine-police-officers-wounded-protests-against-new-israeli-government-turn-violent-6727641",
-          "title": "Twenty-nine police officers wounded as protests against new Israeli government turn violent",
-          "published": "2026-12-20T02:11:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
       "url": "http://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/",
       "source": "Africanews",
@@ -994,19 +981,37 @@
       "consensus": 1.5
     },
     {
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-21T06:24:40+00:00",
+      "title": "Malaysian cops nab nine, recover $1.8 million worth of jewellery after gold shop heist",
+      "url": "https://www.straitstimes.com/asia/se-asia/malaysian-cops-nab-nine-recover-1-8-million-worth-of-jewellery-after-gold-shop-heist",
+      "source": "Straits Times",
+      "published": "2026-12-21T06:53:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Proposal to lift building heights in Adelaide CBD open for consultation",
-      "url": "https://www.abc.net.au/news/2026-12-21/adelaide-cbd-building-height-changes-proposal/107517350",
+      "title": "Aussie young gun makes NBA return after injury layoff",
+      "url": "https://www.abc.net.au/news/2026-12-21/nba-johnny-furphy-indiana-pacers-los-angeles-clippers/107525394",
       "source": "ABC Australia",
-      "published": "2026-12-21T06:23:53+00:00",
+      "published": "2026-12-21T06:52:58+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "GSDF officer faced concentrated assault in ‘private training,’ sources say",
+      "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/crime-legal/gsdf-officer-assault-penalty/",
+      "source": "Japan Times",
+      "published": "2026-12-21T06:51:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Putin’s history of breaking ceasefires means Ukrainians doubt Trump’s Christmas truce will hold",
+      "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-ceasefire-trump-putin-christmas-b3106135.html",
+      "source": "The Independent",
+      "published": "2026-12-21T06:47:55+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1082,10 +1087,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 61375.31,
+        "price": 61438.76,
         "currency": "JPY",
-        "change": 892.96,
-        "change_percent": 1.48,
+        "change": 956.41,
+        "change_percent": 1.58,
         "name": "Nikkei 225"
       },
       {
@@ -1108,26 +1113,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3675.3,
+        "price": 3670.9,
         "currency": "USD",
-        "change": -2.6,
-        "change_percent": -0.07,
+        "change": -7.0,
+        "change_percent": -0.19,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 43.14,
+        "price": 43.11,
         "currency": "USD",
-        "change": 0.0,
-        "change_percent": 0.0,
+        "change": -0.03,
+        "change_percent": -0.07,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.78,
+        "price": 87.83,
         "currency": "USD",
-        "change": -0.02,
-        "change_percent": -0.02,
+        "change": 0.03,
+        "change_percent": 0.03,
         "name": "Brent Crude"
       },
       {
@@ -1135,7 +1140,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.14,
+        "change_percent": 0.15,
         "name": "EUR/USD"
       },
       {
@@ -1148,18 +1153,18 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 161.9,
+        "price": 161.87,
         "currency": "JPY",
-        "change": 0.12,
-        "change_percent": 0.07,
+        "change": 0.09,
+        "change_percent": 0.06,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45932.87,
+        "price": 45853.35,
         "currency": "USD",
-        "change": -472.67,
-        "change_percent": -1.02,
+        "change": -552.19,
+        "change_percent": -1.19,
         "name": "Bitcoin"
       }
     ],
@@ -1455,7 +1460,7 @@
       {
         "title": "7,500 GitHub repos adopted MITNC in 48 hours",
         "url": "https://mitncpulse.dev/",
-        "score": 5,
+        "score": 37,
         "source": "Hacker News",
         "published": "2026-12-21T05:59:45+00:00"
       },
@@ -1463,7 +1468,7 @@
         "title": "Pattern Matching for C++29",
         "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
         "comments_url": "https://lobste.rs/s/v42p9p/pattern_matching_for_c_29",
-        "score": 3,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-21T05:25:36.825000+00:00"
       },
@@ -1484,16 +1489,9 @@
         "published": "2026-12-21T03:16:20.269000+00:00"
       },
       {
-        "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-        "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-        "score": 66,
-        "source": "Hacker News",
-        "published": "2026-12-21T03:14:44+00:00"
-      },
-      {
         "title": "MIT IAP 2027",
         "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-        "score": 28,
+        "score": 34,
         "source": "Hacker News",
         "published": "2026-12-21T02:36:01+00:00"
       },
@@ -1501,14 +1499,14 @@
         "title": "We're probably looking at the end of running \"stable versions\"",
         "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
         "comments_url": "https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-21T02:13:03.715000+00:00"
       },
       {
         "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
         "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-        "score": 190,
+        "score": 213,
         "source": "Hacker News",
         "published": "2026-12-21T01:58:31+00:00"
       },
@@ -1523,21 +1521,21 @@
       {
         "title": "Anthropic to block Claude from being used to pretrain new AI models",
         "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "score": 360,
+        "score": 400,
         "source": "Hacker News",
         "published": "2026-12-21T01:30:52+00:00"
       },
       {
         "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
         "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-        "score": 480,
+        "score": 517,
         "source": "Hacker News",
         "published": "2026-12-21T00:41:17+00:00"
       },
       {
         "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
         "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-        "score": 128,
+        "score": 136,
         "source": "Hacker News",
         "published": "2026-12-21T00:22:16+00:00"
       },
@@ -1545,23 +1543,30 @@
         "title": "How I made a custom game engine and released my first indie game",
         "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
         "comments_url": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-20T23:53:22.463000+00:00"
       },
       {
         "title": "Goodbye, Anthropic",
         "url": "https://verne.sh/goodbye-anthropic/",
-        "score": 1001,
+        "score": 1094,
         "source": "Hacker News",
         "published": "2026-12-20T23:50:36+00:00"
       },
       {
         "title": "Unexpected goal drift during use of an internal model",
         "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-        "score": 192,
+        "score": 200,
         "source": "Hacker News",
         "published": "2026-12-20T23:00:07+00:00"
+      },
+      {
+        "title": "Mixture-of-Loops Transformer",
+        "url": "https://arxiv.org/abs/2611.34923",
+        "score": 85,
+        "source": "Hacker News",
+        "published": "2026-12-20T22:37:03+00:00"
       }
     ],
     "reddit": [

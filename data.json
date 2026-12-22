@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-22T18:01:13.616943+00:00",
+  "last_updated": "2026-12-22T18:31:17.902547+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 503
+      "ms": 99
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 238
+      "ms": 106
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 182
+      "ms": 93
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 199
+      "ms": 132
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 372
+      "ms": 111
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 442
+      "ms": 116
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 561
+      "ms": 76
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 307
+      "ms": 415
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 111
+      "ms": 38
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 132
+      "ms": 58
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 716
+      "ms": 323
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 5189
+      "ms": 3962
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 353
+      "ms": 113
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 475
+      "ms": 140
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 422
+      "ms": 138
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 39,
       "error": null,
-      "ms": 335
+      "ms": 66
     },
     "SCMP": {
-      "ok": true,
-      "count": 50,
-      "error": null,
-      "ms": 628
+      "ok": false,
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed/",
+      "ms": 3962
     },
     "Semafor": {
       "ok": true,
-      "count": 214,
+      "count": 215,
       "error": null,
-      "ms": 403
+      "ms": 516
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 670
+      "ms": 316
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 232
+      "ms": 124
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3241
+      "ms": 3057
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 152
+      "ms": 117
     },
     "The Independent": {
       "ok": true,
-      "count": 68,
+      "count": 70,
       "error": null,
-      "ms": 181
+      "ms": 188
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 202
+      "ms": 186
     }
   },
   "breaking": [
@@ -183,84 +183,6 @@
       "consensus": 6.5
     },
     {
-      "title": "Security Council picks top official Pollard as interim UN chief",
-      "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
-      "source": "Africanews",
-      "published": "2026-12-22T15:29:37+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
-          "title": "UN Security Council picks interim chief",
-          "published": "2026-12-22T09:29:05+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-          "title": "UN Security Council backs interim secretary-general",
-          "published": "2026-12-22T04:12:42+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
-          "title": "Security Council picks top official Catherine Pollard as interim UN chief",
-          "published": "2026-12-21T21:27:56+00:00"
-        }
-      ],
-      "consensus": 5.5
-    },
-    {
-      "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-      "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
-      "source": "The Hindu",
-      "published": "2026-12-22T16:49:21+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-          "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
-          "published": "2026-12-22T16:03:45+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-6732206",
-          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
-          "published": "2026-12-22T13:49:22+00:00"
-        },
-        {
-          "source": "Politico EU",
-          "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
-          "published": "2026-12-22T12:52:38+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "Maradona doctors given prison terms of up to 10 years over his death",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T16:40:36+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
-          "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
-          "published": "2026-12-22T16:30:17+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-          "title": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
-          "published": "2026-12-22T15:46:01+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
       "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
       "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -278,6 +200,28 @@
           "url": "http://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/",
           "title": "Nigeria partially shuts border with Niger as expelled nomads stream in",
           "published": "2026-12-22T14:16:07+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+      "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+      "source": "The Hindu",
+      "published": "2026-12-22T16:49:21+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-6732206",
+          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+          "published": "2026-12-22T13:49:22+00:00"
+        },
+        {
+          "source": "Politico EU",
+          "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+          "published": "2026-12-22T12:52:38+00:00"
         }
       ],
       "consensus": 3.5
@@ -303,6 +247,22 @@
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Maradona doctors given prison terms of up to 10 years over his death",
+      "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T16:40:36+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+          "title": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
+          "published": "2026-12-22T15:46:01+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Senegal president welcomes $2 billion IMF bailout loan",
@@ -335,30 +295,52 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Diego Maradona’s medical team sentenced to up to 10 years in prison over his death",
+      "url": "https://english.elpais.com/international/2026-12-22/diego-maradonas-medical-team-sentenced-to-up-to-10-years-in-prison-over-his-death.html",
+      "source": "El País",
+      "published": "2026-12-22T16:56:14+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/diego-maradona-verdict-death-homicide-b3107129.html",
+          "title": "Six members of Diego Maradona’s medical team convicted of negligent homicide",
+          "published": "2026-12-22T16:06:12+00:00"
+        }
+      ],
+      "consensus": 2.0
     }
   ],
   "world": [
     {
-      "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
-      "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
-      "source": "The Hindu",
-      "published": "2026-12-22T16:58:40+00:00",
-      "score": 3,
+      "title": "Security Council picks top official Pollard as interim UN chief",
+      "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
+      "source": "Africanews",
+      "published": "2026-12-22T15:29:37+00:00",
+      "score": 4,
       "other_sources": [
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "title": "Iran blames US for deadly drone strike in Iraq",
-          "published": "2026-12-22T12:47:13+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+          "title": "UN Security Council picks interim chief",
+          "published": "2026-12-22T09:29:05+00:00"
         },
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
-          "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
-          "published": "2026-12-22T07:52:38+00:00"
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+          "title": "UN Security Council backs interim secretary-general",
+          "published": "2026-12-22T04:12:42+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
+          "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+          "published": "2026-12-21T21:27:56+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 5.5
     },
     {
       "title": "Israel’s Eisenkot heads to Florida for first talks with Trump on Gaza and Iran",
@@ -390,38 +372,16 @@
       "score": 3,
       "other_sources": [
         {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/china-threatens-countermeasures-us-chip-restrictions-6731631",
+          "title": "China threatens 'countermeasures' over new US chip restrictions",
+          "published": "2026-12-22T08:53:00+00:00"
+        },
+        {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
           "title": "U.S. lawmakers pass chip export restrictions aimed at China",
           "published": "2026-12-22T07:15:53+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
-          "title": "US lawmakers pass chip export restrictions aimed at China",
-          "published": "2026-12-21T22:32:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
-      "source": "El País",
-      "published": "2026-12-22T08:37:15+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls",
-          "title": "UN Security Council recommends caretaker leader as Guterres succession stalls",
-          "published": "2026-12-22T03:52:38+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-          "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-          "published": "2026-12-21T22:07:30+00:00"
         }
       ],
       "consensus": 3.5
@@ -430,7 +390,7 @@
       "title": "Trump announces deal to sell Red Cross building to his library foundation",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-22T17:49:16+00:00",
+      "published": "2026-12-22T18:10:32+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -438,6 +398,22 @@
           "url": "https://www.channelnewsasia.com/world/trump-administration-agrees-sell-red-cross-hq-trumps-library-foundation-washington-post-reports-6731041",
           "title": "Trump administration agrees to sell Red Cross HQ to Trump's library foundation, Washington Post reports",
           "published": "2026-12-22T03:40:46+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+      "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
+      "source": "The Hindu",
+      "published": "2026-12-22T16:58:40+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "published": "2026-12-22T12:47:13+00:00"
         }
       ],
       "consensus": 2.5
@@ -619,22 +595,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Singapore jails man who punched passenger for reclining seat on flight",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-22T09:11:43+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378985/singapore-jails-indian-man-who-punched-scoot-flier-eye-over-reclined-seat",
-          "title": "Singapore jails Indian man who punched Scoot flier in eye over reclined seat",
-          "published": "2026-12-22T08:08:37+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
       "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
       "source": "Euronews",
@@ -731,22 +691,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Diego Maradona’s medical team sentenced to up to 10 years in prison over his death",
-      "url": "https://english.elpais.com/international/2026-12-22/diego-maradonas-medical-team-sentenced-to-up-to-10-years-in-prison-over-his-death.html",
-      "source": "El País",
-      "published": "2026-12-22T16:56:14+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/diego-maradona-verdict-death-homicide-b3107129.html",
-          "title": "Six members of Diego Maradona’s medical team convicted of negligent homicide",
-          "published": "2026-12-22T16:06:12+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Sri Lanka to crack down on visa overstays, illegal tourism business",
       "url": "https://www.thehindu.com/news/international/sri-lanka-to-crack-down-on-visa-overstays-illegal-tourism-business/article71846404.ece",
       "source": "The Hindu",
@@ -758,22 +702,6 @@
           "url": "https://www.straitstimes.com/asia/sri-lanka-to-crack-down-on-visa-overstays-illegal-tourism-business",
           "title": "Sri Lanka to crack down on visa overstays, illegal tourism business",
           "published": "2026-12-22T12:33:21+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Kushner tells Europe to agree to Russian security demands or the US won’t protect Ukraine",
-      "url": "https://www.independent.co.uk/news/world/europe/security-demands-europe-russia-b3106857.html",
-      "source": "The Independent",
-      "published": "2026-12-22T14:12:02+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Politico EU",
-          "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-          "published": "2026-12-21T21:00:37+00:00"
         }
       ],
       "consensus": 2.0
@@ -811,54 +739,6 @@
       "consensus": 2.0
     },
     {
-      "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
-      "url": "https://www.straitstimes.com/asia/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time",
-      "source": "Straits Times",
-      "published": "2026-12-22T12:00:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/china-threatens-countermeasures-us-chip-restrictions-6731631",
-          "title": "China threatens 'countermeasures' over new US chip restrictions",
-          "published": "2026-12-22T08:53:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Indonesia charges schoolgirls in fatal bullying case",
-      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-charges-schoolgirls-in-fatal-bullying-case-lawyer",
-      "source": "Straits Times",
-      "published": "2026-12-22T11:35:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379013/indonesia-charges-4-teenagers-fatal-bullying-case",
-          "title": "Indonesia charges 4 teenagers in fatal bullying case",
-          "published": "2026-12-22T10:34:39+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Yamanashi to collect fees for off-season Mount Fuji helicopter rescues",
-      "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/yamanashi-fees-off-season-helicopter-rescues/",
-      "source": "Japan Times",
-      "published": "2026-12-22T09:29:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3378957/japan-charge-us62-5-minutes-mount-fuji-helicopter-rescues",
-          "title": "Japan to charge US$62 per 5 minutes for Mount Fuji helicopter rescues",
-          "published": "2026-12-22T06:21:19+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Emmanuel Macron visits French troops in Lebanon",
       "url": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
       "source": "France24",
@@ -875,17 +755,17 @@
       "consensus": 2.0
     },
     {
-      "title": "Kuwait intercepts missile attack as Iran’s Guards say targeted U.S. Patriot system",
-      "url": "https://www.thehindu.com/news/international/kuwait-intercepts-missile-attack-as-irans-guards-say-targeted-us-patriot-system/article71843746.ece",
-      "source": "The Hindu",
-      "published": "2026-12-22T03:25:24+00:00",
+      "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
+      "source": "El País",
+      "published": "2026-12-22T08:37:15+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
-          "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
-          "published": "2026-12-22T03:13:26+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+          "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+          "published": "2026-12-21T22:07:30+00:00"
         }
       ],
       "consensus": 2.0
@@ -923,10 +803,82 @@
       "consensus": 2.0
     },
     {
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "title": "Trump eyes historic Red Cross headquarters for White House expansion",
+      "url": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion",
+      "source": "Euronews",
+      "published": "2026-12-22T18:28:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Senior diplomat Arindam Bagchi named next High Commissioner to Sri Lanka",
+      "url": "https://www.thehindu.com/news/national/former-mea-spokesperson-permanent-representative-of-india-in-un-arindam-bagchi-named-next-high-commissioner-to-sri-lanka/article71846584.ece",
+      "source": "The Hindu",
+      "published": "2026-12-22T18:26:37+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump’s antitrust cop lands at Jones Day",
+      "url": "https://www.semafor.com/article/12/22/2026/trumps-antitrust-cop-lands-at-jones-day",
+      "source": "Semafor",
+      "published": "2026-12-22T18:21:23+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Upwards of 4 Million Americans just got auto-enrolled for the draft. Here’s what you need to know",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/military-draft-america-military-employment-b3107206.html",
+      "source": "The Independent",
+      "published": "2026-12-22T18:20:01+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "NDIS provider slammed over failure to pay workers properly",
+      "url": "https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270",
+      "source": "ABC Australia",
+      "published": "2026-12-22T18:14:28+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "One person dead after car crashes into Rotorua house",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3315140/one-person-dead-after-car-crashes-into-rotorua-house",
+      "source": "RNZ",
+      "published": "2026-12-22T18:08:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-22T17:58:06+00:00",
+      "published": "2026-12-22T18:05:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "What can councillors do about Wayne Brown at Auckland Council's extraordinary meeting?",
+      "url": "https://www.rnz.co.nz/news/regions_auckland/3315086/what-can-councillors-do-about-wayne-brown-at-auckland-council-s-extraordinary-meeting",
+      "source": "RNZ",
+      "published": "2026-12-22T18:03:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump-supporter OnlyFans star pitches Lauren Boebert to join the adult content site",
+      "url": "https://www.independent.co.uk/life-style/lauren-boebert-trump-only-fans-farrah-abraham-b3107154.html",
+      "source": "The Independent",
+      "published": "2026-12-22T18:02:49+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -935,7 +887,7 @@
       "title": "Trump breaks silence after firestorm over $25M Red Cross sale to himself: ‘Been a fan’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-presidential-library-sale-b3107235.html",
       "source": "The Independent",
-      "published": "2026-12-22T17:54:19+00:00",
+      "published": "2026-12-22T18:00:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -944,25 +896,7 @@
       "title": "Growing number of homeowners are getting fed up with their HOA and launching lawsuits",
       "url": "https://www.independent.co.uk/news/world/americas/homeowners-hoa-lawsuits-complaints-b3107200.html",
       "source": "The Independent",
-      "published": "2026-12-22T17:53:26+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Nathan Fielder, the master of awkwardness behind ‘You Can See Everything’: ‘I love meeting weird people’",
-      "url": "https://english.elpais.com/people/2026-12-22/nathan-fielder-the-master-of-awkwardness-behind-you-can-see-everything-i-love-meeting-weird-people.html",
-      "source": "El País",
-      "published": "2026-12-22T17:45:25+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-headquarters-corrupt-b3107036.html",
-      "source": "The Independent",
-      "published": "2026-12-22T17:45:21+00:00",
+      "published": "2026-12-22T18:00:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -971,10 +905,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7290.75,
+      "price": 7304.28,
       "currency": "USD",
-      "change": -58.41,
-      "change_percent": -0.79,
+      "change": -44.88,
+      "change_percent": -0.61,
       "name": "S&P 500"
     },
     {
@@ -987,10 +921,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 24620.83,
+      "price": 24680.51,
       "currency": "USD",
-      "change": -396.45,
-      "change_percent": -1.58,
+      "change": -336.77,
+      "change_percent": -1.35,
       "name": "NASDAQ Composite"
     },
     {
@@ -1006,10 +940,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7290.75,
+        "price": 7304.28,
         "currency": "USD",
-        "change": -58.41,
-        "change_percent": -0.79,
+        "change": -44.88,
+        "change_percent": -0.61,
         "name": "S&P 500"
       },
       {
@@ -1022,18 +956,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49642.53,
+        "price": 49735.64,
         "currency": "USD",
-        "change": -157.3,
-        "change_percent": -0.32,
+        "change": -64.19,
+        "change_percent": -0.13,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24620.83,
+        "price": 24680.51,
         "currency": "USD",
-        "change": -396.45,
-        "change_percent": -1.58,
+        "change": -336.77,
+        "change_percent": -1.35,
         "name": "NASDAQ Composite"
       },
       {
@@ -1064,26 +998,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3604.4,
+        "price": 3606.5,
         "currency": "USD",
-        "change": -31.5,
-        "change_percent": -0.87,
+        "change": -29.4,
+        "change_percent": -0.81,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.27,
+        "price": 41.33,
         "currency": "USD",
-        "change": -1.04,
-        "change_percent": -2.46,
+        "change": -0.98,
+        "change_percent": -2.31,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 91.11,
+        "price": 91.16,
         "currency": "USD",
-        "change": 2.52,
-        "change_percent": 2.84,
+        "change": 2.57,
+        "change_percent": 2.9,
         "name": "Brent Crude"
       },
       {
@@ -1091,7 +1025,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.04,
+        "change_percent": -0.05,
         "name": "EUR/USD"
       },
       {
@@ -1099,81 +1033,81 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.14,
+        "change_percent": 0.16,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.65,
+        "price": 161.68,
         "currency": "JPY",
-        "change": 0.0,
-        "change_percent": 0.0,
+        "change": 0.02,
+        "change_percent": 0.01,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45013.45,
+        "price": 45149.18,
         "currency": "USD",
-        "change": 29.74,
-        "change_percent": 0.07,
+        "change": 165.47,
+        "change_percent": 0.37,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 456.65,
+        "price": 458.14,
         "currency": "USD",
-        "change": -2.11,
-        "change_percent": -0.46,
+        "change": -0.62,
+        "change_percent": -0.14,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 341.21,
+        "price": 341.89,
         "currency": "USD",
-        "change": -0.8,
-        "change_percent": -0.23,
+        "change": -0.12,
+        "change_percent": -0.04,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 134.57,
+        "price": 135.05,
         "currency": "USD",
-        "change": -6.87,
-        "change_percent": -4.85,
+        "change": -6.39,
+        "change_percent": -4.52,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 287.87,
+        "price": 288.81,
         "currency": "USD",
-        "change": -2.3,
-        "change_percent": -0.79,
+        "change": -1.35,
+        "change_percent": -0.46,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 271.05,
+        "price": 271.6,
         "currency": "USD",
-        "change": 1.43,
-        "change_percent": 0.53,
+        "change": 1.98,
+        "change_percent": 0.73,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 389.32,
+        "price": 391.32,
         "currency": "USD",
-        "change": -2.22,
-        "change_percent": -0.57,
+        "change": -0.22,
+        "change_percent": -0.06,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 734.96,
+        "price": 733.25,
         "currency": "USD",
-        "change": 12.47,
-        "change_percent": 1.73,
+        "change": 10.76,
+        "change_percent": 1.49,
         "name": "Meta"
       }
     ]
@@ -1210,6 +1144,12 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "The books every philosophy buff should have",
+          "url": "https://theweek.com/culture-life/books/the-books-every-philosophy-buff-should-have",
+          "published": "2026-12-22T18:25:00+00:00",
+          "snippet": "The contemplation of existence, consciousness and humanism in four terrific pop philosophy reads"
+        },
+        {
           "title": "Critics’ choice: The year’s best TV",
           "url": "https://theweek.com/culture-life/tv-radio/critics-choice-the-years-best-tv",
           "published": "2026-12-22T16:20:38+00:00",
@@ -1220,12 +1160,6 @@
           "url": "https://theweek.com/culture-life/books/critics-choice-the-years-best-nonfiction",
           "published": "2026-12-22T16:11:18+00:00",
           "snippet": "Lena Dunham's latest memoir, a deep dive into Toni Morrison, and more"
-        },
-        {
-          "title": "Critics’ choice: The year’s best novels",
-          "url": "https://theweek.com/culture-life/books/critics-choice-the-years-best-novels-2026",
-          "published": "2026-12-22T15:53:52+00:00",
-          "snippet": "Fiction by Marlon James, Colson Whitehead and more"
         }
       ]
     },
@@ -1288,20 +1222,20 @@
         {
           "title": "Chip stocks fall on US export curbs",
           "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-          "published": "2026-12-22T17:11:00+00:00",
+          "published": "2026-12-22T18:25:03+00:00",
           "snippet": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing"
         },
         {
-          "title": "Fed to deliver more tightening in first half of 2027",
-          "url": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
-          "published": "2026-12-22T16:30:01+00:00",
-          "snippet": "Read the Monetary Policy Radar team’s December scenario for the Federal Reserve"
+          "title": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
+          "url": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
+          "published": "2026-12-22T18:17:54+00:00",
+          "snippet": "Incoming congressional representatives pledge to fight ‘self-dealing’ sale to the president’s library"
         },
         {
-          "title": "Euro set for biggest yearly drop in more than a decade",
-          "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
-          "published": "2026-12-22T16:20:50+00:00",
-          "snippet": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency"
+          "title": "The good, the bad and the ugly in 2026",
+          "url": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
+          "published": "2026-12-22T18:04:47+00:00",
+          "snippet": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise"
         }
       ]
     },
@@ -1311,22 +1245,22 @@
       "column": "global",
       "entries": [
         {
+          "title": "The Limits of Free Speech for Some Veterans",
+          "url": "https://www.theatlantic.com/national-security/2026/12/veterans-free-speech-hegseth/689901/?utm_source=feed",
+          "published": "2026-12-22T18:08:40+00:00",
+          "snippet": "Pete Hegseth’s retaliation against Mark Kelly is a reminder that retirees have been left in a legal gray zone."
+        },
+        {
+          "title": "The Booing of J. D. Vance Wasn’t Funny",
+          "url": "https://www.theatlantic.com/ideas/2026/12/jd-vance-mcentee-2028-republican/689923/?utm_source=feed",
+          "published": "2026-12-22T17:53:53+00:00",
+          "snippet": "A racist and anti-Semitic faction inside the GOP was announcing that it wants to play a major role in the 2028 presidential campaign."
+        },
+        {
           "title": "Germany’s Feckless Response to the Far Right",
           "url": "https://www.theatlantic.com/international/2026/12/germany-afd-far-right/689922/?utm_source=feed",
           "published": "2026-12-22T17:29:00+00:00",
           "snippet": "The mainstream parties have only compounded the AfD’s successes."
-        },
-        {
-          "title": "A Cometary Globule",
-          "url": "https://www.theatlantic.com/photography/2026/12/day-22-2026-space-telescope-advent-calendar-cometary-globule/689745/?utm_source=feed",
-          "published": "2026-12-22T16:23:42+00:00",
-          "snippet": "Day 22 of the 2026 Space Telescope Advent Calendar"
-        },
-        {
-          "title": "Will America Lead the Free World Again?",
-          "url": "https://www.theatlantic.com/podcasts/2026/12/will-america-lead-the-free-world-again/689866/?utm_source=feed",
-          "published": "2026-12-22T16:00:00+00:00",
-          "snippet": "President Trump has undermined America’s democratic alliances. Can they be restored?"
         }
       ]
     },
@@ -1409,30 +1343,52 @@
   "web": {
     "tech": [
       {
+        "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+        "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+        "score": 7,
+        "source": "Hacker News",
+        "published": "2026-12-22T18:13:00+00:00"
+      },
+      {
+        "title": "The Rising Cost of Securing hyper",
+        "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+        "comments_url": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
+        "score": 6,
+        "source": "Lobste.rs",
+        "published": "2026-12-22T18:05:54.924000+00:00"
+      },
+      {
+        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+        "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+        "score": 72,
+        "source": "Hacker News",
+        "published": "2026-12-22T17:56:45+00:00"
+      },
+      {
         "title": "Claude Opus 5.6 requires data retention by default",
         "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-        "score": 192,
+        "score": 306,
         "source": "Hacker News",
         "published": "2026-12-22T17:21:32+00:00"
       },
       {
         "title": "W3C Security incident of 19–20 December 2026",
         "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
-        "score": 35,
+        "score": 42,
         "source": "Hacker News",
         "published": "2026-12-22T16:23:26+00:00"
       },
       {
         "title": "Mistral Discovery: Frontier AI in the hands of scientists",
         "url": "https://mistral.ai/news/mistral-discovery/",
-        "score": 486,
+        "score": 587,
         "source": "Hacker News",
         "published": "2026-12-22T15:58:09+00:00"
       },
       {
         "title": "Show HN: Native macOS Immich App",
         "url": "https://semblense.ricobeck.de",
-        "score": 34,
+        "score": 45,
         "source": "Hacker News",
         "published": "2026-12-22T15:53:08+00:00"
       },
@@ -1440,35 +1396,35 @@
         "title": "Dirigo: A fast and small Clojure HTTP request router engine",
         "url": "https://www.alexvear.com/blog/dirigo/",
         "comments_url": "https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request",
-        "score": 9,
+        "score": 10,
         "source": "Lobste.rs",
         "published": "2026-12-22T14:33:20.108000+00:00"
       },
       {
-        "title": "Endometriosis: A Cancer-Like Phenomenon",
+        "title": "Endometriosis: A cancer-like phenomenon",
         "url": "https://www.intechopen.com/chapters/1241764",
-        "score": 321,
+        "score": 353,
         "source": "Hacker News",
         "published": "2026-12-22T14:08:25+00:00"
       },
       {
         "title": "Linux on Apple Silicon M1-M6",
         "url": "https://aurorasilicon.org/",
-        "score": 484,
+        "score": 515,
         "source": "Hacker News",
         "published": "2026-12-22T13:38:26+00:00"
       },
       {
         "title": "OpenWrt 25.12.7 fixes critical vulnerability",
         "url": "https://lwn.net/Articles/1115634/",
-        "score": 95,
+        "score": 108,
         "source": "Hacker News",
         "published": "2026-12-22T13:37:05+00:00"
       },
       {
         "title": "Bosch launches official heat pump APIs for local and remote access",
         "url": "https://developer.bosch-homecomfortgroup.com/",
-        "score": 323,
+        "score": 342,
         "source": "Hacker News",
         "published": "2026-12-22T11:36:06+00:00"
       },
@@ -1491,32 +1447,9 @@
       {
         "title": "Ask HN: Where did you move to from Claude Code",
         "url": "https://news.ycombinator.com/item?id=51002896",
-        "score": 944,
+        "score": 984,
         "source": "Hacker News",
         "published": "2026-12-22T07:21:28+00:00"
-      },
-      {
-        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 1462,
-        "source": "Hacker News",
-        "published": "2026-12-22T06:05:14+00:00"
-      },
-      {
-        "title": "The Joy of Missing Out",
-        "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
-        "comments_url": "https://lobste.rs/s/givqzm/joy_missing_out",
-        "score": 29,
-        "source": "Lobste.rs",
-        "published": "2026-12-22T05:42:17.005000+00:00"
-      },
-      {
-        "title": "Curl 2026 unwrapped with graphs",
-        "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
-        "comments_url": "https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs",
-        "score": 28,
-        "source": "Lobste.rs",
-        "published": "2026-12-22T04:35:02.730000+00:00"
       }
     ],
     "reddit": [

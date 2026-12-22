@@ -1,187 +1,159 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-22T07:01:54.268649+00:00",
+  "last_updated": "2026-12-22T07:31:00.483327+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 88
+      "ms": 223
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 76
+      "ms": 177
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 114
+      "ms": 212
     },
     "BBC News": {
       "ok": true,
       "count": 37,
       "error": null,
-      "ms": 146
+      "ms": 130
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 203
+      "ms": 301
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 170
+      "ms": 223
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 412
+      "ms": 2630
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 196
+      "ms": 298
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 45
+      "ms": 81
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 83
+      "ms": 437
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 507
+      "ms": 420
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 26006
+      "ms": 341
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 127
+      "ms": 136
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 115
+      "ms": 182
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 137
+      "ms": 430
     },
     "RNZ": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 87
+      "ms": 265
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 433
+      "ms": 664
     },
     "Semafor": {
       "ok": true,
       "count": 199,
       "error": null,
-      "ms": 2562
+      "ms": 423
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 529
+      "ms": 1162
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 130
+      "ms": 342
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3100
+      "ms": 3269
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 133
+      "ms": 151
     },
     "The Independent": {
       "ok": true,
       "count": 64,
       "error": null,
-      "ms": 177
+      "ms": 212
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 136
+      "ms": 172
     }
   },
   "breaking": [
-    {
-      "title": "UN Security Council backs interim secretary-general",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-      "source": "NPR World",
-      "published": "2026-12-22T04:12:42+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/a-divided-security-council-leaves-the-un-turning-to-an-interim-leader/article71837780.ece",
-          "title": "A divided Security Council leaves the UN turning to an interim leader",
-          "published": "2026-12-22T02:16:43+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
-          "title": "Security Council picks top official Pollard as interim UN chief",
-          "published": "2026-12-21T22:46:40+00:00"
-        },
-        {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "UN Security Council fails again to pick interim leader, tries again Monday",
-          "published": "2026-12-21T03:03:00+00:00"
-        }
-      ],
-      "consensus": 5.5
-    },
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-22T06:54:51+00:00",
-      "score": 3,
+      "score": 4,
       "other_sources": [
         {
           "source": "Japan Times",
@@ -190,26 +162,38 @@
           "published": "2026-12-22T01:13:00+00:00"
         },
         {
+          "source": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
+          "published": "2026-12-21T03:09:00+00:00"
+        },
+        {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
           "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
           "published": "2026-12-20T17:05:31+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 5.0
     },
     {
-      "title": "China calls new US chip export restrictions ‘egregious’",
-      "url": "https://www.straitstimes.com/asia/east-asia/china-calls-new-us-chip-export-restrictions-egregious",
-      "source": "Straits Times",
-      "published": "2026-12-22T06:52:00+00:00",
-      "score": 3,
+      "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+      "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+      "source": "The Hindu",
+      "published": "2026-12-22T07:15:53+00:00",
+      "score": 4,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
-          "title": "China calls new U.S. chip export restrictions ‘egregious’",
-          "published": "2026-12-22T06:46:28+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-calls-new-us-chip-export-restrictions-egregious",
+          "title": "China calls new US chip export restrictions ‘egregious’",
+          "published": "2026-12-22T06:52:00+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+          "title": "US lawmakers unanimously pass bill tightening AI chip exports to China",
+          "published": "2026-12-22T00:22:19+00:00"
         },
         {
           "source": "CNA",
@@ -218,7 +202,7 @@
           "published": "2026-12-21T22:32:00+00:00"
         }
       ],
-      "consensus": 3.0
+      "consensus": 4.5
     },
     {
       "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
@@ -269,25 +253,62 @@
       "consensus": 2.5
     },
     {
-      "title": "Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed",
-      "url": "https://www.scmp.com/economy/china-economy/article/3378950/shanghai-cracks-down-unlicensed-rideshares-sector-swells-buffer-underemployed",
+      "title": "Furore in Japan over Spanish athlete; AI-supercharged cyberattacks: 7 Asia highlights",
+      "url": "https://www.scmp.com/news/asia/article/3378970/furore-japan-over-spanish-athlete-ai-supercharged-cyberattacks-7-asia-highlights",
       "source": "SCMP",
-      "published": "2026-12-22T07:00:08+00:00",
+      "published": "2026-12-22T07:30:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Petros the pelican keeps Mykonos tradition alive amid tourist crowds",
-      "url": "https://www.euronews.com/video/2026/12/22/petros-the-pelican-keeps-mykonos-tradition-alive-amid-tourist-crowds",
-      "source": "Euronews",
-      "published": "2026-12-22T06:46:26+00:00",
+      "title": "Man charged with murder over Melbourne shopping strip stabbing",
+      "url": "https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760",
+      "source": "ABC Australia",
+      "published": "2026-12-22T07:26:30+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Abuse victims urge Pope to reconsider appointing Paris archbishop as cardinal",
+      "url": "https://www.rfi.fr/en/france/20261222-sexual-abuse-victims-urge-pope-to-reconsider-appointing-paris-archbishop-as-cardinal",
+      "source": "RFI English",
+      "published": "2026-12-22T07:20:04+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
+    {
+      "title": "UN Security Council backs interim secretary-general",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+      "source": "NPR World",
+      "published": "2026-12-22T04:12:42+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/a-divided-security-council-leaves-the-un-turning-to-an-interim-leader/article71837780.ece",
+          "title": "A divided Security Council leaves the UN turning to an interim leader",
+          "published": "2026-12-22T02:16:43+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+          "title": "Security Council picks top official Pollard as interim UN chief",
+          "published": "2026-12-21T22:46:40+00:00"
+        },
+        {
+          "source": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/21/un-security-council-fails-again-to-pick-interim-leader-tries-again-monday?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "title": "UN Security Council fails again to pick interim leader, tries again Monday",
+          "published": "2026-12-21T03:03:00+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
     {
       "title": "Lebanon arrests former top officials over deadly 2020 Beirut port blast",
       "url": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
@@ -355,6 +376,22 @@
       "consensus": 2.5
     },
     {
+      "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+      "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T03:40:06+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378911/guilty-verdict-2022-hate-crime-killing-new-york-supermarket-may-lead-execution",
+          "title": "New York supermarket gunman convicted of hate crimes, could face execution",
+          "published": "2026-12-21T23:45:39+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
       "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
       "source": "MercoPress",
@@ -398,22 +435,6 @@
           "url": "https://www.straitstimes.com/asia/azerbaijani-journalist-dies-in-custody-justice-ministry-and-lawyer-say",
           "title": "Azerbaijani journalist dies in custody, justice ministry and lawyer say",
           "published": "2026-12-21T13:17:44+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "US lawmakers unanimously pass bill tightening AI chip exports to China",
-      "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-      "source": "France24",
-      "published": "2026-12-22T00:22:19+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-          "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-          "published": "2026-12-21T21:55:59+00:00"
         }
       ],
       "consensus": 2.5
@@ -532,22 +553,6 @@
           "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
           "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
           "published": "2026-12-21T12:00:25+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Congress set to impose new chip export controls",
-      "url": "https://www.semafor.com/article/12/21/2026/congress-set-to-impose-new-chip-export-controls",
-      "source": "Semafor",
-      "published": "2026-12-21T10:11:04+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
-          "published": "2026-12-21T03:09:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -793,6 +798,69 @@
       "consensus": 2.0
     },
     {
+      "title": "Making a difference: Saudi Princess Lamia on turning philanthropy into real-world impact",
+      "url": "https://www.euronews.com/2026/12/22/making-a-difference-saudi-princess-lamia-on-turning-philanthropy-into-real-world-impact",
+      "source": "Euronews",
+      "published": "2026-12-22T07:08:58+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "As the AfD enters power, some in eastern Germany organise to resist",
+      "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T07:05:48+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+      "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T07:02:18+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Hong Kong employers stay positive on 2027 hiring despite dip, survey shows",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378967/hong-kong-employers-stay-positive-2027-hiring-despite-dip-survey-shows",
+      "source": "SCMP",
+      "published": "2026-12-22T07:01:48+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed",
+      "url": "https://www.scmp.com/economy/china-economy/article/3378950/shanghai-cracks-down-unlicensed-rideshares-sector-swells-buffer-underemployed",
+      "source": "SCMP",
+      "published": "2026-12-22T07:00:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Who is Catherine Pollard, the UN’s interim chief?",
+      "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+      "source": "The Hindu",
+      "published": "2026-12-22T06:55:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Petros the pelican keeps Mykonos tradition alive amid tourist crowds",
+      "url": "https://www.euronews.com/video/2026/12/22/petros-the-pelican-keeps-mykonos-tradition-alive-amid-tourist-crowds",
+      "source": "Euronews",
+      "published": "2026-12-22T06:46:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Sunburnt Black Caps fans recount final-day Test drama at Adelaide Oval",
       "url": "https://www.rnz.co.nz/news/sport/3314412/sunburnt-black-caps-fans-recount-final-day-test-drama-at-adelaide-oval",
       "source": "RNZ",
@@ -815,69 +883,6 @@
       "url": "https://www.independent.co.uk/news/world/europe/crimea-kerch-bridge-damage-putin-russia-ukraine-war-b3106824.html",
       "source": "The Independent",
       "published": "2026-12-22T06:39:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "U.S. Judge orders release of woman arrested by ICE on the jet bridge at Seattle's airport",
-      "url": "https://www.thehindu.com/news/international/us-judge-orders-release-of-woman-arrested-by-ice-on-the-jet-bridge-at-seattles-airport/article71843985.ece",
-      "source": "The Hindu",
-      "published": "2026-12-22T06:36:30+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ukraine-Russia war latest: Zelensky claims Putin preparing new missile strikes ahead of Christmas ceasefire",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-ceasefire-b3106809.html",
-      "source": "The Independent",
-      "published": "2026-12-22T06:32:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Three capital cities peak near 40C but heat expected to ease by Christmas",
-      "url": "https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772",
-      "source": "ABC Australia",
-      "published": "2026-12-22T06:31:20+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "France puts financial sector on high alert over wave of cyberattacks",
-      "url": "https://www.rfi.fr/en/france/20261222-france-puts-financial-sector-on-high-alert-over-wave-of-cyberattacks",
-      "source": "RFI English",
-      "published": "2026-12-22T06:26:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
-      "url": "https://www.independent.co.uk/news/world/americas/manuel-rocha-cuba-fbi-citizenship-b3106780.html",
-      "source": "The Independent",
-      "published": "2026-12-22T06:26:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Japan to charge US$62 per 5 minutes for Mount Fuji helicopter rescues",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3378957/japan-charge-us62-5-minutes-mount-fuji-helicopter-rescues",
-      "source": "SCMP",
-      "published": "2026-12-22T06:21:19+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Young adventurer finds 'hugely significant' Māori kumete in Central Otago cave",
-      "url": "https://www.rnz.co.nz/news/te-manu-korihi/3314413/young-adventurer-finds-hugely-significant-maori-kumete-in-central-otago-cave",
-      "source": "RNZ",
-      "published": "2026-12-22T06:19:45+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -979,26 +984,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3609.4,
+        "price": 3617.5,
         "currency": "USD",
-        "change": -26.5,
-        "change_percent": -0.73,
+        "change": -18.4,
+        "change_percent": -0.51,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.6,
+        "price": 41.68,
         "currency": "USD",
-        "change": -0.71,
-        "change_percent": -1.67,
+        "change": -0.63,
+        "change_percent": -1.48,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.35,
+        "price": 88.42,
         "currency": "USD",
-        "change": -0.24,
-        "change_percent": -0.27,
+        "change": -0.17,
+        "change_percent": -0.19,
         "name": "Brent Crude"
       },
       {
@@ -1006,7 +1011,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.23,
+        "change_percent": -0.2,
         "name": "EUR/USD"
       },
       {
@@ -1019,18 +1024,18 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 161.54,
+        "price": 161.58,
         "currency": "JPY",
-        "change": -0.11,
-        "change_percent": -0.07,
+        "change": -0.07,
+        "change_percent": -0.04,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 44736.4,
+        "price": 44856.95,
         "currency": "USD",
-        "change": -247.31,
-        "change_percent": -0.55,
+        "change": -126.76,
+        "change_percent": -0.28,
         "name": "Bitcoin"
       }
     ],
@@ -1326,107 +1331,107 @@
       {
         "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
         "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 115,
+        "score": 221,
         "source": "Hacker News",
         "published": "2026-12-22T06:05:14+00:00"
       },
       {
-        "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-        "url": "https://jason.today/radiance-sweeping-post",
-        "score": 19,
-        "source": "Hacker News",
-        "published": "2026-12-22T04:53:09+00:00"
-      },
-      {
         "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
         "url": "https://github.com/day50-dev/unrefuse",
-        "score": 41,
+        "score": 46,
         "source": "Hacker News",
         "published": "2026-12-22T03:39:25+00:00"
       },
       {
         "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
         "url": "https://news.ycombinator.com/item?id=51000903",
-        "score": 252,
+        "score": 290,
         "source": "Hacker News",
         "published": "2026-12-22T02:25:42+00:00"
       },
       {
         "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
         "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-        "score": 435,
+        "score": 481,
         "source": "Hacker News",
         "published": "2026-12-22T02:18:16+00:00"
       },
       {
         "title": "Kimi K3.2 Flash",
         "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-        "score": 437,
+        "score": 479,
         "source": "Hacker News",
         "published": "2026-12-22T02:10:43+00:00"
       },
       {
         "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
         "url": "https://mesmer.tools/free-tools/tts-generator",
-        "score": 123,
+        "score": 129,
         "source": "Hacker News",
         "published": "2026-12-22T00:48:53+00:00"
       },
       {
         "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
         "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "score": 322,
+        "score": 345,
         "source": "Hacker News",
         "published": "2026-12-22T00:09:39+00:00"
       },
       {
         "title": "Apple Container (2025)",
         "url": "https://github.com/apple/container",
-        "score": 190,
+        "score": 197,
         "source": "Hacker News",
         "published": "2026-12-21T23:42:42+00:00"
       },
       {
         "title": "\"I can't give you that tokenizer\"",
         "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-        "score": 1682,
+        "score": 1745,
         "source": "Hacker News",
         "published": "2026-12-21T23:34:20+00:00"
       },
       {
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
-        "score": 640,
+        "score": 657,
         "source": "Hacker News",
         "published": "2026-12-21T19:52:37+00:00"
       },
       {
         "title": "Opus 5.6 and Sonnet 5.6",
         "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "score": 1128,
+        "score": 1142,
         "source": "Hacker News",
         "published": "2026-12-21T19:36:02+00:00"
       },
       {
         "title": "Google Antigravity on Android and iOS",
         "url": "https://antigravity.google/blog/antigravity-mobile/",
-        "score": 456,
+        "score": 460,
         "source": "Hacker News",
         "published": "2026-12-21T17:48:14+00:00"
       },
       {
         "title": "Pi Roam",
         "url": "https://pi.dev/roam",
-        "score": 778,
+        "score": 785,
         "source": "Hacker News",
         "published": "2026-12-21T17:05:56+00:00"
       },
       {
         "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
         "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-        "score": 89,
+        "score": 96,
         "source": "Hacker News",
         "published": "2026-12-21T08:55:01+00:00"
+      },
+      {
+        "title": "I recorded 28 seconds in 138,583 bytes",
+        "url": "https://watchdog.io/blog/replay",
+        "score": 7,
+        "source": "Hacker News",
+        "published": "2026-12-19T18:09:17+00:00"
       }
     ],
     "reddit": [

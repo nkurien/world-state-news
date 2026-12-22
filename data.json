@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-22T10:01:08.638772+00:00",
+  "last_updated": "2026-12-22T10:30:58.164865+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 178
+      "ms": 346
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 132
+      "ms": 259
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 114
+      "ms": 125
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 41
+      "ms": 116
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 208
+      "ms": 245
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 112
+      "ms": 243
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 297
+      "ms": 594
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 264
+      "ms": 346
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3084
+      "ok": true,
+      "count": 41,
+      "error": null,
+      "ms": 171
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 147
+      "ms": 180
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 386
+      "ms": 887
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 1868
+      "ms": 294
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 44
+      "ms": 233
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 106
+      "ms": 229
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 122
+      "ms": 220
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 40,
       "error": null,
-      "ms": 169
+      "ms": 252
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 562
+      "ms": 599
     },
     "Semafor": {
       "ok": true,
-      "count": 199,
+      "count": 204,
       "error": null,
-      "ms": 294
+      "ms": 454
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 658
+      "ms": 804
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 207
+      "ms": 330
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3127
+      "ms": 3345
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 153
+      "ms": 210
     },
     "The Independent": {
       "ok": true,
-      "count": 61,
+      "count": 62,
       "error": null,
-      "ms": 67
+      "ms": 476
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 105
+      "ms": 172
     }
   },
   "breaking": [
@@ -153,13 +153,19 @@
       "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
       "source": "France24",
       "published": "2026-12-22T09:29:05+00:00",
-      "score": 4,
+      "score": 5,
       "other_sources": [
         {
           "source": "NPR World",
           "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
           "title": "UN Security Council backs interim secretary-general",
           "published": "2026-12-22T04:12:42+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+          "title": "UN Security Council recommends Catherine Pollard as interim chief",
+          "published": "2026-12-22T03:03:14+00:00"
         },
         {
           "source": "The Hindu",
@@ -174,7 +180,7 @@
           "published": "2026-12-21T03:03:00+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 7.0
     },
     {
       "title": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
@@ -227,6 +233,28 @@
       "consensus": 4.0
     },
     {
+      "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
+      "source": "El País",
+      "published": "2026-12-22T08:37:15+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls",
+          "title": "UN Security Council recommends caretaker leader as Guterres succession stalls",
+          "published": "2026-12-22T03:52:38+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+          "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
+          "published": "2026-12-21T22:07:30+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Singapore jails man who punched passenger for reclining seat on flight",
       "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -243,17 +271,17 @@
       "consensus": 2.5
     },
     {
-      "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
-      "source": "El País",
-      "published": "2026-12-22T08:37:15+00:00",
+      "title": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
+      "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
+      "source": "Euronews",
+      "published": "2026-12-22T08:28:36+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls",
-          "title": "UN Security Council recommends caretaker leader as Guterres succession stalls",
-          "published": "2026-12-22T03:52:38+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-vows-to-bolster-nuclear-forces",
+          "title": "North Korean leader Kim Jong Un vows to bolster nuclear forces at year-end party meeting",
+          "published": "2026-12-21T22:40:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -289,30 +317,14 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Polar bears killed in Iceland after coming ashore in rare sighting",
-      "url": "https://www.independent.co.uk/news/world/europe/iceland-polar-bears-killed-shot-police-b3106851.html",
-      "source": "The Independent",
-      "published": "2026-12-22T08:09:11+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-          "title": "Two polar bears killed in Iceland after rare sighting in country",
-          "published": "2026-12-21T18:58:37+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
     {
-      "title": "Congress set to impose new chip export controls",
-      "url": "https://www.semafor.com/article/12/21/2026/congress-set-to-impose-new-chip-export-controls",
-      "source": "Semafor",
-      "published": "2026-12-21T10:11:04+00:00",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-22T06:54:51+00:00",
       "score": 3,
       "other_sources": [
         {
@@ -395,6 +407,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
+      "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+      "source": "Euronews",
+      "published": "2026-12-22T06:54:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+          "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+          "published": "2026-12-22T06:13:44+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-22T05:05:02+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+          "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
+          "published": "2026-12-21T05:31:37+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "New York mass shooter convicted of hate crimes, may face death penalty",
       "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
       "source": "Al Jazeera",
@@ -422,22 +466,6 @@
           "url": "https://www.independent.co.uk/news/world/europe/poland-border-security-russia-kaliningrad-b3106401.html",
           "title": "‘There’s a visible threat’: How Poland is racing to secure its border with Russian exclave",
           "published": "2026-12-21T14:26:15+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-      "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T02:00:14+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/azerbaijani-journalist-dies-in-custody-justice-ministry-and-lawyer-say",
-          "title": "Azerbaijani journalist dies in custody, justice ministry and lawyer say",
-          "published": "2026-12-21T13:17:44+00:00"
         }
       ],
       "consensus": 2.5
@@ -555,6 +583,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Jordan executes nine people convicted in church attack",
+      "url": "https://www.thehindu.com/news/international/jordan-executes-nine-people-convicted-in-church-attack/article71837992.ece",
+      "source": "The Hindu",
+      "published": "2026-12-20T13:16:28+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
+          "title": "Jordan executes nine people convicted of terrorism offences",
+          "published": "2026-12-20T11:48:45+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "What will happen to Epstein files after Congress overrides Trump veto?",
       "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
@@ -569,6 +613,38 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Emmanuel Macron visits French troops in Lebanon",
+      "url": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
+      "source": "France24",
+      "published": "2026-12-22T09:25:38+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops",
+          "title": "Macron calls for 'new multinational mission' in southern Lebanon as he visits French troops",
+          "published": "2026-12-21T20:55:49+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Polar bears killed in Iceland after coming ashore in rare sighting",
+      "url": "https://www.independent.co.uk/news/world/europe/iceland-polar-bears-killed-shot-police-b3106851.html",
+      "source": "The Independent",
+      "published": "2026-12-22T08:09:11+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+          "title": "Two polar bears killed in Iceland after rare sighting in country",
+          "published": "2026-12-21T18:58:37+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Allowances for imperial family to rise for first time in 30 years",
@@ -651,22 +727,6 @@
       "consensus": 2.0
     },
     {
-      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
-      "source": "The Hindu",
-      "published": "2026-12-22T01:54:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-vows-to-bolster-nuclear-forces",
-          "title": "North Korean leader Kim Jong Un vows to bolster nuclear forces at year-end party meeting",
-          "published": "2026-12-21T22:40:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Serbia's former PM Vucevic arrested in corruption investigation",
       "url": "https://www.thehindu.com/news/international/serbias-former-pm-vucevic-arrested-in-corruption-investigation/article71840961.ece",
       "source": "The Hindu",
@@ -699,145 +759,118 @@
       "consensus": 2.0
     },
     {
+      "title": "China teacher fired for slapping student during fight over in-class gaming, sparking debate",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379010/china-teacher-fired-slapping-student-during-fight-over-class-gaming-sparking-debate",
+      "source": "SCMP",
+      "published": "2026-12-22T10:20:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ernst’s final mission: Replace Hegseth with Sullivan",
+      "url": "https://www.semafor.com/article/12/21/2026/ernsts-final-mission-replace-hegseth-with-sullivan",
+      "source": "Semafor",
+      "published": "2026-12-22T10:15:46+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Eisenkot heads to high-stakes Trump meeting",
+      "url": "https://www.semafor.com/article/12/22/2026/eisenkot-heads-to-high-stakes-trump-meeting",
+      "source": "Semafor",
+      "published": "2026-12-22T10:15:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "More new White House hires expected as Miller settles in",
+      "url": "https://www.semafor.com/article/12/22/2026/more-new-white-house-hires-expected-as-miller-settles-in",
+      "source": "Semafor",
+      "published": "2026-12-22T10:14:28+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Perriello to lead progressive ‘shared AI prosperity’ group",
+      "url": "https://www.semafor.com/article/12/22/2026/perriello-to-lead-progressive-shared-ai-prosperity-group",
+      "source": "Semafor",
+      "published": "2026-12-22T10:14:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Miller gives MAHA a lifeline",
+      "url": "https://www.semafor.com/article/12/22/2026/miller-gives-maha-a-lifeline",
+      "source": "Semafor",
+      "published": "2026-12-22T10:13:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Israeli forces kill seven Palestinians in Gaza as Eisenkot prepares to meet Trump",
+      "url": "https://www.independent.co.uk/news/world/middle-east/israel-gaza-peace-eisenkot-trump-b3106885.html",
+      "source": "The Independent",
+      "published": "2026-12-22T10:13:25+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Vandal destroys €11 million of sculptures during 30 minute rampage in Roman villa",
+      "url": "https://www.independent.co.uk/news/world/europe/roman-sculptures-destroyed-villa-albani-b3106896.html",
+      "source": "The Independent",
+      "published": "2026-12-22T10:10:46+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
+      "url": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
+      "source": "Euronews",
+      "published": "2026-12-22T10:10:28+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine-Russia war latest: Zelensky claims Putin preparing new missile strikes ahead of Christmas ceasefire",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-ceasefire-b3106809.html",
+      "source": "The Independent",
+      "published": "2026-12-22T10:08:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "JD Vance’s 2028 Republican presidential odds take a hit after Turning Point meltdown",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-republican-nominee-2028-odds-b3106291.html",
+      "source": "The Independent",
+      "published": "2026-12-22T10:02:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Adelaide United sacks men's head coach",
+      "url": "https://www.abc.net.au/news/2026-12-22/adelaide-united-terminates-contract-of-men-head-coach-andrioli/107530054",
+      "source": "ABC Australia",
+      "published": "2026-12-22T10:02:02+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Could better US-China ties also bring stability for Beijing and Tokyo?",
       "url": "https://www.scmp.com/news/china/diplomacy/article/3378971/could-better-us-china-ties-also-bring-stability-beijing-and-tokyo",
       "source": "SCMP",
       "published": "2026-12-22T10:00:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "New World’s HK$24.9 billion debt rescue wins key backing – but shareholders face a dilemma",
-      "url": "https://www.scmp.com/business/companies/article/3378963/new-worlds-hk249-billion-debt-rescue-wins-key-backing-shareholders-face-dilemma",
-      "source": "SCMP",
-      "published": "2026-12-22T10:00:15+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Putin Approves Gasfield Once Slated for China Exports",
-      "url": "https://www.themoscowtimes.com/2026/12/22/putin-approves-gasfield-once-slated-for-china-exports-a812592",
-      "source": "The Moscow Times",
-      "published": "2026-12-22T09:58:49+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
-      "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-22T09:50:36+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son",
-      "url": "https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son",
-      "source": "France24",
-      "published": "2026-12-22T09:45:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "FSB Claims to Foil Moscow Region Railway Bombing",
-      "url": "https://www.themoscowtimes.com/2026/12/22/fsb-claims-to-foil-moscow-region-railway-bombing-a812591",
-      "source": "The Moscow Times",
-      "published": "2026-12-22T09:41:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-      "url": "https://www.straitstimes.com/asia/south-asia/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents",
-      "source": "Straits Times",
-      "published": "2026-12-22T09:40:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Health ministry to revoke approval of vasculitis drug Tavneos",
-      "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/science-health/japan-health-ministry-revoke-drug-tavneos/",
-      "source": "Japan Times",
-      "published": "2026-12-22T09:37:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Europe turns to Ukraine to build a drone industry free of China and the US",
-      "url": "https://www.rfi.fr/en/international/20261222-europe-turns-to-ukraine-to-build-a-drone-industry-free-of-china-and-the-us",
-      "source": "RFI English",
-      "published": "2026-12-22T09:29:16+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T09:26:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ukraine Hits Bridge Between Annexed Crimea and Occupied Ukraine, Official Says",
-      "url": "https://www.themoscowtimes.com/2026/12/22/ukraine-hits-bridge-between-annexed-crimea-and-occupied-ukraine-official-says-a812590",
-      "source": "The Moscow Times",
-      "published": "2026-12-22T09:22:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Another Mexican migrant dies in ICE custody",
-      "url": "https://english.elpais.com/usa/2026-12-22/another-mexican-migrant-dies-in-ice-custody.html",
-      "source": "El País",
-      "published": "2026-12-22T09:16:12+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-22T09:13:47+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "‘No legal basis’: Red Cross blindsided by deal selling century-old DC HQ to Trump’s library for $25M",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/american-red-cross-trump-headquarters-b3106902.html",
-      "source": "The Independent",
-      "published": "2026-12-22T09:13:33+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Focus turns to three emails Koizumi received about death of GSDF officer",
-      "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/politics/koizumi-gsdf-death-email/",
-      "source": "Japan Times",
-      "published": "2026-12-22T09:12:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T09:07:35+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -854,10 +887,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 142.06,
+      "price": 141.92,
       "currency": "GBP",
-      "change": -0.1,
-      "change_percent": -0.07,
+      "change": -0.24,
+      "change_percent": -0.17,
       "name": "FTSE All-World ETF"
     },
     {
@@ -870,10 +903,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 10800.1,
+      "price": 10779.76,
       "currency": "GBP",
-      "change": 46.65,
-      "change_percent": 0.43,
+      "change": 26.31,
+      "change_percent": 0.24,
       "name": "FTSE 100"
     }
   ],
@@ -889,10 +922,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 10800.1,
+        "price": 10779.76,
         "currency": "GBP",
-        "change": 46.65,
-        "change_percent": 0.43,
+        "change": 26.31,
+        "change_percent": 0.24,
         "name": "FTSE 100"
       },
       {
@@ -921,44 +954,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 26031.13,
+        "price": 25978.61,
         "currency": "EUR",
-        "change": 244.16,
-        "change_percent": 0.95,
+        "change": 191.64,
+        "change_percent": 0.74,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8302.53,
+        "price": 8283.08,
         "currency": "EUR",
-        "change": 80.97,
-        "change_percent": 0.98,
+        "change": 61.52,
+        "change_percent": 0.75,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3604.4,
+        "price": 3599.1,
         "currency": "USD",
-        "change": -31.5,
-        "change_percent": -0.87,
+        "change": -36.8,
+        "change_percent": -1.01,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.35,
+        "price": 41.21,
         "currency": "USD",
-        "change": -0.95,
-        "change_percent": -2.25,
+        "change": -1.1,
+        "change_percent": -2.59,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 89.51,
+        "price": 89.69,
         "currency": "USD",
-        "change": 0.92,
-        "change_percent": 1.04,
+        "change": 1.1,
+        "change_percent": 1.24,
         "name": "Brent Crude"
       },
       {
@@ -966,7 +999,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.08,
+        "change_percent": -0.05,
         "name": "EUR/USD"
       },
       {
@@ -974,23 +1007,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.08,
+        "change_percent": 0.06,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.53,
+        "price": 161.5,
         "currency": "JPY",
-        "change": -0.13,
-        "change_percent": -0.08,
+        "change": -0.15,
+        "change_percent": -0.09,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 45323.9,
+        "price": 45405.54,
         "currency": "USD",
-        "change": 340.19,
-        "change_percent": 0.76,
+        "change": 421.83,
+        "change_percent": 0.94,
         "name": "Bitcoin"
       }
     ],
@@ -1163,20 +1196,20 @@
         {
           "title": "Anthropic expects self-improving AI to arrive by next summer",
           "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
-          "published": "2026-12-22T09:01:23+00:00",
+          "published": "2026-12-22T10:29:56+00:00",
           "snippet": "Company believes systems will be able to build and upgrade themselves without human input within the next six months"
         },
         {
-          "title": "China summons its chipmakers over threat from new US controls",
-          "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
-          "published": "2026-12-22T08:56:04+00:00",
-          "snippet": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation"
+          "title": "Italy’s left agrees platform to challenge Meloni",
+          "url": "https://www.ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1",
+          "published": "2026-12-22T10:21:27+00:00",
+          "snippet": "Agreement to present united front against PM in next year’s election marks breakthrough for fragmented opposition"
         },
         {
-          "title": "UK public sector borrowing falls by £1.1bn in November",
-          "url": "https://www.ft.com/content/aa4fef74-3f1b-4d76-b2ba-b9b99f574492?syn-25a6b1a6=1",
-          "published": "2026-12-22T08:20:46+00:00",
-          "snippet": "Drop largely reflects expected rise in student loan repayments"
+          "title": "UK looks to allies to help build sovereign AI models",
+          "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+          "published": "2026-12-22T10:06:49+00:00",
+          "snippet": "Capital required to create ‘BritGPT’ represents steep barrier that could be lowered by collaboration"
         }
       ]
     },
@@ -1286,63 +1319,63 @@
       {
         "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
         "url": "https://news.ycombinator.com/item?id=51004044",
-        "score": 38,
+        "score": 97,
         "source": "Hacker News",
         "published": "2026-12-22T09:36:14+00:00"
       },
       {
         "title": "ASML Statement on Match Act",
         "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-        "score": 89,
+        "score": 100,
         "source": "Hacker News",
         "published": "2026-12-22T07:36:41+00:00"
       },
       {
         "title": "I'm canceling my Anthropic Max subscription",
         "url": "https://news.ycombinator.com/item?id=51002983",
-        "score": 283,
+        "score": 341,
         "source": "Hacker News",
         "published": "2026-12-22T07:34:38+00:00"
       },
       {
         "title": "Ask HN: Where did you move to from Claude Code",
         "url": "https://news.ycombinator.com/item?id=51002896",
-        "score": 295,
+        "score": 352,
         "source": "Hacker News",
         "published": "2026-12-22T07:21:28+00:00"
       },
       {
         "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
         "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-        "score": 564,
+        "score": 631,
         "source": "Hacker News",
         "published": "2026-12-22T06:05:14+00:00"
       },
       {
         "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
         "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-        "score": 61,
+        "score": 68,
         "source": "Hacker News",
         "published": "2026-12-22T05:48:35+00:00"
       },
       {
         "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
         "url": "https://news.ycombinator.com/item?id=51000903",
-        "score": 431,
+        "score": 455,
         "source": "Hacker News",
         "published": "2026-12-22T02:25:42+00:00"
       },
       {
         "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
         "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-        "score": 662,
+        "score": 698,
         "source": "Hacker News",
         "published": "2026-12-22T02:18:16+00:00"
       },
       {
         "title": "Kimi K3.2 Flash",
         "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-        "score": 595,
+        "score": 618,
         "source": "Hacker News",
         "published": "2026-12-22T02:10:43+00:00"
       },
@@ -1350,21 +1383,21 @@
         "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
         "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
         "comments_url": "https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid",
-        "score": 38,
+        "score": 40,
         "source": "Lobste.rs",
         "published": "2026-12-22T00:26:47.807000+00:00"
       },
       {
         "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
         "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "score": 451,
+        "score": 465,
         "source": "Hacker News",
         "published": "2026-12-22T00:09:39+00:00"
       },
       {
         "title": "\"I can't give you that tokenizer\"",
         "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-        "score": 2050,
+        "score": 2110,
         "source": "Hacker News",
         "published": "2026-12-21T23:34:20+00:00"
       },
@@ -1372,21 +1405,21 @@
         "title": "The Death of Flash",
         "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
         "comments_url": "https://lobste.rs/s/e5wpnr/death_flash",
-        "score": 27,
+        "score": 29,
         "source": "Lobste.rs",
         "published": "2026-12-21T23:11:01.739000+00:00"
       },
       {
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
-        "score": 744,
+        "score": 756,
         "source": "Hacker News",
         "published": "2026-12-21T19:52:37+00:00"
       },
       {
         "title": "Opus 5.6 and Sonnet 5.6",
         "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "score": 1176,
+        "score": 1185,
         "source": "Hacker News",
         "published": "2026-12-21T19:36:02+00:00"
       }

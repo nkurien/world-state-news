@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-23T22:01:05.015697+00:00",
+  "last_updated": "2026-12-23T22:30:53.693035+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 219
+      "ms": 333
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 165
+      "ms": 151
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 176
+      "ms": 200
     },
     "BBC News": {
       "ok": true,
-      "count": 27,
+      "count": 28,
       "error": null,
-      "ms": 302
+      "ms": 162
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 198
+      "ms": 330
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 318
+      "ms": 248
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 3382
+      "ms": 3193
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 298
+      "ms": 249
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 97
+      "ms": 214
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 148
+      "ms": 172
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 404
+      "ms": 415
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 194
+      "ms": 220
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 135
+      "ms": 208
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3261
+      "ms": 3174
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 168
+      "ms": 162
     },
     "RNZ": {
       "ok": true,
-      "count": 46,
+      "count": 0,
       "error": null,
-      "ms": 233
+      "ms": 321
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 545
+      "ms": 580
     },
     "Semafor": {
       "ok": true,
-      "count": 253,
+      "count": 252,
       "error": null,
-      "ms": 425
+      "ms": 388
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 594
+      "ms": 549
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 340
+      "ms": 314
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3155
+      "ms": 3148
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 174
+      "ms": 157
     },
     "The Independent": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 168
+      "ms": 146
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 142
+      "ms": 149
     }
   },
   "breaking": [
@@ -183,7 +183,7 @@
       "consensus": 6.0
     },
     {
-      "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+      "title": "Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
       "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-23T20:42:49+00:00",
@@ -217,12 +217,18 @@
       "consensus": 6.0
     },
     {
-      "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
-      "source": "SCMP",
-      "published": "2026-12-23T21:47:01+00:00",
-      "score": 2,
+      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+      "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+      "source": "The Hindu",
+      "published": "2026-12-23T22:04:31+00:00",
+      "score": 3,
       "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+          "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+          "published": "2026-12-23T21:47:01+00:00"
+        },
         {
           "source": "Semafor",
           "url": "https://www.semafor.com/article/12/16/2026/us-and-china-set-to-extend-trade-truce-after-g20-meeting",
@@ -230,36 +236,20 @@
           "published": "2026-12-16T11:24:24+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 3.5
     },
     {
-      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-23T20:45:07+00:00",
+      "published": "2026-12-23T21:54:24+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/14/2026/ukraine-and-russia-agreed-a-us-brokered-christmas-ceasefire",
-          "title": "Ukraine and Russia agree to Christmas ceasefire",
-          "published": "2026-12-14T11:59:54+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
-      "url": "https://www.cbc.ca/news/entertainment/spain-boycotts-eurovision-israel-9.7473429?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-23T19:12:41+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/spain-boycotts-2027-eurovision-contest-over-israels-presence-6734111",
-          "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
-          "published": "2026-12-23T11:56:22+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+          "title": "Inside Trump's $25m deal to buy American Red Cross building",
+          "published": "2026-12-22T23:17:10+00:00"
         }
       ],
       "consensus": 2.5
@@ -281,19 +271,28 @@
       "consensus": 2.0
     },
     {
-      "title": "Texas man kicked down door to shoot dead his wife’s ex-husband, cops say",
-      "url": "https://www.independent.co.uk/news/world/americas/crime/shooting-texas-ex-wife-husband-b3107863.html",
-      "source": "The Independent",
-      "published": "2026-12-23T21:48:03+00:00",
+      "title": "Republican senator pushes trade carveout designed to sway Trump on chip controls",
+      "url": "https://www.semafor.com/article/12/23/2026/republican-senator-pushes-trade-carveout-designed-to-sway-trump-on-chip-controls",
+      "source": "Semafor",
+      "published": "2026-12-23T22:27:41+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Vietnamese airline to launch Australian domestic carrier in 2027",
-      "url": "https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178",
-      "source": "ABC Australia",
-      "published": "2026-12-23T21:39:30+00:00",
+      "title": "Hot US inflation reading bolsters case for Fed hike",
+      "url": "https://www.semafor.com/article/12/23/2026/hot-us-inflation-reading-bolsters-case-for-fed-hike",
+      "source": "Semafor",
+      "published": "2026-12-23T22:26:41+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
+      "url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
+      "source": "Euronews",
+      "published": "2026-12-23T22:23:27+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -397,50 +396,6 @@
       "consensus": 4.0
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-23T16:02:19+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/culture/20261223-cannes-pays-tribute-to-hollywood-legend-clint-eastwood-who-has-died-aged-96",
-          "title": "Cannes pays tribute to Hollywood legend Clint Eastwood, who has died aged 96",
-          "published": "2026-12-23T10:05:50+00:00"
-        },
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/life/people/celebrity/clint-eastwood-has-died-aged-96",
-          "title": "Clint Eastwood has died, aged 96",
-          "published": "2026-12-23T01:52:57+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Doctors convicted over football icon Maradona's death",
-      "url": "http://www.africanews.com/2026/12/23/doctors-convicted-over-football-icon-maradonas-death/",
-      "source": "Africanews",
-      "published": "2026-12-23T14:50:31+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/diego-maradona-argentina-court-medical-team-guilty-6732716",
-          "title": "Maradona medical team convicted over football icon's death",
-          "published": "2026-12-22T19:46:52+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
-          "title": "Maradona doctors convicted of criminal responsibility for his death",
-          "published": "2026-12-22T17:13:37+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
       "url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
       "source": "The Hindu",
@@ -461,6 +416,38 @@
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T20:45:07+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/14/2026/ukraine-and-russia-agreed-a-us-brokered-christmas-ceasefire",
+          "title": "Ukraine and Russia agree to Christmas ceasefire",
+          "published": "2026-12-14T11:59:54+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+      "url": "https://www.cbc.ca/news/entertainment/spain-boycotts-eurovision-israel-9.7473429?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-23T19:12:41+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/spain-boycotts-2027-eurovision-contest-over-israels-presence-6734111",
+          "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+          "published": "2026-12-23T11:56:22+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "At least two killed in explosion at chemical plant in northern China according to state media",
@@ -533,6 +520,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Doctors convicted over football icon Maradona's death",
+      "url": "http://www.africanews.com/2026/12/23/doctors-convicted-over-football-icon-maradonas-death/",
+      "source": "Africanews",
+      "published": "2026-12-23T14:50:31+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
+          "title": "Maradona doctors convicted of criminal responsibility for his death",
+          "published": "2026-12-22T17:13:37+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Exceptional El Niño expected to peak in January 2027, UN agency says",
       "url": "http://www.africanews.com/2026/12/23/exceptional-el-nino-expected-to-peak-in-january-2027-un-agency-says/",
       "source": "Africanews",
@@ -592,6 +595,22 @@
           "url": "https://www.straitstimes.com/asia/south-asia/nepal-receives-bodies-of-four-peacekeepers-killed-in-israeli-strike",
           "title": "Nepal receives bodies of four peacekeepers killed in Israeli strike",
           "published": "2026-12-23T07:26:13+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
+      "url": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says",
+      "source": "Euronews",
+      "published": "2026-12-23T08:12:36+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-threatens-to-target-japan-over-military-build-up-kcna",
+          "title": "North Korea threatens to target Japan over military build-up: KCNA",
+          "published": "2026-12-22T23:15:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -725,6 +744,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-23T16:02:19+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/culture/20261223-cannes-pays-tribute-to-hollywood-legend-clint-eastwood-who-has-died-aged-96",
+          "title": "Cannes pays tribute to Hollywood legend Clint Eastwood, who has died aged 96",
+          "published": "2026-12-23T10:05:50+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
       "url": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports",
       "source": "SCMP",
@@ -837,6 +872,33 @@
       "consensus": 2.0
     },
     {
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-23T22:16:20+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Sensors monitoring air after Iowa lead explosion might have missed plume, scientists warn",
+      "url": "https://www.independent.co.uk/news/world/americas/iowa-lead-detonation-safety-b3107860.html",
+      "source": "The Independent",
+      "published": "2026-12-23T22:12:16+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Australia's new lobster rival in China is growing fast",
+      "url": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
+      "source": "ABC Australia",
+      "published": "2026-12-23T22:00:44+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Chinese ultra-thin heat shield becomes new hot property in aerogel technology",
       "url": "https://www.scmp.com/news/china/science/article/3379147/chinese-ultra-thin-heat-shield-becomes-new-hot-property-aerogel-technology",
       "source": "SCMP",
@@ -846,91 +908,37 @@
       "consensus": 1.0
     },
     {
-      "title": "Afghan forces carry out strikes in Pakistan, ministry says",
-      "url": "https://www.straitstimes.com/asia/afghan-forces-carry-out-strikes-in-pakistan-ministry-says",
-      "source": "Straits Times",
-      "published": "2026-12-23T21:39:25+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Man jailed for running over elderly woman twice while drunk",
-      "url": "https://www.abc.net.au/news/2026-12-24/riverland-man-jailed-for-drunk-run-over-woman-twice/107526730",
-      "source": "ABC Australia",
-      "published": "2026-12-23T21:36:11+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-      "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T21:34:45+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Beirut port blast: Are victims’ families closer to justice?",
-      "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T21:33:30+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Is Trump planning to invade Cuba? What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T21:33:27+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T21:32:01+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "The quiet economic win of electrifying Asia’s three-wheelers",
-      "url": "https://www.scmp.com/opinion/asia-opinion/article/3378869/quiet-economic-win-electrifying-asias-three-wheelers",
-      "source": "SCMP",
-      "published": "2026-12-23T21:30:07+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "IN PHOTOS | Biggest Supermoon of 2026",
-      "url": "https://www.cbc.ca/news/science/photos/in-photos-biggest-supermoon-of-2026-9.7473608?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-23T21:25:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "US and China agree on 6-month extension of Busan trade pact",
-      "url": "https://www.channelnewsasia.com/world/us-and-china-agree-6-month-extension-busan-trade-pact-6734941",
+      "title": "Commentary: Why did the life and death of Punch the baby monkey move so many of us?",
+      "url": "https://www.channelnewsasia.com/commentary/punch-japan-baby-monkey-dies-lesson-empathy-6724831",
       "source": "CNA",
-      "published": "2026-12-23T21:23:49+00:00",
+      "published": "2026-12-23T22:00:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Democrats want watchdog to check Trump’s job and census data to see if it’s legit",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/democrats-watchdog-check-trump-job-census-data-b3107853.html",
+      "title": "Commentary: India, Canada's rapid thaw shows how middle powers are hedging against the US",
+      "url": "https://www.channelnewsasia.com/commentary/india-canada-trade-deal-tariffs-trump-6734011",
+      "source": "CNA",
+      "published": "2026-12-23T21:59:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Texas man kicked down door to shoot dead his wife’s ex-husband, cops say",
+      "url": "https://www.independent.co.uk/news/world/americas/crime/shooting-texas-ex-wife-husband-b3107863.html",
       "source": "The Independent",
-      "published": "2026-12-23T21:20:18+00:00",
+      "published": "2026-12-23T21:48:03+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "South Korean students protest ousting of Supreme Court chief justice",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T21:43:40+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1032,26 +1040,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3639.8,
+        "price": 3641.4,
         "currency": "USD",
-        "change": 32.5,
-        "change_percent": 0.9,
+        "change": 34.1,
+        "change_percent": 0.95,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.24,
+        "price": 42.29,
         "currency": "USD",
-        "change": 0.9,
-        "change_percent": 2.18,
+        "change": 0.95,
+        "change_percent": 2.29,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.33,
+        "price": 88.3,
         "currency": "USD",
-        "change": -3.01,
-        "change_percent": -3.3,
+        "change": -3.04,
+        "change_percent": -3.33,
         "name": "Brent Crude"
       },
       {
@@ -1059,7 +1067,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.23,
+        "change_percent": -0.26,
         "name": "EUR/USD"
       },
       {
@@ -1067,23 +1075,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.29,
+        "change_percent": -0.26,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.71,
+        "price": 161.76,
         "currency": "JPY",
-        "change": 0.12,
-        "change_percent": 0.08,
+        "change": 0.17,
+        "change_percent": 0.11,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46934.83,
+        "price": 47108.4,
         "currency": "USD",
-        "change": -1038.68,
-        "change_percent": -2.17,
+        "change": -865.11,
+        "change_percent": -1.8,
         "name": "Bitcoin"
       }
     ],
@@ -1377,72 +1385,79 @@
   "web": {
     "tech": [
       {
+        "title": "Ironies of Automation [pdf]",
+        "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+        "score": 12,
+        "source": "Hacker News",
+        "published": "2026-12-23T21:53:41+00:00"
+      },
+      {
+        "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+        "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+        "score": 15,
+        "source": "Hacker News",
+        "published": "2026-12-23T21:18:15+00:00"
+      },
+      {
         "title": "Exercise does not cause Atrial Fibrillation in men",
         "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-        "score": 16,
+        "score": 26,
         "source": "Hacker News",
         "published": "2026-12-23T21:04:41+00:00"
       },
       {
         "title": "Paged Out Issue #10 [pdf]",
         "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-        "score": 38,
+        "score": 66,
         "source": "Hacker News",
         "published": "2026-12-23T20:57:30+00:00"
       },
       {
         "title": "Ask HN: Books where one page holds what took you years to learn?",
         "url": "https://news.ycombinator.com/item?id=51028704",
-        "score": 44,
+        "score": 75,
         "source": "Hacker News",
         "published": "2026-12-23T20:49:18+00:00"
       },
       {
         "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
         "url": "https://hexagonmath.org/2612.06298v1",
-        "score": 20,
+        "score": 28,
         "source": "Hacker News",
         "published": "2026-12-23T20:45:35+00:00"
       },
       {
         "title": "Perplexity for Engineering",
         "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-        "score": 10,
+        "score": 20,
         "source": "Hacker News",
         "published": "2026-12-23T20:41:53+00:00"
       },
       {
         "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
         "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-        "score": 81,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-23T20:02:11+00:00"
       },
       {
         "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
         "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "score": 62,
+        "score": 73,
         "source": "Hacker News",
         "published": "2026-12-23T19:56:25+00:00"
       },
       {
         "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
         "url": "https://news.ycombinator.com/item?id=51027707",
-        "score": 152,
+        "score": 208,
         "source": "Hacker News",
         "published": "2026-12-23T19:26:21+00:00"
       },
       {
-        "title": "What happened to SkyMall's IP addresses?",
-        "url": "https://quin.fyi/posts/skymall.html",
-        "score": 88,
-        "source": "Hacker News",
-        "published": "2026-12-23T17:58:39+00:00"
-      },
-      {
         "title": "Show HN: Tracking HN sentiment on AI labs and their models",
         "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-        "score": 253,
+        "score": 276,
         "source": "Hacker News",
         "published": "2026-12-23T17:46:50+00:00"
       },
@@ -1450,28 +1465,21 @@
         "title": "What the hell happened to SkyMall's IP addresses?",
         "url": "https://quin.fyi/posts/skymall.html",
         "comments_url": "https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses",
-        "score": 28,
+        "score": 33,
         "source": "Lobste.rs",
         "published": "2026-12-23T17:31:31.250000+00:00"
       },
       {
-        "title": "Inference engineering for decision models",
-        "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-        "score": 87,
-        "source": "Hacker News",
-        "published": "2026-12-23T17:15:15+00:00"
-      },
-      {
         "title": "Shellvetica",
         "url": "https://eieio.games/shellvetica/",
-        "score": 729,
+        "score": 774,
         "source": "Hacker News",
         "published": "2026-12-23T17:13:48+00:00"
       },
       {
         "title": "Beating optimized CUDA with ordinary Rust",
         "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-        "score": 242,
+        "score": 255,
         "source": "Hacker News",
         "published": "2026-12-23T16:29:20+00:00"
       },

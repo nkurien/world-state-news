@@ -1,160 +1,166 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-23T01:47:50.577090+00:00",
+  "last_updated": "2026-12-23T02:01:08.788686+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 205
+      "ms": 273
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 106
+      "ms": 251
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 218
+      "ms": 139
     },
     "BBC News": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 218
+      "ms": 184
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 428
+      "ms": 359
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 364
+      "ms": 208
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 2297
+      "ms": 3033
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 1272
+      "ms": 461
     },
     "Euronews": {
-      "ok": true,
-      "count": 44,
-      "error": null,
-      "ms": 83
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3171
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 126
+      "ms": 119
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 407
+      "ms": 559
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 7628
+      "ms": 2296
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 146
+      "ms": 180
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 116
+      "ms": 183
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 369
+      "ms": 232
     },
     "RNZ": {
       "ok": true,
       "count": 36,
       "error": null,
-      "ms": 279
+      "ms": 346
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 741
+      "ms": 639
     },
     "Semafor": {
       "ok": true,
       "count": 225,
       "error": null,
-      "ms": 448
+      "ms": 596
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 1043
+      "ms": 724
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 328
+      "ms": 269
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3143
+      "ms": 3213
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 373
+      "ms": 285
     },
     "The Independent": {
       "ok": true,
       "count": 75,
       "error": null,
-      "ms": 207
+      "ms": 235
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 114
+      "ms": 249
     }
   },
   "breaking": [
     {
-      "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-      "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
-      "source": "The Hindu",
-      "published": "2026-12-23T01:29:49+00:00",
-      "score": 8,
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T01:49:45+00:00",
+      "score": 4,
       "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+          "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+          "published": "2026-12-23T01:29:49+00:00"
+        },
         {
           "source": "SCMP",
           "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
@@ -162,17 +168,21 @@
           "published": "2026-12-23T01:23:00+00:00"
         },
         {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522",
-          "title": "Trump says 'no immediate plan' for Iran after meeting Israel's new PM",
-          "published": "2026-12-23T01:16:00+00:00"
-        },
-        {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss",
           "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
           "published": "2026-12-23T01:08:56+00:00"
-        },
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
+      "title": "Trump says 'no immediate plan' for Iran after meeting Israel's new PM",
+      "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522",
+      "source": "ABC Australia",
+      "published": "2026-12-23T01:16:00+00:00",
+      "score": 4,
+      "other_sources": [
         {
           "source": "France24",
           "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
@@ -186,19 +196,13 @@
           "published": "2026-12-23T00:24:57+00:00"
         },
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-          "title": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
-          "published": "2026-12-22T20:01:27+00:00"
-        },
-        {
           "source": "CNA",
           "url": "https://www.channelnewsasia.com/world/israel-pm-gadi-eisenkot-trump-iran-6732511",
           "title": "New Israel PM meets Trump as Iran looms",
           "published": "2026-12-22T17:33:00+00:00"
         }
       ],
-      "consensus": 10.0
+      "consensus": 5.0
     },
     {
       "title": "US Congress passes bill to ban prediction market bets on war and death",
@@ -238,11 +242,27 @@
         {
           "source": "SCMP",
           "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-          "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+          "title": "Zelensky claims first successful strike using Ukrainian-made ballistic missile",
           "published": "2026-12-22T16:03:45+00:00"
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+      "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+      "source": "France24",
+      "published": "2026-12-23T01:54:07+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+          "title": "Senegal president welcomes $2 billion IMF bailout loan",
+          "published": "2026-12-22T16:37:54+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "SpaceX completes historic double-catch of orbital rocket",
@@ -277,78 +297,16 @@
       "consensus": 2.5
     },
     {
-      "title": "Two men charged over alleged kidnapping involving $1m cryptocurrency ransom",
-      "url": "https://www.abc.net.au/news/2026-12-23/victoria-teen-kidnapping-cryprocurrency-ransom-cardinia/107531436",
-      "source": "ABC Australia",
-      "published": "2026-12-23T01:36:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "New US chip Bill threatens to widen tech war pain to suppliers, allies",
-      "url": "https://www.channelnewsasia.com/business/us-chip-bill-widen-tech-war-6732906",
-      "source": "CNA",
-      "published": "2026-12-23T01:35:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Hong Kong media tycoon and democracy activst Jimmy Lai hospitalised, FT says",
-      "url": "https://www.straitstimes.com/asia/hong-kong-media-tycoon-and-democracy-activst-jimmy-lai-hospitalised-ft-says",
-      "source": "Straits Times",
-      "published": "2026-12-23T01:33:10+00:00",
+      "title": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees",
+      "url": "https://www.scmp.com/business/china-business/article/3379006/chinese-hotpot-chain-haidilao-gives-us15-million-gold-rewards-long-term-employees",
+      "source": "SCMP",
+      "published": "2026-12-23T02:00:08+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
-    {
-      "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
-      "url": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
-      "source": "ABC Australia",
-      "published": "2026-12-22T22:05:16+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-foundation-red-cross-hq-6732796",
-          "title": "Trump says his foundation buying Red Cross HQ for White House annex",
-          "published": "2026-12-22T21:07:00+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion",
-          "title": "Trump eyes historic Red Cross headquarters for White House expansion",
-          "published": "2026-12-22T18:28:04+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-22T22:17:03+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/22/2026/israeli-prime-minister-gadi-eisenkot-readies-for-trump-talks",
-          "title": "Israeli PM Eisenkot readies for Trump talks",
-          "published": "2026-12-22T12:04:52+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-          "title": "New Israeli PM Eisenkot arrives in US ahead of first face-to-face talks with Trump",
-          "published": "2026-12-22T06:54:30+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
     {
       "title": "Nigeria partially shuts Niger border over refugee influx",
       "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
@@ -394,6 +352,60 @@
       "consensus": 3.5
     },
     {
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "source": "NPR World",
+      "published": "2026-12-22T13:13:23+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
+          "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+          "published": "2026-12-22T01:54:34+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-vows-to-bolster-nuclear-forces",
+          "title": "North Korean leader Kim Jong Un vows to bolster nuclear forces at year-end party meeting",
+          "published": "2026-12-21T22:40:00+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-22T22:17:03+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/22/2026/israeli-prime-minister-gadi-eisenkot-readies-for-trump-talks",
+          "title": "Israeli PM Eisenkot readies for Trump talks",
+          "published": "2026-12-22T12:04:52+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
+      "url": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
+      "source": "ABC Australia",
+      "published": "2026-12-22T22:05:16+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-foundation-red-cross-hq-6732796",
+          "title": "Trump says his foundation buying Red Cross HQ for White House annex",
+          "published": "2026-12-22T21:07:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Egyptian archaeologists uncover new burial site linked to Ramses II's family",
       "url": "http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/",
       "source": "Africanews",
@@ -421,22 +433,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
           "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
           "published": "2026-12-22T16:41:08+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Maradona’s medical team sentenced over football legend’s death",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T21:34:26+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/international/2026-12-22/diego-maradonas-medical-team-sentenced-to-up-to-10-years-in-prison-over-his-death.html",
-          "title": "Diego Maradona’s medical team sentenced to up to 10 years in prison over his death",
-          "published": "2026-12-22T16:56:14+00:00"
         }
       ],
       "consensus": 2.5
@@ -586,17 +582,17 @@
       "consensus": 2.5
     },
     {
-      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-      "source": "NPR World",
-      "published": "2026-12-22T13:13:23+00:00",
+      "title": "Iran's Guards claim missile strike on US military base in Kuwait",
+      "url": "http://www.africanews.com/2026/12/22/irans-guards-claim-missile-strike-on-us-military-base-in-kuwait/",
+      "source": "Africanews",
+      "published": "2026-12-22T12:56:27+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
-          "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-          "published": "2026-12-22T01:54:34+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/iran-kuwait-air-base-attack-us-strike-iraq-middle-east-latest-b3106826.html",
+          "title": "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
+          "published": "2026-12-22T08:35:09+00:00"
         }
       ],
       "consensus": 2.5
@@ -618,22 +614,6 @@
       "consensus": 2.5
     },
     {
-      "title": "China: 'Dune: Part Three' cancellations over Dalai Lama mention",
-      "url": "https://www.france24.com/en/video/20261222-china-dune-part-three-cancellations-over-dalai-lama-mention",
-      "source": "France24",
-      "published": "2026-12-22T09:34:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/20/2026/china-cancels-dune-part-three-premiere-over-dalai-lama-inspired-costume",
-          "title": "China cancels 'Dune: Part Three’ premiere over Dalai Lama-inspired costume",
-          "published": "2026-12-20T22:38:07+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Singapore jails man who punched passenger for reclining seat on flight",
       "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -645,22 +625,6 @@
           "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378985/singapore-jails-indian-man-who-punched-scoot-flier-eye-over-reclined-seat",
           "title": "Singapore jails Indian man who punched Scoot flier in eye over reclined seat",
           "published": "2026-12-22T08:08:37+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
-      "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
-      "source": "Euronews",
-      "published": "2026-12-22T08:28:36+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-vows-to-bolster-nuclear-forces",
-          "title": "North Korean leader Kim Jong Un vows to bolster nuclear forces at year-end party meeting",
-          "published": "2026-12-21T22:40:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -682,22 +646,6 @@
       "consensus": 2.5
     },
     {
-      "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
-      "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
-      "source": "Euronews",
-      "published": "2026-12-20T21:44:04+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-          "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-          "published": "2026-12-20T17:05:31+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
       "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -714,17 +662,17 @@
       "consensus": 2.5
     },
     {
-      "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
-      "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-      "source": "Euronews",
-      "published": "2026-12-22T21:21:10+00:00",
+      "title": "Six members of Diego Maradona’s medical team convicted of negligent homicide",
+      "url": "https://www.independent.co.uk/news/world/americas/diego-maradona-verdict-death-homicide-b3107129.html",
+      "source": "The Independent",
+      "published": "2026-12-22T20:09:48+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/puno-peru-landslide-dead-injured-b3107313.html",
-          "title": "At least 23 dead and dozens injured in Peru landslide as El Niño weather wreaks havoc",
-          "published": "2026-12-22T20:18:31+00:00"
+          "source": "El País",
+          "url": "https://english.elpais.com/international/2026-12-22/diego-maradonas-medical-team-sentenced-to-up-to-10-years-in-prison-over-his-death.html",
+          "title": "Diego Maradona’s medical team sentenced to up to 10 years in prison over his death",
+          "published": "2026-12-22T16:56:14+00:00"
         }
       ],
       "consensus": 2.0
@@ -741,22 +689,6 @@
           "url": "https://www.straitstimes.com/asia/sri-lanka-to-crack-down-on-visa-overstays-illegal-tourism-business",
           "title": "Sri Lanka to crack down on visa overstays, illegal tourism business",
           "published": "2026-12-22T12:33:21+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
-      "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
-      "source": "Euronews",
-      "published": "2026-12-22T13:44:12+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/iran-kuwait-air-base-attack-us-strike-iraq-middle-east-latest-b3106826.html",
-          "title": "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
-          "published": "2026-12-22T08:35:09+00:00"
         }
       ],
       "consensus": 2.0
@@ -826,38 +758,6 @@
       "consensus": 2.0
     },
     {
-      "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
-      "source": "El País",
-      "published": "2026-12-22T08:37:15+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
-          "title": "Security Council recommends top official Catherine Pollard as caretaker UN chief",
-          "published": "2026-12-21T22:07:30+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "U.S. lawmakers pass chip export restrictions aimed at China",
-      "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
-      "source": "The Hindu",
-      "published": "2026-12-22T07:15:53+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
-          "title": "US lawmakers pass chip export restrictions aimed at China",
-          "published": "2026-12-21T22:32:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
       "url": "https://www.channelnewsasia.com/world/australia-albanese-vows-protect-supply-chains-amid-cyberattacks-6731011",
       "source": "CNA",
@@ -874,55 +774,109 @@
       "consensus": 2.0
     },
     {
-      "title": "California towns face an unthinkable move away from the wave-battered coast",
-      "url": "https://www.japantimes.co.jp/environment/2026/12/23/california-towns-move-waves-coast/",
+      "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
+      "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
+      "source": "The Hindu",
+      "published": "2026-12-23T01:56:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "At least five injured in Keisei train derailment in Tokyo",
+      "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/keisei-train-derailment/",
       "source": "Japan Times",
-      "published": "2026-12-23T01:33:00+00:00",
+      "published": "2026-12-23T01:56:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Will 2027 bring US-China mutually assured construction?",
-      "url": "https://www.scmp.com/opinion/china-opinion/article/3378768/will-2027-bring-us-china-mutually-assured-construction",
-      "source": "SCMP",
-      "published": "2026-12-23T01:30:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Second deadly landslide in Peru kills 23 people | Hanomansing Live",
-      "url": "https://www.cbc.ca/player/play/9.7472708?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-23T01:28:19+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "'Contempt': Pegasus Golf Course housing battle reignites days before Christmas",
-      "url": "https://www.rnz.co.nz/news/regions_canterbury/3319789/contempt-pegasus-golf-course-housing-battle-reignites-days-before-christmas",
+      "title": "South Auckland neighbours come together to prepare for emergencies",
+      "url": "https://www.rnz.co.nz/news/pacific/3319936/south-auckland-neighbours-come-together-to-prepare-for-emergencies",
       "source": "RNZ",
-      "published": "2026-12-23T01:26:22+00:00",
+      "published": "2026-12-23T01:55:59+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "What is MERS virus detected in China and is there cause for concern?",
-      "url": "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252",
+      "title": "SA Power Networks defends decision to cut power to thousands on fire risk day",
+      "url": "https://www.abc.net.au/news/2026-12-23/sa-power-outage-absolute-last-resort-catastrophic-fire-condition/107530822",
       "source": "ABC Australia",
-      "published": "2026-12-23T01:25:24+00:00",
+      "published": "2026-12-23T01:54:07+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "title": "Bereaved families work to pass on history of school struck by 2011 tsunami",
+      "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/society/miyagi-elementary-school-disaster/",
+      "source": "Japan Times",
+      "published": "2026-12-23T01:53:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Clint Eastwood has died, aged 96",
+      "url": "https://www.rnz.co.nz/life/people/celebrity/clint-eastwood-has-died-aged-96",
+      "source": "RNZ",
+      "published": "2026-12-23T01:52:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Clint Eastwood dies at 96, NYT reports",
+      "url": "https://www.channelnewsasia.com/world/dirty-harry-actor-director-clint-eastwood-dies-age-96-hollywood-oscar-6733066",
+      "source": "CNA",
+      "published": "2026-12-23T01:52:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "China wants more Malaysian durians to meet surging demand",
+      "url": "https://www.straitstimes.com/asia/se-asia/china-wants-more-malaysian-durians-to-meet-surging-demand",
+      "source": "Straits Times",
+      "published": "2026-12-23T01:50:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Anti-Eisenkot government protests in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-23T01:20:45+00:00",
+      "published": "2026-12-23T01:48:47+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "China’s scrappy AI industry rewires for a world without Nvidia chips",
+      "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/china-ai-industry-without-nvidia/",
+      "source": "Japan Times",
+      "published": "2026-12-23T01:47:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "NBA arrival seals Las Vegas as new sports capital",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/23/basketball/nba/nba-approves-las-vegas-team/",
+      "source": "Japan Times",
+      "published": "2026-12-23T01:38:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Two men charged over alleged kidnapping involving $1m cryptocurrency ransom",
+      "url": "https://www.abc.net.au/news/2026-12-23/victoria-teen-kidnapping-cryprocurrency-ransom-cardinia/107531436",
+      "source": "ABC Australia",
+      "published": "2026-12-23T01:36:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -998,10 +952,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60511.55,
+        "price": 60476.57,
         "currency": "JPY",
-        "change": -502.05,
-        "change_percent": -0.82,
+        "change": -537.03,
+        "change_percent": -0.88,
         "name": "Nikkei 225"
       },
       {
@@ -1024,26 +978,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3609.1,
+        "price": 3614.4,
         "currency": "USD",
-        "change": 1.8,
-        "change_percent": 0.05,
+        "change": 7.1,
+        "change_percent": 0.2,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.54,
+        "price": 41.66,
         "currency": "USD",
-        "change": 0.2,
-        "change_percent": 0.47,
+        "change": 0.31,
+        "change_percent": 0.76,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 90.95,
+        "price": 90.97,
         "currency": "USD",
-        "change": -0.39,
-        "change_percent": -0.43,
+        "change": -0.37,
+        "change_percent": -0.41,
         "name": "Brent Crude"
       },
       {
@@ -1064,18 +1018,18 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 161.65,
+        "price": 161.69,
         "currency": "JPY",
-        "change": 0.06,
-        "change_percent": 0.04,
+        "change": 0.09,
+        "change_percent": 0.06,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 47133.51,
+        "price": 47212.85,
         "currency": "USD",
-        "change": -840.0,
-        "change_percent": -1.75,
+        "change": -760.66,
+        "change_percent": -1.59,
         "name": "Bitcoin"
       }
     ],
@@ -1371,16 +1325,9 @@
       {
         "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
         "url": "https://news.ycombinator.com/item?id=51016411",
-        "score": 95,
+        "score": 111,
         "source": "Hacker News",
         "published": "2026-12-23T00:28:03+00:00"
-      },
-      {
-        "title": "letting go of an identity",
-        "url": "https://jaronpate.com/writing/2026/letting-go",
-        "score": 56,
-        "source": "Hacker News",
-        "published": "2026-12-23T00:22:09+00:00"
       },
       {
         "title": "A woman who mapped the moon",
@@ -1392,28 +1339,28 @@
       {
         "title": "I love you, William Morris",
         "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-        "score": 24,
+        "score": 25,
         "source": "Hacker News",
         "published": "2026-12-23T00:06:52+00:00"
       },
       {
         "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
         "url": "https://tellviolet.com/",
-        "score": 72,
+        "score": 75,
         "source": "Hacker News",
         "published": "2026-12-22T22:48:24+00:00"
       },
       {
         "title": "An update on OpenAI's approach to safety cases",
         "url": "https://openai.com/index/openai-safety-cases-update/",
-        "score": 47,
+        "score": 50,
         "source": "Hacker News",
         "published": "2026-12-22T22:40:46+00:00"
       },
       {
         "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
         "url": "https://mistral.ai/pricing/",
-        "score": 144,
+        "score": 152,
         "source": "Hacker News",
         "published": "2026-12-22T22:02:33+00:00"
       },
@@ -1428,28 +1375,28 @@
       {
         "title": "The Blood programming language",
         "url": "https://github.com/anomalyco/blood",
-        "score": 317,
+        "score": 324,
         "source": "Hacker News",
         "published": "2026-12-22T20:37:35+00:00"
       },
       {
         "title": "OpenRouter Introduces \"Verified ZDR\"",
         "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-        "score": 337,
+        "score": 342,
         "source": "Hacker News",
         "published": "2026-12-22T20:33:31+00:00"
       },
       {
         "title": "Google got Gemini back to the frontier",
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-        "score": 247,
+        "score": 253,
         "source": "Hacker News",
         "published": "2026-12-22T19:47:35+00:00"
       },
       {
         "title": "Starship Caught",
         "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-        "score": 1003,
+        "score": 1025,
         "source": "Hacker News",
         "published": "2026-12-22T19:46:26+00:00"
       },
@@ -1465,7 +1412,7 @@
         "title": "The Rising Cost of Securing hyper",
         "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
         "comments_url": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
-        "score": 58,
+        "score": 60,
         "source": "Lobste.rs",
         "published": "2026-12-22T18:05:54.924000+00:00"
       },
@@ -1476,6 +1423,14 @@
         "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-22T17:46:14.382000+00:00"
+      },
+      {
+        "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+        "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+        "comments_url": "https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with",
+        "score": 9,
+        "source": "Lobste.rs",
+        "published": "2026-12-22T17:10:50.481000+00:00"
       }
     ],
     "reddit": [

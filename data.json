@@ -1,153 +1,193 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-23T14:31:13.453018+00:00",
+  "last_updated": "2026-12-23T15:01:07.237349+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 273
+      "ms": 187
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 256
+      "ms": 137
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 168
+      "ms": 133
     },
     "BBC News": {
       "ok": true,
-      "count": 26,
+      "count": 28,
       "error": null,
-      "ms": 274
+      "ms": 396
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 121
+      "ms": 165
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 188
+      "ms": 318
     },
     "Deutsche Welle": {
       "ok": true,
-      "count": 11,
+      "count": 12,
       "error": null,
-      "ms": 174
+      "ms": 144
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 382
+      "ms": 311
     },
     "Euronews": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 47
+      "ms": 111
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 136
+      "ms": 1208
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 407
+      "ms": 312
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 222
+      "ms": 235
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 76
+      "ms": 143
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3147
+      "ms": 3111
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 106
+      "ms": 194
     },
     "RNZ": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 216
+      "ms": 165
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 617
+      "ms": 745
     },
     "Semafor": {
       "ok": true,
-      "count": 244,
+      "count": 245,
       "error": null,
-      "ms": 430
+      "ms": 411
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 531
+      "ms": 447
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 206
+      "ms": 187
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3092
+      "ms": 3087
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 212
+      "ms": 160
     },
     "The Independent": {
       "ok": true,
-      "count": 73,
+      "count": 67,
       "error": null,
-      "ms": 167
+      "ms": 100
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 137
+      "ms": 125
     }
   },
   "breaking": [
+    {
+      "title": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire",
+      "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
+      "source": "ABC Australia",
+      "published": "2026-12-23T14:09:49+00:00",
+      "score": 6,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+          "published": "2026-12-23T13:37:26+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/russia-ukraine-missile-attack-christmas-ceasefire-6733921",
+          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+          "published": "2026-12-23T11:44:16+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
+          "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+          "published": "2026-12-23T09:53:41+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+          "published": "2026-12-23T09:22:23+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+          "title": "Russian attacks kill 10 in Ukraine hours before Christmas truce",
+          "published": "2026-12-23T08:08:51+00:00"
+        }
+      ],
+      "consensus": 8.0
+    },
     {
       "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
       "url": "http://www.africanews.com/2026/12/23/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
@@ -181,34 +221,6 @@
         }
       ],
       "consensus": 6.5
-    },
-    {
-      "title": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire",
-      "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
-      "source": "ABC Australia",
-      "published": "2026-12-23T14:09:49+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-          "published": "2026-12-23T13:37:26+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russia-ukraine-missile-attack-christmas-ceasefire-6733921",
-          "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-          "published": "2026-12-23T11:44:16+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
-          "title": "Russian attacks kill 10 in Ukraine hours before Christmas truce",
-          "published": "2026-12-23T08:08:51+00:00"
-        }
-      ],
-      "consensus": 5.0
     },
     {
       "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
@@ -255,37 +267,37 @@
       "consensus": 3.5
     },
     {
-      "title": "Skull and bones found in Hong Kong manhole believed to be man missing since 2024",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379169/skull-and-bones-found-hong-kong-manhole-believed-be-man-missing-2024",
+      "title": "Can China’s Y-20 and J-35 warplanes break into the global arms market?",
+      "url": "https://www.scmp.com/news/china/military/article/3379107/can-chinas-y-20-and-j-35-warplanes-break-global-arms-market",
       "source": "SCMP",
-      "published": "2026-12-23T14:29:20+00:00",
+      "published": "2026-12-23T15:00:07+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Retail faces double-edged sword as landscape changes ahead of Boxing Day sales",
-      "url": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444",
-      "source": "ABC Australia",
-      "published": "2026-12-23T14:25:11+00:00",
+      "title": "Uzbekistan jails former security service chief for corruption, report says",
+      "url": "https://www.straitstimes.com/asia/uzbekistan-jails-former-security-service-chief-for-corruption-report-says",
+      "source": "Straits Times",
+      "published": "2026-12-23T14:55:47+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Miguel Diaz-Canel: The Cuban president in Trump’s crosshairs vowing ‘hell on earth’ if US attacks",
-      "url": "https://www.independent.co.uk/news/world/americas/miguel-diaz-canel-cuba-president-trump-b3107254.html",
-      "source": "The Independent",
-      "published": "2026-12-23T14:22:43+00:00",
+      "title": "Cruz carves out a new identity for 2028: Bipartisan dealmaker",
+      "url": "https://www.semafor.com/article/12/23/2026/cruz-carves-out-a-new-identity-as-2028-approaches-bipartisan-dealmaker",
+      "source": "Semafor",
+      "published": "2026-12-23T14:52:21+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Missing US citizen’s death confirmed by DNA samples provided by Taliban",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/mahmood-shah-habibi-dead-taliban-dna-trump-b3107655.html",
-      "source": "The Independent",
-      "published": "2026-12-23T14:22:13+00:00",
+      "title": "Finland’s air force shoots down suspected drone in latest security incident",
+      "url": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
+      "source": "SCMP",
+      "published": "2026-12-23T14:47:34+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -437,22 +449,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
-      "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-23T09:53:41+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
-          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-          "published": "2026-12-23T09:22:23+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Some Thais deceived into fighting for Russia, others volunteered: foreign minister",
       "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister",
       "source": "SCMP",
@@ -517,6 +513,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Maradona's medical team sentenced to up to 10 years over his death",
+      "url": "https://en.mercopress.com/2026/12/22/maradona-s-medical-team-sentenced-to-up-to-10-years-over-his-death?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "MercoPress",
+      "published": "2026-12-22T20:14:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/international/2026-12-22/diego-maradonas-medical-team-sentenced-to-up-to-10-years-in-prison-over-his-death.html",
+          "title": "Diego Maradona’s medical team sentenced to up to 10 years in prison over his death",
+          "published": "2026-12-22T16:56:14+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
       "url": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece",
       "source": "The Hindu",
@@ -576,22 +588,6 @@
           "url": "https://english.elpais.com/usa/2026-12-22/us-and-colombia-offer-different-accounts-about-survivors-of-strike-against-alleged-drug-boat.html",
           "title": "US and Colombia offer different accounts about survivors of strike against alleged drug boat",
           "published": "2026-12-22T14:27:18+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Netanyahu accuses Israel’s new prime minister Eisenkot of scrapping planned strikes on Iran",
-      "url": "https://www.independent.co.uk/news/world/middle-east/netanyahu-iran-strikes-eisenkot-israel-b3107073.html",
-      "source": "The Independent",
-      "published": "2026-12-22T14:34:14+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/21/2026/how-israels-new-prime-minister-can-win-over-riyadh",
-          "title": "How Israel’s new prime minister can win over Riyadh",
-          "published": "2026-12-21T12:13:35+00:00"
         }
       ],
       "consensus": 2.5
@@ -725,38 +721,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Six members of Diego Maradona’s medical team convicted of negligent homicide",
-      "url": "https://www.independent.co.uk/news/world/americas/diego-maradona-verdict-death-homicide-b3107129.html",
-      "source": "The Independent",
-      "published": "2026-12-22T20:09:48+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/international/2026-12-22/diego-maradonas-medical-team-sentenced-to-up-to-10-years-in-prison-over-his-death.html",
-          "title": "Diego Maradona’s medical team sentenced to up to 10 years in prison over his death",
-          "published": "2026-12-22T16:56:14+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Sri Lanka to crack down on visa overstays, illegal tourism business",
-      "url": "https://www.thehindu.com/news/international/sri-lanka-to-crack-down-on-visa-overstays-illegal-tourism-business/article71846404.ece",
-      "source": "The Hindu",
-      "published": "2026-12-22T16:40:41+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/sri-lanka-to-crack-down-on-visa-overstays-illegal-tourism-business",
-          "title": "Sri Lanka to crack down on visa overstays, illegal tourism business",
-          "published": "2026-12-22T12:33:21+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
       "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
       "source": "NPR World",
@@ -789,19 +753,55 @@
       "consensus": 2.0
     },
     {
-      "title": "Ukraine-Russia war latest: Vital hydroelectric power plant targeted by Putin’s forces hours before Christmas ceasefire",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
+      "title": "Trump fires off 2 am text warning the media that Congress’ AI chip bill could trigger trade war",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-chip-bill-trade-war-b3107636.html",
       "source": "The Independent",
-      "published": "2026-12-23T14:20:06+00:00",
+      "published": "2026-12-23T14:30:17+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Trump fires off 2 am text warning the media that Congress’ AI chip bill could trigger trade war",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-chip-bill-trade-war-b3107636.html",
+      "title": "Skull and bones found in Hong Kong manhole believed to be man missing since 2024",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379169/skull-and-bones-found-hong-kong-manhole-believed-be-man-missing-2024",
+      "source": "SCMP",
+      "published": "2026-12-23T14:29:20+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Retail faces double-edged sword as landscape changes ahead of Boxing Day sales",
+      "url": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444",
+      "source": "ABC Australia",
+      "published": "2026-12-23T14:25:11+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Missing US citizen’s death confirmed by DNA samples provided by Taliban",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/mahmood-shah-habibi-dead-taliban-dna-trump-b3107655.html",
       "source": "The Independent",
-      "published": "2026-12-23T14:17:16+00:00",
+      "published": "2026-12-23T14:24:17+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Miguel Diaz-Canel: The Cuban president in Trump’s crosshairs vowing ‘hell on earth’ if US attacks",
+      "url": "https://www.independent.co.uk/news/world/americas/miguel-diaz-canel-cuba-president-trump-b3107254.html",
+      "source": "The Independent",
+      "published": "2026-12-23T14:22:43+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine-Russia war latest: Vital hydroelectric power plant targeted by Putin’s forces hours before Christmas ceasefire",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-truce-strikes-b3107395.html",
+      "source": "The Independent",
+      "published": "2026-12-23T14:20:06+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -825,10 +825,28 @@
       "consensus": 1.0
     },
     {
-      "title": "Deadly blast puts spotlight on problematic Serbia-Russia relations",
-      "url": "https://www.france24.com/en/live-news/20261223-deadly-blast-puts-spotlight-on-problematic-serbia-russia-relations",
+      "title": "Balochistan attack hits Pakistan's mineral ambitions",
+      "url": "https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-23T14:15:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+      "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
       "source": "France24",
       "published": "2026-12-23T14:13:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-23T14:08:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -868,66 +886,39 @@
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
-    },
-    {
-      "title": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
-      "url": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
-      "source": "SCMP",
-      "published": "2026-12-23T14:00:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-      "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-23T13:53:39+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "French police investigate cyber attack on database of journalists' details",
-      "url": "https://www.rfi.fr/en/france/20261223-french-police-investigate-cyber-attack-on-database-of-journalists-details",
-      "source": "RFI English",
-      "published": "2026-12-23T13:50:21+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7303.02,
+      "price": 7343.65,
       "currency": "USD",
-      "change": -15.05,
-      "change_percent": -0.21,
+      "change": 25.58,
+      "change_percent": 0.35,
       "name": "S&P 500"
     },
     {
       "symbol": "VWRP.L",
-      "price": 142.4,
+      "price": 142.88,
       "currency": "GBP",
-      "change": 0.86,
-      "change_percent": 0.61,
+      "change": 1.34,
+      "change_percent": 0.95,
       "name": "FTSE All-World ETF"
     },
     {
       "symbol": "^IXIC",
-      "price": 24662.83,
+      "price": 24877.57,
       "currency": "USD",
-      "change": -83.15,
-      "change_percent": -0.34,
+      "change": 131.59,
+      "change_percent": 0.53,
       "name": "NASDAQ Composite"
     },
     {
       "symbol": "^FTSE",
-      "price": 10913.52,
+      "price": 10941.42,
       "currency": "GBP",
-      "change": 111.2,
-      "change_percent": 1.03,
+      "change": 139.1,
+      "change_percent": 1.29,
       "name": "FTSE 100"
     }
   ],
@@ -935,34 +926,34 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7303.02,
+        "price": 7343.65,
         "currency": "USD",
-        "change": -15.05,
-        "change_percent": -0.21,
+        "change": 25.58,
+        "change_percent": 0.35,
         "name": "S&P 500"
       },
       {
         "symbol": "^FTSE",
-        "price": 10913.52,
+        "price": 10941.42,
         "currency": "GBP",
-        "change": 111.2,
-        "change_percent": 1.03,
+        "change": 139.1,
+        "change_percent": 1.29,
         "name": "FTSE 100"
       },
       {
         "symbol": "^DJI",
-        "price": 49844.26,
+        "price": 49966.21,
         "currency": "USD",
-        "change": 63.03,
-        "change_percent": 0.13,
+        "change": 184.98,
+        "change_percent": 0.37,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24662.83,
+        "price": 24877.57,
         "currency": "USD",
-        "change": -83.15,
-        "change_percent": -0.34,
+        "change": 131.59,
+        "change_percent": 0.53,
         "name": "NASDAQ Composite"
       },
       {
@@ -975,44 +966,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 26306.82,
+        "price": 26373.12,
         "currency": "EUR",
-        "change": 366.89,
-        "change_percent": 1.41,
+        "change": 433.19,
+        "change_percent": 1.67,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8353.07,
+        "price": 8373.48,
         "currency": "EUR",
-        "change": 85.98,
-        "change_percent": 1.04,
+        "change": 106.39,
+        "change_percent": 1.29,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3595.5,
+        "price": 3600.1,
         "currency": "USD",
-        "change": -11.8,
-        "change_percent": -0.33,
+        "change": -7.2,
+        "change_percent": -0.2,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 40.95,
+        "price": 41.23,
         "currency": "USD",
-        "change": -0.39,
-        "change_percent": -0.96,
+        "change": -0.12,
+        "change_percent": -0.28,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.4,
+        "price": 88.25,
         "currency": "USD",
-        "change": -2.94,
-        "change_percent": -3.22,
+        "change": -3.09,
+        "change_percent": -3.38,
         "name": "Brent Crude"
       },
       {
@@ -1020,89 +1011,89 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.28,
+        "change_percent": -0.35,
         "name": "EUR/USD"
       },
       {
         "symbol": "GBPUSD=X",
         "price": 1.27,
         "currency": "USD",
-        "change": 0.0,
-        "change_percent": -0.35,
+        "change": -0.01,
+        "change_percent": -0.41,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.84,
+        "price": 161.92,
         "currency": "JPY",
-        "change": 0.25,
-        "change_percent": 0.16,
+        "change": 0.33,
+        "change_percent": 0.21,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46555.0,
+        "price": 46763.6,
         "currency": "USD",
-        "change": -1418.51,
-        "change_percent": -2.96,
+        "change": -1209.91,
+        "change_percent": -2.52,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 455.46,
+        "price": 458.92,
         "currency": "USD",
-        "change": -3.45,
-        "change_percent": -0.75,
+        "change": 0.01,
+        "change_percent": 0.0,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 340.84,
+        "price": 342.37,
         "currency": "USD",
-        "change": -0.7,
-        "change_percent": -0.2,
+        "change": 0.83,
+        "change_percent": 0.24,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 133.88,
+        "price": 136.15,
         "currency": "USD",
-        "change": -1.06,
-        "change_percent": -0.78,
+        "change": 1.22,
+        "change_percent": 0.91,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 287.5,
+        "price": 289.7,
         "currency": "USD",
-        "change": -2.42,
-        "change_percent": -0.83,
+        "change": -0.22,
+        "change_percent": -0.08,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 271.61,
+        "price": 272.38,
         "currency": "USD",
-        "change": -1.22,
-        "change_percent": -0.45,
+        "change": -0.45,
+        "change_percent": -0.16,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 389.27,
+        "price": 386.56,
         "currency": "USD",
-        "change": -2.89,
-        "change_percent": -0.74,
+        "change": -5.6,
+        "change_percent": -1.43,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 733.41,
+        "price": 732.43,
         "currency": "USD",
-        "change": 1.37,
-        "change_percent": 0.19,
+        "change": 0.39,
+        "change_percent": 0.05,
         "name": "Meta"
       }
     ]
@@ -1139,6 +1130,12 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "Best tearooms around the UK",
+          "url": "https://theweek.com/culture-life/the-best-tearooms-around-the-uk",
+          "published": "2026-12-23T14:31:24+00:00",
+          "snippet": "Enjoy the charm of some of the country’s most beautiful cafes"
+        },
+        {
           "title": "Clint Eastwood: three things you may not know",
           "url": "https://theweek.com/culture-life/film/clint-eastwood-three-things-you-may-not-know",
           "published": "2026-12-23T13:33:59+00:00",
@@ -1149,12 +1146,6 @@
           "url": "https://theweek.com/crime/chemical-rape-time-for-a-paradigm-shift-in-policing",
           "published": "2026-12-23T11:04:13+00:00",
           "snippet": "Drug-facilitated sexual assault, such as case of Joanne Young, is ‘significantly more common’ than thought"
-        },
-        {
-          "title": "Does MAGA have a Turning Point USA problem?",
-          "url": "https://theweek.com/politics/does-maga-have-a-turning-point-usa-problem",
-          "published": "2026-12-23T10:00:00+00:00",
-          "snippet": "Why a raucous convention has some conservatives worried"
         }
       ]
     },
@@ -1338,113 +1329,110 @@
   "web": {
     "tech": [
       {
+        "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
+        "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+        "score": 13,
+        "source": "Hacker News",
+        "published": "2026-12-23T14:52:28+00:00"
+      },
+      {
+        "title": "Mark Cuban's $150-a-month primary care proposal",
+        "url": "https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G",
+        "score": 11,
+        "source": "Hacker News",
+        "published": "2026-12-23T14:40:50+00:00"
+      },
+      {
         "title": "Predictive store forwarding on Zen 3",
         "url": "https://hexrat.cc/pages/blog/2026_12_23",
         "comments_url": "https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-23T14:20:08.598000+00:00"
       },
       {
+        "title": "What Claude 3D Builds produces",
+        "url": "https://compilecad.com/claude-3d-builds",
+        "score": 12,
+        "source": "Hacker News",
+        "published": "2026-12-23T14:08:29+00:00"
+      },
+      {
         "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
         "url": "https://github.com/erfanzar/inferrex",
-        "score": 32,
+        "score": 52,
         "source": "Hacker News",
         "published": "2026-12-23T13:43:24+00:00"
       },
       {
-        "title": "The Great AI Freakout Is Coming",
-        "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-        "score": 31,
-        "source": "Hacker News",
-        "published": "2026-12-23T13:24:42+00:00"
-      },
-      {
         "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
         "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-        "score": 59,
+        "score": 105,
         "source": "Hacker News",
         "published": "2026-12-23T13:19:20+00:00"
       },
       {
         "title": "Undocumented Hacker News Features",
         "url": "https://github.com/minimaxir/hacker-news-undocumented",
-        "score": 100,
+        "score": 178,
         "source": "Hacker News",
         "published": "2026-12-23T13:18:34+00:00"
       },
       {
         "title": "Making sense of Anthropic's crypto dump",
         "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-        "score": 18,
+        "score": 37,
         "source": "Hacker News",
         "published": "2026-12-23T12:58:14+00:00"
       },
       {
-        "title": "Tree biasing in the Fidget bytecode interpreter",
-        "url": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
-        "comments_url": "https://lobste.rs/s/7ksczq/tree_biasing_fidget_bytecode",
-        "score": 1,
-        "source": "Lobste.rs",
-        "published": "2026-12-23T12:54:55.716000+00:00"
-      },
-      {
-        "title": "So, I rewrote my game in C3",
-        "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
-        "comments_url": "https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3",
-        "score": 1,
-        "source": "Lobste.rs",
-        "published": "2026-12-23T12:49:15.170000+00:00"
-      },
-      {
         "title": "Companies Race to Make Their Cochlear Implants Invisible",
         "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-        "score": 25,
+        "score": 34,
         "source": "Hacker News",
         "published": "2026-12-23T12:36:47+00:00"
       },
       {
         "title": "The UK Web Archive: continuing our work behind the scenes",
         "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-        "score": 30,
+        "score": 36,
         "source": "Hacker News",
         "published": "2026-12-23T12:33:51+00:00"
       },
       {
-        "title": "The Linn Rekursiv Story",
-        "url": "https://www.merlintec.com/old-self-interest/msg00259.html",
-        "comments_url": "https://lobste.rs/s/wysxm4/linn_rekursiv_story",
-        "score": 2,
-        "source": "Lobste.rs",
-        "published": "2026-12-23T12:30:49.120000+00:00"
-      },
-      {
-        "title": "Show HN: Cubicles",
-        "url": "https://karimmaassen.com/cubicles/",
-        "score": 26,
-        "source": "Hacker News",
-        "published": "2026-12-23T11:58:33+00:00"
-      },
-      {
         "title": "Ask HN: What is your experience with DeepSeek harness?",
         "url": "https://news.ycombinator.com/item?id=51021542",
-        "score": 71,
+        "score": 83,
         "source": "Hacker News",
         "published": "2026-12-23T11:29:39+00:00"
       },
       {
         "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
         "url": "https://news.ycombinator.com/item?id=51020354",
-        "score": 273,
+        "score": 299,
         "source": "Hacker News",
         "published": "2026-12-23T08:57:45+00:00"
       },
       {
         "title": "Tell HN: Claude Is Stopping My Everything",
         "url": "https://news.ycombinator.com/item?id=51019938",
-        "score": 893,
+        "score": 960,
         "source": "Hacker News",
         "published": "2026-12-23T08:07:08+00:00"
+      },
+      {
+        "title": "Baldur's Gate II",
+        "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+        "score": 197,
+        "source": "Hacker News",
+        "published": "2026-12-23T07:10:24+00:00"
+      },
+      {
+        "title": "Moonshot Kimi 3.2 Flash",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "score": 296,
+        "source": "Hacker News",
+        "published": "2026-12-23T06:27:34+00:00"
       }
     ],
     "reddit": [

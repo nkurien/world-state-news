@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-23T06:01:16.896017+00:00",
+  "last_updated": "2026-12-23T06:30:59.260007+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 160
+      "ms": 474
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 181
+      "ms": 427
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 60
+      "ms": 156
     },
     "BBC News": {
       "ok": true,
       "count": 35,
       "error": null,
-      "ms": 47
+      "ms": 129
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 142
+      "ms": 312
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 141
+      "ms": 195
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 90
+      "ms": 652
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 181
+      "ms": 678
     },
     "Euronews": {
       "ok": true,
-      "count": 44,
+      "count": 43,
       "error": null,
-      "ms": 49
+      "ms": 100
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 80
+      "ms": 154
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 422
+      "ms": 301
     },
     "MercoPress": {
       "ok": true,
-      "count": 10,
+      "count": 0,
       "error": null,
-      "ms": 210
+      "ms": 304
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 102
+      "ms": 153
     },
     "Politico EU": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 218
+      "ms": 318
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 82
+      "ms": 225
     },
     "RNZ": {
       "ok": true,
       "count": 40,
       "error": null,
-      "ms": 115
+      "ms": 436
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
-      "ms": 3123
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 759
     },
     "Semafor": {
       "ok": true,
       "count": 225,
       "error": null,
-      "ms": 523
+      "ms": 713
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 320
+      "ms": 756
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 101
+      "ms": 329
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3054
+      "ms": 3141
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 129
+      "ms": 426
     },
     "The Independent": {
       "ok": true,
       "count": 76,
       "error": null,
-      "ms": 135
+      "ms": 234
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 148
+      "ms": 362
     }
   },
   "breaking": [
@@ -153,7 +153,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-23T05:32:08+00:00",
-      "score": 8,
+      "score": 9,
       "other_sources": [
         {
           "source": "Deutsche Welle",
@@ -180,6 +180,12 @@
           "published": "2026-12-23T02:10:52+00:00"
         },
         {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730?cmp=rss",
+          "title": "Oscar-winning director and actor Clint Eastwood dead at 96",
+          "published": "2026-12-23T02:04:14+00:00"
+        },
+        {
           "source": "ABC Australia",
           "url": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980",
           "title": "Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96",
@@ -198,6 +204,58 @@
           "published": "2026-12-23T01:52:00+00:00"
         }
       ],
+      "consensus": 11.0
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-23T06:15:28+00:00",
+      "score": 8,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "published": "2026-12-23T06:11:14+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+          "published": "2026-12-23T01:49:45+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+          "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+          "published": "2026-12-23T01:29:49+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+          "title": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot",
+          "published": "2026-12-23T01:23:00+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss",
+          "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+          "published": "2026-12-23T01:08:56+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+          "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+          "published": "2026-12-23T00:39:40+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-isreal-meeting-iran-war-b3107367.html",
+          "title": "Trump says ‘no immediate plan’ to strike Iran after meeting new Israeli leader",
+          "published": "2026-12-23T00:24:57+00:00"
+        }
+      ],
       "consensus": 9.5
     },
     {
@@ -208,10 +266,10 @@
       "score": 2,
       "other_sources": [
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730?cmp=rss",
-          "title": "Oscar-winning director and actor Clint Eastwood dead at 96",
-          "published": "2026-12-23T02:04:14+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96",
+          "title": "Hollywood titan Clint Eastwood dead at 96, leaving a towering film legacy",
+          "published": "2026-12-23T02:11:31+00:00"
         }
       ],
       "consensus": 2.5
@@ -249,89 +307,41 @@
       "consensus": 2.5
     },
     {
-      "title": "Israel open to Syria dialogue, Israeli PM says after meeting Trump",
-      "url": "https://www.straitstimes.com/asia/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump",
+      "title": "Philippine Congress approves Vicente Sotto as vice president",
+      "url": "https://www.straitstimes.com/asia/philippine-congress-approves-vicente-sotto-as-vice-president",
       "source": "Straits Times",
-      "published": "2026-12-23T05:57:08+00:00",
+      "published": "2026-12-23T06:28:02+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
+          "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+          "published": "2026-12-21T04:48:43+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Xiang Biao on why China needs a rethink to give young people purpose",
+      "url": "https://www.scmp.com/plus/economy/china-economy/article/3378935/xiang-biao-why-china-needs-rethink-give-young-people-purpose",
+      "source": "SCMP",
+      "published": "2026-12-23T06:30:06+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Businesses urged to take cybersecurity precautions ahead of long New Year’s holiday",
-      "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/japan-new-years-cyberattacks-businesses/",
-      "source": "Japan Times",
-      "published": "2026-12-23T05:57:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Mizuho to form Japan buyout loan fund as deal boom persists",
-      "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/mizuho-buyout-loan-fund/",
-      "source": "Japan Times",
-      "published": "2026-12-23T05:39:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Court dismisses defamation appeal from former partner of murdered Shandee Blackburn",
-      "url": "https://www.abc.net.au/news/2026-12-23/john-peros-appeal-dismissed-queensland/107532208",
-      "source": "ABC Australia",
-      "published": "2026-12-23T05:35:38+00:00",
+      "title": "‘They feel unsafe’: Killing of Chinese immigrant Jacky Liang reignites fears among Asian New Yorkers",
+      "url": "https://www.channelnewsasia.com/world/jacky-liang-killing-fears-asian-new-yorkers-6733596",
+      "source": "CNA",
+      "published": "2026-12-23T06:28:42+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     }
   ],
   "world": [
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-23T02:16:02+00:00",
-      "score": 7,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-          "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-          "published": "2026-12-23T01:49:45+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
-          "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
-          "published": "2026-12-23T01:29:49+00:00"
-        },
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522",
-          "title": "Trump says 'no immediate plan' for Iran after meeting Israel's new PM",
-          "published": "2026-12-23T01:16:00+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss",
-          "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-          "published": "2026-12-23T01:08:56+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-          "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-          "published": "2026-12-23T00:39:40+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-isreal-meeting-iran-war-b3107367.html",
-          "title": "Trump says ‘no immediate plan’ to strike Iran after meeting new Israeli leader",
-          "published": "2026-12-23T00:24:57+00:00"
-        }
-      ],
-      "consensus": 9.0
-    },
     {
       "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
       "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
@@ -359,6 +369,50 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-22T23:17:10+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-headquarters-corrupt-b3107036.html",
+          "title": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
+          "published": "2026-12-22T20:23:33+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+          "title": "Trump says American Red Cross building to become part of White House",
+          "published": "2026-12-22T17:42:26+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "US Congress passes bill to ban prediction market bets on war and death",
+      "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
+      "source": "SCMP",
+      "published": "2026-12-22T23:12:52+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
+          "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+          "published": "2026-12-22T15:19:38+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "published": "2026-12-22T02:55:57+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -405,6 +459,72 @@
       "consensus": 3.5
     },
     {
+      "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
+      "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+      "source": "Euronews",
+      "published": "2026-12-22T21:21:10+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/puno-peru-landslide-dead-injured-b3107313.html",
+          "title": "At least 23 dead and dozens injured in Peru landslide as El Niño weather wreaks havoc",
+          "published": "2026-12-22T20:18:31+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+          "title": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+          "published": "2026-12-22T19:52:41+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Maradona medical team convicted over football icon's death",
+      "url": "https://www.channelnewsasia.com/world/diego-maradona-argentina-court-medical-team-guilty-6732716",
+      "source": "CNA",
+      "published": "2026-12-22T19:46:52+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
+          "title": "Maradona medical team convicted over football legend’s death",
+          "published": "2026-12-22T16:30:17+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+          "title": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
+          "published": "2026-12-22T15:46:01+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+      "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+      "source": "The Hindu",
+      "published": "2026-12-22T16:49:21+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+          "title": "Zelensky claims first successful strike using Ukrainian-made ballistic missile",
+          "published": "2026-12-22T16:03:45+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-6732206",
+          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+          "published": "2026-12-22T13:49:22+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
       "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
       "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
       "source": "France24",
@@ -416,22 +536,6 @@
           "url": "http://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
           "title": "Senegal president welcomes $2 billion IMF bailout loan",
           "published": "2026-12-22T16:37:54+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "What you need to know about MERS virus detected in China",
-      "url": "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252",
-      "source": "ABC Australia",
-      "published": "2026-12-23T01:25:24+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/military-draft-america-military-employment-b3107206.html",
-          "title": "Upwards of 4 Million Americans just got auto-enrolled for the draft. Here’s what you need to know",
-          "published": "2026-12-22T18:20:01+00:00"
         }
       ],
       "consensus": 2.5
@@ -485,33 +589,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Maradona’s medical team sentenced over football legend’s death",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-22T21:34:26+00:00",
+      "title": "SpaceX catches Starship after booster in milestone for rocket reusability",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+      "source": "SCMP",
+      "published": "2026-12-22T20:31:23+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "El País",
-          "url": "https://english.elpais.com/international/2026-12-22/diego-maradonas-medical-team-sentenced-to-up-to-10-years-in-prison-over-his-death.html",
-          "title": "Diego Maradona’s medical team sentenced to up to 10 years in prison over his death",
-          "published": "2026-12-22T16:56:14+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Maradona medical team convicted over football icon's death",
-      "url": "https://www.channelnewsasia.com/world/diego-maradona-argentina-court-medical-team-guilty-6732716",
-      "source": "CNA",
-      "published": "2026-12-22T19:46:52+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-          "title": "🔴 Members of Maradona's medical team given prison terms of up to 10 years over football icon's death",
-          "published": "2026-12-22T15:46:01+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "published": "2026-12-21T22:13:31+00:00"
         }
       ],
       "consensus": 2.5
@@ -544,38 +632,6 @@
           "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece",
           "title": "Security Council picks top official Catherine Pollard as interim UN chief",
           "published": "2026-12-21T21:27:56+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
-      "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
-      "source": "France24",
-      "published": "2026-12-22T15:19:38+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls",
-          "title": "US Senate unanimously passes bill tightening AI export controls",
-          "published": "2026-12-20T22:28:53+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "US and Colombia give conflicting accounts of boat strike survivors",
-      "url": "https://en.mercopress.com/2026/12/22/us-and-colombia-give-conflicting-accounts-of-boat-strike-survivors?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "published": "2026-12-22T15:10:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "El País",
-          "url": "https://english.elpais.com/usa/2026-12-22/us-and-colombia-offer-different-accounts-about-survivors-of-strike-against-alleged-drug-boat.html",
-          "title": "US and Colombia offer different accounts about survivors of strike against alleged drug boat",
-          "published": "2026-12-22T14:27:18+00:00"
         }
       ],
       "consensus": 2.5
@@ -645,22 +701,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-20T16:23:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "published": "2026-12-20T13:41:34+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
       "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
       "source": "France24",
@@ -677,49 +717,17 @@
       "consensus": 2.0
     },
     {
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-22T23:17:10+00:00",
+      "title": "Six members of Diego Maradona’s medical team convicted of negligent homicide",
+      "url": "https://www.independent.co.uk/news/world/americas/diego-maradona-verdict-death-homicide-b3107129.html",
+      "source": "The Independent",
+      "published": "2026-12-22T20:09:48+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-headquarters-corrupt-b3107036.html",
-          "title": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
-          "published": "2026-12-22T20:23:33+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
-      "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-      "source": "Euronews",
-      "published": "2026-12-22T21:21:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/puno-peru-landslide-dead-injured-b3107313.html",
-          "title": "At least 23 dead and dozens injured in Peru landslide as El Niño weather wreaks havoc",
-          "published": "2026-12-22T20:18:31+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-      "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
-      "source": "The Hindu",
-      "published": "2026-12-22T16:49:21+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-6732206",
-          "title": "Ukraine claims first successful FP-7 ballistic missile strike",
-          "published": "2026-12-22T13:49:22+00:00"
+          "source": "El País",
+          "url": "https://english.elpais.com/international/2026-12-22/diego-maradonas-medical-team-sentenced-to-up-to-10-years-in-prison-over-his-death.html",
+          "title": "Diego Maradona’s medical team sentenced to up to 10 years in prison over his death",
+          "published": "2026-12-22T16:56:14+00:00"
         }
       ],
       "consensus": 2.0
@@ -821,6 +829,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Indonesia charges schoolgirls in fatal bullying case",
+      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-charges-schoolgirls-in-fatal-bullying-case-lawyer",
+      "source": "Straits Times",
+      "published": "2026-12-22T11:35:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379013/indonesia-charges-4-teenagers-fatal-bullying-case",
+          "title": "Indonesia charges 4 teenagers in fatal bullying case",
+          "published": "2026-12-22T10:34:39+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
       "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
       "source": "El País",
@@ -837,82 +861,100 @@
       "consensus": 2.0
     },
     {
-      "title": "Commentator Ian Smith on Black Caps' victory: 'It meant so much'",
-      "url": "https://www.rnz.co.nz/news/sport/3320210/commentator-ian-smith-on-black-caps-victory-it-meant-so-much",
-      "source": "RNZ",
-      "published": "2026-12-23T05:32:37+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump names energy official Jarrod Agen as White House communications director",
-      "url": "https://www.channelnewsasia.com/world/trump-energy-official-jarrod-agen-white-house-communications-director-6733536",
-      "source": "CNA",
-      "published": "2026-12-23T05:31:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Australian lawmakers to get personal duress alarms after attack on Helen Haines",
-      "url": "https://www.independent.co.uk/news/world/australasia/australia-duress-alarms-security-helen-haines-b3107401.html",
-      "source": "The Independent",
-      "published": "2026-12-23T05:28:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Almost 80 years separate Dom and Ruth but both find acceptance on the green",
-      "url": "https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290",
+      "title": "Theft of rare birds devastates daughter of sanctuary founder",
+      "url": "https://www.abc.net.au/news/2026-12-23/critically-endangered-swift-parrots-stolen-tasmania/107532668",
       "source": "ABC Australia",
-      "published": "2026-12-23T05:28:13+00:00",
+      "published": "2026-12-23T06:25:51+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-      "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+      "title": "Search and rescue mission launched at Lion Rock area for missing 76-year-old man",
+      "url": "https://www.scmp.com/news/hong-kong/article/3379084/search-and-rescue-mission-launched-lion-rock-area-missing-76-year-old-man",
+      "source": "SCMP",
+      "published": "2026-12-23T06:25:11+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Thailand blocks ResearchGate site over ‘illegal content’",
+      "url": "https://www.straitstimes.com/asia/se-asia/thailand-blocks-researchgate-site-over-illegal-content",
+      "source": "Straits Times",
+      "published": "2026-12-23T06:22:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+      "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+      "source": "France24",
+      "published": "2026-12-23T06:21:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+      "url": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
+      "source": "France24",
+      "published": "2026-12-23T06:18:28+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+      "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-23T05:14:58+00:00",
+      "published": "2026-12-23T06:18:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "At least 12 killed in Pakistani airstrikes on civilian homes in Afghanistan",
-      "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+      "title": "US says it disabled ship that tried to violate Iran ports blockade",
+      "url": "https://www.thehindu.com/news/international/us-says-it-disabled-ship-that-tried-to-violate-iran-ports-blockade/article71847829.ece",
       "source": "The Hindu",
-      "published": "2026-12-23T05:10:55+00:00",
+      "published": "2026-12-23T06:18:05+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Explainer-Why are South Korean university students protesting a chief justice's impeachment?",
-      "url": "https://www.straitstimes.com/asia/explainer-why-are-south-korean-university-students-protesting-a-chief-justices-impeachment",
-      "source": "Straits Times",
-      "published": "2026-12-23T05:04:24+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Tiny Japan island grapples with oversized role in future Taiwan conflict",
-      "url": "https://www.straitstimes.com/asia/east-asia/tiny-japan-island-grapples-with-oversized-role-in-future-taiwan-conflict",
-      "source": "Straits Times",
-      "published": "2026-12-23T05:02:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "WA to buy back multi-billion-dollar freight rail network from private hands",
-      "url": "https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954",
+      "title": "Helicopter, boats called in to evacuate Three Capes bushwalkers",
+      "url": "https://www.abc.net.au/news/2026-12-23/three-caps-track-evacuation-over-bushfire/107532562",
       "source": "ABC Australia",
-      "published": "2026-12-23T05:00:09+00:00",
+      "published": "2026-12-23T06:17:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Europe bets on factory know-how in AI robot race against U.S. and China",
+      "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/europe-factory-ai-robot-us-china/",
+      "source": "Japan Times",
+      "published": "2026-12-23T06:17:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Why ancient Greece and Rome still matter to the European far right",
+      "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-23T06:14:47+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Mexico aims to keep Taiwan servers from inflating its U.S. trade surplus",
+      "url": "https://www.japantimes.co.jp/news/2026/12/23/world/politics/mexico-taiwan-servers-us-trade/",
+      "source": "Japan Times",
+      "published": "2026-12-23T06:13:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -988,10 +1030,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60222.23,
+        "price": 60240.19,
         "currency": "JPY",
-        "change": -791.37,
-        "change_percent": -1.3,
+        "change": -773.41,
+        "change_percent": -1.27,
         "name": "Nikkei 225"
       },
       {
@@ -1014,26 +1056,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3607.0,
+        "price": 3607.2,
         "currency": "USD",
-        "change": -0.3,
-        "change_percent": -0.01,
+        "change": -0.1,
+        "change_percent": 0.0,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.2,
+        "price": 41.14,
         "currency": "USD",
-        "change": -0.15,
-        "change_percent": -0.36,
+        "change": -0.2,
+        "change_percent": -0.5,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 90.59,
+        "price": 90.49,
         "currency": "USD",
-        "change": -0.75,
-        "change_percent": -0.82,
+        "change": -0.85,
+        "change_percent": -0.93,
         "name": "Brent Crude"
       },
       {
@@ -1041,7 +1083,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.25,
+        "change_percent": -0.23,
         "name": "EUR/USD"
       },
       {
@@ -1049,23 +1091,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.25,
+        "change_percent": -0.23,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.72,
+        "price": 161.64,
         "currency": "JPY",
-        "change": 0.12,
-        "change_percent": 0.08,
+        "change": 0.05,
+        "change_percent": 0.03,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 47035.4,
+        "price": 47115.78,
         "currency": "USD",
-        "change": -938.11,
-        "change_percent": -1.96,
+        "change": -857.73,
+        "change_percent": -1.79,
         "name": "Bitcoin"
       }
     ],
@@ -1359,6 +1401,22 @@
   "web": {
     "tech": [
       {
+        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+        "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+        "comments_url": "https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-23T05:52:57.897000+00:00"
+      },
+      {
+        "title": "Bloom: a (wip) design language for agentic development",
+        "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
+        "comments_url": "https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-23T05:29:27.125000+00:00"
+      },
+      {
         "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
         "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
         "comments_url": "https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays",
@@ -1367,31 +1425,17 @@
         "published": "2026-12-23T05:12:05.906000+00:00"
       },
       {
-        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-        "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-        "score": 22,
-        "source": "Hacker News",
-        "published": "2026-12-23T04:46:16+00:00"
-      },
-      {
         "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
         "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-        "score": 42,
+        "score": 72,
         "source": "Hacker News",
         "published": "2026-12-23T04:44:21+00:00"
-      },
-      {
-        "title": "WLBR is born: help us fund GIMP",
-        "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
-        "score": 49,
-        "source": "Hacker News",
-        "published": "2026-12-23T04:20:28+00:00"
       },
       {
         "title": "Fast ISO Week Date Algorithms",
         "url": "https://www.benjoffe.com/fast-iso-week-date",
         "comments_url": "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-23T03:05:40.539000+00:00"
       },
@@ -1406,35 +1450,42 @@
       {
         "title": "The bitter lesson is still upon us",
         "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-        "score": 50,
+        "score": 71,
         "source": "Hacker News",
         "published": "2026-12-23T02:59:09+00:00"
       },
       {
         "title": "Clint Eastwood has died",
         "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-        "score": 449,
+        "score": 492,
         "source": "Hacker News",
         "published": "2026-12-23T01:42:43+00:00"
       },
       {
         "title": "Tiny Hat Linux – the new distro for old computers",
         "url": "https://github.com/xyproto/tinyhat",
-        "score": 58,
+        "score": 63,
         "source": "Hacker News",
         "published": "2026-12-23T01:16:36+00:00"
       },
       {
         "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
         "url": "https://news.ycombinator.com/item?id=51016411",
-        "score": 336,
+        "score": 361,
         "source": "Hacker News",
         "published": "2026-12-23T00:28:03+00:00"
       },
       {
+        "title": "A woman who mapped the moon",
+        "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+        "score": 93,
+        "source": "Hacker News",
+        "published": "2026-12-23T00:08:06+00:00"
+      },
+      {
         "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
         "url": "https://mistral.ai/pricing/",
-        "score": 232,
+        "score": 240,
         "source": "Hacker News",
         "published": "2026-12-22T22:02:33+00:00"
       },
@@ -1447,25 +1498,18 @@
         "published": "2026-12-22T21:30:20.186000+00:00"
       },
       {
+        "title": "The Blood programming language",
+        "url": "https://github.com/anomalyco/blood",
+        "score": 430,
+        "source": "Hacker News",
+        "published": "2026-12-22T20:37:35+00:00"
+      },
+      {
         "title": "OpenRouter Introduces \"Verified ZDR\"",
         "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-        "score": 425,
+        "score": 434,
         "source": "Hacker News",
         "published": "2026-12-22T20:33:31+00:00"
-      },
-      {
-        "title": "Google got Gemini back to the frontier",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-        "score": 349,
-        "source": "Hacker News",
-        "published": "2026-12-22T19:47:35+00:00"
-      },
-      {
-        "title": "Starship Caught",
-        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-        "score": 1308,
-        "source": "Hacker News",
-        "published": "2026-12-22T19:46:26+00:00"
       }
     ],
     "reddit": [

@@ -1,193 +1,153 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-24T13:31:28.555159+00:00",
+  "last_updated": "2026-12-24T14:01:38.710117+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 164
+      "ms": 1770
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 132
+      "ms": 159
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 243
+      "ms": 406
     },
     "BBC News": {
       "ok": true,
-      "count": 28,
+      "count": 29,
       "error": null,
-      "ms": 661
+      "ms": 198
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 138
+      "ms": 177
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 278
+      "ms": 1284
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 178
+      "ms": 578
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 233
+      "ms": 495
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 82
+      "ms": 70
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 3203
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+      "ms": 3150
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 491
+      "ms": 373
     },
     "MercoPress": {
       "ok": false,
       "count": 0,
       "error": "HTTPSConnectionPool(host='en.mercopress.com', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutE",
-      "ms": 33286
+      "ms": 33153
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 130
+      "ms": 174
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3410
+      "ms": 3468
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 387
+      "ms": 260
     },
     "RNZ": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 124
+      "ms": 232
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 694
+      "ms": 904
     },
     "Semafor": {
       "ok": true,
       "count": 248,
       "error": null,
-      "ms": 403
+      "ms": 634
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 453
+      "ms": 527
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 276
+      "ms": 360
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3174
+      "ms": 3122
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 129
+      "ms": 202
     },
     "The Independent": {
       "ok": true,
-      "count": 66,
+      "count": 67,
       "error": null,
-      "ms": 125
+      "ms": 173
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 147
+      "ms": 180
     }
   },
   "breaking": [
-    {
-      "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
-      "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-24T12:51:56+00:00",
-      "score": 6,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
-          "published": "2026-12-24T11:58:51+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-          "title": "Christmas truce takes effect in war-weary Ukraine",
-          "published": "2026-12-24T09:53:20+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609",
-          "title": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
-          "published": "2026-12-24T08:38:11+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/two-dead-in-ukrainian-drone-strikes-on-russia-governors-say",
-          "title": "Two dead in Ukrainian drone strikes on Russia, governors say",
-          "published": "2026-12-24T06:21:27+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
-          "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
-          "published": "2026-12-23T16:27:06+00:00"
-        }
-      ],
-      "consensus": 7.0
-    },
     {
       "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
       "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
@@ -239,6 +199,28 @@
       "consensus": 4.0
     },
     {
+      "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
+      "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-24T12:51:56+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
+          "published": "2026-12-24T11:58:51+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+          "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
+          "published": "2026-12-23T16:27:06+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -261,28 +243,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-      "source": "France24",
-      "published": "2026-12-24T12:22:21+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-          "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-          "published": "2026-12-24T06:26:11+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-          "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
-          "published": "2026-12-22T21:21:10+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Eisenkot warned Trump that end of US aid to Israel would create a ‘serious problem’ after first meeting",
       "url": "https://www.independent.co.uk/news/world/middle-east/eisenkot-trump-meeting-us-aid-israel-problem-b3107735.html",
       "source": "The Independent",
@@ -294,22 +254,6 @@
           "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
           "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
           "published": "2026-12-23T09:41:29+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
-      "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
-      "source": "The Hindu",
-      "published": "2026-12-24T12:52:49+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-          "published": "2026-12-24T10:07:41+00:00"
         }
       ],
       "consensus": 2.5
@@ -329,6 +273,31 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Three children found dead on Christmas eve in search for boat missing off Tasmania",
+      "url": "https://www.independent.co.uk/news/world/australasia/children-missing-tasmania-boat-b3108110.html",
+      "source": "The Independent",
+      "published": "2026-12-24T11:46:37+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318",
+          "title": "Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast",
+          "published": "2026-12-24T05:31:49+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
+      "source": "SCMP",
+      "published": "2026-12-24T13:59:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "world": [
@@ -337,7 +306,7 @@
       "url": "https://www.independent.co.uk/news/world/americas/us-china-trade-truce-extension-chip-curbs-b3108001.html",
       "source": "The Independent",
       "published": "2026-12-24T08:17:49+00:00",
-      "score": 7,
+      "score": 6,
       "other_sources": [
         {
           "source": "NPR World",
@@ -364,26 +333,20 @@
           "published": "2026-12-24T01:31:00+00:00"
         },
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-          "title": "US and China extend trade truce by six months, freezing tariffs until July",
-          "published": "2026-12-24T00:54:09+00:00"
-        },
-        {
           "source": "Semafor",
           "url": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
           "title": "US, China extend trade truce amid dispute over export controls",
           "published": "2026-12-23T22:31:45+00:00"
         }
       ],
-      "consensus": 8.0
+      "consensus": 7.0
     },
     {
       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
       "published": "2026-12-24T09:52:37+00:00",
-      "score": 7,
+      "score": 6,
       "other_sources": [
         {
           "source": "SCMP",
@@ -410,19 +373,13 @@
           "published": "2026-12-23T21:43:40+00:00"
         },
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-          "title": "Guyana's Catherine Pollard sworn in as caretaker UN secretary-general",
-          "published": "2026-12-23T21:05:23+00:00"
-        },
-        {
           "source": "El País",
           "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
           "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
           "published": "2026-12-22T08:37:15+00:00"
         }
       ],
-      "consensus": 7.0
+      "consensus": 6.0
     },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -475,55 +432,33 @@
       "consensus": 4.0
     },
     {
-      "title": "Three children found dead on Christmas eve in search for boat missing off Tasmania",
-      "url": "https://www.independent.co.uk/news/world/australasia/children-missing-tasmania-boat-b3108110.html",
-      "source": "The Independent",
-      "published": "2026-12-24T11:46:37+00:00",
+      "title": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
+      "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609",
+      "source": "The Moscow Times",
+      "published": "2026-12-24T08:38:11+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318",
-          "title": "Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast",
-          "published": "2026-12-24T05:31:49+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/two-dead-in-ukrainian-drone-strikes-on-russia-governors-say",
+          "title": "Two dead in Ukrainian drone strikes on Russia, governors say",
+          "published": "2026-12-24T06:21:27+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-      "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-      "source": "France24",
-      "published": "2026-12-24T11:03:44+00:00",
+      "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
+      "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+      "source": "The Hindu",
+      "published": "2026-12-24T06:26:11+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russia-ukraine-missile-attack-christmas-ceasefire-6733921",
-          "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-          "published": "2026-12-23T11:44:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "France: 2027 presidential election dates changed",
-      "url": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
-      "source": "France24",
-      "published": "2026-12-24T09:59:54+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/france-presidential-election-week-2027-6734506",
-          "title": "France advances 2027 presidential election by a week",
-          "published": "2026-12-23T17:22:00+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/france/20261223-france-s-2027-presidential-election-date-moved-to-before-may-day-protests",
-          "title": "France's 2027 presidential election dates moved to before May Day protests",
-          "published": "2026-12-23T16:52:16+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+          "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+          "published": "2026-12-22T21:21:10+00:00"
         }
       ],
       "consensus": 2.5
@@ -572,6 +507,22 @@
           "url": "https://www.thehindu.com/news/international/ugandan-ruling-party-leadership-endorsesmusevenis-son-to-succeed-him/article71850061.ece",
           "title": "Ugandan ruling party leadership endorses Museveni's son to succeed him",
           "published": "2026-12-23T16:14:09+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "France advances 2027 presidential election by a week",
+      "url": "https://www.channelnewsasia.com/world/france-presidential-election-week-2027-6734506",
+      "source": "CNA",
+      "published": "2026-12-23T17:22:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/france/20261223-france-s-2027-presidential-election-date-moved-to-before-may-day-protests",
+          "title": "France's 2027 presidential election dates moved to before May Day protests",
+          "published": "2026-12-23T16:52:16+00:00"
         }
       ],
       "consensus": 2.5
@@ -671,38 +622,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T13:27:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-          "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-          "published": "2026-12-24T06:56:59+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-      "source": "France24",
-      "published": "2026-12-24T11:08:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
-          "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-          "published": "2026-12-24T04:45:37+00:00"
-        }
-      ],
-      "consensus": 2.0
     },
     {
       "title": "Nepal flood death toll crosses 4,500 as hundreds missing declared dead",
@@ -897,10 +816,91 @@
       "consensus": 2.0
     },
     {
+      "title": "Hydraulic system warning forces Hong Kong Airlines Sapporo flight to turn back",
+      "url": "https://www.scmp.com/news/hong-kong/transport/article/3379288/hydraulic-system-warning-forces-hong-kong-airlines-sapporo-flight-turn-back",
+      "source": "SCMP",
+      "published": "2026-12-24T13:54:31+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Canterbury forest fire reignites, major FENZ response underway",
+      "url": "https://www.rnz.co.nz/news/emergency/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
+      "source": "RNZ",
+      "published": "2026-12-24T13:37:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T13:35:54+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine-Russia war latest: Kyiv accuses Moscow of violating Christmas ceasefire ‘more than 100 times’ on first day",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-ceasefire-strikes-trump-putin-zelensky-b3107939.html",
+      "source": "The Independent",
+      "published": "2026-12-24T13:32:03+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Senegal secures $2bn IMF loan, offering relief but exposing political divisions",
+      "url": "https://www.rfi.fr/en/africa/20261224-senegal-secures-2bn-imf-loan-offering-relief-but-exposing-political-divisions",
+      "source": "RFI English",
+      "published": "2026-12-24T13:30:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Former British Defense Minister Says Russia Summoned Him to Military Court",
       "url": "https://www.themoscowtimes.com/2026/12/24/former-british-defense-minister-says-russia-summoned-him-to-military-court-a812610",
       "source": "The Moscow Times",
       "published": "2026-12-24T13:27:10+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T13:27:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T13:24:29+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T13:22:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "TSA sued for having Trump Account ads right next to security lines at Detroit airport",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/tsa-lawsuit-trump-account-ads-detroit-airport-b3107329.html",
+      "source": "The Independent",
+      "published": "2026-12-24T13:21:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -915,73 +915,10 @@
       "consensus": 1.0
     },
     {
-      "title": "Canterbury forest fire reignites, major FENZ response underway",
-      "url": "https://www.rnz.co.nz/news/emergency/3343639/canterbury-forest-fire-reignites-major-fenz-response-underway",
-      "source": "RNZ",
-      "published": "2026-12-24T13:17:53+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump stranded thousands of refugees and their families. Can the new Congress reunite them?",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refugees-stranded-democrats-congress-b3107657.html",
-      "source": "The Independent",
-      "published": "2026-12-24T13:17:33+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Japan weather agency warns of heavy snow in coming days",
-      "url": "https://www.straitstimes.com/asia/east-asia/japan-weather-agency-warns-of-heavy-snow-in-coming-days",
-      "source": "Straits Times",
-      "published": "2026-12-24T13:10:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China unveils plans for key moon missions in 2027, including lander’s first flight",
-      "url": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight",
-      "source": "SCMP",
-      "published": "2026-12-24T13:09:16+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T13:07:54+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Milei pretends to cry at opposition after budget win in Congress",
-      "url": "https://www.euronews.com/2026/12/24/milei-pretends-to-cry-at-opposition-after-budget-win-in-congress",
-      "source": "Euronews",
-      "published": "2026-12-24T13:04:56+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump’s official Christmas portrait with gold-suited Melania sparks photoshop claims",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-melania-christmas-portrait-white-house-b3108131.html",
-      "source": "The Independent",
-      "published": "2026-12-24T13:03:32+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+      "title": "Huge fire rips through hundreds of homes in Cape Town",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-24T13:00:19+00:00",
+      "published": "2026-12-24T13:18:14+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1083,26 +1020,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3654.0,
+        "price": 3658.5,
         "currency": "USD",
-        "change": 35.4,
-        "change_percent": 0.98,
+        "change": 39.9,
+        "change_percent": 1.1,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.67,
+        "price": 42.87,
         "currency": "USD",
-        "change": 0.87,
-        "change_percent": 2.08,
+        "change": 1.06,
+        "change_percent": 2.54,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.8,
+        "price": 87.72,
         "currency": "USD",
-        "change": -0.65,
-        "change_percent": -0.73,
+        "change": -0.73,
+        "change_percent": -0.83,
         "name": "Brent Crude"
       },
       {
@@ -1110,7 +1047,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.2,
+        "change_percent": 0.22,
         "name": "EUR/USD"
       },
       {
@@ -1118,23 +1055,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.23,
+        "change_percent": 0.22,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.96,
+        "price": 161.94,
         "currency": "JPY",
-        "change": 0.19,
-        "change_percent": 0.12,
+        "change": 0.17,
+        "change_percent": 0.1,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48576.23,
+        "price": 48499.98,
         "currency": "USD",
-        "change": 1575.76,
-        "change_percent": 3.35,
+        "change": 1499.51,
+        "change_percent": 3.19,
         "name": "Bitcoin"
       }
     ],
@@ -1428,73 +1365,87 @@
   "web": {
     "tech": [
       {
+        "title": "Loyal Puli 1.5",
+        "url": "https://loyal.ai/puli1.5",
+        "score": 8,
+        "source": "Hacker News",
+        "published": "2026-12-24T13:33:24+00:00"
+      },
+      {
+        "title": "Show HN: BUSE – Block Devices in Userspace",
+        "url": "https://github.com/guilt/buse",
+        "score": 4,
+        "source": "Hacker News",
+        "published": "2026-12-24T13:12:45+00:00"
+      },
+      {
         "title": "Futhark 1.0 released",
         "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
         "comments_url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
-        "score": 17,
+        "score": 24,
         "source": "Lobste.rs",
         "published": "2026-12-24T11:49:05.130000+00:00"
       },
       {
         "title": "Meta Glasses Banned in the Netherlands",
         "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-        "score": 233,
+        "score": 291,
         "source": "Hacker News",
         "published": "2026-12-24T11:45:46+00:00"
       },
       {
         "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
         "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-        "score": 360,
+        "score": 488,
         "source": "Hacker News",
         "published": "2026-12-24T11:35:41+00:00"
       },
       {
         "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
         "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "score": 267,
+        "score": 328,
         "source": "Hacker News",
         "published": "2026-12-24T11:33:09+00:00"
       },
       {
         "title": "Sale of Meta glasses banned in the Netherlands",
         "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-        "score": 35,
+        "score": 63,
         "source": "Hacker News",
         "published": "2026-12-24T11:28:35+00:00"
       },
       {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "score": 137,
+        "score": 179,
         "source": "Hacker News",
         "published": "2026-12-24T11:23:22+00:00"
       },
       {
         "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
         "url": "https://mackgrenfell.com/berlin-wall",
-        "score": 60,
+        "score": 74,
         "source": "Hacker News",
         "published": "2026-12-24T11:07:04+00:00"
       },
       {
         "title": "New technology can diagnose four deadly diseases in an hour with little blood",
         "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-        "score": 64,
+        "score": 79,
         "source": "Hacker News",
         "published": "2026-12-24T10:20:46+00:00"
       },
       {
         "title": "Samsung moves SmartThings API access behind paywall",
         "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-        "score": 122,
+        "score": 130,
         "source": "Hacker News",
         "published": "2026-12-24T08:12:25+00:00"
       },
       {
         "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
         "url": "https://www.fermionresearch.com/research/neutrino-2/",
-        "score": 474,
+        "score": 489,
         "source": "Hacker News",
         "published": "2026-12-24T06:01:58+00:00"
       },
@@ -1509,7 +1460,7 @@
       {
         "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
         "url": "https://devin.ai/blog/neon-vs-opus",
-        "score": 405,
+        "score": 411,
         "source": "Hacker News",
         "published": "2026-12-23T23:51:07+00:00"
       },
@@ -1517,25 +1468,9 @@
         "title": "Migrating off Gmail in 14 easy steps",
         "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
         "comments_url": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps",
-        "score": 40,
-        "source": "Lobste.rs",
-        "published": "2026-12-23T21:12:05.737000+00:00"
-      },
-      {
-        "title": "The Shellvetica Font Operating System",
-        "url": "https://eieio.games/shellvetica/",
-        "comments_url": "https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system",
-        "score": 92,
-        "source": "Lobste.rs",
-        "published": "2026-12-23T20:00:34.756000+00:00"
-      },
-      {
-        "title": "Radicle 1.11.0",
-        "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
-        "comments_url": "https://lobste.rs/s/q0miir/radicle_1_11_0",
         "score": 41,
         "source": "Lobste.rs",
-        "published": "2026-12-23T18:58:47.715000+00:00"
+        "published": "2026-12-23T21:12:05.737000+00:00"
       }
     ],
     "reddit": [

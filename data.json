@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-24T15:01:58.958332+00:00",
+  "last_updated": "2026-12-24T15:31:26.595592+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 252
+      "ms": 299
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 259
+      "ms": 177
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 104
+      "ms": 230
     },
     "BBC News": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 178
+      "ms": 155
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 437
+      "ms": 166
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 107
+      "ms": 385
     },
     "Deutsche Welle": {
       "ok": true,
-      "count": 13,
+      "count": 12,
       "error": null,
-      "ms": 176
+      "ms": 2423
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 349
+      "ms": 313
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 44
+      "ms": 139
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 72
+      "ms": 132
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 310
+      "ms": 870
     },
     "MercoPress": {
       "ok": false,
       "count": 0,
       "error": "HTTPSConnectionPool(host='en.mercopress.com', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutE",
-      "ms": 33073
+      "ms": 33363
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 81
+      "ms": 133
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3166
+      "ms": 3182
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 165
+      "ms": 185
     },
     "RNZ": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 239
+      "ms": 319
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 628
+      "ms": 576
     },
     "Semafor": {
       "ok": true,
-      "count": 248,
+      "count": 235,
       "error": null,
-      "ms": 424
+      "ms": 439
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 567
+      "ms": 612
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 348
+      "ms": 299
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3088
+      "ms": 3246
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 157
+      "ms": 134
     },
     "The Independent": {
       "ok": true,
       "count": 70,
       "error": null,
-      "ms": 151
+      "ms": 434
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 112
+      "ms": 68
     }
   },
   "breaking": [
@@ -275,12 +275,18 @@
       "consensus": 7.0
     },
     {
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "source": "NPR World",
-      "published": "2026-12-24T14:40:34+00:00",
-      "score": 3,
+      "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+      "source": "The Hindu",
+      "published": "2026-12-24T15:13:42+00:00",
+      "score": 4,
       "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "published": "2026-12-24T14:40:34+00:00"
+        },
         {
           "source": "The Independent",
           "url": "https://www.independent.co.uk/news/world/europe/russia-breaking-christmas-ceasefire-ukraine-b3108156.html",
@@ -294,7 +300,7 @@
           "published": "2026-12-21T11:35:28+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 5.0
     },
     {
       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
@@ -319,28 +325,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-      "source": "France24",
-      "published": "2026-12-24T12:22:21+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-          "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-          "published": "2026-12-24T06:26:11+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-          "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
-          "published": "2026-12-22T21:21:10+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
       "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
       "source": "The Hindu",
@@ -357,17 +341,33 @@
       "consensus": 2.5
     },
     {
-      "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
-      "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
-      "source": "The Hindu",
-      "published": "2026-12-24T12:52:49+00:00",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T12:52:12+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-          "published": "2026-12-24T10:07:41+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+          "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+          "published": "2026-12-24T12:35:53+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+      "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-24T12:43:45+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/at-least-13-killed-in-bombing-in-northwest-pakistan-police-say",
+          "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+          "published": "2026-12-24T07:57:34+00:00"
         }
       ],
       "consensus": 2.5
@@ -379,7 +379,7 @@
       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
       "published": "2026-12-24T09:52:37+00:00",
-      "score": 7,
+      "score": 6,
       "other_sources": [
         {
           "source": "SCMP",
@@ -406,19 +406,13 @@
           "published": "2026-12-23T21:43:40+00:00"
         },
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-          "title": "Guyana's Catherine Pollard sworn in as caretaker UN secretary-general",
-          "published": "2026-12-23T21:05:23+00:00"
-        },
-        {
           "source": "El País",
           "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
           "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
           "published": "2026-12-22T08:37:15+00:00"
         }
       ],
-      "consensus": 7.0
+      "consensus": 6.0
     },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -465,33 +459,39 @@
       "consensus": 4.0
     },
     {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T12:52:12+00:00",
-      "score": 2,
+      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+      "source": "France24",
+      "published": "2026-12-24T12:22:21+00:00",
+      "score": 3,
       "other_sources": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
-          "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-          "published": "2026-12-24T12:35:53+00:00"
+          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+          "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
+          "published": "2026-12-24T06:26:11+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+          "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+          "published": "2026-12-22T21:21:10+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 3.5
     },
     {
-      "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
-      "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-24T12:43:45+00:00",
+      "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
+      "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+      "source": "The Hindu",
+      "published": "2026-12-24T12:52:49+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/at-least-13-killed-in-bombing-in-northwest-pakistan-police-say",
-          "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-          "published": "2026-12-24T07:57:34+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+          "published": "2026-12-24T10:07:41+00:00"
         }
       ],
       "consensus": 2.5
@@ -711,6 +711,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+      "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+      "source": "SCMP",
+      "published": "2026-12-24T12:49:18+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+          "published": "2026-12-24T11:18:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
       "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
       "source": "France24",
@@ -919,82 +935,73 @@
       "consensus": 2.0
     },
     {
+      "title": "Christmas traditions bring Bethlehem's Manger Square to life",
+      "url": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life",
+      "source": "Euronews",
+      "published": "2026-12-24T15:21:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "What I got wrong in 2026",
+      "url": "https://www.semafor.com/article/12/24/2026/what-liz-hoffman-got-wrong-in-2026",
+      "source": "Semafor",
+      "published": "2026-12-24T15:19:52+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+      "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+      "source": "France24",
+      "published": "2026-12-24T15:18:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Zimbabweans face renewed xenophobic attacks in South Africa",
+      "url": "https://www.rfi.fr/en/africa/20261224-zimbabweans-face-renewed-xenophobic-attacks-in-south-africa",
+      "source": "RFI English",
+      "published": "2026-12-24T15:14:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "New Jersey declares state of emergency as severe weather chaos hits Christmas travel",
+      "url": "https://www.independent.co.uk/news/world/americas/new-jersey-storm-east-coast-rain-flights-travel-b3108193.html",
+      "source": "The Independent",
+      "published": "2026-12-24T15:03:05+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Russian–Irish Dual Citizen Sentenced to 6 Years Over ‘Anti-Russian’ Phone Contents",
+      "url": "https://www.themoscowtimes.com/2026/12/24/russian-irish-dual-citizen-sentenced-to-6-years-over-anti-russian-phone-contents-a812612",
+      "source": "The Moscow Times",
+      "published": "2026-12-24T15:02:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Two killed, several injured in car explosion in Syria’s Damascus",
+      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T15:00:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Closest supermoon since 2018 rises over Christ the Redeemer in Rio",
       "url": "https://www.euronews.com/video/2026/12/24/closest-supermoon-since-2018-rises-over-christ-the-redeemer-in-rio",
       "source": "Euronews",
       "published": "2026-12-24T14:58:37+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "MAGA voters split on who to back in 2028 – the candidate most likely to win or one they believe in",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/maga-voters-2028-poll-vance-rubio-b3108174.html",
-      "source": "The Independent",
-      "published": "2026-12-24T14:58:32+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Americans believe Trump vetoed the Epstein bill to protect himself, poll finds",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-veto-epstein-bill-poll-b3108160.html",
-      "source": "The Independent",
-      "published": "2026-12-24T14:58:27+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T14:53:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Cuba on the edge as rumors of US military action rattles island at Christmas",
-      "url": "https://www.independent.co.uk/news/world/americas/cuba-trump-havana-military-war-b3108190.html",
-      "source": "The Independent",
-      "published": "2026-12-24T14:52:21+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T14:39:19+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T14:36:36+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Russia Returns Bodies of 251 to Ukraine in Exchange Deal",
-      "url": "https://www.themoscowtimes.com/2026/12/24/russia-returns-bodies-of-251-to-ukraine-in-exchange-deal-a812611",
-      "source": "The Moscow Times",
-      "published": "2026-12-24T14:26:48+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "France ramps up scheme to give unwanted toys a second life ahead of Christmas",
-      "url": "https://www.rfi.fr/en/france/20261224-france-ramps-up-scheme-to-give-unwanted-toys-a-second-life-ahead-of-christmas",
-      "source": "RFI English",
-      "published": "2026-12-24T14:24:40+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1003,10 +1010,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7420.71,
+      "price": 7430.57,
       "currency": "USD",
-      "change": 42.27,
-      "change_percent": 0.57,
+      "change": 52.13,
+      "change_percent": 0.71,
       "name": "S&P 500"
     },
     {
@@ -1019,10 +1026,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 25209.43,
+      "price": 25226.27,
       "currency": "USD",
-      "change": 180.47,
-      "change_percent": 0.72,
+      "change": 197.31,
+      "change_percent": 0.79,
       "name": "NASDAQ Composite"
     },
     {
@@ -1038,10 +1045,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7420.71,
+        "price": 7430.57,
         "currency": "USD",
-        "change": 42.27,
-        "change_percent": 0.57,
+        "change": 52.13,
+        "change_percent": 0.71,
         "name": "S&P 500"
       },
       {
@@ -1054,18 +1061,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 50371.83,
+        "price": 50491.51,
         "currency": "USD",
-        "change": 265.37,
-        "change_percent": 0.53,
+        "change": 385.05,
+        "change_percent": 0.77,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 25209.43,
+        "price": 25226.27,
         "currency": "USD",
-        "change": 180.47,
-        "change_percent": 0.72,
+        "change": 197.31,
+        "change_percent": 0.79,
         "name": "NASDAQ Composite"
       },
       {
@@ -1096,26 +1103,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3650.5,
+        "price": 3661.0,
         "currency": "USD",
-        "change": 31.9,
-        "change_percent": 0.88,
+        "change": 42.4,
+        "change_percent": 1.17,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.71,
+        "price": 42.9,
         "currency": "USD",
-        "change": 0.9,
-        "change_percent": 2.16,
+        "change": 1.09,
+        "change_percent": 2.61,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.81,
+        "price": 87.86,
         "currency": "USD",
-        "change": -0.64,
-        "change_percent": -0.72,
+        "change": -0.59,
+        "change_percent": -0.67,
         "name": "Brent Crude"
       },
       {
@@ -1123,7 +1130,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.34,
+        "change_percent": 0.32,
         "name": "EUR/USD"
       },
       {
@@ -1131,81 +1138,81 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.01,
-        "change_percent": 0.42,
+        "change_percent": 0.43,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.9,
+        "price": 161.93,
         "currency": "JPY",
-        "change": 0.13,
-        "change_percent": 0.08,
+        "change": 0.16,
+        "change_percent": 0.1,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 49059.77,
+        "price": 49475.57,
         "currency": "USD",
-        "change": 2059.3,
-        "change_percent": 4.38,
+        "change": 2475.1,
+        "change_percent": 5.27,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 462.94,
+        "price": 463.93,
         "currency": "USD",
-        "change": 2.73,
-        "change_percent": 0.59,
+        "change": 3.72,
+        "change_percent": 0.81,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 344.36,
+        "price": 344.66,
         "currency": "USD",
-        "change": 1.93,
-        "change_percent": 0.56,
+        "change": 2.23,
+        "change_percent": 0.65,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 142.84,
+        "price": 142.66,
         "currency": "USD",
-        "change": 2.03,
-        "change_percent": 1.45,
+        "change": 1.84,
+        "change_percent": 1.31,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 291.88,
+        "price": 292.06,
         "currency": "USD",
-        "change": 2.46,
-        "change_percent": 0.85,
+        "change": 2.63,
+        "change_percent": 0.91,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 273.94,
+        "price": 274.12,
         "currency": "USD",
-        "change": 0.7,
-        "change_percent": 0.26,
+        "change": 0.88,
+        "change_percent": 0.32,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 395.33,
+        "price": 395.21,
         "currency": "USD",
-        "change": 1.31,
-        "change_percent": 0.33,
+        "change": 1.19,
+        "change_percent": 0.3,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 739.51,
+        "price": 738.73,
         "currency": "USD",
-        "change": 9.29,
-        "change_percent": 1.27,
+        "change": 8.51,
+        "change_percent": 1.17,
         "name": "Meta"
       }
     ]
@@ -1343,6 +1350,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "The Christmas Wars Are Back. Good.",
+          "url": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/?utm_source=feed",
+          "published": "2026-12-24T15:00:00+00:00",
+          "snippet": "If America has to bicker about the holiday, at least this year’s debate is worth having."
+        },
+        {
           "title": "Trump’s Time Tax",
           "url": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/?utm_source=feed",
           "published": "2026-12-24T13:00:00+00:00",
@@ -1353,12 +1366,6 @@
           "url": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/?utm_source=feed",
           "published": "2026-12-24T13:00:00+00:00",
           "snippet": "Hear me out."
-        },
-        {
-          "title": "The Hallmark Christmas Juggernaut",
-          "url": "https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/?utm_source=feed",
-          "published": "2026-12-24T13:00:00+00:00",
-          "snippet": "A fan attempts to convert a skeptic."
         }
       ]
     },
@@ -1441,16 +1448,9 @@
   "web": {
     "tech": [
       {
-        "title": "Rust 1.101.0",
-        "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-        "score": 34,
-        "source": "Hacker News",
-        "published": "2026-12-24T14:10:34+00:00"
-      },
-      {
         "title": "Loyal Puli 1.5",
         "url": "https://loyal.ai/puli1.5",
-        "score": 45,
+        "score": 63,
         "source": "Hacker News",
         "published": "2026-12-24T13:33:24+00:00"
       },
@@ -1458,14 +1458,22 @@
         "title": "Gram 3.8.0 released",
         "url": "https://gram-editor.com/posts/release-3.8.0/",
         "comments_url": "https://lobste.rs/s/pct003/gram_3_8_0_released",
-        "score": 10,
+        "score": 14,
         "source": "Lobste.rs",
         "published": "2026-12-24T13:23:53.359000+00:00"
       },
       {
+        "title": "mGBA 0.11.0",
+        "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+        "comments_url": "https://lobste.rs/s/zofm3d/mgba_0_11_0",
+        "score": 9,
+        "source": "Lobste.rs",
+        "published": "2026-12-24T13:03:34.357000+00:00"
+      },
+      {
         "title": "OpenAI has banned composing music in Codex",
         "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-        "score": 119,
+        "score": 165,
         "source": "Hacker News",
         "published": "2026-12-24T12:47:51+00:00"
       },
@@ -1473,70 +1481,70 @@
         "title": "Futhark 1.0 released",
         "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
         "comments_url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
-        "score": 29,
+        "score": 35,
         "source": "Lobste.rs",
         "published": "2026-12-24T11:49:05.130000+00:00"
       },
       {
         "title": "Meta Glasses Banned in the Netherlands",
         "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-        "score": 401,
+        "score": 440,
         "source": "Hacker News",
         "published": "2026-12-24T11:45:46+00:00"
       },
       {
         "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
         "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-        "score": 741,
+        "score": 836,
         "source": "Hacker News",
         "published": "2026-12-24T11:35:41+00:00"
       },
       {
         "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
         "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "score": 459,
+        "score": 510,
         "source": "Hacker News",
         "published": "2026-12-24T11:33:09+00:00"
       },
       {
         "title": "Sale of Meta glasses banned in the Netherlands",
         "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-        "score": 138,
+        "score": 163,
         "source": "Hacker News",
         "published": "2026-12-24T11:28:35+00:00"
       },
       {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "score": 239,
+        "score": 256,
         "source": "Hacker News",
         "published": "2026-12-24T11:23:22+00:00"
       },
       {
         "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
         "url": "https://mackgrenfell.com/berlin-wall",
-        "score": 93,
+        "score": 106,
         "source": "Hacker News",
         "published": "2026-12-24T11:07:04+00:00"
       },
       {
         "title": "New technology can diagnose four deadly diseases in an hour with little blood",
         "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-        "score": 100,
+        "score": 110,
         "source": "Hacker News",
         "published": "2026-12-24T10:20:46+00:00"
       },
       {
         "title": "Samsung moves SmartThings API access behind paywall",
         "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-        "score": 172,
+        "score": 180,
         "source": "Hacker News",
         "published": "2026-12-24T08:12:25+00:00"
       },
       {
         "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
         "url": "https://www.fermionresearch.com/research/neutrino-2/",
-        "score": 530,
+        "score": 546,
         "source": "Hacker News",
         "published": "2026-12-24T06:01:58+00:00"
       },
@@ -1544,7 +1552,7 @@
         "title": "Hundreds of papers include randomly generated data (follow-up)",
         "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
         "comments_url": "https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly",
-        "score": 22,
+        "score": 23,
         "source": "Lobste.rs",
         "published": "2026-12-24T05:58:33.983000+00:00"
       }

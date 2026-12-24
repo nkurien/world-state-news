@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-24T12:01:09.869763+00:00",
+  "last_updated": "2026-12-24T12:31:31.862385+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 434
+      "ms": 253
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 424
+      "ms": 154
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 191
+      "ms": 185
     },
     "BBC News": {
       "ok": true,
-      "count": 29,
+      "count": 27,
       "error": null,
-      "ms": 274
+      "ms": 96
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 147
+      "ms": 341
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 212
+      "ms": 260
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 781
+      "ms": 423
     },
     "El País": {
       "ok": true,
-      "count": 60,
+      "count": 59,
       "error": null,
-      "ms": 604
+      "ms": 365
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 135
+      "ms": 99
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 255
+      "ms": 120
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 462
+      "ms": 383
     },
     "MercoPress": {
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "error": null,
-      "ms": 292
+      "error": "HTTPSConnectionPool(host='en.mercopress.com', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutE",
+      "ms": 33385
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 305
+      "ms": 289
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3233
+      "ms": 3665
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 258
+      "ms": 76
     },
     "RNZ": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 368
+      "ms": 278
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 733
+      "ms": 527
     },
     "Semafor": {
       "ok": true,
       "count": 248,
       "error": null,
-      "ms": 740
+      "ms": 483
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 766
+      "ms": 1106
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 281
+      "ms": 273
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3212
+      "ms": 3085
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 249
+      "ms": 190
     },
     "The Independent": {
       "ok": true,
       "count": 66,
       "error": null,
-      "ms": 275
+      "ms": 183
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 318
+      "ms": 184
     }
   },
   "breaking": [
@@ -223,39 +223,11 @@
       "consensus": 5.5
     },
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-      "source": "France24",
-      "published": "2026-12-24T11:08:00+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
-          "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
-          "published": "2026-12-24T04:45:37+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-          "published": "2026-12-23T23:54:02+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
-          "title": "SpaceX acknowledges slowing Starlink in Ukraine over unauthorised drone use",
-          "published": "2026-12-23T23:35:30+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
       "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
       "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
       "source": "Semafor",
       "published": "2026-12-24T11:58:51+00:00",
-      "score": 3,
+      "score": 4,
       "other_sources": [
         {
           "source": "The Hindu",
@@ -264,10 +236,60 @@
           "published": "2026-12-23T16:27:06+00:00"
         },
         {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire",
+          "title": "France hits out at Russian strikes on Ukraine ahead of Christmas ceasefire",
+          "published": "2026-12-23T15:55:53+00:00"
+        },
+        {
           "source": "CNA",
           "url": "https://www.channelnewsasia.com/world/russia-ukraine-missile-attack-christmas-ceasefire-6733921",
           "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
           "published": "2026-12-23T11:44:00+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
+      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+      "source": "France24",
+      "published": "2026-12-24T12:22:21+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+          "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
+          "published": "2026-12-24T06:26:11+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+          "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+          "published": "2026-12-22T21:21:10+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+      "source": "France24",
+      "published": "2026-12-24T11:08:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
+          "title": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
+          "published": "2026-12-24T04:45:37+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
+          "title": "SpaceX acknowledges slowing Starlink in Ukraine over unauthorised drone use",
+          "published": "2026-12-23T23:35:30+00:00"
         }
       ],
       "consensus": 3.5
@@ -295,26 +317,20 @@
       "consensus": 3.5
     },
     {
-      "title": "Christmas truce takes effect in war-weary Ukraine",
-      "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-      "source": "France24",
-      "published": "2026-12-24T09:53:20+00:00",
-      "score": 3,
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T12:04:53+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609",
-          "title": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
-          "published": "2026-12-24T08:38:11+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/two-dead-in-ukrainian-drone-strikes-on-russia-governors-say",
-          "title": "Two dead in Ukrainian drone strikes on Russia, governors say",
-          "published": "2026-12-24T06:21:27+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+          "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+          "published": "2026-12-24T09:51:22+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 2.5
     },
     {
       "title": "Three children found dead on Christmas eve in search for boat missing off Tasmania",
@@ -331,22 +347,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T10:53:36+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-          "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-          "published": "2026-12-24T06:56:59+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
@@ -447,23 +447,23 @@
       "consensus": 4.0
     },
     {
-      "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-      "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-      "source": "The Hindu",
-      "published": "2026-12-24T06:26:11+00:00",
+      "title": "Christmas truce takes effect in war-weary Ukraine",
+      "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+      "source": "France24",
+      "published": "2026-12-24T09:53:20+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
-          "title": "Death toll from Peru mudslide linked to El Nino rises to 61",
-          "published": "2026-12-23T21:29:40+00:00"
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609",
+          "title": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
+          "published": "2026-12-24T08:38:11+00:00"
         },
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-          "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
-          "published": "2026-12-22T21:21:10+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/two-dead-in-ukrainian-drone-strikes-on-russia-governors-say",
+          "title": "Two dead in Ukrainian drone strikes on Russia, governors say",
+          "published": "2026-12-24T06:21:27+00:00"
         }
       ],
       "consensus": 3.5
@@ -502,22 +502,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/us-urges-humanitarian-release-of-jailed-hong-kong-activist-jimmy-lai",
           "title": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
           "published": "2026-12-24T01:36:21+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Finland shoots down flying object, probes suspected airspace violation",
-      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T03:46:57+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/finland-security-scare-flying-object-6734421",
-          "title": "Finland shoots down flying object in latest security scare",
-          "published": "2026-12-23T18:26:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -683,6 +667,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T12:14:10+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+          "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
+          "published": "2026-12-24T06:56:59+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Nepal flood death toll crosses 4,500 as hundreds missing declared dead",
       "url": "https://www.thehindu.com/news/international/nepal-flood-death-toll-crosses-4500-as-hundreds-missing-declared-dead/article71851516.ece",
       "source": "The Hindu",
@@ -827,22 +827,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-christmas-ceasefire-b3107708.html",
-      "source": "The Independent",
-      "published": "2026-12-23T16:21:52+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire",
-          "title": "France hits out at Russian strikes on Ukraine ahead of Christmas ceasefire",
-          "published": "2026-12-23T15:55:53+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -875,62 +859,71 @@
       "consensus": 2.0
     },
     {
-      "title": "South Africa: Families left homeless in Cape Town ahead of Christmas",
-      "url": "http://www.africanews.com/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas/",
+      "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
+      "url": "http://www.africanews.com/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran/",
       "source": "Africanews",
-      "published": "2026-12-24T10:30:38+00:00",
+      "published": "2026-12-24T11:14:40+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas",
-          "title": "South Africa: Families left homeless in Cape Town ahead of Christmas",
-          "published": "2026-12-24T10:30:31+00:00"
+          "url": "https://www.euronews.com/video/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran",
+          "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
+          "published": "2026-12-24T11:14:33+00:00"
         }
       ],
       "consensus": 1.5
     },
     {
-      "title": "Experts warn AI is increasing online scam risks",
-      "url": "https://www.semafor.com/article/12/24/2026/online-scams-are-the-worlds-most-profitable-crime",
-      "source": "Semafor",
-      "published": "2026-12-24T12:00:14+00:00",
+      "title": "US pressure will not force Iran to surrender, Foreign Minister Araghchi tells Euronews",
+      "url": "https://www.euronews.com/2026/12/24/us-pressure-will-not-force-iran-to-surrender-foreign-minister-araghchi-tells-euronews",
+      "source": "Euronews",
+      "published": "2026-12-24T12:27:07+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
-      "url": "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date",
-      "source": "SCMP",
-      "published": "2026-12-24T12:00:08+00:00",
+      "title": "Ukrainians relieved as 48-hour Christmas ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T12:22:55+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Singer Sam Garrett issues urgent plea after brother goes missing in Portugal",
-      "url": "https://www.independent.co.uk/news/world/europe/sam-garrett-brother-missing-portugal-aljezur-b3108065.html",
-      "source": "The Independent",
-      "published": "2026-12-24T11:59:13+00:00",
+      "title": "Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
+      "url": "https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
+      "source": "France24",
+      "published": "2026-12-24T12:21:48+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "OpenAI boss Sam Altman calls for new AI watchdog",
-      "url": "https://www.semafor.com/article/12/24/2026/openai-boss-sam-altman-calls-for-new-ai-watchdog",
-      "source": "Semafor",
-      "published": "2026-12-24T11:57:45+00:00",
+      "title": "Thailand jails three royal protest leaders",
+      "url": "https://www.straitstimes.com/asia/se-asia/thailand-jails-three-royal-protest-leaders",
+      "source": "Straits Times",
+      "published": "2026-12-24T12:15:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "US-China tensions intensify over potential chip curbs",
-      "url": "https://www.semafor.com/article/12/24/2026/us-china-tensions-intensify-over-potential-chip-curbs",
-      "source": "Semafor",
-      "published": "2026-12-24T11:56:49+00:00",
+      "title": "Women over 40 find liberation at raves: ‘It keeps me fresh’",
+      "url": "https://english.elpais.com/lifestyle/2026-12-24/women-over-40-find-liberation-at-raves-it-keeps-me-fresh.html",
+      "source": "El País",
+      "published": "2026-12-24T12:14:52+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "A walk along Thames, the Buenos Aires street that is conquering the world",
+      "url": "https://english.elpais.com/travel/2026-12-24/a-walk-along-thames-the-buenos-aires-street-that-is-conquering-the-world.html",
+      "source": "El País",
+      "published": "2026-12-24T12:12:14+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -939,43 +932,43 @@
       "title": "Trump rails against ‘ridiculous’ Fed in late night post before sharing pic with Hollywood icon at black-tie Mar-A-Lago dinner",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-federal-reserve-china-truth-social-b3108046.html",
       "source": "The Independent",
-      "published": "2026-12-24T11:51:04+00:00",
+      "published": "2026-12-24T12:10:58+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Hundreds of thousands in Haiti displaced by gang violence need urgent assistance",
-      "url": "https://www.rfi.fr/en/international/20261224-hundreds-of-thousands-in-haiti-displaced-by-gang-violence-need-urgent-assistance",
-      "source": "RFI English",
-      "published": "2026-12-24T11:41:30+00:00",
+      "title": "TikTok, the new big brother: What children ask on social media and what they learn",
+      "url": "https://english.elpais.com/technology/2026-12-24/tiktok-the-new-big-brother.html",
+      "source": "El País",
+      "published": "2026-12-24T12:10:03+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
-      "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
-      "source": "France24",
-      "published": "2026-12-24T11:40:28+00:00",
+      "title": "Elon Musk reaches settlement with Ashley St Clair after lengthy custody battle: report",
+      "url": "https://www.independent.co.uk/news/world/americas/elon-musk-ashley-st-clair-custody-agreement-b3108100.html",
+      "source": "The Independent",
+      "published": "2026-12-24T12:06:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Bangladesh: Hasina plans return despite death sentence",
-      "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-      "source": "France24",
-      "published": "2026-12-24T11:37:09+00:00",
+      "title": "UN approves interim head, but fissures over permanent leader linger",
+      "url": "https://www.semafor.com/article/12/24/2026/un-approves-interim-head-but-fissures-over-permanent-leader-linger",
+      "source": "Semafor",
+      "published": "2026-12-24T12:02:21+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
-      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-24T11:32:38+00:00",
+      "title": "Japan carmakers join forces to counter fast-growing Chinese threat",
+      "url": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
+      "source": "Semafor",
+      "published": "2026-12-24T12:01:14+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -992,10 +985,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 143.42,
+      "price": 143.38,
       "currency": "GBP",
-      "change": 0.78,
-      "change_percent": 0.55,
+      "change": 0.74,
+      "change_percent": 0.52,
       "name": "FTSE All-World ETF"
     },
     {
@@ -1008,10 +1001,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 10945.96,
+      "price": 10949.65,
       "currency": "GBP",
-      "change": 38.54,
-      "change_percent": 0.35,
+      "change": 42.23,
+      "change_percent": 0.39,
       "name": "FTSE 100"
     }
   ],
@@ -1027,10 +1020,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 10945.96,
+        "price": 10949.65,
         "currency": "GBP",
-        "change": 38.54,
-        "change_percent": 0.35,
+        "change": 42.23,
+        "change_percent": 0.39,
         "name": "FTSE 100"
       },
       {
@@ -1067,36 +1060,36 @@
       },
       {
         "symbol": "^FCHI",
-        "price": 8384.39,
+        "price": 8388.62,
         "currency": "EUR",
-        "change": 28.71,
-        "change_percent": 0.34,
+        "change": 32.94,
+        "change_percent": 0.39,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3659.4,
+        "price": 3654.4,
         "currency": "USD",
-        "change": 40.8,
-        "change_percent": 1.13,
+        "change": 35.8,
+        "change_percent": 0.99,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.61,
+        "price": 42.58,
         "currency": "USD",
-        "change": 0.8,
-        "change_percent": 1.92,
+        "change": 0.77,
+        "change_percent": 1.84,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.4,
+        "price": 87.84,
         "currency": "USD",
-        "change": -0.05,
-        "change_percent": -0.06,
+        "change": -0.61,
+        "change_percent": -0.69,
         "name": "Brent Crude"
       },
       {
@@ -1104,7 +1097,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.13,
+        "change_percent": 0.15,
         "name": "EUR/USD"
       },
       {
@@ -1117,18 +1110,18 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 161.96,
+        "price": 161.94,
         "currency": "JPY",
-        "change": 0.19,
-        "change_percent": 0.12,
+        "change": 0.17,
+        "change_percent": 0.1,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48219.03,
+        "price": 48332.91,
         "currency": "USD",
-        "change": 1218.56,
-        "change_percent": 2.59,
+        "change": 1332.44,
+        "change_percent": 2.83,
         "name": "Bitcoin"
       }
     ],
@@ -1324,22 +1317,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "A Counterproductive Attempt to Relieve Americans’ Debt",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/a-lose-lose-plan-for-credit-card-debt/689966/?utm_source=feed",
-          "published": "2026-12-23T23:52:00+00:00",
-          "snippet": "The proposal to cap credit-card interest rates may have unintended consequences."
+          "title": "Christianity Is Becoming a Minority Religion",
+          "url": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/?utm_source=feed",
+          "published": "2026-12-24T12:00:00+00:00",
+          "snippet": "That’s not necessarily a bad thing for the faith."
         },
         {
-          "title": "What Sci-Fi Often Gets Wrong About Corporations",
-          "url": "https://www.theatlantic.com/books/2026/12/when-corporations-rule-silicon-valley-east-india-company/689956/?utm_source=feed",
-          "published": "2026-12-23T21:05:00+00:00",
-          "snippet": "Corporations that exert political power aren’t always motivated by profit."
+          "title": "Trusting God Through the Fire",
+          "url": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/?utm_source=feed",
+          "published": "2026-12-24T12:00:00+00:00",
+          "snippet": "How our Christian faith saved my family in a trying year"
         },
         {
-          "title": "How the Son of Refugees Rose to the Top in Silicon Valley",
-          "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-michael-moritz-auslander/689945/?utm_source=feed",
-          "published": "2026-12-23T18:00:00+00:00",
-          "snippet": "Sir Michael Moritz on his family’s escape from Nazi Germany, his rise in Silicon Valley, and the lessons of history for America today"
+          "title": "The 18 Best Podcasts of 2026",
+          "url": "https://www.theatlantic.com/culture/2026/12/the-best-podcasts-of-2026-onlyfantasy-paper-trail/689461/?utm_source=feed",
+          "published": "2026-12-24T12:00:00+00:00",
+          "snippet": "Masterful storytelling, no camera required"
         }
       ]
     },
@@ -1422,51 +1415,73 @@
   "web": {
     "tech": [
       {
-        "title": "Judge Bans Meta Glasses Effective Immediately",
+        "title": "Futhark 1.0 released",
+        "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+        "comments_url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
+        "score": 6,
+        "source": "Lobste.rs",
+        "published": "2026-12-24T11:49:05.130000+00:00"
+      },
+      {
+        "title": "Meta Glasses Banned in the Netherlands",
+        "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+        "score": 83,
+        "source": "Hacker News",
+        "published": "2026-12-24T11:45:46+00:00"
+      },
+      {
+        "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
         "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-        "score": 5,
+        "score": 95,
         "source": "Hacker News",
         "published": "2026-12-24T11:35:41+00:00"
       },
       {
         "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
         "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "score": 51,
+        "score": 139,
         "source": "Hacker News",
         "published": "2026-12-24T11:33:09+00:00"
       },
       {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "score": 34,
+        "score": 73,
         "source": "Hacker News",
         "published": "2026-12-24T11:23:22+00:00"
       },
       {
         "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
         "url": "https://mackgrenfell.com/berlin-wall",
-        "score": 23,
+        "score": 36,
         "source": "Hacker News",
         "published": "2026-12-24T11:07:04+00:00"
       },
       {
         "title": "New technology can diagnose four deadly diseases in an hour with little blood",
         "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-        "score": 33,
+        "score": 42,
         "source": "Hacker News",
         "published": "2026-12-24T10:20:46+00:00"
       },
       {
         "title": "Samsung moves SmartThings API access behind paywall",
         "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-        "score": 86,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-24T08:12:25+00:00"
       },
       {
+        "title": "Derek Lowe: A Clinical Trial Nightmare",
+        "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+        "score": 59,
+        "source": "Hacker News",
+        "published": "2026-12-24T07:18:00+00:00"
+      },
+      {
         "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
         "url": "https://www.fermionresearch.com/research/neutrino-2/",
-        "score": 425,
+        "score": 440,
         "source": "Hacker News",
         "published": "2026-12-24T06:01:58+00:00"
       },
@@ -1474,29 +1489,30 @@
         "title": "Hundreds of papers include randomly generated data (follow-up)",
         "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
         "comments_url": "https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly",
-        "score": 18,
+        "score": 20,
         "source": "Lobste.rs",
         "published": "2026-12-24T05:58:33.983000+00:00"
       },
       {
-        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-        "score": 518,
-        "source": "Hacker News",
-        "published": "2026-12-23T23:53:32+00:00"
-      },
-      {
         "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
         "url": "https://devin.ai/blog/neon-vs-opus",
-        "score": 383,
+        "score": 392,
         "source": "Hacker News",
         "published": "2026-12-23T23:51:07+00:00"
+      },
+      {
+        "title": "Migrating off Gmail in 14 easy steps",
+        "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+        "comments_url": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps",
+        "score": 37,
+        "source": "Lobste.rs",
+        "published": "2026-12-23T21:12:05.737000+00:00"
       },
       {
         "title": "The Shellvetica Font Operating System",
         "url": "https://eieio.games/shellvetica/",
         "comments_url": "https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system",
-        "score": 83,
+        "score": 85,
         "source": "Lobste.rs",
         "published": "2026-12-23T20:00:34.756000+00:00"
       },
@@ -1507,28 +1523,6 @@
         "score": 40,
         "source": "Lobste.rs",
         "published": "2026-12-23T18:58:47.715000+00:00"
-      },
-      {
-        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-        "score": 451,
-        "source": "Hacker News",
-        "published": "2026-12-23T17:46:50+00:00"
-      },
-      {
-        "title": "What the hell happened to SkyMall's IP addresses?",
-        "url": "https://quin.fyi/posts/skymall.html",
-        "comments_url": "https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses",
-        "score": 71,
-        "source": "Lobste.rs",
-        "published": "2026-12-23T17:31:31.250000+00:00"
-      },
-      {
-        "title": "Shellvetica",
-        "url": "https://eieio.games/shellvetica/",
-        "score": 1169,
-        "source": "Hacker News",
-        "published": "2026-12-23T17:13:48+00:00"
       }
     ],
     "reddit": [

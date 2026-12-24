@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-24T01:01:15.971792+00:00",
+  "last_updated": "2026-12-24T01:30:32.426480+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 293
+      "ms": 402
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 169
+      "ms": 435
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 334
+      "ms": 250
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 322
+      "ms": 256
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 392
+      "ms": 158
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 203
+      "ms": 142
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 151
+      "ms": 480
     },
     "El País": {
       "ok": true,
       "count": 61,
       "error": null,
-      "ms": 352
+      "ms": 701
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 56
+      "ms": 196
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 79
+      "ms": 227
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 314
+      "ms": 305
     },
     "MercoPress": {
       "ok": true,
-      "count": 10,
+      "count": 0,
       "error": null,
-      "ms": 200
+      "ms": 5272
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 102
+      "ms": 164
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3129
+      "ms": 3347
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 341
+      "ms": 171
     },
     "RNZ": {
       "ok": true,
-      "count": 45,
+      "count": 47,
       "error": null,
-      "ms": 176
+      "ms": 72
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 442
+      "ms": 891
     },
     "Semafor": {
       "ok": true,
       "count": 255,
       "error": null,
-      "ms": 465
+      "ms": 845
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 593
+      "ms": 611
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 178
+      "ms": 174
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3109
+      "ms": 3083
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 135
+      "ms": 301
     },
     "The Independent": {
       "ok": true,
-      "count": 66,
+      "count": 65,
       "error": null,
-      "ms": 145
+      "ms": 140
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 134
+      "ms": 387
     }
   },
   "breaking": [
@@ -153,8 +153,14 @@
       "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
       "source": "France24",
       "published": "2026-12-24T00:54:09+00:00",
-      "score": 5,
+      "score": 6,
       "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "title": "US-China trade truce extended by six months",
+          "published": "2026-12-24T00:39:29+00:00"
+        },
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
@@ -180,41 +186,29 @@
           "published": "2026-12-23T21:47:01+00:00"
         }
       ],
-      "consensus": 6.5
+      "consensus": 7.5
     },
     {
-      "title": "Catherine Pollard sworn in as UN interim chief",
-      "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
-      "source": "The Hindu",
-      "published": "2026-12-23T23:49:02+00:00",
-      "score": 5,
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T00:40:39+00:00",
+      "score": 3,
       "other_sources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-          "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-          "published": "2026-12-23T23:36:16+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
+          "title": "Catherine Pollard sworn in as UN interim chief",
+          "published": "2026-12-23T23:49:02+00:00"
         },
         {
           "source": "Euronews",
           "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
           "title": "UN appoints Catherine Pollard as interim secretary-general",
           "published": "2026-12-23T21:43:40+00:00"
-        },
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief/",
-          "title": "Security Council picks top official Pollard as interim UN chief",
-          "published": "2026-12-22T15:29:37+00:00"
-        },
-        {
-          "source": "MercoPress",
-          "url": "https://en.mercopress.com/2026/12/22/guyana-s-catherine-pollard-to-lead-un-on-interim-basis-for-two-months?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-          "title": "Guyana's Catherine Pollard to lead UN on interim basis for two months",
-          "published": "2026-12-22T02:24:00+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 4.0
     },
     {
       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
@@ -261,17 +255,17 @@
       "consensus": 3.5
     },
     {
-      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-23T23:23:27+00:00",
+      "published": "2026-12-23T23:36:16+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire",
-          "title": "France hits out at Russian strikes on Ukraine ahead of Christmas ceasefire",
-          "published": "2026-12-23T15:55:53+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
+          "title": "Who is Catherine Pollard, the UN’s interim chief?",
+          "published": "2026-12-22T06:55:33+00:00"
         }
       ],
       "consensus": 2.5
@@ -293,26 +287,19 @@
       "consensus": 2.5
     },
     {
-      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/",
-      "source": "Japan Times",
-      "published": "2026-12-23T22:19:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
-          "title": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
-          "published": "2026-12-23T08:50:13+00:00"
-        }
-      ],
-      "consensus": 2.0
+      "title": "Has Hong Kong forgotten how to enjoy its prosperity?",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378833/has-hong-kong-forgotten-how-enjoy-its-prosperity",
+      "source": "SCMP",
+      "published": "2026-12-24T01:30:05+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "SpaceX acknowledges throttling Starlink over Ukrainian drone use",
-      "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/",
+      "title": "The future of the AI race is far from written",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/24/world/ai-race-future/",
       "source": "Japan Times",
-      "published": "2026-12-24T00:57:00+00:00",
+      "published": "2026-12-24T01:29:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -720,22 +707,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Spain's Supreme Court upholds sexual assault conviction against ex-football boss Rubiales",
-      "url": "http://www.africanews.com/2026/12/23/spains-supreme-court-upholds-sexual-assault-conviction-against-ex-football-boss-rubiales/",
-      "source": "Africanews",
-      "published": "2026-12-23T07:32:43+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-          "published": "2026-12-22T16:41:08+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
       "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
       "source": "Euronews",
@@ -800,6 +771,22 @@
       "consensus": 2.5
     },
     {
+      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say",
+      "url": "https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/",
+      "source": "Japan Times",
+      "published": "2026-12-23T22:19:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
+          "title": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+          "published": "2026-12-23T08:50:13+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Bangladesh ex-Minister books flight home despite death sentence",
       "url": "https://www.thehindu.com/news/international/bangladesh-ex-minister-books-flight-home-despite-death-sentence/article71850210.ece",
       "source": "The Hindu",
@@ -827,6 +814,22 @@
           "url": "https://www.straitstimes.com/asia/east-asia/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai",
           "title": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai, as US calls for humanitarian parole",
           "published": "2026-12-23T09:09:41+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Zelensky condemns ‘senseless evil’ of missile attacks that killed 19 in Ukraine ahead of Christmas ceasefire",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-christmas-ceasefire-b3107708.html",
+      "source": "The Independent",
+      "published": "2026-12-23T16:21:52+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261223-france-hits-out-at-russian-strikes-on-ukraine-ahead-of-christmas-ceasefire",
+          "title": "France hits out at Russian strikes on Ukraine ahead of Christmas ceasefire",
+          "published": "2026-12-23T15:55:53+00:00"
         }
       ],
       "consensus": 2.0
@@ -928,73 +931,71 @@
       "consensus": 2.0
     },
     {
-      "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
-      "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
-      "source": "The Hindu",
-      "published": "2026-12-24T00:54:41+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
+      "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
+      "url": "http://www.africanews.com/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home/",
+      "source": "Africanews",
+      "published": "2026-12-23T22:54:48+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home",
+          "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
+          "published": "2026-12-23T22:40:38+00:00"
+        }
+      ],
+      "consensus": 1.5
     },
     {
-      "title": "South Korea says its recent trade surplus with the US does not stem from unfair trade practices",
-      "url": "https://www.straitstimes.com/asia/east-asia/south-korea-says-its-recent-trade-surplus-with-the-us-does-not-stem-from-unfair-trade-practices",
-      "source": "Straits Times",
-      "published": "2026-12-24T00:44:23+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Breaking: Victorian Coalition's adult crime, adult time laws pass parliament",
-      "url": "https://www.abc.net.au/news/2026-12-24/vic-spring-street-walk-out-adult-crime-adult-time/107534420",
+      "title": "Fire-impacted communities say mobile phone service hit and miss",
+      "url": "https://www.abc.net.au/news/2026-12-24/dereel-community-meets-christmas-eve-after-bushfires/107534262",
       "source": "ABC Australia",
-      "published": "2026-12-24T00:40:04+00:00",
+      "published": "2026-12-24T01:27:28+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Photos show how close historic Waverley Mills came to disaster",
-      "url": "https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954",
+      "title": "Tony Modra's wife reflects on 'emotional' year as AFL legend recovers from crash",
+      "url": "https://www.abc.net.au/news/2026-12-24/tony-modra-family-reflect-on-recovery-since-truck-crash/107534296",
       "source": "ABC Australia",
-      "published": "2026-12-24T00:39:02+00:00",
+      "published": "2026-12-24T01:21:13+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage",
-      "url": "https://www.abc.net.au/news/2026-12-24/retired-ufc-star-dustin-poirier-reveals-brain-damage/107534514",
-      "source": "ABC Australia",
-      "published": "2026-12-24T00:38:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Rob Manfred tells Congress tells MLB has operated at loss for past 7 seasons",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/24/baseball/manfred-mlb-operating-loss/",
+      "title": "Yen watchers split on prospect for currency rebound in 2027",
+      "url": "https://www.japantimes.co.jp/business/2026/12/24/economy/yen-watchers-2027-prospect-split/",
       "source": "Japan Times",
-      "published": "2026-12-24T00:32:00+00:00",
+      "published": "2026-12-24T01:19:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Savings are safe from AI for now, but Hong Kong banks race to stay ahead",
-      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
-      "source": "SCMP",
-      "published": "2026-12-24T00:30:06+00:00",
+      "title": "WHO says COVID-19 jabs still effective",
+      "url": "https://www.channelnewsasia.com/world/who-covid-19-jabs-vaccines-still-effective-6735191",
+      "source": "CNA",
+      "published": "2026-12-24T01:18:37+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "The Warehouse workers walk off job on Christmas Eve",
-      "url": "https://www.rnz.co.nz/news/business/3338102/the-warehouse-workers-walk-off-job-on-christmas-eve",
-      "source": "RNZ",
-      "published": "2026-12-24T00:29:42+00:00",
+      "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+      "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
+      "source": "Japan Times",
+      "published": "2026-12-24T01:15:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T01:12:41+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1070,10 +1071,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60492.11,
+        "price": 60544.83,
         "currency": "JPY",
-        "change": 295.48,
-        "change_percent": 0.49,
+        "change": 348.2,
+        "change_percent": 0.58,
         "name": "Nikkei 225"
       },
       {
@@ -1096,26 +1097,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3629.7,
+        "price": 3628.9,
         "currency": "USD",
-        "change": 11.1,
-        "change_percent": 0.31,
+        "change": 10.3,
+        "change_percent": 0.28,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
         "price": 42.09,
         "currency": "USD",
-        "change": 0.28,
-        "change_percent": 0.68,
+        "change": 0.29,
+        "change_percent": 0.69,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.27,
+        "price": 88.39,
         "currency": "USD",
-        "change": -0.18,
-        "change_percent": -0.2,
+        "change": -0.06,
+        "change_percent": -0.07,
         "name": "Brent Crude"
       },
       {
@@ -1123,7 +1124,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.01,
+        "change_percent": -0.02,
         "name": "EUR/USD"
       },
       {
@@ -1136,18 +1137,18 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 161.84,
+        "price": 161.82,
         "currency": "JPY",
-        "change": 0.07,
+        "change": 0.06,
         "change_percent": 0.04,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 46959.9,
+        "price": 46995.38,
         "currency": "USD",
-        "change": -40.57,
-        "change_percent": -0.09,
+        "change": -5.09,
+        "change_percent": -0.01,
         "name": "Bitcoin"
       }
     ],
@@ -1441,65 +1442,65 @@
   "web": {
     "tech": [
       {
+        "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "score": 30,
+        "source": "Hacker News",
+        "published": "2026-12-24T00:49:37+00:00"
+      },
+      {
         "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
         "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-        "score": 71,
+        "score": 139,
         "source": "Hacker News",
         "published": "2026-12-23T23:53:32+00:00"
       },
       {
         "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
         "url": "https://devin.ai/blog/neon-vs-opus",
-        "score": 48,
+        "score": 70,
         "source": "Hacker News",
         "published": "2026-12-23T23:51:07+00:00"
       },
       {
         "title": "I Stand with ASML",
         "url": "https://lithowar.com/stand-with-asml/",
-        "score": 40,
+        "score": 61,
         "source": "Hacker News",
         "published": "2026-12-23T23:10:10+00:00"
       },
       {
         "title": "Ono-Sendai Model 7",
         "url": "https://runbeyondreality.com/",
-        "score": 22,
+        "score": 24,
         "source": "Hacker News",
         "published": "2026-12-23T23:06:06+00:00"
       },
       {
         "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
         "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-        "score": 80,
+        "score": 99,
         "source": "Hacker News",
         "published": "2026-12-23T21:18:15+00:00"
       },
       {
         "title": "Exercise does not cause Atrial Fibrillation in men",
         "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-        "score": 62,
+        "score": 69,
         "source": "Hacker News",
         "published": "2026-12-23T21:04:41+00:00"
       },
       {
         "title": "Paged Out Issue #10 [pdf]",
         "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-        "score": 131,
+        "score": 136,
         "source": "Hacker News",
         "published": "2026-12-23T20:57:30+00:00"
       },
       {
-        "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-        "url": "https://hexagonmath.org/2612.06298v1",
-        "score": 57,
-        "source": "Hacker News",
-        "published": "2026-12-23T20:45:35+00:00"
-      },
-      {
         "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
         "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-        "score": 128,
+        "score": 131,
         "source": "Hacker News",
         "published": "2026-12-23T20:02:11+00:00"
       },
@@ -1507,21 +1508,21 @@
         "title": "The Shellvetica Font Operating System",
         "url": "https://eieio.games/shellvetica/",
         "comments_url": "https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system",
-        "score": 42,
+        "score": 50,
         "source": "Lobste.rs",
         "published": "2026-12-23T20:00:34.756000+00:00"
       },
       {
         "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
         "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "score": 108,
+        "score": 111,
         "source": "Hacker News",
         "published": "2026-12-23T19:56:25+00:00"
       },
       {
         "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
         "url": "https://news.ycombinator.com/item?id=51027707",
-        "score": 388,
+        "score": 409,
         "source": "Hacker News",
         "published": "2026-12-23T19:26:21+00:00"
       },
@@ -1536,7 +1537,7 @@
       {
         "title": "Show HN: Tracking HN sentiment on AI labs and their models",
         "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-        "score": 334,
+        "score": 340,
         "source": "Hacker News",
         "published": "2026-12-23T17:46:50+00:00"
       },

@@ -1,153 +1,187 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T11:30:52.697479+00:00",
+  "last_updated": "2026-12-25T12:01:03.729774+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 269
+      "ms": 178
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 225
+      "ms": 154
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 173
+      "ms": 118
     },
     "BBC News": {
       "ok": true,
       "count": 26,
       "error": null,
-      "ms": 130
+      "ms": 244
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 323
+      "ms": 172
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 244
+      "ms": 265
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 93
+      "ms": 427
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 248
+      "ms": 307
     },
     "Euronews": {
-      "ok": true,
-      "count": 42,
-      "error": null,
-      "ms": 142
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3137
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 107
+      "ms": 99
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 691
+      "ms": 424
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 184
+      "ms": 270
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 183
+      "ms": 130
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3145
+      "ms": 3157
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 150
+      "ms": 399
     },
     "RNZ": {
       "ok": true,
-      "count": 46,
+      "count": 0,
       "error": null,
-      "ms": 299
+      "ms": 64
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 531
+      "ms": 730
     },
     "Semafor": {
       "ok": true,
-      "count": 234,
+      "count": 235,
       "error": null,
-      "ms": 365
+      "ms": 399
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 629
+      "ms": 843
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 314
+      "ms": 362
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3198
+      "ms": 3210
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 390
+      "ms": 194
     },
     "The Independent": {
       "ok": true,
       "count": 54,
       "error": null,
-      "ms": 122
+      "ms": 166
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 129
+      "ms": 157
     }
   },
   "breaking": [
+    {
+      "title": "Ukraine and Russia accuse each other of violating Christmas truce",
+      "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
+      "source": "RFI English",
+      "published": "2026-12-25T11:43:30+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "published": "2026-12-24T21:19:00+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+          "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+          "published": "2026-12-24T19:54:09+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+          "published": "2026-12-24T16:18:19+00:00"
+        },
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "published": "2026-12-24T14:40:34+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
     {
       "title": "Trump says he is weighing military action against Cuba",
       "url": "https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba",
@@ -199,26 +233,26 @@
       "consensus": 4.0
     },
     {
-      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T08:49:21+00:00",
+      "title": "Kyiv, Moscow trade blame over ceasefire violations",
+      "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+      "source": "France24",
+      "published": "2026-12-25T11:33:43+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-pope-hopes-peace-of-christmas-will-spread-around-the-world",
-          "title": "Pope Leo hopes 'peace of Christmas' will spread around the world",
-          "published": "2026-12-25T06:12:11+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+          "title": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
+          "published": "2026-12-24T21:52:08+00:00"
         },
         {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
-          "title": "Pope hopes 'peace of Christmas' will spread around the world",
-          "published": "2026-12-25T01:53:12+00:00"
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+          "published": "2026-12-24T08:38:11+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 3.5
     },
     {
       "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
@@ -289,22 +323,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-      "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T09:37:02+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike",
-          "title": "Japan approves a record $107.48 billion defence budget, ramping up drones and stealth strike",
-          "published": "2026-12-25T09:11:00+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
@@ -313,14 +331,8 @@
       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
       "source": "Africanews",
       "published": "2026-12-24T15:55:42+00:00",
-      "score": 6,
+      "score": 5,
       "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
-          "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
-          "published": "2026-12-24T14:39:24+00:00"
-        },
         {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -353,7 +365,7 @@
       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
       "published": "2026-12-24T09:52:37+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "CNA",
@@ -366,12 +378,6 @@
           "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
           "title": "Catherine Pollard sworn in as UN interim chief",
           "published": "2026-12-23T23:49:02+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-          "title": "UN appoints Catherine Pollard as interim secretary-general",
-          "published": "2026-12-23T21:43:40+00:00"
         },
         {
           "source": "El País",
@@ -411,6 +417,28 @@
       "consensus": 4.5
     },
     {
+      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T08:49:21+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-pope-hopes-peace-of-christmas-will-spread-around-the-world",
+          "title": "Pope Leo hopes 'peace of Christmas' will spread around the world",
+          "published": "2026-12-25T06:12:11+00:00"
+        },
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+          "title": "Pope hopes 'peace of Christmas' will spread around the world",
+          "published": "2026-12-25T01:53:12+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
       "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
       "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
       "source": "Al Jazeera",
@@ -428,28 +456,6 @@
           "url": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
           "title": "Death toll from landslide in southern Peru climbs to 34",
           "published": "2026-12-23T13:23:41+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-      "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-      "source": "ABC Australia",
-      "published": "2026-12-24T18:55:23+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
-          "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-          "published": "2026-12-24T15:13:42+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-          "published": "2026-12-24T14:40:34+00:00"
         }
       ],
       "consensus": 4.0
@@ -538,72 +544,6 @@
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
           "title": "Wretched weather in US prompts holiday travel chaos",
           "published": "2026-12-24T19:33:27+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
-      "source": "SCMP",
-      "published": "2026-12-24T21:52:08+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
-          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-          "published": "2026-12-24T21:19:00+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-          "published": "2026-12-24T15:54:34+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-      "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-      "source": "France24",
-      "published": "2026-12-24T19:54:09+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
-          "published": "2026-12-24T16:18:19+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
-          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
-          "published": "2026-12-24T08:38:11+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-      "source": "France24",
-      "published": "2026-12-24T12:22:21+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-          "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-          "published": "2026-12-24T06:26:11+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-          "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
-          "published": "2026-12-22T21:21:10+00:00"
         }
       ],
       "consensus": 3.5
@@ -701,6 +641,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
+      "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
+      "source": "ABC Australia",
+      "published": "2026-12-24T18:55:23+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "published": "2026-12-24T11:30:18+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -744,22 +700,6 @@
           "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
           "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
           "published": "2026-12-24T12:51:56+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-      "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
-      "source": "Euronews",
-      "published": "2026-12-24T14:02:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-          "published": "2026-12-24T11:13:06+00:00"
         }
       ],
       "consensus": 2.5
@@ -813,22 +753,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
-      "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
-      "source": "Euronews",
-      "published": "2026-12-23T04:27:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/22/2026/israeli-prime-minister-gadi-eisenkot-readies-for-trump-talks",
-          "title": "Israeli PM Eisenkot readies for Trump talks",
-          "published": "2026-12-22T12:04:52+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "US intelligence blames Russia in Serbia blast",
       "url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
       "source": "Semafor",
@@ -843,6 +767,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+      "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T09:37:02+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike",
+          "title": "Japan approves a record $107.48 billion defence budget, ramping up drones and stealth strike",
+          "published": "2026-12-25T09:11:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
@@ -957,19 +897,10 @@
       "consensus": 2.0
     },
     {
-      "title": "Putin Slams Regional Officials Over Heat, Water Outage in Freezing Arctic Town",
-      "url": "https://www.themoscowtimes.com/2026/12/25/putin-slams-regional-officials-over-heat-water-outage-in-freezing-arctic-town-a812616",
-      "source": "The Moscow Times",
-      "published": "2026-12-25T11:29:29+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Credit rating upgrades brighten prospects for several African countries",
-      "url": "https://www.semafor.com/article/12/25/2026/credit-rating-upgrades-brighten-prospects-for-several-african-countries",
-      "source": "Semafor",
-      "published": "2026-12-25T11:28:21+00:00",
+      "title": "Beyond Beijing: why so many world leaders went to China’s industrial hubs in 2026",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026",
+      "source": "SCMP",
+      "published": "2026-12-25T12:00:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -978,43 +909,79 @@
       "title": "Trump brags about America on Santa Claus call to confused child: ‘Nobody plays games with us’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-christmas-call-child-santa-norad-b3108313.html",
       "source": "The Independent",
-      "published": "2026-12-25T11:16:59+00:00",
+      "published": "2026-12-25T11:53:55+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Bangladesh on high alert as Hasina's return deadline nears",
-      "url": "https://www.thehindu.com/news/international/bangladesh-on-high-alert-as-hasinas-return-deadline-nears/article71856186.ece",
+      "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
+      "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
       "source": "The Hindu",
-      "published": "2026-12-25T11:16:17+00:00",
+      "published": "2026-12-25T11:48:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Malaysian PM Anwar says he advised King to accept Ahmad Zahid’s resignation as DPM",
-      "url": "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-says-he-advised-king-to-accept-ahmad-zahids-resignation",
-      "source": "Straits Times",
-      "published": "2026-12-25T11:15:00+00:00",
+      "title": "Boy, 11, in intensive care with flu-linked brain infection despite vaccination",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379359/boy-11-intensive-care-flu-linked-brain-infection-despite-vaccination",
+      "source": "SCMP",
+      "published": "2026-12-25T11:45:59+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Cyber attacks spread further, hitting major institutions",
-      "url": "https://www.semafor.com/article/12/25/2026/cyber-attacks-spread-further-hitting-major-institutions",
+      "title": "Mahinda Rajapaksa's party urges Bangladesh to ensure Sheikh Hasina's safety; praises India for providing her protection",
+      "url": "https://www.thehindu.com/news/international/mahinda-rajapaksas-party-urges-bangladesh-to-ensure-sheikh-hasinas-safety-praises-india-for-providing-her-protection/article71856253.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T11:44:01+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Santa visits war-torn Goma, DRC",
+      "url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+      "source": "France24",
+      "published": "2026-12-25T11:37:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Vladimir Putin directly responds to Andy Burnham’s Ukraine stance",
+      "url": "https://www.independent.co.uk/news/uk/politics/putin-war-andy-burnham-russia-ukraine-b3108366.html",
+      "source": "The Independent",
+      "published": "2026-12-25T11:36:56+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T11:32:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Weight loss drugs reshape Christmas dining",
+      "url": "https://www.semafor.com/article/12/25/2026/weight-loss-drugs-reshape-christmas-dining",
       "source": "Semafor",
-      "published": "2026-12-25T11:14:05+00:00",
+      "published": "2026-12-25T11:30:24+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Singapore set to charge Megaspeed over chip diversion",
-      "url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
-      "source": "Semafor",
-      "published": "2026-12-25T11:13:21+00:00",
+      "title": "Putin Slams Regional Officials Over Heat, Water Outage in Freezing Arctic Town",
+      "url": "https://www.themoscowtimes.com/2026/12/25/putin-slams-regional-officials-over-heat-water-outage-in-freezing-arctic-town-a812616",
+      "source": "The Moscow Times",
+      "published": "2026-12-25T11:29:29+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1164,10 +1131,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 50201.85,
+        "price": 50301.73,
         "currency": "USD",
-        "change": 1009.04,
-        "change_percent": 2.05,
+        "change": 1108.92,
+        "change_percent": 2.25,
         "name": "Bitcoin"
       }
     ],
@@ -1338,6 +1305,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+          "published": "2026-12-25T11:00:08+00:00",
+          "snippet": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI"
+        },
+        {
           "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
           "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
           "published": "2026-12-25T05:00:18+00:00",
@@ -1348,12 +1321,6 @@
           "url": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
           "published": "2026-12-25T05:00:18+00:00",
           "snippet": "This is the season for temporarily liberating ourselves from the tyranny of the new"
-        },
-        {
-          "title": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
-          "url": "https://www.ft.com/content/0b8d8f56-c8fd-45b0-a097-8dffb136060f?syn-25a6b1a6=1",
-          "published": "2026-12-25T05:00:18+00:00",
-          "snippet": "England’s tax judges have had to grapple with difficult questions in 2026, from BBQ sauce to teeth aligners"
         }
       ]
     },
@@ -1461,44 +1428,58 @@
   "web": {
     "tech": [
       {
+        "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+        "url": "https://yle.fi/a/74-20264001",
+        "score": 25,
+        "source": "Hacker News",
+        "published": "2026-12-25T11:44:04+00:00"
+      },
+      {
         "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
         "url": "https://regolith-desktop.com/",
-        "score": 45,
+        "score": 49,
         "source": "Hacker News",
         "published": "2026-12-25T06:44:12+00:00"
       },
       {
         "title": "Evenlab, a new color space",
         "url": "https://meetevenlab.vercel.app/",
-        "score": 58,
+        "score": 62,
         "source": "Hacker News",
         "published": "2026-12-25T05:54:30+00:00"
       },
       {
         "title": "Opus had silently removed full protein sequences from our mutation SFT data",
         "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-        "score": 743,
+        "score": 794,
         "source": "Hacker News",
         "published": "2026-12-25T05:34:38+00:00"
       },
       {
+        "title": "Anacron was backdoored, what now",
+        "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+        "score": 99,
+        "source": "Hacker News",
+        "published": "2026-12-25T03:05:17+00:00"
+      },
+      {
         "title": "What's New in Ruby 4.1",
         "url": "https://nithinbekal.com/posts/ruby-4-1/",
-        "score": 185,
+        "score": 191,
         "source": "Hacker News",
         "published": "2026-12-25T02:58:54+00:00"
       },
       {
         "title": "Zerotier Data Security Incident",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "score": 123,
+        "score": 128,
         "source": "Hacker News",
         "published": "2026-12-25T02:49:27+00:00"
       },
       {
         "title": "A full 0-click AirDrop chain from a TLS bug",
         "url": "https://calif.io/research/airdrop",
-        "score": 338,
+        "score": 345,
         "source": "Hacker News",
         "published": "2026-12-24T21:42:31+00:00"
       },
@@ -1506,63 +1487,49 @@
         "title": "backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "comments_url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
-        "score": 128,
+        "score": 129,
         "source": "Lobste.rs",
         "published": "2026-12-24T20:11:52.458000+00:00"
       },
       {
         "title": "Backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "score": 574,
+        "score": 587,
         "source": "Hacker News",
         "published": "2026-12-24T19:48:05+00:00"
       },
       {
         "title": "Tell HN: Merry Christmas",
         "url": "https://news.ycombinator.com/item?id=51039205",
-        "score": 1385,
+        "score": 1407,
         "source": "Hacker News",
         "published": "2026-12-24T15:58:26+00:00"
       },
       {
         "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
         "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-        "score": 507,
+        "score": 508,
         "source": "Hacker News",
         "published": "2026-12-24T15:42:51+00:00"
       },
       {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "score": 873,
+        "score": 882,
         "source": "Hacker News",
         "published": "2026-12-24T11:23:22+00:00"
       },
       {
-        "title": "The hard problem of consciousness doesn't correlate with anything",
-        "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-        "score": 278,
-        "source": "Hacker News",
-        "published": "2026-12-23T23:50:16+00:00"
-      },
-      {
         "title": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "score": 1630,
+        "score": 1650,
         "source": "Hacker News",
         "published": "2026-12-23T19:17:45+00:00"
       },
       {
-        "title": "Shellvetica",
-        "url": "https://eieio.games/shellvetica/",
-        "score": 1395,
-        "source": "Hacker News",
-        "published": "2026-12-23T17:13:48+00:00"
-      },
-      {
         "title": "Getting Started with Open Models",
         "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-        "score": 1141,
+        "score": 1173,
         "source": "Hacker News",
         "published": "2026-12-21T14:59:51+00:00"
       }

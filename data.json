@@ -1,153 +1,181 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T11:01:06.114039+00:00",
+  "last_updated": "2026-12-25T11:30:52.697479+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 204
+      "ms": 269
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 218
+      "ms": 225
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 150
+      "ms": 173
     },
     "BBC News": {
       "ok": true,
       "count": 26,
       "error": null,
-      "ms": 175
+      "ms": 130
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 119
+      "ms": 323
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 118
+      "ms": 244
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 465
+      "ms": 93
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 561
+      "ms": 248
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 1197
+      "ms": 142
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 79
+      "ms": 107
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 401
+      "ms": 691
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 310
+      "ms": 184
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 199
+      "ms": 183
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3143
+      "ms": 3145
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 416
+      "ms": 150
     },
     "RNZ": {
       "ok": true,
       "count": 46,
       "error": null,
-      "ms": 237
+      "ms": 299
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 661
+      "ms": 531
     },
     "Semafor": {
       "ok": true,
-      "count": 235,
+      "count": 234,
       "error": null,
-      "ms": 618
+      "ms": 365
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 551
+      "ms": 629
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 359
+      "ms": 314
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3217
+      "ms": 3198
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 292
+      "ms": 390
     },
     "The Independent": {
       "ok": true,
-      "count": 55,
+      "count": 54,
       "error": null,
-      "ms": 175
+      "ms": 122
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 263
+      "ms": 129
     }
   },
   "breaking": [
+    {
+      "title": "Trump says he is weighing military action against Cuba",
+      "url": "https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba",
+      "source": "Semafor",
+      "published": "2026-12-25T11:20:07+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+          "title": "Trump refuses to rule out military action against Cuba",
+          "published": "2026-12-25T09:37:54+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
+          "title": "Trump says weighing whether Cuba military action necessary: reports",
+          "published": "2026-12-25T03:09:57+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
+          "title": "Trump says weighing whether Cuba military action necessary: NBC",
+          "published": "2026-12-25T03:03:00+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
     {
       "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
       "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
@@ -215,28 +243,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Trump refuses to rule out military action against Cuba",
-      "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
-      "source": "France24",
-      "published": "2026-12-25T09:37:54+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
-          "title": "Trump says weighing whether Cuba military action necessary: reports",
-          "published": "2026-12-25T03:09:57+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
-          "title": "Trump says weighing whether Cuba military action necessary: NBC",
-          "published": "2026-12-25T03:03:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "China says U.S. should ‘cease threats of force’ against Cuba",
       "url": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
       "source": "The Hindu",
@@ -251,6 +257,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "The North Koreans risking their lives to flee to South Korea by shortest way",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way",
+      "source": "SCMP",
+      "published": "2026-12-25T11:30:13+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/the-north-koreans-risking-all-on-the-perilous-journey-to-reach-south-korea",
+          "title": "The North Koreans risking all on the perilous journey to reach South Korea",
+          "published": "2026-12-25T07:50:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Pope prays for ‘peace of Christmas’ as he suggests global tensions match height of Cold War",
@@ -283,15 +305,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Ukraine-Russia war latest: Christmas terror as Putin drone strikes tower block despite ceasefire",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html",
-      "source": "The Independent",
-      "published": "2026-12-25T10:55:38+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -944,64 +957,64 @@
       "consensus": 2.0
     },
     {
-      "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
-      "url": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T10:53:31+00:00",
+      "title": "Putin Slams Regional Officials Over Heat, Water Outage in Freezing Arctic Town",
+      "url": "https://www.themoscowtimes.com/2026/12/25/putin-slams-regional-officials-over-heat-water-outage-in-freezing-arctic-town-a812616",
+      "source": "The Moscow Times",
+      "published": "2026-12-25T11:29:29+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Trump tells troops that they are ‘loving every moment’ of Iran war deployment",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-war-christmas-troops-call-b3108356.html",
+      "title": "Credit rating upgrades brighten prospects for several African countries",
+      "url": "https://www.semafor.com/article/12/25/2026/credit-rating-upgrades-brighten-prospects-for-several-african-countries",
+      "source": "Semafor",
+      "published": "2026-12-25T11:28:21+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump brags about America on Santa Claus call to confused child: ‘Nobody plays games with us’",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-christmas-call-child-santa-norad-b3108313.html",
       "source": "The Independent",
-      "published": "2026-12-25T10:52:36+00:00",
+      "published": "2026-12-25T11:16:59+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Georgia's surrogacy industry is booming, but at what cost?",
-      "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-25T10:51:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
-      "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+      "title": "Bangladesh on high alert as Hasina's return deadline nears",
+      "url": "https://www.thehindu.com/news/international/bangladesh-on-high-alert-as-hasinas-return-deadline-nears/article71856186.ece",
       "source": "The Hindu",
-      "published": "2026-12-25T10:49:44+00:00",
+      "published": "2026-12-25T11:16:17+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Japan department stores’ tax-free sales in November fall 17%",
-      "url": "https://www.straitstimes.com/asia/east-asia/japan-department-stores-tax-free-sales-in-november-fall-17",
+      "title": "Malaysian PM Anwar says he advised King to accept Ahmad Zahid’s resignation as DPM",
+      "url": "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-says-he-advised-king-to-accept-ahmad-zahids-resignation",
       "source": "Straits Times",
-      "published": "2026-12-25T10:45:00+00:00",
+      "published": "2026-12-25T11:15:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Historic Paris department store BHV to close after takeover talks fail",
-      "url": "https://www.rfi.fr/en/france/20261225-historic-paris-department-store-bhv-to-close-after-takeover-talks-fail",
-      "source": "RFI English",
-      "published": "2026-12-25T10:41:49+00:00",
+      "title": "Cyber attacks spread further, hitting major institutions",
+      "url": "https://www.semafor.com/article/12/25/2026/cyber-attacks-spread-further-hitting-major-institutions",
+      "source": "Semafor",
+      "published": "2026-12-25T11:14:05+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
-      "url": "https://www.rnz.co.nz/news/emergency/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled",
-      "source": "RNZ",
-      "published": "2026-12-25T10:40:14+00:00",
+      "title": "Singapore set to charge Megaspeed over chip diversion",
+      "url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
+      "source": "Semafor",
+      "published": "2026-12-25T11:13:21+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1151,10 +1164,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 50376.81,
+        "price": 50201.85,
         "currency": "USD",
-        "change": 1184.0,
-        "change_percent": 2.41,
+        "change": 1009.04,
+        "change_percent": 2.05,
         "name": "Bitcoin"
       }
     ],
@@ -1450,49 +1463,42 @@
       {
         "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
         "url": "https://regolith-desktop.com/",
-        "score": 42,
+        "score": 45,
         "source": "Hacker News",
         "published": "2026-12-25T06:44:12+00:00"
       },
       {
         "title": "Evenlab, a new color space",
         "url": "https://meetevenlab.vercel.app/",
-        "score": 53,
+        "score": 58,
         "source": "Hacker News",
         "published": "2026-12-25T05:54:30+00:00"
       },
       {
         "title": "Opus had silently removed full protein sequences from our mutation SFT data",
         "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-        "score": 689,
+        "score": 743,
         "source": "Hacker News",
         "published": "2026-12-25T05:34:38+00:00"
       },
       {
-        "title": "Anacron was backdoored, what now",
-        "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-        "score": 84,
-        "source": "Hacker News",
-        "published": "2026-12-25T03:05:17+00:00"
-      },
-      {
         "title": "What's New in Ruby 4.1",
         "url": "https://nithinbekal.com/posts/ruby-4-1/",
-        "score": 177,
+        "score": 185,
         "source": "Hacker News",
         "published": "2026-12-25T02:58:54+00:00"
       },
       {
         "title": "Zerotier Data Security Incident",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "score": 122,
+        "score": 123,
         "source": "Hacker News",
         "published": "2026-12-25T02:49:27+00:00"
       },
       {
         "title": "A full 0-click AirDrop chain from a TLS bug",
         "url": "https://calif.io/research/airdrop",
-        "score": 327,
+        "score": 338,
         "source": "Hacker News",
         "published": "2026-12-24T21:42:31+00:00"
       },
@@ -1500,56 +1506,63 @@
         "title": "backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "comments_url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
-        "score": 127,
+        "score": 128,
         "source": "Lobste.rs",
         "published": "2026-12-24T20:11:52.458000+00:00"
       },
       {
         "title": "Backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "score": 564,
+        "score": 574,
         "source": "Hacker News",
         "published": "2026-12-24T19:48:05+00:00"
       },
       {
         "title": "Tell HN: Merry Christmas",
         "url": "https://news.ycombinator.com/item?id=51039205",
-        "score": 1376,
+        "score": 1385,
         "source": "Hacker News",
         "published": "2026-12-24T15:58:26+00:00"
       },
       {
         "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
         "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-        "score": 502,
+        "score": 507,
         "source": "Hacker News",
         "published": "2026-12-24T15:42:51+00:00"
       },
       {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "score": 862,
+        "score": 873,
         "source": "Hacker News",
         "published": "2026-12-24T11:23:22+00:00"
       },
       {
+        "title": "The hard problem of consciousness doesn't correlate with anything",
+        "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+        "score": 278,
+        "source": "Hacker News",
+        "published": "2026-12-23T23:50:16+00:00"
+      },
+      {
         "title": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "score": 1610,
+        "score": 1630,
         "source": "Hacker News",
         "published": "2026-12-23T19:17:45+00:00"
       },
       {
         "title": "Shellvetica",
         "url": "https://eieio.games/shellvetica/",
-        "score": 1391,
+        "score": 1395,
         "source": "Hacker News",
         "published": "2026-12-23T17:13:48+00:00"
       },
       {
         "title": "Getting Started with Open Models",
         "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-        "score": 1122,
+        "score": 1141,
         "source": "Hacker News",
         "published": "2026-12-21T14:59:51+00:00"
       }

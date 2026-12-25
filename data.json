@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T01:30:57.016246+00:00",
+  "last_updated": "2026-12-25T02:01:09.933129+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 311
+      "ms": 251
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 419
+      "ms": 243
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 84
+      "ms": 177
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 49
+      "ms": 221
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 240
+      "ms": 229
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 116
+      "ms": 221
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 202
+      "ms": 2516
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 366
+      "ms": 365
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 144
+      "ms": 116
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 183
+      "ms": 138
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 480
+      "ms": 356
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 344
+      "ms": 321
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 120
+      "ms": 160
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3225
+      "ms": 3664
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 215
+      "ms": 167
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 45,
       "error": null,
-      "ms": 209
+      "ms": 299
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 706
+      "ms": 500
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 785
+      "ms": 455
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 920
+      "ms": 1303
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 159
+      "ms": 343
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3149
+      "ms": 3090
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 360
+      "ms": 166
     },
     "The Independent": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 106
+      "ms": 213
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 247
+      "ms": 149
     }
   },
   "breaking": [
@@ -175,6 +175,22 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+      "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T01:40:52+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+          "title": "At least 115 people killed in Congo during days of flooding",
+          "published": "2026-12-24T20:34:38+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "A Christmas message from the International Space Station",
@@ -225,44 +241,28 @@
       "consensus": 2.0
     },
     {
-      "title": "Ukraine-Russia war latest: Kyiv’s allies call for extension to Christmas ceasefire as leaders say truce mostly holding",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-ceasefire-strikes-trump-putin-zelensky-b3107939.html",
-      "source": "The Independent",
-      "published": "2026-12-24T22:40:37+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "published": "2026-12-24T17:14:35+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Hong Kong’s child protection reforms are a start, not the finish line",
-      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378989/hong-kongs-child-protection-reforms-are-start-not-finish-line",
+      "title": "How the wars of 2026 are reshaping China’s military strategy for the year ahead",
+      "url": "https://www.scmp.com/news/china/military/article/3379249/how-wars-2026-are-reshaping-chinas-military-strategy-year-ahead",
       "source": "SCMP",
-      "published": "2026-12-25T01:30:08+00:00",
+      "published": "2026-12-25T02:00:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-25T01:21:15+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "South Korean seniors turning to Airbnb hosting for post-retirement income",
-      "url": "https://www.straitstimes.com/asia/east-asia/south-korean-seniors-turning-to-airbnb-hosting-for-post-retirement-income",
+      "title": "Japan agrees record $10 billion in US troop hosting payment",
+      "url": "https://www.straitstimes.com/asia/japan-agrees-record-10-billion-in-us-troop-hosting-payment",
       "source": "Straits Times",
-      "published": "2026-12-25T01:16:00+00:00",
+      "published": "2026-12-25T01:58:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Pope hopes 'peace of Christmas' will spread around the world",
+      "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+      "source": "ABC Australia",
+      "published": "2026-12-25T01:53:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -274,7 +274,7 @@
       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
       "source": "Africanews",
       "published": "2026-12-24T15:55:42+00:00",
-      "score": 8,
+      "score": 7,
       "other_sources": [
         {
           "source": "Euronews",
@@ -307,19 +307,13 @@
           "published": "2026-12-24T06:06:52+00:00"
         },
         {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
-          "title": "U.S. and China agree to extend trade truce by another six months",
-          "published": "2026-12-24T01:31:00+00:00"
-        },
-        {
           "source": "Semafor",
           "url": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
           "title": "US, China extend trade truce amid dispute over export controls",
           "published": "2026-12-23T22:31:45+00:00"
         }
       ],
-      "consensus": 8.5
+      "consensus": 7.5
     },
     {
       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
@@ -354,6 +348,34 @@
         }
       ],
       "consensus": 5.5
+    },
+    {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T15:31:12+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
+          "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+          "published": "2026-12-24T12:43:45+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+          "published": "2026-12-24T10:07:41+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/at-least-13-killed-in-bombing-in-northwest-pakistan-police-say",
+          "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+          "published": "2026-12-24T07:57:34+00:00"
+        }
+      ],
+      "consensus": 5.0
     },
     {
       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
@@ -407,28 +429,6 @@
           "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
           "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
           "published": "2026-12-24T14:40:34+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T15:31:12+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
-          "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
-          "published": "2026-12-24T12:43:45+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/at-least-13-killed-in-bombing-in-northwest-pakistan-police-say",
-          "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-          "published": "2026-12-24T07:57:34+00:00"
         }
       ],
       "consensus": 4.0
@@ -700,22 +700,6 @@
       "consensus": 2.5
     },
     {
-      "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
-      "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
-      "source": "The Hindu",
-      "published": "2026-12-24T12:52:49+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-          "published": "2026-12-24T10:07:41+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "US urges Hong Kong to release jailed activist Jimmy Lai on humanitarian grounds",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/hong-kong-jimmy-lai-us-state-department-latest-update-b3107931.html",
       "source": "The Independent",
@@ -796,22 +780,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
-      "url": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece",
-      "source": "The Hindu",
-      "published": "2026-12-22T17:18:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595",
-          "title": "Kremlin Denies Role in Serbia Explosives Blast as Death Toll Rises to 20",
-          "published": "2026-12-22T12:12:37+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "US intelligence blames Russia in Serbia blast",
       "url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
       "source": "Semafor",
@@ -826,6 +794,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Ukraine-Russia war latest: Kyiv’s allies call for extension to Christmas ceasefire as leaders say truce mostly holding",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-ceasefire-strikes-trump-putin-zelensky-b3107939.html",
+      "source": "The Independent",
+      "published": "2026-12-24T22:40:37+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "published": "2026-12-24T17:14:35+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
@@ -956,53 +940,55 @@
       "consensus": 2.0
     },
     {
-      "title": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai",
-      "url": "https://www.thehindu.com/news/international/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai/article71850085.ece",
-      "source": "The Hindu",
-      "published": "2026-12-23T16:24:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai",
-          "title": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai, as US calls for humanitarian parole",
-          "published": "2026-12-23T09:09:41+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T01:19:07+00:00",
+      "title": "China shares lab findings on MERS cases: WHO",
+      "url": "https://www.channelnewsasia.com/east-asia/china-shares-lab-findings-mers-cases-who-6736211",
+      "source": "CNA",
+      "published": "2026-12-25T01:49:08+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T01:15:21+00:00",
+      "title": "Christmas day weather: Plenty of sun for North Island, rain clearing in South Island",
+      "url": "https://www.rnz.co.nz/news/weather/3358333/christmas-day-weather-plenty-of-sun-for-north-island-rain-clearing-in-south-island",
+      "source": "RNZ",
+      "published": "2026-12-25T01:45:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Trump orders review of offshoring of American jobs through GCCs",
-      "url": "https://www.thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T01:09:00+00:00",
+      "title": "Russia bars 16 executives of Japanese companies over Ukraine support",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/russia-entry-bans-japanese-executives/",
+      "source": "Japan Times",
+      "published": "2026-12-25T01:44:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Breaking: Two more bodies found after boating accident off Tasmania's coast",
-      "url": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
-      "source": "ABC Australia",
-      "published": "2026-12-25T01:04:36+00:00",
+      "title": "Hong Kong’s child protection reforms are a start, not the finish line",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378989/hong-kongs-child-protection-reforms-are-start-not-finish-line",
+      "source": "SCMP",
+      "published": "2026-12-25T01:30:08+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Cyberthreats prompt banks in Malaysia to beef up security",
+      "url": "https://www.straitstimes.com/asia/se-asia/cyberthreats-prompt-banks-in-malaysia-to-beef-up-security",
+      "source": "Straits Times",
+      "published": "2026-12-25T01:30:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Police threatened with firearm after vehicle stop",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3358245/police-threatened-with-firearm-after-vehicle-stop",
+      "source": "RNZ",
+      "published": "2026-12-25T01:23:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1078,10 +1064,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60438.15,
+        "price": 60459.05,
         "currency": "JPY",
-        "change": -177.24,
-        "change_percent": -0.29,
+        "change": -156.34,
+        "change_percent": -0.26,
         "name": "Nikkei 225"
       },
       {
@@ -1131,7 +1117,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.03,
+        "change_percent": 0.02,
         "name": "EUR/USD"
       },
       {
@@ -1139,23 +1125,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.11,
+        "change_percent": -0.13,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.91,
+        "price": 161.87,
         "currency": "JPY",
-        "change": -0.04,
-        "change_percent": -0.03,
+        "change": -0.09,
+        "change_percent": -0.05,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 49297.52,
+        "price": 49543.23,
         "currency": "USD",
-        "change": 104.71,
-        "change_percent": 0.21,
+        "change": 350.42,
+        "change_percent": 0.71,
         "name": "Bitcoin"
       }
     ],
@@ -1449,109 +1435,110 @@
   "web": {
     "tech": [
       {
-        "title": "Ombrine – a web browser written from scratch in Go",
-        "url": "https://github.com/ombrine/ombrine",
-        "score": 48,
-        "source": "Hacker News",
-        "published": "2026-12-24T22:37:23+00:00"
-      },
-      {
         "title": "A full 0-click AirDrop chain from a TLS bug",
         "url": "https://calif.io/research/airdrop",
-        "score": 123,
+        "score": 135,
         "source": "Hacker News",
         "published": "2026-12-24T21:42:31+00:00"
       },
       {
         "title": "Roc is sans-io",
         "url": "https://arjunbajaj.com/roc-is-sans-io/",
-        "score": 82,
+        "score": 91,
         "source": "Hacker News",
         "published": "2026-12-24T20:40:16+00:00"
       },
       {
+        "title": "backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "comments_url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
+        "score": 78,
+        "source": "Lobste.rs",
+        "published": "2026-12-24T20:11:52.458000+00:00"
+      },
+      {
         "title": "Backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "score": 293,
+        "score": 310,
         "source": "Hacker News",
         "published": "2026-12-24T19:48:05+00:00"
       },
       {
         "title": "An Ode to Header Files",
         "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-        "score": 107,
+        "score": 109,
         "source": "Hacker News",
         "published": "2026-12-24T18:33:57+00:00"
       },
       {
         "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
         "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-        "score": 190,
+        "score": 196,
         "source": "Hacker News",
         "published": "2026-12-24T17:05:01+00:00"
       },
       {
         "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
         "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-        "score": 406,
+        "score": 415,
         "source": "Hacker News",
         "published": "2026-12-24T15:42:51+00:00"
       },
       {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "score": 669,
+        "score": 679,
         "source": "Hacker News",
         "published": "2026-12-24T11:23:22+00:00"
       },
       {
-        "title": "The IBM mainframe: How it runs and why it survives (2023)",
-        "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-        "score": 119,
-        "source": "Hacker News",
-        "published": "2026-12-24T03:58:11+00:00"
-      },
-      {
         "title": "The hard problem of consciousness doesn't correlate with anything",
         "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-        "score": 171,
+        "score": 178,
         "source": "Hacker News",
         "published": "2026-12-23T23:50:16+00:00"
       },
       {
         "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
         "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-        "score": 118,
+        "score": 122,
         "source": "Hacker News",
         "published": "2026-12-23T20:50:59+00:00"
       },
       {
         "title": "Show HN: Say Sans – see how English sounds",
         "url": "https://adam.am/saysans/",
-        "score": 157,
+        "score": 165,
         "source": "Hacker News",
         "published": "2026-12-23T20:34:29+00:00"
       },
       {
         "title": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "score": 968,
+        "score": 1007,
         "source": "Hacker News",
         "published": "2026-12-23T19:17:45+00:00"
       },
       {
         "title": "Shellvetica",
         "url": "https://eieio.games/shellvetica/",
-        "score": 1340,
+        "score": 1342,
         "source": "Hacker News",
         "published": "2026-12-23T17:13:48+00:00"
       },
       {
-        "title": "Getting Started with Open Models",
-        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-        "score": 669,
+        "title": "I spent three months investigating Pangram's false positives",
+        "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+        "score": 82,
         "source": "Hacker News",
-        "published": "2026-12-21T14:59:51+00:00"
+        "published": "2026-12-23T14:39:11+00:00"
+      },
+      {
+        "title": "Cutting files is a broken abstraction",
+        "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+        "score": 45,
+        "source": "Hacker News",
+        "published": "2026-12-23T10:29:11+00:00"
       }
     ],
     "reddit": [

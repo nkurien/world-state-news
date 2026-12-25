@@ -1,60 +1,60 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T06:01:26.688806+00:00",
+  "last_updated": "2026-12-25T06:30:57.783674+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 273
+      "ms": 265
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 247
+      "ms": 187
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 113
+      "ms": 204
     },
     "BBC News": {
       "ok": true,
       "count": 26,
       "error": null,
-      "ms": 108
+      "ms": 212
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 177
+      "ms": 242
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 144
+      "ms": 254
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 63
+      "ms": 522
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 388
+      "ms": 292
     },
     "Euronews": {
-      "ok": true,
-      "count": 43,
-      "error": null,
-      "ms": 45
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3165
     },
     "France24": {
       "ok": true,
@@ -66,85 +66,85 @@
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 286
+      "ms": 691
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 259
+      "ms": 249
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 95
+      "ms": 66
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3149
+      "ms": 3289
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 122
+      "ms": 359
     },
     "RNZ": {
       "ok": true,
-      "count": 46,
+      "count": 0,
       "error": null,
-      "ms": 135
+      "ms": 153
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 456
+      "ms": 748
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 429
+      "ms": 485
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 554
+      "ms": 685
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 198
+      "ms": 299
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3088
+      "ms": 3061
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 272
+      "ms": 196
     },
     "The Independent": {
       "ok": true,
       "count": 57,
       "error": null,
-      "ms": 167
+      "ms": 366
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 181
+      "ms": 168
     }
   },
   "breaking": [
@@ -199,62 +199,89 @@
       "consensus": 3.5
     },
     {
-      "title": "China shares lab findings on MERS cases: WHO",
-      "url": "https://www.straitstimes.com/asia/east-asia/china-shares-lab-findings-on-mers-cases-who",
-      "source": "Straits Times",
-      "published": "2026-12-25T03:25:00+00:00",
+      "title": "Macron calls on Iranian president to stop 'hostile actions' against France",
+      "url": "https://www.rfi.fr/en/international/20261225-macron-calls-on-iranian-president-to-stop-hostile-actions-against-france",
+      "source": "RFI English",
+      "published": "2026-12-25T06:28:08+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/macron-says-he-asked-iranian-president-stop-hostile-actions-against-france-6736476",
+          "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
+          "published": "2026-12-24T20:33:00+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+          "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+          "published": "2026-12-24T15:18:33+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Pope hopes 'peace of Christmas' will spread around the world",
+      "url": "https://www.rfi.fr/en/international/20261225-pope-hopes-peace-of-christmas-will-spread-around-the-world",
+      "source": "RFI English",
+      "published": "2026-12-25T06:12:11+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+          "title": "Pope hopes 'peace of Christmas' will spread around the world",
+          "published": "2026-12-25T01:53:12+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T05:55:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616",
+          "title": "Doumbe hands Jake Paul another devastating knockout loss",
+          "published": "2026-12-25T00:35:09+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+      "source": "Japan Times",
+      "published": "2026-12-25T06:26:00+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/china-shares-lab-findings-mers-cases-who-6736211",
-          "title": "China shares lab findings on MERS cases: WHO",
-          "published": "2026-12-25T01:49:00+00:00"
+          "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
+          "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "published": "2026-12-24T23:08:00+00:00"
         }
       ],
       "consensus": 2.0
     },
     {
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-25T05:56:40+00:00",
+      "title": "Chinese Princeton student freed; Christmas in Hong Kong: SCMP’s 7 highlights",
+      "url": "https://www.scmp.com/news/world/article/3379319/chinese-princeton-student-freed-christmas-hong-kong-scmps-7-highlights",
+      "source": "SCMP",
+      "published": "2026-12-25T06:29:15+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Five jailed over Thai school bus fire that killed 23",
-      "url": "https://www.straitstimes.com/asia/se-asia/five-jailed-over-thai-school-bus-fire-that-killed-23",
-      "source": "Straits Times",
-      "published": "2026-12-25T05:50:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Christmas roast: Gascoyne Junction is hottest Australian town on Christmas Day",
-      "url": "https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642",
-      "source": "ABC Australia",
-      "published": "2026-12-25T05:47:37+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
-      "url": "https://www.independent.co.uk/arts-entertainment/tv/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-b3108336.html",
-      "source": "The Independent",
-      "published": "2026-12-25T05:45:28+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-      "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-      "source": "France24",
-      "published": "2026-12-25T05:42:05+00:00",
+      "title": "What summer? Sydney shivers through chilliest Christmas in years",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3379317/what-summer-sydney-shivers-through-chilliest-christmas-years",
+      "source": "SCMP",
+      "published": "2026-12-25T06:23:28+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -266,14 +293,8 @@
       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
       "source": "Africanews",
       "published": "2026-12-24T15:55:42+00:00",
-      "score": 7,
+      "score": 6,
       "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
-          "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
-          "published": "2026-12-24T14:39:24+00:00"
-        },
         {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -348,11 +369,39 @@
       "consensus": 6.5
     },
     {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T15:31:12+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
+          "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+          "published": "2026-12-24T12:43:45+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+          "published": "2026-12-24T10:07:41+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/at-least-13-killed-in-bombing-in-northwest-pakistan-police-say",
+          "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+          "published": "2026-12-24T07:57:34+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
       "published": "2026-12-24T09:52:37+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "CNA",
@@ -365,12 +414,6 @@
           "url": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece",
           "title": "Catherine Pollard sworn in as UN interim chief",
           "published": "2026-12-23T23:49:02+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-          "title": "UN appoints Catherine Pollard as interim secretary-general",
-          "published": "2026-12-23T21:43:40+00:00"
         },
         {
           "source": "El País",
@@ -399,50 +442,6 @@
           "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
           "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
           "published": "2026-12-24T14:40:34+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T15:31:12+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
-          "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
-          "published": "2026-12-24T12:43:45+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/at-least-13-killed-in-bombing-in-northwest-pakistan-police-say",
-          "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-          "published": "2026-12-24T07:57:34+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-      "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
-      "source": "Euronews",
-      "published": "2026-12-24T14:02:08+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-          "published": "2026-12-24T11:13:06+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-          "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-          "published": "2026-12-24T09:50:30+00:00"
         }
       ],
       "consensus": 4.0
@@ -514,50 +513,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T12:46:02+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
-          "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
-          "published": "2026-12-24T09:54:09+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-ex-pm-sheikh-hasina-to-return-home-dec-26-via-land-says-aide",
-          "title": "Bangladesh ex-PM Sheikh Hasina to return home on Dec 26 by land, says aide",
-          "published": "2026-12-23T17:46:45+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-      "source": "France24",
-      "published": "2026-12-24T12:22:21+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-          "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-          "published": "2026-12-24T06:26:11+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-          "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
-          "published": "2026-12-22T21:21:10+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Bethlehem celebrates Christmas with hopes for brighter postwar future",
       "url": "https://www.japantimes.co.jp/news/2026/12/25/world/bethlehem-christmas-postwar-future/",
       "source": "Japan Times",
@@ -612,22 +567,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T00:00:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
-          "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
-          "published": "2026-12-23T12:08:24+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Trump says he will sign bill curbing Chinese access to US chips",
       "url": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
       "source": "Semafor",
@@ -639,22 +578,6 @@
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html",
           "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
           "published": "2026-12-24T18:56:21+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
-      "url": "https://www.channelnewsasia.com/world/macron-says-he-asked-iranian-president-stop-hostile-actions-against-france-6736476",
-      "source": "CNA",
-      "published": "2026-12-24T20:33:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
-          "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
-          "published": "2026-12-24T15:18:33+00:00"
         }
       ],
       "consensus": 2.5
@@ -724,17 +647,49 @@
       "consensus": 2.5
     },
     {
-      "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
-      "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
-      "source": "The Hindu",
-      "published": "2026-12-24T12:52:49+00:00",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T12:46:02+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-          "published": "2026-12-24T10:07:41+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+          "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+          "published": "2026-12-24T09:54:09+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+      "source": "France24",
+      "published": "2026-12-24T12:22:21+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+          "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
+          "published": "2026-12-24T06:26:11+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "source": "NPR World",
+      "published": "2026-12-24T11:13:06+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+          "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+          "published": "2026-12-24T09:50:30+00:00"
         }
       ],
       "consensus": 2.5
@@ -772,22 +727,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
-      "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
-      "source": "Euronews",
-      "published": "2026-12-23T04:27:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/22/2026/israeli-prime-minister-gadi-eisenkot-readies-for-trump-talks",
-          "title": "Israeli PM Eisenkot readies for Trump talks",
-          "published": "2026-12-22T12:04:52+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "US intelligence blames Russia in Serbia blast",
       "url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
       "source": "Semafor",
@@ -804,17 +743,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
-      "source": "Japan Times",
-      "published": "2026-12-25T01:02:00+00:00",
+      "title": "China shares lab findings on MERS cases: WHO",
+      "url": "https://www.straitstimes.com/asia/east-asia/china-shares-lab-findings-on-mers-cases-who",
+      "source": "Straits Times",
+      "published": "2026-12-25T03:25:00+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
-          "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
-          "published": "2026-12-24T23:08:00+00:00"
+          "url": "https://www.channelnewsasia.com/east-asia/china-shares-lab-findings-mers-cases-who-6736211",
+          "title": "China shares lab findings on MERS cases: WHO",
+          "published": "2026-12-25T01:49:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -884,6 +823,87 @@
       "consensus": 2.0
     },
     {
+      "title": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+      "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+      "source": "France24",
+      "published": "2026-12-25T06:18:22+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Moment building collapses in Egypt’s Assiut governorate",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T06:17:18+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Malaysia government urged to send protest note to Philippines over Sabah claim",
+      "url": "https://www.straitstimes.com/asia/se-asia/malaysia-government-urged-to-send-protest-note-to-philippines-over-sabah-claim",
+      "source": "Straits Times",
+      "published": "2026-12-25T06:15:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Philippines reaffirms Sabah claim after sentencing of 7 Filipinos in Malaysia",
+      "url": "https://www.straitstimes.com/asia/se-asia/philippines-reaffirms-sabah-claim-after-sentencing-of-7-filipinos-in-malaysia",
+      "source": "Straits Times",
+      "published": "2026-12-25T06:15:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Breaking: Electrolux e-commerce sites latest to be hacked by card-skimmers",
+      "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
+      "source": "ABC Australia",
+      "published": "2026-12-25T06:14:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Government group mulls hundreds of hours of education for those moving to Japan",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/language-lifestyle-program/",
+      "source": "Japan Times",
+      "published": "2026-12-25T06:12:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Biometric digital IDs for foreign MyNIISe users in Malaysia from Jan 1",
+      "url": "https://www.straitstimes.com/asia/se-asia/biometric-digital-ids-for-foreign-myniise-users-in-malaysia-from-jan-1",
+      "source": "Straits Times",
+      "published": "2026-12-25T06:05:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T05:56:40+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "A Ukrainian soldier prays for peace on Christmas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T05:47:58+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
       "url": "https://www.thehindu.com/sci-tech/health/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-cases/article71855696.ece",
       "source": "The Hindu",
@@ -893,73 +913,28 @@
       "consensus": 1.0
     },
     {
-      "title": "Families of children with cancer in Japan face gaps in support, survey finds",
-      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/families-children-cancer-support/",
-      "source": "Japan Times",
-      "published": "2026-12-25T05:36:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Tai Tong Riding Club takes in 4 horses from Hong Kong stable facing closure",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379313/tai-tong-riding-club-takes-4-horses-hong-kong-stable-facing-closure",
-      "source": "SCMP",
-      "published": "2026-12-25T05:33:55+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
-      "source": "SCMP",
-      "published": "2026-12-25T05:30:06+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Iran, his watches, 'Home Alone 2’: What Trump told kids, service members on Christmas Eve",
-      "url": "https://www.thehindu.com/news/international/iran-his-watches-home-alone-2-what-trump-told-kids-service-members-on-christmas-eve/article71855656.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T05:30:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T05:28:55+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ukraine-Russia war latest: Christmas ceasefire ‘mostly holding’ as Kyiv’s allies call for extension",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html",
-      "source": "The Independent",
-      "published": "2026-12-25T05:14:35+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Man drowns at Phillip Island in Christmas Day tragedy",
-      "url": "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948",
+      "title": "Christmas roast: Gascoyne Junction is hottest Australian town on Christmas Day",
+      "url": "https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642",
       "source": "ABC Australia",
-      "published": "2026-12-25T05:03:54+00:00",
+      "published": "2026-12-25T05:47:37+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge",
-      "url": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-      "source": "SCMP",
-      "published": "2026-12-25T05:00:08+00:00",
+      "title": "C.J. Stroud throws late touchdown pass to help Texans sink Eagles",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/25/more-sports/texans-beat-eagles-nfl/",
+      "source": "Japan Times",
+      "published": "2026-12-25T05:46:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
+      "url": "https://www.independent.co.uk/arts-entertainment/tv/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-b3108336.html",
+      "source": "The Independent",
+      "published": "2026-12-25T05:45:28+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1035,10 +1010,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60241.19,
+        "price": 60263.62,
         "currency": "JPY",
-        "change": -374.2,
-        "change_percent": -0.62,
+        "change": -351.77,
+        "change_percent": -0.58,
         "name": "Nikkei 225"
       },
       {
@@ -1096,23 +1071,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.16,
+        "change_percent": -0.13,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.94,
+        "price": 161.93,
         "currency": "JPY",
-        "change": -0.01,
-        "change_percent": -0.01,
+        "change": -0.03,
+        "change_percent": -0.02,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 49754.95,
+        "price": 49739.03,
         "currency": "USD",
-        "change": 562.14,
-        "change_percent": 1.14,
+        "change": 546.22,
+        "change_percent": 1.11,
         "name": "Bitcoin"
       }
     ],
@@ -1207,22 +1182,22 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "The Week’s Christmas quiz 2026",
+          "url": "https://theweek.com/puzzles/the-weeks-christmas-quiz-2026",
+          "published": "2026-12-25T06:00:00+00:00",
+          "snippet": "Test your grasp of current affairs and general knowledge with our festive quiz"
+        },
+        {
+          "title": "Works of art that made the news in 2026",
+          "url": "https://theweek.com/culture-life/art/works-of-art-that-made-the-news-in-2026",
+          "published": "2026-12-25T06:00:00+00:00",
+          "snippet": "A round-up of the pieces that hit the headlines in the past 12 months"
+        },
+        {
           "title": "Why is ICE targeting Somali refugees?",
           "url": "https://theweek.com/politics/why-is-ice-targeting-somali-refugees",
           "published": "2026-12-24T18:59:19+00:00",
           "snippet": "Somali refugees have been ‘occupying’ US communities, ICE says"
-        },
-        {
-          "title": "Can the new Democratic Congress rein in Trump?",
-          "url": "https://theweek.com/politics/can-the-new-democratic-congress-rein-in-trump",
-          "published": "2026-12-24T17:10:29+00:00",
-          "snippet": "An ‘explosive’ battle with the White House is expected"
-        },
-        {
-          "title": "The UK’s octopus ‘explosion’",
-          "url": "https://theweek.com/environment/the-uks-octopus-explosion",
-          "published": "2026-12-24T14:11:02+00:00",
-          "snippet": "Population of predatory cephalopod skyrockets due to warmer waters but it’s a mixed blessing for fishermen"
         }
       ]
     },
@@ -1408,35 +1383,35 @@
       {
         "title": "Opus had silently removed full protein sequences from our mutation SFT data",
         "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-        "score": 23,
+        "score": 97,
         "source": "Hacker News",
         "published": "2026-12-25T05:34:38+00:00"
       },
       {
         "title": "What's New in Ruby 4.1",
         "url": "https://nithinbekal.com/posts/ruby-4-1/",
-        "score": 80,
+        "score": 96,
         "source": "Hacker News",
         "published": "2026-12-25T02:58:54+00:00"
       },
       {
         "title": "Zerotier Data Security Incident",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "score": 61,
+        "score": 68,
         "source": "Hacker News",
         "published": "2026-12-25T02:49:27+00:00"
       },
       {
         "title": "A full 0-click AirDrop chain from a TLS bug",
         "url": "https://calif.io/research/airdrop",
-        "score": 233,
+        "score": 239,
         "source": "Hacker News",
         "published": "2026-12-24T21:42:31+00:00"
       },
       {
         "title": "Roc is sans-io",
         "url": "https://arjunbajaj.com/roc-is-sans-io/",
-        "score": 118,
+        "score": 119,
         "source": "Hacker News",
         "published": "2026-12-24T20:40:16+00:00"
       },
@@ -1444,70 +1419,70 @@
         "title": "backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "comments_url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
-        "score": 99,
+        "score": 102,
         "source": "Lobste.rs",
         "published": "2026-12-24T20:11:52.458000+00:00"
       },
       {
         "title": "Backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "score": 445,
+        "score": 457,
         "source": "Hacker News",
         "published": "2026-12-24T19:48:05+00:00"
       },
       {
         "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
         "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-        "score": 229,
+        "score": 232,
         "source": "Hacker News",
         "published": "2026-12-24T17:05:01+00:00"
       },
       {
         "title": "Tell HN: Merry Christmas",
         "url": "https://news.ycombinator.com/item?id=51039205",
-        "score": 1140,
+        "score": 1165,
         "source": "Hacker News",
         "published": "2026-12-24T15:58:26+00:00"
       },
       {
         "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
         "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-        "score": 467,
+        "score": 473,
         "source": "Hacker News",
         "published": "2026-12-24T15:42:51+00:00"
       },
       {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "score": 752,
+        "score": 765,
         "source": "Hacker News",
         "published": "2026-12-24T11:23:22+00:00"
       },
       {
         "title": "The hard problem of consciousness doesn't correlate with anything",
         "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-        "score": 233,
+        "score": 236,
         "source": "Hacker News",
         "published": "2026-12-23T23:50:16+00:00"
       },
       {
         "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
         "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-        "score": 161,
+        "score": 163,
         "source": "Hacker News",
         "published": "2026-12-23T20:50:59+00:00"
       },
       {
         "title": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "score": 1319,
+        "score": 1354,
         "source": "Hacker News",
         "published": "2026-12-23T19:17:45+00:00"
       },
       {
         "title": "Shellvetica",
         "url": "https://eieio.games/shellvetica/",
-        "score": 1365,
+        "score": 1368,
         "source": "Hacker News",
         "published": "2026-12-23T17:13:48+00:00"
       }

@@ -1,160 +1,166 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T16:01:29.902791+00:00",
+  "last_updated": "2026-12-25T16:30:55.871296+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 357
+      "ms": 397
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 253
+      "ms": 464
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 115
+      "ms": 299
     },
     "BBC News": {
       "ok": true,
-      "count": 26,
+      "count": 27,
       "error": null,
-      "ms": 99
+      "ms": 239
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 156
+      "ms": 220
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 205
+      "ms": 122
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 70
+      "ms": 171
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 378
+      "ms": 671
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 48
+      "ms": 148
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 117
+      "ms": 112
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 441
+      "ms": 422
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 235
+      "ms": 401
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 102
+      "ms": 181
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3173
+      "ms": 3118
     },
     "RFI English": {
       "ok": true,
-      "count": 22,
+      "count": 21,
       "error": null,
-      "ms": 82
+      "ms": 381
     },
     "RNZ": {
       "ok": true,
       "count": 48,
       "error": null,
-      "ms": 109
+      "ms": 259
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 463
+      "ms": 841
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 400
+      "ms": 759
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 539
+      "ms": 481
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 229
+      "ms": 297
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3099
+      "ms": 3139
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 211
+      "ms": 279
     },
     "The Independent": {
       "ok": true,
-      "count": 46,
+      "count": 43,
       "error": null,
-      "ms": 147
+      "ms": 93
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 176
+      "ms": 350
     }
   },
   "breaking": [
     {
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T14:29:32+00:00",
-      "score": 3,
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T16:09:00+00:00",
+      "score": 4,
       "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+          "published": "2026-12-25T14:29:32+00:00"
+        },
         {
           "source": "RFI English",
           "url": "https://www.rfi.fr/en/international/20261225-pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-christmas-blessing",
@@ -168,7 +174,51 @@
           "published": "2026-12-25T12:21:37+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 5.0
+    },
+    {
+      "title": "Japan approves a record €77.3 billion defence budget",
+      "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+      "source": "Euronews",
+      "published": "2026-12-25T16:29:51+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
+          "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+          "published": "2026-12-25T09:37:02+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike",
+          "title": "Japan approves a record $107.48 billion defence budget, ramping up drones and stealth strike",
+          "published": "2026-12-25T09:11:00+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T16:09:27+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+          "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+          "published": "2026-12-25T07:14:47+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers",
+          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+          "published": "2026-12-25T06:38:22+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Finnish President says downed object was likely Russian cruise missile",
@@ -225,20 +275,20 @@
       "consensus": 2.5
     },
     {
-      "title": "Sudan's military says RSF crossed border from Ethiopia, fighting continues",
-      "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
+      "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+      "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
       "source": "The Hindu",
-      "published": "2026-12-25T13:10:08+00:00",
+      "published": "2026-12-25T14:34:11+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-          "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-          "published": "2026-12-25T10:04:12+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
+          "title": "Ousted Bangladesh PM Sheikh Hasina plans to return on Dec 28 despite risks",
+          "published": "2026-12-25T13:39:46+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 2.0
     },
     {
       "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
@@ -255,31 +305,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-25T13:03:48+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
-          "title": "Ukraine and Russia accuse each other of violating Christmas truce",
-          "published": "2026-12-25T11:43:30+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Boxing Day weather: Sunshine or snuggling up?",
-      "url": "https://www.rnz.co.nz/news/weather/3361173/boxing-day-weather-sunshine-or-snuggling-up",
-      "source": "RNZ",
-      "published": "2026-12-25T15:33:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -580,7 +605,7 @@
       "consensus": 3.5
     },
     {
-      "title": "Wretched weather in US sparks holiday travel chaos",
+      "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
       "url": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
       "source": "France24",
       "published": "2026-12-25T10:09:40+00:00",
@@ -668,6 +693,22 @@
       "consensus": 3.0
     },
     {
+      "title": "Sudan's military says RSF crossed border from Ethiopia, fighting continues",
+      "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T13:10:08+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+          "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+          "published": "2026-12-25T10:04:12+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "China says U.S. should ‘cease threats of force’ against Cuba",
       "url": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
       "source": "The Hindu",
@@ -732,22 +773,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
-      "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
-      "source": "Euronews",
-      "published": "2026-12-23T04:27:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/22/2026/israeli-prime-minister-gadi-eisenkot-readies-for-trump-talks",
-          "title": "Israeli PM Eisenkot readies for Trump talks",
-          "published": "2026-12-22T12:04:52+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "US intelligence blames Russia in Serbia blast",
       "url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
       "source": "Semafor",
@@ -764,17 +789,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
-      "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T14:34:11+00:00",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T13:03:48+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
-          "title": "Ousted Bangladesh PM Sheikh Hasina plans to return on Dec 28 despite risks",
-          "published": "2026-12-25T13:39:46+00:00"
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
+          "title": "Ukraine and Russia accuse each other of violating Christmas truce",
+          "published": "2026-12-25T11:43:30+00:00"
         }
       ],
       "consensus": 2.0
@@ -791,38 +816,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/the-north-koreans-risking-all-on-the-perilous-journey-to-reach-south-korea",
           "title": "The North Koreans risking all on the perilous journey to reach South Korea",
           "published": "2026-12-25T07:50:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-      "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T09:37:02+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike",
-          "title": "Japan approves a record $107.48 billion defence budget, ramping up drones and stealth strike",
-          "published": "2026-12-25T09:11:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-      "source": "SCMP",
-      "published": "2026-12-25T07:14:47+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers",
-          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-          "published": "2026-12-25T06:38:22+00:00"
         }
       ],
       "consensus": 2.0
@@ -924,6 +917,60 @@
       "consensus": 1.5
     },
     {
+      "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
+      "url": "https://www.straitstimes.com/asia/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reported",
+      "source": "Straits Times",
+      "published": "2026-12-25T16:24:04+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Do you read like a New Yorker? Here are the most borrowed books from the city’s public libraries in 2026",
+      "url": "https://www.independent.co.uk/news/world/americas/new-york-reading-list-library-best-books-b3108437.html",
+      "source": "The Independent",
+      "published": "2026-12-25T16:20:56+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T16:19:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "To spree, or not to spree, that is the question. PSG's transfer window dilemma",
+      "url": "https://www.rfi.fr/en/sports/20261225-psg-christmas-hold-to-spree-or-not-to-spree-that-is-the-question-psg-s-transfer-window-poser",
+      "source": "RFI English",
+      "published": "2026-12-25T16:00:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Firefighters continue to battle West Melton blaze",
+      "url": "https://www.rnz.co.nz/news/emergency/3361170/firefighters-continue-to-battle-west-melton-blaze",
+      "source": "RNZ",
+      "published": "2026-12-25T15:54:16+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Boxing Day weather: Sunshine or snuggling up?",
+      "url": "https://www.rnz.co.nz/news/weather/3361173/boxing-day-weather-sunshine-or-snuggling-up",
+      "source": "RNZ",
+      "published": "2026-12-25T15:33:42+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "'They're my babies': Selwyn locals stick by animals amid blaze",
       "url": "https://www.rnz.co.nz/news/emergency/3361172/they-re-my-babies-selwyn-locals-stick-by-animals-amid-blaze",
       "source": "RNZ",
@@ -935,15 +982,6 @@
     {
       "title": "Retailers pin year's last hopes on Boxing Day rush",
       "url": "https://www.rnz.co.nz/news/business/3361171/retailers-pin-year-s-last-hopes-on-boxing-day-rush",
-      "source": "RNZ",
-      "published": "2026-12-25T15:33:41+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Firefighters continue to battle West Melton blaze",
-      "url": "https://www.rnz.co.nz/news/emergency/3361170/firefighters-continue-to-battle-west-melton-blaze",
       "source": "RNZ",
       "published": "2026-12-25T15:33:41+00:00",
       "score": 1,
@@ -973,33 +1011,6 @@
       "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-25T15:11:51+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T15:02:20+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "King Charles III leads royal family at Sandringham Christmas service",
-      "url": "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service",
-      "source": "Euronews",
-      "published": "2026-12-25T15:00:53+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "King warns of 'great harm' of new technology",
-      "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
-      "source": "ABC Australia",
-      "published": "2026-12-25T15:00:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1149,10 +1160,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49337.53,
+        "price": 49418.49,
         "currency": "USD",
-        "change": 144.72,
-        "change_percent": 0.29,
+        "change": 225.68,
+        "change_percent": 0.46,
         "name": "Bitcoin"
       }
     ],
@@ -1348,6 +1359,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "A Starburst Galaxy",
+          "url": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/?utm_source=feed",
+          "published": "2026-12-25T16:07:35+00:00",
+          "snippet": "Day 25 of the 2026 Space Telescope Advent Calendar"
+        },
+        {
           "title": "The Most Memorable Advice of 2026",
           "url": "https://www.theatlantic.com/newsletters/2026/12/most-memorable-advice-2026/689963/?utm_source=feed",
           "published": "2026-12-25T13:30:00+00:00",
@@ -1358,12 +1375,6 @@
           "url": "https://www.theatlantic.com/podcasts/2026/12/emily-st-john-mandel-exit-party-timelines/689840/?utm_source=feed",
           "published": "2026-12-25T13:00:00+00:00",
           "snippet": "The hidden hope in Emily St. John Mandel’s fiction"
-        },
-        {
-          "title": "The Misunderstood Story of Two of America’s Most Famous Songs",
-          "url": "https://www.theatlantic.com/ideas/2026/12/irving-berlin-woody-guthrie/689965/?utm_source=feed",
-          "published": "2026-12-25T12:00:00+00:00",
-          "snippet": "“God Bless America” and “This Land Is Your Land” grew out of a divisive World War II–era political debate. But more unites the songs and their authors than..."
         }
       ]
     },
@@ -1446,108 +1457,108 @@
   "web": {
     "tech": [
       {
+        "title": "Inference Cooperative is AI under users' control",
+        "url": "https://docs.inference.coop/",
+        "score": 4,
+        "source": "Hacker News",
+        "published": "2026-12-25T15:49:54+00:00"
+      },
+      {
         "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
         "url": "https://news.ycombinator.com/item?id=51050528",
-        "score": 22,
+        "score": 37,
         "source": "Hacker News",
         "published": "2026-12-25T15:34:21+00:00"
       },
       {
-        "title": "Show HN: Pinterest for Sideprojects",
-        "url": "https://hacklab.so",
-        "score": 5,
-        "source": "Hacker News",
-        "published": "2026-12-25T15:27:18+00:00"
-      },
-      {
-        "title": "The Grug Brained AI-Developer: An LLM Appendix",
-        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-        "score": 23,
-        "source": "Hacker News",
-        "published": "2026-12-25T14:59:14+00:00"
-      },
-      {
         "title": "Found a backdoor on my NixOS laptop",
         "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-        "score": 126,
+        "score": 167,
         "source": "Hacker News",
         "published": "2026-12-25T14:59:10+00:00"
       },
       {
         "title": "Coinbase Hack – $80M+ Stolen",
         "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-        "score": 71,
+        "score": 102,
         "source": "Hacker News",
         "published": "2026-12-25T14:24:43+00:00"
       },
       {
-        "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-        "url": "https://github.com/cl3m/swift-native",
-        "score": 21,
-        "source": "Hacker News",
-        "published": "2026-12-25T14:02:29+00:00"
-      },
-      {
         "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
         "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-        "score": 17,
+        "score": 23,
         "source": "Hacker News",
         "published": "2026-12-25T14:00:12+00:00"
       },
       {
-        "title": "The Grug Brained Developer",
+        "title": "The Grug Brained Developer (2022)",
         "url": "https://grugbrain.dev/",
-        "score": 283,
+        "score": 319,
         "source": "Hacker News",
         "published": "2026-12-25T13:35:44+00:00"
       },
       {
         "title": "France suspends online fine payments after ANSSI confirms compromise",
         "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-        "score": 34,
+        "score": 49,
         "source": "Hacker News",
         "published": "2026-12-25T12:52:34+00:00"
       },
       {
+        "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+        "url": "https://news.ycombinator.com/item?id=51048950",
+        "score": 64,
+        "source": "Hacker News",
+        "published": "2026-12-25T12:47:03+00:00"
+      },
+      {
         "title": "Opus disagreed with my decisions changed my project and lied about it",
         "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-        "score": 425,
+        "score": 480,
         "source": "Hacker News",
         "published": "2026-12-25T12:45:18+00:00"
       },
       {
         "title": "KFC Japan breach exposes up to 17.45M app accounts",
         "url": "https://japan.kfc.co.jp/news_release/8208",
-        "score": 125,
+        "score": 136,
         "source": "Hacker News",
         "published": "2026-12-25T11:12:12+00:00"
       },
       {
         "title": "Opus had silently removed full protein sequences from our mutation SFT data",
         "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-        "score": 1160,
+        "score": 1195,
         "source": "Hacker News",
         "published": "2026-12-25T05:34:38+00:00"
+      },
+      {
+        "title": "What's New in Ruby 4.1",
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "score": 245,
+        "source": "Hacker News",
+        "published": "2026-12-25T02:58:54+00:00"
       },
       {
         "title": "backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "comments_url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
-        "score": 143,
+        "score": 145,
         "source": "Lobste.rs",
         "published": "2026-12-24T20:11:52.458000+00:00"
       },
       {
         "title": "Backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "score": 652,
+        "score": 660,
         "source": "Hacker News",
         "published": "2026-12-24T19:48:05+00:00"
       },
       {
         "title": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "score": 1807,
+        "score": 1816,
         "source": "Hacker News",
         "published": "2026-12-23T19:17:45+00:00"
       }

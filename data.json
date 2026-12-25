@@ -1,227 +1,153 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T03:30:58.484571+00:00",
+  "last_updated": "2026-12-25T04:01:19.743787+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 303
+      "ms": 228
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 238
+      "ms": 179
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 106
+      "ms": 97
     },
     "BBC News": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 58
+      "ms": 56
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 373
+      "ms": 95
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 272
+      "ms": 104
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 538
+      "ms": 50
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 371
+      "ms": 406
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3201
+      "ok": true,
+      "count": 43,
+      "error": null,
+      "ms": 43
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 125
+      "ms": 74
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 458
+      "ms": 366
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 320
+      "ms": 232
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 219
+      "ms": 66
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3187
+      "ms": 3104
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 212
+      "ms": 103
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 47,
       "error": null,
-      "ms": 173
+      "ms": 115
     },
     "SCMP": {
-      "ok": true,
-      "count": 50,
-      "error": null,
-      "ms": 771
+      "ok": false,
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
+      "ms": 3147
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 537
+      "ms": 438
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 690
+      "ms": 288
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 460
+      "ms": 201
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3064
+      "ms": 3058
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 248
+      "ms": 261
     },
     "The Independent": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 418
+      "ms": 148
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 193
+      "ms": 229
     }
   },
   "breaking": [
-    {
-      "title": "Trump to sign bill restricting China's access to AI chips",
-      "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
-      "source": "ABC Australia",
-      "published": "2026-12-25T02:45:23+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
-          "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-          "published": "2026-12-25T01:02:00+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
-          "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
-          "published": "2026-12-24T23:08:00+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
-          "title": "Trump says he will sign bill curbing Chinese access to US chips",
-          "published": "2026-12-24T22:15:42+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html",
-          "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
-          "published": "2026-12-24T18:56:21+00:00"
-        }
-      ],
-      "consensus": 6.5
-    },
-    {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "url": "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/",
-      "source": "Japan Times",
-      "published": "2026-12-25T00:32:00+00:00",
-      "score": 6,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
-          "title": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
-          "published": "2026-12-24T21:52:08+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
-          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-          "published": "2026-12-24T21:19:00+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-          "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-          "published": "2026-12-24T19:54:09+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
-          "published": "2026-12-24T16:18:19+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
-          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
-          "published": "2026-12-24T08:38:11+00:00"
-        }
-      ],
-      "consensus": 6.5
-    },
     {
       "title": "Trump says weighing whether Cuba military action necessary: reports",
       "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
@@ -245,28 +171,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Bethlehem celebrates Christmas with hopes for brighter postwar future",
-      "url": "https://www.japantimes.co.jp/news/2026/12/25/world/bethlehem-christmas-postwar-future/",
-      "source": "Japan Times",
-      "published": "2026-12-25T00:37:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/bethlehem-celebrates-christmas-hopes-brighter-post-war-future-6736451",
-          "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
-          "published": "2026-12-24T19:46:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
-          "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-          "published": "2026-12-24T13:18:35+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
       "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
       "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
       "source": "The Hindu",
@@ -278,22 +182,6 @@
           "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
           "title": "At least 115 people killed in Congo during days of flooding",
           "published": "2026-12-24T20:34:38+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "A Christmas message from the International Space Station",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T00:36:09+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-          "published": "2026-12-24T20:54:43+00:00"
         }
       ],
       "consensus": 2.5
@@ -329,6 +217,49 @@
         }
       ],
       "consensus": 2.0
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+      "source": "Japan Times",
+      "published": "2026-12-25T01:02:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
+          "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+          "published": "2026-12-24T23:08:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Masayoshi Son’s $500 billion data center bet tested by unit IPO pause",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
+      "source": "Japan Times",
+      "published": "2026-12-25T03:59:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Two men get suspended sentences in South Korea for stealing 840 Pokemon cards worth $40,000",
+      "url": "https://www.straitstimes.com/asia/east-asia/two-men-get-suspended-sentences-in-south-korea-for-stealing-840-pokemon-cards-worth-40000",
+      "source": "Straits Times",
+      "published": "2026-12-25T03:45:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T03:31:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "world": [
@@ -337,8 +268,14 @@
       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
       "source": "Africanews",
       "published": "2026-12-24T15:55:42+00:00",
-      "score": 6,
+      "score": 7,
       "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+          "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+          "published": "2026-12-24T14:39:24+00:00"
+        },
         {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -373,11 +310,45 @@
       "consensus": 7.5
     },
     {
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/",
+      "source": "Japan Times",
+      "published": "2026-12-25T00:32:00+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "published": "2026-12-24T21:19:00+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+          "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+          "published": "2026-12-24T19:54:09+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+          "published": "2026-12-24T16:18:19+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+          "published": "2026-12-24T08:38:11+00:00"
+        }
+      ],
+      "consensus": 5.5
+    },
+    {
       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
       "published": "2026-12-24T09:52:37+00:00",
-      "score": 4,
+      "score": 5,
       "other_sources": [
         {
           "source": "CNA",
@@ -392,6 +363,12 @@
           "published": "2026-12-23T23:49:02+00:00"
         },
         {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+          "title": "UN appoints Catherine Pollard as interim secretary-general",
+          "published": "2026-12-23T21:43:40+00:00"
+        },
+        {
           "source": "El País",
           "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
           "title": "UN Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
@@ -399,34 +376,6 @@
         }
       ],
       "consensus": 5.0
-    },
-    {
-      "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-      "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
-      "source": "SCMP",
-      "published": "2026-12-24T23:02:08+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
-          "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-          "published": "2026-12-24T22:47:04+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-          "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-          "published": "2026-12-24T22:46:52+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/pope-leo-christmas-eve-message-sermon-b3108308.html",
-          "title": "Pope Leo urges global peace amid world tensions in Christmas Eve sermon",
-          "published": "2026-12-24T22:26:46+00:00"
-        }
-      ],
-      "consensus": 4.5
     },
     {
       "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
@@ -517,23 +466,23 @@
       "consensus": 4.0
     },
     {
-      "title": "Storms spark US holiday travel chaos",
-      "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-24T21:31:00+00:00",
+      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+      "url": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
+      "source": "CNA",
+      "published": "2026-12-24T22:47:04+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
-          "title": "Wretched weather in US prompts holiday travel chaos",
-          "published": "2026-12-24T19:33:27+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+          "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+          "published": "2026-12-24T22:46:52+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
-          "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
-          "published": "2026-12-23T01:56:38+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/pope-leo-christmas-eve-message-sermon-b3108308.html",
+          "title": "Pope Leo urges global peace amid world tensions in Christmas Eve sermon",
+          "published": "2026-12-24T22:26:46+00:00"
         }
       ],
       "consensus": 3.5
@@ -561,6 +510,114 @@
       "consensus": 3.5
     },
     {
+      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+      "source": "France24",
+      "published": "2026-12-24T12:22:21+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+          "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
+          "published": "2026-12-24T06:26:11+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+          "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+          "published": "2026-12-22T21:21:10+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Bethlehem celebrates Christmas with hopes for brighter postwar future",
+      "url": "https://www.japantimes.co.jp/news/2026/12/25/world/bethlehem-christmas-postwar-future/",
+      "source": "Japan Times",
+      "published": "2026-12-25T00:37:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/bethlehem-celebrates-christmas-hopes-brighter-post-war-future-6736451",
+          "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
+          "published": "2026-12-24T19:46:00+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+          "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+          "published": "2026-12-24T13:18:35+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
+      "title": "A Christmas message from the International Space Station",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T00:36:09+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "published": "2026-12-24T20:54:43+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T00:00:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz",
+          "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
+          "published": "2026-12-23T12:08:24+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump says he will sign bill curbing Chinese access to US chips",
+      "url": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
+      "source": "Semafor",
+      "published": "2026-12-24T22:15:42+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-restricting-china-ai-chip-access-b3108260.html",
+          "title": "Trump says he will sign law restricting China’s AI chip access despite doubts",
+          "published": "2026-12-24T18:56:21+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Storms spark US holiday travel chaos",
+      "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-24T21:31:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece",
+          "title": "Severe storms threaten to snarl holiday travel in U.S. as Seattle faces lingering power outages",
+          "published": "2026-12-23T01:56:38+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
       "url": "https://www.channelnewsasia.com/world/macron-says-he-asked-iranian-president-stop-hostile-actions-against-france-6736476",
       "source": "CNA",
@@ -572,6 +629,22 @@
           "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
           "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
           "published": "2026-12-24T15:18:33+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Three killed, several injured in Damascus taxi explosion",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-24T19:28:18+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+          "title": "Three dead, seven injured in Damascus taxi explosion",
+          "published": "2026-12-24T16:29:22+00:00"
         }
       ],
       "consensus": 2.5
@@ -609,22 +682,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
-      "source": "SCMP",
-      "published": "2026-12-24T16:40:33+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
-          "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
-          "published": "2026-12-24T15:29:38+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
       "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
       "source": "France24",
@@ -641,6 +698,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
+      "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+      "source": "Euronews",
+      "published": "2026-12-24T14:02:08+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "published": "2026-12-24T11:13:06+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
       "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
       "source": "The Hindu",
@@ -652,38 +725,6 @@
           "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
           "title": "At least 27 killed in suicide bombing in northwest Pakistan",
           "published": "2026-12-24T10:07:41+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-      "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-      "source": "France24",
-      "published": "2026-12-24T12:22:21+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-          "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-          "published": "2026-12-24T06:26:11+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "source": "NPR World",
-      "published": "2026-12-24T11:13:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-          "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-          "published": "2026-12-24T09:50:30+00:00"
         }
       ],
       "consensus": 2.5
@@ -732,6 +773,22 @@
           "url": "https://www.rfi.fr/en/africa/20261223-kenya-declared-ebola-free-after-42-days-without-a-new-case-1",
           "title": "Kenya declared Ebola-free after 42 days without a new case",
           "published": "2026-12-23T15:36:44+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+      "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+      "source": "Euronews",
+      "published": "2026-12-23T04:27:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/22/2026/israeli-prime-minister-gadi-eisenkot-readies-for-trump-talks",
+          "title": "Israeli PM Eisenkot readies for Trump talks",
+          "published": "2026-12-22T12:04:52+00:00"
         }
       ],
       "consensus": 2.5
@@ -858,28 +915,10 @@
       "consensus": 1.0
     },
     {
-      "title": "China’s quest to close AI and tech gaps with US – and how far it has come in 2026",
-      "url": "https://www.scmp.com/tech/article/3378465/chinas-quest-close-ai-and-tech-gaps-us-and-how-far-it-has-come-2026",
-      "source": "SCMP",
-      "published": "2026-12-25T03:20:07+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
       "title": "Japan-U.S. talks begin on Futenma base site’s return date",
       "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/futenma-base-return-talks-start/",
       "source": "Japan Times",
       "published": "2026-12-25T03:19:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "5,000 people take to the streets in 1981 Hong Kong Christmas riot – SCMP archive",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3378418/5000-people-take-streets-1981-hong-kong-christmas-riot-scmp-archive",
-      "source": "SCMP",
-      "published": "2026-12-25T03:15:06+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -903,25 +942,16 @@
       "consensus": 1.0
     },
     {
-      "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
-      "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
-      "source": "SCMP",
-      "published": "2026-12-25T03:00:13+00:00",
+      "title": "The US is tightening its grip on AI chips. Here's what it means",
+      "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+      "source": "ABC Australia",
+      "published": "2026-12-25T02:45:23+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Why health insurance still leaves Filipinos and Indonesians with hefty medical bills",
-      "url": "https://www.scmp.com/week-asia/health-environment/article/3379281/why-health-insurance-still-leaves-filipinos-and-indonesians-hefty-medical-bills",
-      "source": "SCMP",
-      "published": "2026-12-25T03:00:09+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Japan’s Cabinet approves record $1.22 trillion budget, raising sustainability questions",
+      "title": "Japan’s record $1.22 trillion budget rides tax windfall, but long-term fiscal risks loom",
       "url": "https://www.straitstimes.com/asia/east-asia/japans-cabinet-approves-record-1-22-trillion-budget-raising-sustainability-questions",
       "source": "Straits Times",
       "published": "2026-12-25T02:45:00+00:00",
@@ -934,33 +964,6 @@
       "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/tokyo-office-wellness/",
       "source": "Japan Times",
       "published": "2026-12-25T02:40:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T02:37:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Hiroshima Mayor Kazumi Matsui will not seek fifth term",
-      "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/hiroshima-mayor-matsui-forgo-fifth-term/",
-      "source": "Japan Times",
-      "published": "2026-12-25T02:33:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T02:30:55+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1036,10 +1039,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60316.32,
+        "price": 60210.93,
         "currency": "JPY",
-        "change": -299.07,
-        "change_percent": -0.49,
+        "change": -404.46,
+        "change_percent": -0.67,
         "name": "Nikkei 225"
       },
       {
@@ -1089,7 +1092,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.04,
+        "change_percent": 0.07,
         "name": "EUR/USD"
       },
       {
@@ -1097,23 +1100,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.14,
+        "change_percent": -0.16,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.87,
+        "price": 161.88,
         "currency": "JPY",
-        "change": -0.09,
+        "change": -0.07,
         "change_percent": -0.05,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 49241.5,
+        "price": 49356.64,
         "currency": "USD",
-        "change": 48.69,
-        "change_percent": 0.1,
+        "change": 163.83,
+        "change_percent": 0.33,
         "name": "Bitcoin"
       }
     ],
@@ -1409,28 +1412,28 @@
       {
         "title": "What's New in Ruby 4.1",
         "url": "https://nithinbekal.com/posts/ruby-4-1/",
-        "score": 12,
+        "score": 36,
         "source": "Hacker News",
         "published": "2026-12-25T02:58:54+00:00"
       },
       {
         "title": "Zerotier Data Security Incident",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "score": 10,
+        "score": 23,
         "source": "Hacker News",
         "published": "2026-12-25T02:49:27+00:00"
       },
       {
         "title": "A full 0-click AirDrop chain from a TLS bug",
         "url": "https://calif.io/research/airdrop",
-        "score": 178,
+        "score": 187,
         "source": "Hacker News",
         "published": "2026-12-24T21:42:31+00:00"
       },
       {
         "title": "Roc is sans-io",
         "url": "https://arjunbajaj.com/roc-is-sans-io/",
-        "score": 107,
+        "score": 108,
         "source": "Hacker News",
         "published": "2026-12-24T20:40:16+00:00"
       },
@@ -1438,77 +1441,77 @@
         "title": "backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "comments_url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
-        "score": 86,
+        "score": 89,
         "source": "Lobste.rs",
         "published": "2026-12-24T20:11:52.458000+00:00"
       },
       {
         "title": "Backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "score": 371,
+        "score": 388,
         "source": "Hacker News",
         "published": "2026-12-24T19:48:05+00:00"
       },
       {
         "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
         "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-        "score": 210,
+        "score": 212,
         "source": "Hacker News",
         "published": "2026-12-24T17:05:01+00:00"
       },
       {
         "title": "Tell HN: Merry Christmas",
         "url": "https://news.ycombinator.com/item?id=51039205",
-        "score": 976,
+        "score": 1011,
         "source": "Hacker News",
         "published": "2026-12-24T15:58:26+00:00"
       },
       {
         "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
         "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-        "score": 443,
+        "score": 446,
         "source": "Hacker News",
         "published": "2026-12-24T15:42:51+00:00"
       },
       {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "score": 707,
+        "score": 714,
         "source": "Hacker News",
         "published": "2026-12-24T11:23:22+00:00"
       },
       {
         "title": "The hard problem of consciousness doesn't correlate with anything",
         "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-        "score": 198,
+        "score": 201,
         "source": "Hacker News",
         "published": "2026-12-23T23:50:16+00:00"
       },
       {
         "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
         "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-        "score": 140,
+        "score": 143,
         "source": "Hacker News",
         "published": "2026-12-23T20:50:59+00:00"
       },
       {
         "title": "Show HN: Say Sans – see how English sounds",
         "url": "https://adam.am/saysans/",
-        "score": 184,
+        "score": 186,
         "source": "Hacker News",
         "published": "2026-12-23T20:34:29+00:00"
       },
       {
         "title": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "score": 1156,
+        "score": 1193,
         "source": "Hacker News",
         "published": "2026-12-23T19:17:45+00:00"
       },
       {
         "title": "Shellvetica",
         "url": "https://eieio.games/shellvetica/",
-        "score": 1351,
+        "score": 1352,
         "source": "Hacker News",
         "published": "2026-12-23T17:13:48+00:00"
       }

@@ -1,153 +1,181 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T08:01:16.274664+00:00",
+  "last_updated": "2026-12-25T08:09:07.252878+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 278
+      "ms": 410
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 271
+      "ms": 320
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 72
+      "ms": 216
     },
     "BBC News": {
       "ok": true,
       "count": 26,
       "error": null,
-      "ms": 72
+      "ms": 278
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 249
+      "ms": 321
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 110
+      "ms": 290
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 78
+      "ms": 2815
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 413
+      "ms": 513
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 45
+      "ms": 177
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 95
+      "ms": 211
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 243
+      "ms": 455
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 217
+      "ms": 384
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 168
+      "ms": 231
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3107
+      "ms": 3294
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 119
+      "ms": 203
     },
     "RNZ": {
       "ok": true,
       "count": 46,
       "error": null,
-      "ms": 197
+      "ms": 466
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 413
+      "ms": 642
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 419
+      "ms": 642
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 526
+      "ms": 821
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 289
+      "ms": 325
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3123
+      "ms": 3295
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 205
+      "ms": 268
     },
     "The Independent": {
       "ok": true,
-      "count": 56,
+      "count": 57,
       "error": null,
-      "ms": 162
+      "ms": 265
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 168
+      "ms": 238
     }
   },
   "breaking": [
+    {
+      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+      "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T07:04:07+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+          "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+          "published": "2026-12-24T23:02:08+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
+          "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+          "published": "2026-12-24T22:47:04+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/pope-leo-christmas-eve-message-sermon-b3108308.html",
+          "title": "Pope Leo urges global peace amid world tensions in Christmas Eve sermon",
+          "published": "2026-12-24T22:26:46+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
     {
       "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
       "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
@@ -277,22 +305,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
-      "source": "Japan Times",
-      "published": "2026-12-25T06:26:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
-          "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
-          "published": "2026-12-24T23:08:00+00:00"
-        }
-      ],
-      "consensus": 2.0
     }
   ],
   "world": [
@@ -383,6 +395,34 @@
       "consensus": 6.5
     },
     {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-24T15:31:12+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
+          "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+          "published": "2026-12-24T12:43:45+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
+          "published": "2026-12-24T10:07:41+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/at-least-13-killed-in-bombing-in-northwest-pakistan-police-say",
+          "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+          "published": "2026-12-24T07:57:34+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
@@ -417,34 +457,6 @@
       "consensus": 5.0
     },
     {
-      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-      "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T04:01:02+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
-          "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-          "published": "2026-12-24T23:02:08+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
-          "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-          "published": "2026-12-24T22:47:04+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/pope-leo-christmas-eve-message-sermon-b3108308.html",
-          "title": "Pope Leo urges global peace amid world tensions in Christmas Eve sermon",
-          "published": "2026-12-24T22:26:46+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
       "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
       "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
       "source": "ABC Australia",
@@ -462,28 +474,6 @@
           "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
           "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
           "published": "2026-12-24T14:40:34+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-24T15:31:12+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143?cmp=rss",
-          "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
-          "published": "2026-12-24T12:43:45+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/at-least-13-killed-in-bombing-in-northwest-pakistan-police-say",
-          "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
-          "published": "2026-12-24T07:57:34+00:00"
         }
       ],
       "consensus": 4.0
@@ -749,22 +739,6 @@
       "consensus": 2.5
     },
     {
-      "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
-      "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
-      "source": "The Hindu",
-      "published": "2026-12-24T12:52:49+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-          "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-          "published": "2026-12-24T10:07:41+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -843,6 +817,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+      "source": "Japan Times",
+      "published": "2026-12-25T06:26:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
+          "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "published": "2026-12-24T23:08:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "China shares lab findings on MERS cases: WHO",
@@ -925,6 +915,42 @@
       "consensus": 2.0
     },
     {
+      "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
+      "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T08:06:01+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Norad’s Santa tracker follows Father Christmas delivering billions of gifts",
+      "url": "https://www.euronews.com/video/2026/12/25/norads-santa-tracker-follows-father-christmas-delivering-billions-of-gifts",
+      "source": "Euronews",
+      "published": "2026-12-25T08:05:21+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Norad Santa tracker 2026 live: Follow Father Christmas on epic journey across the world",
+      "url": "https://www.independent.co.uk/news/world/santa-norad-tracker-christmas-2026-live-updates-b3108349.html",
+      "source": "The Independent",
+      "published": "2026-12-25T08:02:02+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Japan Digital Agency says national ID numbers for 9,000 may have leaked",
+      "url": "https://www.straitstimes.com/asia/east-asia/japan-digital-agency-says-national-id-numbers-for-9000-may-have-leaked",
+      "source": "Straits Times",
+      "published": "2026-12-25T08:02:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Stealth-ready? China’s Shandong appears to have left dry dock after a year-long overhaul",
       "url": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
       "source": "SCMP",
@@ -952,15 +978,6 @@
       "consensus": 1.0
     },
     {
-      "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-      "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T07:47:58+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
       "title": "Trump hawks his own watches and brags about ‘Home Alone 2’ during bizarre Christmas Eve Santa tracker calls",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-home-alone-2-christmas-eve-calls-b3108346.html",
       "source": "The Independent",
@@ -983,24 +1000,6 @@
       "url": "https://www.japantimes.co.jp/culture/2026/12/25/books/japanese-books-2026/",
       "source": "Japan Times",
       "published": "2026-12-25T07:33:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled",
-      "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
-      "source": "Euronews",
-      "published": "2026-12-25T07:28:53+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T07:26:31+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1035,7 +1034,7 @@
       "symbol": "^FTSE",
       "price": 10938.0,
       "currency": "GBP",
-      "change": 30.6,
+      "change": 30.58,
       "change_percent": 0.28,
       "name": "FTSE 100"
     }
@@ -1054,7 +1053,7 @@
         "symbol": "^FTSE",
         "price": 10938.0,
         "currency": "GBP",
-        "change": 30.6,
+        "change": 30.58,
         "change_percent": 0.28,
         "name": "FTSE 100"
       },
@@ -1150,10 +1149,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49718.49,
+        "price": 49883.98,
         "currency": "USD",
-        "change": 525.68,
-        "change_percent": 1.07,
+        "change": 691.17,
+        "change_percent": 1.41,
         "name": "Bitcoin"
       }
     ],
@@ -1449,49 +1448,49 @@
       {
         "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
         "url": "https://regolith-desktop.com/",
-        "score": 8,
+        "score": 10,
         "source": "Hacker News",
         "published": "2026-12-25T06:44:12+00:00"
       },
       {
         "title": "Evenlab, a new color space",
         "url": "https://meetevenlab.vercel.app/",
-        "score": 15,
+        "score": 16,
         "source": "Hacker News",
         "published": "2026-12-25T05:54:30+00:00"
       },
       {
         "title": "Opus had silently removed full protein sequences from our mutation SFT data",
         "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-        "score": 321,
+        "score": 344,
         "source": "Hacker News",
         "published": "2026-12-25T05:34:38+00:00"
       },
       {
         "title": "Anacron was backdoored, what now",
         "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-        "score": 31,
+        "score": 35,
         "source": "Hacker News",
         "published": "2026-12-25T03:05:17+00:00"
       },
       {
         "title": "What's New in Ruby 4.1",
         "url": "https://nithinbekal.com/posts/ruby-4-1/",
-        "score": 125,
+        "score": 128,
         "source": "Hacker News",
         "published": "2026-12-25T02:58:54+00:00"
       },
       {
         "title": "Zerotier Data Security Incident",
         "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "score": 91,
+        "score": 93,
         "source": "Hacker News",
         "published": "2026-12-25T02:49:27+00:00"
       },
       {
         "title": "A full 0-click AirDrop chain from a TLS bug",
         "url": "https://calif.io/research/airdrop",
-        "score": 268,
+        "score": 270,
         "source": "Hacker News",
         "published": "2026-12-24T21:42:31+00:00"
       },
@@ -1499,21 +1498,21 @@
         "title": "backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "comments_url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
-        "score": 106,
+        "score": 107,
         "source": "Lobste.rs",
         "published": "2026-12-24T20:11:52.458000+00:00"
       },
       {
         "title": "Backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "score": 496,
+        "score": 498,
         "source": "Hacker News",
         "published": "2026-12-24T19:48:05+00:00"
       },
       {
         "title": "Tell HN: Merry Christmas",
         "url": "https://news.ycombinator.com/item?id=51039205",
-        "score": 1232,
+        "score": 1234,
         "source": "Hacker News",
         "published": "2026-12-24T15:58:26+00:00"
       },
@@ -1527,28 +1526,28 @@
       {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "score": 791,
+        "score": 795,
         "source": "Hacker News",
         "published": "2026-12-24T11:23:22+00:00"
       },
       {
         "title": "The hard problem of consciousness doesn't correlate with anything",
         "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-        "score": 251,
+        "score": 252,
         "source": "Hacker News",
         "published": "2026-12-23T23:50:16+00:00"
       },
       {
         "title": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "score": 1450,
+        "score": 1453,
         "source": "Hacker News",
         "published": "2026-12-23T19:17:45+00:00"
       },
       {
         "title": "Getting Started with Open Models",
         "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-        "score": 967,
+        "score": 970,
         "source": "Hacker News",
         "published": "2026-12-21T14:59:51+00:00"
       }

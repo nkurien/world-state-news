@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T19:31:09.275199+00:00",
+  "last_updated": "2026-12-25T20:01:09.225208+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 276
+      "ms": 188
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 208
+      "ms": 390
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 117
+      "ms": 123
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 135
+      "ms": 59
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 344
+      "ms": 180
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 175
+      "ms": 174
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 86
+      "ms": 75
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 362
+      "ms": 615
     },
     "Euronews": {
-      "ok": true,
-      "count": 42,
-      "error": null,
-      "ms": 46
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3110
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 91
+      "ms": 219
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 485
+      "ms": 437
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 324
+      "ms": 392
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 74
+      "ms": 112
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3132
+      "ms": 3183
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 92
+      "ms": 65
     },
     "RNZ": {
       "ok": true,
       "count": 47,
       "error": null,
-      "ms": 205
+      "ms": 175
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 616
+      "ms": 744
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 413
+      "ms": 791
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 553
+      "ms": 765
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 230
+      "ms": 147
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3095
+      "ms": 3061
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 190
+      "ms": 522
     },
     "The Independent": {
       "ok": true,
       "count": 36,
       "error": null,
-      "ms": 148
+      "ms": 170
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 161
+      "ms": 243
     }
   },
   "breaking": [
@@ -171,6 +171,22 @@
       "consensus": 3.5
     },
     {
+      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T19:45:43+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/pakistan-shuts-al-jazeera-office-after-networks-coverage-of-militant-attack",
+          "title": "Pakistan shuts Al Jazeera office after network’s coverage of militant attack",
+          "published": "2026-12-25T17:37:05+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
       "url": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile",
       "source": "RFI English",
@@ -182,22 +198,6 @@
           "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-residents-fear-new-violence-as-hasina-vows-return",
           "title": "Bangladesh residents fear new violence as Hasina plans return",
           "published": "2026-12-25T08:35:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Ex-PM Hasina plans to enter Bangladesh",
-      "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-      "source": "France24",
-      "published": "2026-12-25T16:42:59+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
-          "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-          "published": "2026-12-25T14:46:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -219,37 +219,37 @@
       "consensus": 2.0
     },
     {
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-25T19:26:38+00:00",
+      "title": "Brazil busts plot inspired by Nepal protests to attack capital ahead of Lula’s inauguration",
+      "url": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T19:45:40+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Israeli strikes leave widespread destruction across Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T19:15:44+00:00",
+      "title": "Retailers look to Boxing Day sales for billion dollar boom after tough year",
+      "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
+      "source": "ABC Australia",
+      "published": "2026-12-25T19:44:17+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T19:12:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Child dies after water-related incident in Rotorua",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3361938/child-dies-after-water-related-incident-in-rotorua",
+      "title": "2026 in review: Anti-Indian sentiment overshadows community success stories",
+      "url": "https://www.rnz.co.nz/news/indonz-featured/3362154/2026-in-review-anti-indian-sentiment-overshadows-community-success-stories",
       "source": "RNZ",
-      "published": "2026-12-25T19:09:07+00:00",
+      "published": "2026-12-25T19:38:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Person dies after quad bike crash in Whakatāne",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3362146/person-dies-after-quad-bike-crash-in-whakatane",
+      "source": "RNZ",
+      "published": "2026-12-25T19:38:13+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -261,14 +261,8 @@
       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
       "source": "Africanews",
       "published": "2026-12-24T15:55:42+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
-          "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
-          "published": "2026-12-24T14:39:24+00:00"
-        },
         {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -375,6 +369,34 @@
       "consensus": 5.0
     },
     {
+      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+      "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T07:04:07+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+          "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+          "published": "2026-12-24T23:02:08+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
+          "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+          "published": "2026-12-24T22:47:04+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/pope-leo-christmas-eve-message-sermon-b3108308.html",
+          "title": "Pope Leo urges global peace amid world tensions in Christmas Eve sermon",
+          "published": "2026-12-24T22:26:46+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
       "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
       "source": "CNA",
@@ -473,19 +495,13 @@
       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
       "published": "2026-12-24T09:52:37+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
         {
           "source": "CNA",
           "url": "https://www.channelnewsasia.com/world/catherine-pollard-sworn-in-un-interim-leader-6735226",
           "title": "Catherine Pollard sworn in as UN interim leader",
           "published": "2026-12-24T01:54:19+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-          "title": "UN appoints Catherine Pollard as interim secretary-general",
-          "published": "2026-12-23T21:43:40+00:00"
         },
         {
           "source": "El País",
@@ -495,28 +511,6 @@
         }
       ],
       "consensus": 4.0
-    },
-    {
-      "title": "Japan approves a record €77.3 billion defence budget",
-      "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
-      "source": "Euronews",
-      "published": "2026-12-25T16:29:51+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
-          "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-          "published": "2026-12-25T09:37:02+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike",
-          "title": "Japan approves a record $107.48 billion defence budget, ramping up drones and stealth strike",
-          "published": "2026-12-25T09:11:00+00:00"
-        }
-      ],
-      "consensus": 3.5
     },
     {
       "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
@@ -607,28 +601,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-      "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T07:04:07+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
-          "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-          "published": "2026-12-24T23:02:08+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
-          "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-          "published": "2026-12-24T22:47:04+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
       "title": "Bethlehem celebrates Christmas with hopes for brighter postwar future",
       "url": "https://www.japantimes.co.jp/news/2026/12/25/world/bethlehem-christmas-postwar-future/",
       "source": "Japan Times",
@@ -649,6 +621,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Ex-PM Hasina plans to enter Bangladesh",
+      "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+      "source": "France24",
+      "published": "2026-12-25T16:42:59+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+          "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+          "published": "2026-12-25T14:46:57+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Finland says it likely shot down an armed Russian cruise missile",
@@ -731,22 +719,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Suicide bomber kills at least 27, wounds dozens at funeral in northwestern Pakistan",
-      "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
-      "source": "Euronews",
-      "published": "2026-12-24T14:02:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-          "published": "2026-12-24T11:13:06+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "US intelligence blames Russia in Serbia blast",
       "url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
       "source": "Semafor",
@@ -790,22 +762,6 @@
           "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
           "title": "Ukraine and Russia accuse each other of violating Christmas truce",
           "published": "2026-12-25T11:43:30+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Pope Leo XIV leads Christmas Eve Mass in Vatican City, urges global peace",
-      "url": "https://www.euronews.com/video/2026/12/25/pope-leo-xiv-leads-christmas-eve-mass-in-vatican-city-urges-global-peace",
-      "source": "Euronews",
-      "published": "2026-12-25T11:59:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/pope-leo-christmas-eve-message-sermon-b3108308.html",
-          "title": "Pope Leo urges global peace amid world tensions in Christmas Eve sermon",
-          "published": "2026-12-24T22:26:46+00:00"
         }
       ],
       "consensus": 2.0
@@ -907,36 +863,40 @@
       "consensus": 2.0
     },
     {
-      "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-      "url": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
-      "source": "Africanews",
-      "published": "2026-12-24T15:30:15+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life",
-          "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-          "published": "2026-12-24T15:21:07+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T19:26:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
-      "url": "http://www.africanews.com/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran/",
-      "source": "Africanews",
-      "published": "2026-12-24T11:14:40+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran",
-          "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
-          "published": "2026-12-24T11:14:33+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T19:15:44+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-25T19:12:43+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Child dies after water-related incident in Rotorua",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3361938/child-dies-after-water-related-incident-in-rotorua",
+      "source": "RNZ",
+      "published": "2026-12-25T19:09:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "Australian technology set to change detection of deadly leftovers from war",
@@ -975,19 +935,19 @@
       "consensus": 1.0
     },
     {
-      "title": "Australia's housing crisis pushes would-be home owners overseas",
-      "url": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726",
-      "source": "ABC Australia",
-      "published": "2026-12-25T18:50:31+00:00",
+      "title": "Sahel Alliance bank lacks technical foundation, economist warns",
+      "url": "http://www.africanews.com/2026/12/25/sahel-alliance-bank-lacks-technical-foundation-economist-warns/",
+      "source": "Africanews",
+      "published": "2026-12-25T18:52:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "One dead, another in critical condition after Rotorua house fire",
-      "url": "https://www.rnz.co.nz/news/regional/3361886/one-dead-another-in-critical-condition-after-rotorua-house-fire",
-      "source": "RNZ",
-      "published": "2026-12-25T18:46:12+00:00",
+      "title": "Australia's housing crisis pushes would-be home owners overseas",
+      "url": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726",
+      "source": "ABC Australia",
+      "published": "2026-12-25T18:50:31+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1137,10 +1097,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49394.28,
+        "price": 49443.94,
         "currency": "USD",
-        "change": 201.47,
-        "change_percent": 0.41,
+        "change": 251.13,
+        "change_percent": 0.51,
         "name": "Bitcoin"
       }
     ],
@@ -1434,65 +1394,72 @@
   "web": {
     "tech": [
       {
+        "title": "Jev 1.16 Released",
+        "url": "https://typesafe.ai/blog/jev-1-16",
+        "score": 20,
+        "source": "Hacker News",
+        "published": "2026-12-25T19:15:02+00:00"
+      },
+      {
         "title": "Challenging projects every programmer should try (2019)",
         "url": "https://austinhenley.com/blog/challengingprojects.html",
-        "score": 24,
+        "score": 41,
         "source": "Hacker News",
         "published": "2026-12-25T18:26:27+00:00"
       },
       {
         "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
         "url": "https://freenet.org/about/news/freenet-1-0/",
-        "score": 103,
+        "score": 180,
         "source": "Hacker News",
         "published": "2026-12-25T18:01:56+00:00"
       },
       {
         "title": "What Makes a Quantum Programming Language?",
         "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-        "score": 14,
+        "score": 16,
         "source": "Hacker News",
         "published": "2026-12-25T17:59:16+00:00"
       },
       {
         "title": "Is Your API Latin or Mandarin?",
         "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
-        "score": 29,
+        "score": 45,
         "source": "Hacker News",
         "published": "2026-12-25T17:56:10+00:00"
       },
       {
-        "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-        "url": "https://github.com/ErikHellman/kiri/",
-        "score": 35,
+        "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "score": 18,
         "source": "Hacker News",
-        "published": "2026-12-25T17:15:56+00:00"
+        "published": "2026-12-25T17:48:18+00:00"
       },
       {
         "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
         "url": "https://microsprite.com/",
-        "score": 26,
+        "score": 31,
         "source": "Hacker News",
         "published": "2026-12-25T17:03:56+00:00"
       },
       {
         "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
         "url": "https://rejigged.app/",
-        "score": 28,
+        "score": 35,
         "source": "Hacker News",
         "published": "2026-12-25T16:49:28+00:00"
       },
       {
         "title": "Inference Cooperative is AI under users' control",
         "url": "https://docs.inference.coop/",
-        "score": 163,
+        "score": 182,
         "source": "Hacker News",
         "published": "2026-12-25T15:49:54+00:00"
       },
       {
         "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
         "url": "https://news.ycombinator.com/item?id=51050528",
-        "score": 170,
+        "score": 180,
         "source": "Hacker News",
         "published": "2026-12-25T15:34:21+00:00"
       },
@@ -1507,35 +1474,28 @@
       {
         "title": "Found a backdoor on my NixOS laptop",
         "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-        "score": 388,
+        "score": 410,
         "source": "Hacker News",
         "published": "2026-12-25T14:59:10+00:00"
       },
       {
-        "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-        "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-        "score": 69,
-        "source": "Hacker News",
-        "published": "2026-12-25T14:05:26+00:00"
-      },
-      {
         "title": "The Grug Brained Developer (2022)",
         "url": "https://grugbrain.dev/",
-        "score": 463,
+        "score": 476,
         "source": "Hacker News",
         "published": "2026-12-25T13:35:44+00:00"
       },
       {
         "title": "France suspends online fine payments after ANSSI confirms compromise",
         "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-        "score": 126,
+        "score": 132,
         "source": "Hacker News",
         "published": "2026-12-25T12:52:34+00:00"
       },
       {
         "title": "Opus disagreed with my decisions changed my project and lied about it",
         "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-        "score": 707,
+        "score": 735,
         "source": "Hacker News",
         "published": "2026-12-25T12:45:18+00:00"
       }

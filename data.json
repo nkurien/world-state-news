@@ -1,153 +1,266 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T23:01:07.056483+00:00",
+  "last_updated": "2026-12-25T23:30:56.661983+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 243
+      "ms": 234
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 253
+      "ms": 209
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 104
+      "ms": 208
     },
     "BBC News": {
       "ok": true,
       "count": 23,
       "error": null,
-      "ms": 238
+      "ms": 138
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 71
+      "ms": 150
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 102
+      "ms": 252
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 366
+      "ms": 638
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 430
+      "ms": 319
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 121
+      "ms": 84
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 65
+      "ms": 182
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 398
+      "ms": 403
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 281
+      "ms": 293
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 169
+      "ms": 199
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3379
+      "ms": 3154
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 97
+      "ms": 178
     },
     "RNZ": {
       "ok": true,
-      "count": 46,
+      "count": 0,
       "error": null,
-      "ms": 283
+      "ms": 326
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 839
+      "ms": 486
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 449
+      "ms": 432
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 416
+      "ms": 1162
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 363
+      "ms": 359
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3066
+      "ms": 3087
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 201
+      "ms": 163
     },
     "The Independent": {
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
-      "ms": 89
+      "ms": 168
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 174
+      "ms": 131
     }
   },
   "breaking": [
+    {
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+      "source": "CNA",
+      "published": "2026-12-25T21:36:00+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+          "title": "Finland says it likely shot down an armed Russian cruise missile",
+          "published": "2026-12-25T15:10:00+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
+          "title": "Finnish President says downed object was likely Russian cruise missile",
+          "published": "2026-12-25T14:34:08+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
+          "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+          "published": "2026-12-25T12:10:54+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617",
+          "title": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile",
+          "published": "2026-12-25T12:09:01+00:00"
+        }
+      ],
+      "consensus": 6.0
+    },
+    {
+      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+      "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+      "source": "SCMP",
+      "published": "2026-12-25T23:26:01+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+          "title": "Stampede at Nigeria Christmas charity event kills 19",
+          "published": "2026-12-25T17:57:12+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+      "source": "France24",
+      "published": "2026-12-25T22:07:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/pakistan-shuts-al-jazeera-office-after-networks-coverage-of-militant-attack",
+          "title": "Al Jazeera slams Pakistan ban as ‘serious escalation’",
+          "published": "2026-12-25T17:37:05+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
+      "url": "https://www.straitstimes.com/asia/north-koreas-kim-marks-ski-resort-opening-as-revolutionary-success",
+      "source": "Straits Times",
+      "published": "2026-12-25T23:25:34+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-25T23:21:36+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine-Russia war latest: Kremlin accused of flying military plane in Finnish airspace days after ‘missile’ shot down",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html",
+      "source": "The Independent",
+      "published": "2026-12-25T23:12:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
+      "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-christmas-ceasefire-attack-violations-b3108445.html",
+      "source": "The Independent",
+      "published": "2026-12-25T23:00:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Step-by-step rural revival on Ibaraki’s new ‘Long Trail’",
+      "url": "https://www.japantimes.co.jp/life/2026/12/26/travel/mcelhinney-hitachi-no-kuni-long-trail-hiking-ibaraki-route-rural-life/",
+      "source": "Japan Times",
+      "published": "2026-12-25T23:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    }
+  ],
+  "world": [
     {
       "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
       "url": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
@@ -183,129 +296,6 @@
       "consensus": 6.5
     },
     {
-      "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
-      "url": "https://www.channelnewsasia.com/world/finland-shoots-down-likely-russian-cruise-missile-6736951",
-      "source": "CNA",
-      "published": "2026-12-25T21:36:00+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-          "title": "Finland says it likely shot down an armed Russian cruise missile",
-          "published": "2026-12-25T15:10:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
-          "title": "Finnish President says downed object was likely Russian cruise missile",
-          "published": "2026-12-25T14:34:08+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
-          "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
-          "published": "2026-12-25T12:10:54+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617",
-          "title": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile",
-          "published": "2026-12-25T12:09:01+00:00"
-        }
-      ],
-      "consensus": 6.0
-    },
-    {
-      "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-      "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
-      "source": "Africanews",
-      "published": "2026-12-25T20:24:41+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
-          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-          "published": "2026-12-25T15:47:53+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/africa/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
-          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-          "published": "2026-12-25T14:03:30+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
-      "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T20:23:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-          "title": "DR Congo floods kill at least 115 in Kinshasa",
-          "published": "2026-12-24T23:14:26+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-25T22:23:34+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
-          "title": "Ukraine and Russia accuse each other of violating Christmas truce",
-          "published": "2026-12-25T11:43:30+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-          "title": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
-          "published": "2026-12-25T06:18:22+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
-      "url": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642",
-      "source": "ABC Australia",
-      "published": "2026-12-25T22:52:10+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Live: Australia looks to respond against New Zealand as Boxing Day Test begins",
-      "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
-      "source": "ABC Australia",
-      "published": "2026-12-25T22:51:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "5.5-magnitude earthquake strikes Minahasa, Sulawesi in Indonesia",
-      "url": "https://www.straitstimes.com/asia/se-asia/5-5-magnitude-earthquake-strikes-minahasa-sulawesi-in-indonesia",
-      "source": "Straits Times",
-      "published": "2026-12-25T22:50:29+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    }
-  ],
-  "world": [
-    {
       "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
       "url": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece",
       "source": "The Hindu",
@@ -319,16 +309,16 @@
           "published": "2026-12-25T11:33:43+00:00"
         },
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
-          "title": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
-          "published": "2026-12-24T21:52:08+00:00"
-        },
-        {
           "source": "NPR World",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
           "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
           "published": "2026-12-24T14:40:34+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+          "published": "2026-12-24T08:38:11+00:00"
         }
       ],
       "consensus": 5.0
@@ -362,34 +352,6 @@
       "consensus": 5.0
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
-      "source": "CNA",
-      "published": "2026-12-24T21:19:00+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-          "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-          "published": "2026-12-24T19:54:09+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
-          "published": "2026-12-24T16:18:19+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
-          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
-          "published": "2026-12-24T08:38:11+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
       "title": "China and US agree to extend trade truce by six months",
       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
       "source": "Africanews",
@@ -416,6 +378,28 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+      "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
+      "source": "Africanews",
+      "published": "2026-12-25T20:24:41+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
+          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+          "published": "2026-12-25T15:47:53+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/africa/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
+          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+          "published": "2026-12-25T14:03:30+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "DRC: At least 115 killed in four days of flooding in Kinshasa",
@@ -556,23 +540,29 @@
       "consensus": 3.5
     },
     {
-      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-      "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-25T12:11:28+00:00",
-      "score": 3,
+      "title": "Ukraine and Russia accuse each other of violating Christmas truce",
+      "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
+      "source": "RFI English",
+      "published": "2026-12-25T11:43:30+00:00",
+      "score": 4,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
-          "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-          "published": "2026-12-24T15:13:42+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+          "title": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
+          "published": "2026-12-25T06:18:22+00:00"
         },
         {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/21/2026/russia-and-ukraine-continue-attacks-despite-christmas-ceasefire-agreement",
-          "title": "Russia and Ukraine up attacks despite Christmas ceasefire agreement",
-          "published": "2026-12-21T11:35:28+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "published": "2026-12-24T21:19:00+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+          "published": "2026-12-24T16:18:19+00:00"
         }
       ],
       "consensus": 3.5
@@ -622,39 +612,17 @@
       "consensus": 3.0
     },
     {
-      "title": "Bethlehem celebrates Christmas with hopes for brighter postwar future",
-      "url": "https://www.japantimes.co.jp/news/2026/12/25/world/bethlehem-christmas-postwar-future/",
-      "source": "Japan Times",
-      "published": "2026-12-25T00:37:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/bethlehem-celebrates-christmas-hopes-brighter-post-war-future-6736451",
-          "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
-          "published": "2026-12-24T19:46:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
-          "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-          "published": "2026-12-24T13:18:35+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T19:45:43+00:00",
+      "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+      "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T20:23:39+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/pakistan-shuts-al-jazeera-office-after-networks-coverage-of-militant-attack",
-          "title": "Pakistan shuts Al Jazeera office after network’s coverage of militant attack",
-          "published": "2026-12-25T17:37:05+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "published": "2026-12-24T23:14:26+00:00"
         }
       ],
       "consensus": 2.5
@@ -820,6 +788,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-25T12:11:28+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/21/2026/russia-and-ukraine-continue-attacks-despite-christmas-ceasefire-agreement",
+          "title": "Russia and Ukraine up attacks despite Christmas ceasefire agreement",
+          "published": "2026-12-21T11:35:28+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "The North Koreans risking their lives to flee to South Korea by shortest way",
       "url": "https://www.scmp.com/news/asia/east-asia/article/3379358/north-koreans-risking-their-lives-flee-south-korea-shortest-way",
       "source": "SCMP",
@@ -900,6 +884,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
+      "url": "https://www.channelnewsasia.com/world/bethlehem-celebrates-christmas-hopes-brighter-post-war-future-6736451",
+      "source": "CNA",
+      "published": "2026-12-24T19:46:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+          "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+          "published": "2026-12-24T13:18:35+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
       "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
       "source": "CBC World",
@@ -932,26 +932,28 @@
       "consensus": 1.5
     },
     {
-      "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
-      "url": "http://www.africanews.com/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran/",
-      "source": "Africanews",
-      "published": "2026-12-24T11:14:40+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran",
-          "title": "Iran: Christmas traditions transcend religious boundaries in Tehran",
-          "published": "2026-12-24T11:14:33+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
+      "url": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642",
+      "source": "ABC Australia",
+      "published": "2026-12-25T22:52:10+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Ukraine-Russia war latest: Kremlin accused of flying military plane in Finnish airspace days after ‘missile’ shot down",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html",
-      "source": "The Independent",
-      "published": "2026-12-25T22:18:23+00:00",
+      "title": "Live: Australia looks to respond against New Zealand as Boxing Day Test begins",
+      "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
+      "source": "ABC Australia",
+      "published": "2026-12-25T22:51:52+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "5.5-magnitude earthquake strikes Minahasa, Sulawesi in Indonesia",
+      "url": "https://www.straitstimes.com/asia/se-asia/5-5-magnitude-earthquake-strikes-minahasa-sulawesi-in-indonesia",
+      "source": "Straits Times",
+      "published": "2026-12-25T22:50:29+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -966,15 +968,6 @@
       "consensus": 1.0
     },
     {
-      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-      "source": "France24",
-      "published": "2026-12-25T22:07:57+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
       "title": "Analyst criticises closure of Al Jazeera in Pakistan",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
       "source": "Al Jazeera",
@@ -984,28 +977,10 @@
       "consensus": 1.0
     },
     {
-      "title": "No timeframe for restoring New World, Pak'nSave sites after attempted hack",
-      "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-      "source": "RNZ",
-      "published": "2026-12-25T21:44:29+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-      "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-      "source": "RNZ",
-      "published": "2026-12-25T21:38:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-      "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T21:30:16+00:00",
+      "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
+      "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548",
+      "source": "ABC Australia",
+      "published": "2026-12-25T21:24:17+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1155,10 +1130,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49932.17,
+        "price": 49843.63,
         "currency": "USD",
-        "change": 739.36,
-        "change_percent": 1.5,
+        "change": 650.82,
+        "change_percent": 1.32,
         "name": "Bitcoin"
       }
     ],
@@ -1331,7 +1306,7 @@
         {
           "title": "Finland says downed object was probably a Russian cruise missile",
           "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-          "published": "2026-12-25T22:54:10+00:00",
+          "published": "2026-12-25T23:29:11+00:00",
           "snippet": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv"
         },
         {
@@ -1452,79 +1427,79 @@
   "web": {
     "tech": [
       {
+        "title": "IEEE Commemorates 150 Years of the Telephone",
+        "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+        "score": 12,
+        "source": "Hacker News",
+        "published": "2026-12-25T22:34:07+00:00"
+      },
+      {
+        "title": "End of an Era",
+        "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "score": 29,
+        "source": "Hacker News",
+        "published": "2026-12-25T21:29:57+00:00"
+      },
+      {
         "title": "Recreation of the EIM-1 wedding alignment incident",
         "url": "https://heartofthelake.art/",
-        "score": 20,
+        "score": 24,
         "source": "Hacker News",
         "published": "2026-12-25T20:44:57+00:00"
       },
       {
         "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
         "url": "https://github.com/daedlock/hyperbox",
-        "score": 69,
+        "score": 81,
         "source": "Hacker News",
         "published": "2026-12-25T20:26:59+00:00"
       },
       {
         "title": "I Built a Ruby Compiler",
         "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-        "score": 67,
+        "score": 71,
         "source": "Hacker News",
         "published": "2026-12-25T20:05:39+00:00"
       },
       {
         "title": "Ask HN: What fiction books have you been reading in 2026?",
         "url": "https://news.ycombinator.com/item?id=51053147",
-        "score": 49,
+        "score": 63,
         "source": "Hacker News",
         "published": "2026-12-25T19:53:20+00:00"
       },
       {
-        "title": "Why does England have green belts?",
-        "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-        "score": 27,
-        "source": "Hacker News",
-        "published": "2026-12-25T18:49:05+00:00"
-      },
-      {
         "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
         "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-        "score": 74,
+        "score": 86,
         "source": "Hacker News",
         "published": "2026-12-25T18:32:19+00:00"
       },
       {
         "title": "Challenging projects every programmer should try (2019)",
         "url": "https://austinhenley.com/blog/challengingprojects.html",
-        "score": 97,
+        "score": 102,
         "source": "Hacker News",
         "published": "2026-12-25T18:26:27+00:00"
       },
       {
         "title": "Freenet 1.0",
         "url": "https://freenet.org/about/news/freenet-1-0/",
-        "score": 536,
+        "score": 574,
         "source": "Hacker News",
         "published": "2026-12-25T18:01:56+00:00"
       },
       {
         "title": "World's largest telescope dome perform its first half-turn",
         "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-        "score": 38,
+        "score": 50,
         "source": "Hacker News",
         "published": "2026-12-25T17:57:49+00:00"
       },
       {
-        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-        "url": "https://github.com/italianconcerto/roguelm",
-        "score": 54,
-        "source": "Hacker News",
-        "published": "2026-12-25T17:48:18+00:00"
-      },
-      {
         "title": "Inference Cooperative",
         "url": "https://docs.inference.coop/",
-        "score": 250,
+        "score": 260,
         "source": "Hacker News",
         "published": "2026-12-25T15:49:54+00:00"
       },
@@ -1532,28 +1507,28 @@
         "title": "The Grug Brained AI-Developer: An LLM appendix",
         "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
         "comments_url": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
-        "score": 24,
+        "score": 26,
         "source": "Lobste.rs",
         "published": "2026-12-25T15:10:08.055000+00:00"
       },
       {
         "title": "Found a backdoor on my NixOS laptop",
         "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-        "score": 477,
+        "score": 485,
         "source": "Hacker News",
         "published": "2026-12-25T14:59:10+00:00"
       },
       {
         "title": "Post-Millennium Problem 1",
         "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-        "score": 68,
+        "score": 75,
         "source": "Hacker News",
         "published": "2026-12-25T14:11:51+00:00"
       },
       {
         "title": "The Grug Brained Developer (2022)",
         "url": "https://grugbrain.dev/",
-        "score": 543,
+        "score": 552,
         "source": "Hacker News",
         "published": "2026-12-25T13:35:44+00:00"
       }

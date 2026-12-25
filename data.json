@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-25T16:30:55.871296+00:00",
+  "last_updated": "2026-12-25T17:01:03.817429+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 397
+      "ms": 168
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 464
+      "ms": 167
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 299
+      "ms": 245
     },
     "BBC News": {
       "ok": true,
       "count": 27,
       "error": null,
-      "ms": 239
+      "ms": 166
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 220
+      "ms": 85
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 122
+      "ms": 61
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 171
+      "ms": 518
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 671
+      "ms": 202
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 148
+      "ms": 106
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 112
+      "ms": 134
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 422
+      "ms": 266
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 401
+      "ms": 276
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 181
+      "ms": 247
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3118
+      "ms": 3172
     },
     "RFI English": {
       "ok": true,
-      "count": 21,
+      "count": 22,
       "error": null,
-      "ms": 381
+      "ms": 1340
     },
     "RNZ": {
       "ok": true,
       "count": 48,
       "error": null,
-      "ms": 259
+      "ms": 239
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 841
+      "ms": 758
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 759
+      "ms": 370
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 481
+      "ms": 1724
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 297
+      "ms": 253
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3139
+      "ms": 3083
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 279
+      "ms": 120
     },
     "The Independent": {
       "ok": true,
-      "count": 43,
+      "count": 41,
       "error": null,
-      "ms": 93
+      "ms": 2653
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 350
+      "ms": 64
     }
   },
   "breaking": [
@@ -175,6 +175,28 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+      "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T15:47:53+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/africa/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
+          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+          "published": "2026-12-25T14:03:30+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+          "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+          "published": "2026-12-25T10:04:12+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "Japan approves a record €77.3 billion defence budget",
@@ -275,22 +297,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
-      "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T14:34:11+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
-          "title": "Ousted Bangladesh PM Sheikh Hasina plans to return on Dec 28 despite risks",
-          "published": "2026-12-25T13:39:46+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
       "url": "https://www.straitstimes.com/asia/sheikh-hasina-bangladeshs-ousted-pm-plans-to-return-home-despite-death-sentence",
       "source": "Straits Times",
@@ -308,40 +314,6 @@
     }
   ],
   "world": [
-    {
-      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-      "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-25T12:11:28+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/russia-breaking-christmas-ceasefire-ukraine-b3108156.html",
-          "title": "Russia accused of breaking Christmas ceasefire on Ukraine frontline",
-          "published": "2026-12-24T16:31:23+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
-          "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
-          "published": "2026-12-24T15:13:42+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-          "published": "2026-12-24T14:40:34+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/21/2026/russia-and-ukraine-continue-attacks-despite-christmas-ceasefire-agreement",
-          "title": "Russia and Ukraine up attacks despite Christmas ceasefire agreement",
-          "published": "2026-12-21T11:35:28+00:00"
-        }
-      ],
-      "consensus": 6.0
-    },
     {
       "title": "DRC: At least 115 killed in four days of flooding in Kinshasa",
       "url": "http://www.africanews.com/2026/12/25/drc-at-least-115-killed-in-four-days-of-flooding-in-kinshasa/",
@@ -467,6 +439,34 @@
       "consensus": 5.0
     },
     {
+      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-25T12:11:28+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+          "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+          "published": "2026-12-24T15:13:42+00:00"
+        },
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "published": "2026-12-24T14:40:34+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/21/2026/russia-and-ukraine-continue-attacks-despite-christmas-ceasefire-agreement",
+          "title": "Russia and Ukraine up attacks despite Christmas ceasefire agreement",
+          "published": "2026-12-21T11:35:28+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
       "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
       "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
       "source": "CNA",
@@ -512,28 +512,6 @@
           "url": "https://www.straitstimes.com/asia/at-least-13-killed-in-bombing-in-northwest-pakistan-police-say",
           "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
           "published": "2026-12-24T07:57:34+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
-      "url": "http://www.africanews.com/2026/12/23/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
-      "source": "Africanews",
-      "published": "2026-12-23T12:20:44+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Clint Eastwood, Hollywood star and director, dies at 96",
-          "published": "2026-12-23T07:57:00+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730?cmp=rss",
-          "title": "Oscar-winning director and actor Clint Eastwood dead at 96",
-          "published": "2026-12-23T02:04:14+00:00"
         }
       ],
       "consensus": 4.0
@@ -627,28 +605,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
-      "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-24T12:51:56+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
-          "published": "2026-12-24T11:58:51+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
-          "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
-          "published": "2026-12-23T16:27:06+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
       "url": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
       "source": "The Hindu",
@@ -691,22 +647,6 @@
         }
       ],
       "consensus": 3.0
-    },
-    {
-      "title": "Sudan's military says RSF crossed border from Ethiopia, fighting continues",
-      "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T13:10:08+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-          "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-          "published": "2026-12-25T10:04:12+00:00"
-        }
-      ],
-      "consensus": 2.5
     },
     {
       "title": "China says U.S. should ‘cease threats of force’ against Cuba",
@@ -789,6 +729,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+      "url": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T14:34:11+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
+          "title": "Ousted Bangladesh PM Sheikh Hasina plans to return on Dec 28 despite risks",
+          "published": "2026-12-25T13:39:46+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -869,6 +825,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
+      "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-24T12:51:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
+          "published": "2026-12-24T11:58:51+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Nepal flood death toll crosses 4,500 as hundreds missing declared dead",
       "url": "https://www.thehindu.com/news/international/nepal-flood-death-toll-crosses-4500-as-hundreds-missing-declared-dead/article71851516.ece",
       "source": "The Hindu",
@@ -915,6 +887,67 @@
         }
       ],
       "consensus": 1.5
+    },
+    {
+      "title": "South Africa: Families left homeless in Cape Town ahead of Christmas",
+      "url": "http://www.africanews.com/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas/",
+      "source": "Africanews",
+      "published": "2026-12-24T10:30:38+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas",
+          "title": "South Africa: Families left homeless in Cape Town ahead of Christmas",
+          "published": "2026-12-24T10:30:31+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+      "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
+      "source": "SCMP",
+      "published": "2026-12-25T16:56:47+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "‘Not dead yet,’ quips Republican with terminal cancer who Trump stuck in his ‘graveyard’ post",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/republican-ben-sasse-trump-gop-graveyard-b3108449.html",
+      "source": "The Independent",
+      "published": "2026-12-25T16:56:27+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "France suspends fines payment site after hackers leak millions of records",
+      "url": "https://www.rfi.fr/en/france/20261225-france-suspends-fines-payment-site-after-hackers-leak-millions-of-records",
+      "source": "RFI English",
+      "published": "2026-12-25T16:53:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ebola cases in rebel-held Congo exceed official figures, documents show",
+      "url": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T16:49:33+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "ICE celebrates Christmas with on-brand menacing message",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/ice-christmas-eve-video-mass-deportations-b3108410.html",
+      "source": "The Independent",
+      "published": "2026-12-25T16:28:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
@@ -966,51 +999,6 @@
       "url": "https://www.rnz.co.nz/news/weather/3361173/boxing-day-weather-sunshine-or-snuggling-up",
       "source": "RNZ",
       "published": "2026-12-25T15:33:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "'They're my babies': Selwyn locals stick by animals amid blaze",
-      "url": "https://www.rnz.co.nz/news/emergency/3361172/they-re-my-babies-selwyn-locals-stick-by-animals-amid-blaze",
-      "source": "RNZ",
-      "published": "2026-12-25T15:33:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Retailers pin year's last hopes on Boxing Day rush",
-      "url": "https://www.rnz.co.nz/news/business/3361171/retailers-pin-year-s-last-hopes-on-boxing-day-rush",
-      "source": "RNZ",
-      "published": "2026-12-25T15:33:41+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Navalnaya Thanks Britain for Backing Navalny Allies in New Asylum Rules",
-      "url": "https://www.themoscowtimes.com/2026/12/25/navalnaya-thanks-britain-for-backing-navalny-allies-in-new-asylum-rules-a812619",
-      "source": "The Moscow Times",
-      "published": "2026-12-25T15:28:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Indonesia to close its popular Mount Rinjani hiking trails for three months from Jan 1",
-      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-to-close-its-popular-mount-rinjani-hiking-trails-for-three-months-from-jan-1",
-      "source": "Straits Times",
-      "published": "2026-12-25T15:12:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Europe’s far right says it is saving Christmas; but from whom?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-25T15:11:51+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1160,10 +1148,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49418.49,
+        "price": 49474.42,
         "currency": "USD",
-        "change": 225.68,
-        "change_percent": 0.46,
+        "change": 281.61,
+        "change_percent": 0.57,
         "name": "Bitcoin"
       }
     ],
@@ -1457,108 +1445,108 @@
   "web": {
     "tech": [
       {
+        "title": "Christmas HN Edition?",
+        "url": "https://news.ycombinator.com/item?id=51050983",
+        "score": 21,
+        "source": "Hacker News",
+        "published": "2026-12-25T16:21:43+00:00"
+      },
+      {
         "title": "Inference Cooperative is AI under users' control",
         "url": "https://docs.inference.coop/",
-        "score": 4,
+        "score": 30,
         "source": "Hacker News",
         "published": "2026-12-25T15:49:54+00:00"
       },
       {
         "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
         "url": "https://news.ycombinator.com/item?id=51050528",
-        "score": 37,
+        "score": 64,
         "source": "Hacker News",
         "published": "2026-12-25T15:34:21+00:00"
       },
       {
+        "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+        "score": 44,
+        "source": "Hacker News",
+        "published": "2026-12-25T14:59:14+00:00"
+      },
+      {
         "title": "Found a backdoor on my NixOS laptop",
         "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-        "score": 167,
+        "score": 218,
         "source": "Hacker News",
         "published": "2026-12-25T14:59:10+00:00"
       },
       {
         "title": "Coinbase Hack – $80M+ Stolen",
         "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-        "score": 102,
+        "score": 126,
         "source": "Hacker News",
         "published": "2026-12-25T14:24:43+00:00"
       },
       {
         "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
         "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-        "score": 23,
+        "score": 31,
         "source": "Hacker News",
         "published": "2026-12-25T14:00:12+00:00"
       },
       {
         "title": "The Grug Brained Developer (2022)",
         "url": "https://grugbrain.dev/",
-        "score": 319,
+        "score": 351,
         "source": "Hacker News",
         "published": "2026-12-25T13:35:44+00:00"
       },
       {
         "title": "France suspends online fine payments after ANSSI confirms compromise",
         "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-        "score": 49,
+        "score": 63,
         "source": "Hacker News",
         "published": "2026-12-25T12:52:34+00:00"
       },
       {
         "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
         "url": "https://news.ycombinator.com/item?id=51048950",
-        "score": 64,
+        "score": 78,
         "source": "Hacker News",
         "published": "2026-12-25T12:47:03+00:00"
       },
       {
         "title": "Opus disagreed with my decisions changed my project and lied about it",
         "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-        "score": 480,
+        "score": 533,
         "source": "Hacker News",
         "published": "2026-12-25T12:45:18+00:00"
       },
       {
         "title": "KFC Japan breach exposes up to 17.45M app accounts",
         "url": "https://japan.kfc.co.jp/news_release/8208",
-        "score": 136,
+        "score": 152,
         "source": "Hacker News",
         "published": "2026-12-25T11:12:12+00:00"
       },
       {
         "title": "Opus had silently removed full protein sequences from our mutation SFT data",
         "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-        "score": 1195,
+        "score": 1226,
         "source": "Hacker News",
         "published": "2026-12-25T05:34:38+00:00"
-      },
-      {
-        "title": "What's New in Ruby 4.1",
-        "url": "https://nithinbekal.com/posts/ruby-4-1/",
-        "score": 245,
-        "source": "Hacker News",
-        "published": "2026-12-25T02:58:54+00:00"
       },
       {
         "title": "backdoor in upstream anacron since Dec 2025",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "comments_url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
-        "score": 145,
+        "score": 148,
         "source": "Lobste.rs",
         "published": "2026-12-24T20:11:52.458000+00:00"
       },
       {
-        "title": "Backdoor in upstream anacron since Dec 2025",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "score": 660,
-        "source": "Hacker News",
-        "published": "2026-12-24T19:48:05+00:00"
-      },
-      {
         "title": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "score": 1816,
+        "score": 1827,
         "source": "Hacker News",
         "published": "2026-12-23T19:17:45+00:00"
       }

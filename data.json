@@ -1,160 +1,166 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-26T22:30:57.677197+00:00",
+  "last_updated": "2026-12-26T22:49:41.660522+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 400
+      "ms": 277
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 411
+      "ms": 225
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 169
+      "ms": 211
     },
     "BBC News": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 144
+      "ms": 157
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 220
+      "ms": 501
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 383
+      "ms": 254
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 304
+      "ms": 620
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 682
+      "ms": 423
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 73
+      "ms": 131
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 107
+      "ms": 378
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 578
+      "ms": 500
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 533
+      "ms": 471
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 200
+      "ms": 195
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3461
+      "ms": 3192
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 193
+      "ms": 157
     },
     "RNZ": {
       "ok": true,
-      "count": 43,
+      "count": 42,
       "error": null,
-      "ms": 266
+      "ms": 255
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 654
+      "ms": 547
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 664
+      "ms": 501
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 557
+      "ms": 975
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 417
+      "ms": 346
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3144
+      "ms": 3102
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 291
+      "ms": 236
     },
     "The Independent": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 136
+      "ms": 185
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 263
+      "ms": 228
     }
   },
   "breaking": [
     {
-      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T21:37:24+00:00",
-      "score": 4,
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "source": "SCMP",
+      "published": "2026-12-26T22:40:34+00:00",
+      "score": 5,
       "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "published": "2026-12-26T21:37:24+00:00"
+        },
         {
           "source": "The Independent",
           "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
@@ -174,29 +180,7 @@
           "published": "2026-12-26T20:04:11+00:00"
         }
       ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-      "source": "France24",
-      "published": "2026-12-26T19:35:39+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-          "title": "Hezbollah supporters block Beirut airport road as protests resume",
-          "published": "2026-12-26T15:42:01+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
-          "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
-          "published": "2026-12-26T13:19:54+00:00"
-        }
-      ],
-      "consensus": 4.0
+      "consensus": 6.0
     },
     {
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
@@ -231,6 +215,33 @@
       "consensus": 2.0
     },
     {
+      "title": "Boxing Day break-ins leave two Canberra schools extensively damaged",
+      "url": "https://www.abc.net.au/news/2026-12-27/calwell-primary-and-high-schools-damaged/107538742",
+      "source": "ABC Australia",
+      "published": "2026-12-26T22:45:29+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Live: Aussies looking to steady ship on day two at MCG",
+      "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+      "source": "ABC Australia",
+      "published": "2026-12-26T22:42:23+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Live: Black Caps v Australia third test, day two",
+      "url": "https://www.rnz.co.nz/news/sport/3371460/live-black-caps-v-australia-third-test-day-two",
+      "source": "RNZ",
+      "published": "2026-12-26T22:27:03+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
       "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
       "source": "The Independent",
@@ -244,24 +255,6 @@
       "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
       "source": "NPR World",
       "published": "2026-12-26T22:21:34+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Canadian media company warns customer data may have been accessed in cyberattack",
-      "url": "https://www.independent.co.uk/news/world/americas/rogers-cyberattack-customer-data-hack-b3108729.html",
-      "source": "The Independent",
-      "published": "2026-12-26T22:19:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Poland says Russian drone crashed on its territory",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
-      "source": "SCMP",
-      "published": "2026-12-26T22:15:27+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -337,34 +330,6 @@
       "consensus": 5.0
     },
     {
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T14:30:37+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "North Korea's Kim opens ski resort in tourism drive",
-          "published": "2026-12-26T13:47:00+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
-          "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
-          "published": "2026-12-26T03:57:00+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
-          "title": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
-          "published": "2026-12-26T01:30:11+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
       "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
       "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
       "source": "Euronews",
@@ -388,34 +353,6 @@
           "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
           "title": "Boko Haram attack kills more than 50 Chadian soldiers",
           "published": "2026-12-26T07:15:13+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "source": "NPR World",
-      "published": "2026-12-26T09:09:57+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T02:56:36+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T00:28:00+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "published": "2026-12-25T04:22:05+00:00"
         }
       ],
       "consensus": 5.0
@@ -505,6 +442,28 @@
       "consensus": 4.5
     },
     {
+      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "source": "France24",
+      "published": "2026-12-26T19:35:39+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+          "title": "Hezbollah supporters block Beirut airport road as protests resume",
+          "published": "2026-12-26T15:42:01+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+          "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+          "published": "2026-12-26T13:19:54+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
       "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
       "source": "Al Jazeera",
@@ -528,6 +487,28 @@
           "url": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile",
           "title": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
           "published": "2026-12-25T17:59:14+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T14:30:37+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "North Korea's Kim opens ski resort in tourism drive",
+          "published": "2026-12-26T13:47:00+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
+          "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
+          "published": "2026-12-26T03:57:00+00:00"
         }
       ],
       "consensus": 4.0
@@ -572,6 +553,28 @@
           "url": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
           "title": "Conflict worsens Ebola outbreak in DR Congo",
           "published": "2026-12-22T23:20:27+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "source": "NPR World",
+      "published": "2026-12-26T09:09:57+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T02:56:36+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T00:28:00+00:00"
         }
       ],
       "consensus": 3.5
@@ -953,13 +956,19 @@
       "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
       "source": "France24",
       "published": "2026-12-26T16:58:49+00:00",
-      "score": 2,
+      "score": 3,
       "other_sources": [
         {
           "source": "The Moscow Times",
           "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
           "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
           "published": "2026-12-26T10:11:22+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "published": "2026-12-25T04:22:05+00:00"
         }
       ],
       "consensus": 2.0
@@ -1056,22 +1065,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer",
           "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
           "published": "2026-12-25T10:37:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
-      "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
-      "source": "Japan Times",
-      "published": "2026-12-26T04:43:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel",
-          "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
-          "published": "2026-12-26T04:20:06+00:00"
         }
       ],
       "consensus": 2.0
@@ -1221,10 +1214,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49050.95,
+        "price": 49208.87,
         "currency": "USD",
-        "change": -806.93,
-        "change_percent": -1.62,
+        "change": -649.01,
+        "change_percent": -1.3,
         "name": "Bitcoin"
       }
     ],
@@ -1528,35 +1521,35 @@
       {
         "title": "Reflections on Gandhi (1949)",
         "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-        "score": 9,
+        "score": 11,
         "source": "Hacker News",
         "published": "2026-12-26T21:38:21+00:00"
       },
       {
         "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
         "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-        "score": 46,
+        "score": 64,
         "source": "Hacker News",
         "published": "2026-12-26T21:18:28+00:00"
       },
       {
         "title": "Embrace the suck",
         "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
-        "score": 23,
+        "score": 39,
         "source": "Hacker News",
         "published": "2026-12-26T21:16:53+00:00"
       },
       {
         "title": "UK Pirate Radio – Archive of British pirate radio stations",
         "url": "https://ukpirateradio.co.uk/",
-        "score": 71,
+        "score": 88,
         "source": "Hacker News",
         "published": "2026-12-26T20:44:20+00:00"
       },
       {
         "title": "C/C++: Faster Than Light Compiler",
         "url": "https://rysana.com/ftlc",
-        "score": 46,
+        "score": 54,
         "source": "Hacker News",
         "published": "2026-12-26T20:23:20+00:00"
       },
@@ -1564,7 +1557,7 @@
         "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
         "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
         "comments_url": "https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non",
-        "score": 15,
+        "score": 17,
         "source": "Lobste.rs",
         "published": "2026-12-26T19:56:57.124000+00:00"
       },
@@ -1579,7 +1572,7 @@
       {
         "title": "Proxmox VE flaw lets container console users run commands as root on the host",
         "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "score": 115,
+        "score": 119,
         "source": "Hacker News",
         "published": "2026-12-26T17:35:31+00:00"
       },
@@ -1594,7 +1587,7 @@
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "score": 625,
+        "score": 638,
         "source": "Hacker News",
         "published": "2026-12-26T16:19:19+00:00"
       },
@@ -1602,14 +1595,14 @@
         "title": "Moonotype, a font that runs Lua",
         "url": "https://moonotype.jross.dev/",
         "comments_url": "https://lobste.rs/s/ggkpun/moonotype_font_runs_lua",
-        "score": 17,
+        "score": 18,
         "source": "Lobste.rs",
         "published": "2026-12-26T15:50:37.612000+00:00"
       },
       {
         "title": "Tell HN: Everyone is building something and no one is using anything",
         "url": "https://news.ycombinator.com/item?id=51061881",
-        "score": 1075,
+        "score": 1109,
         "source": "Hacker News",
         "published": "2026-12-26T15:10:46+00:00"
       },
@@ -1624,7 +1617,7 @@
       {
         "title": "The bitter lesson of biology: Compute doesn’t always win",
         "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-        "score": 202,
+        "score": 210,
         "source": "Hacker News",
         "published": "2026-12-26T14:51:39+00:00"
       }

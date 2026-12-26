@@ -1,165 +1,171 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-26T20:01:15.832049+00:00",
+  "last_updated": "2026-12-26T20:30:52.777745+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 151
+      "ms": 132
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 286
+      "ms": 173
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 108
+      "ms": 143
     },
     "BBC News": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 69
+      "ms": 244
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 93
+      "ms": 79
     },
     "CNA": {
       "ok": true,
       "count": 19,
       "error": null,
-      "ms": 81
+      "ms": 153
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 46
+      "ms": 418
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 401
+      "ms": 249
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 37
+      "ms": 112
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 63
+      "ms": 325
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 387
+      "ms": 315
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 215
+      "ms": 233
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 82
+      "ms": 137
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3112
+      "ms": 3161
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 181
+      "ms": 259
     },
     "RNZ": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 209
+      "ms": 134
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
-      "ms": 3131
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 810
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 373
+      "ms": 353
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 294
+      "ms": 425
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 167
+      "ms": 277
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3121
+      "ms": 3154
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 222
+      "ms": 155
     },
     "The Independent": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 115
+      "ms": 142
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 190
+      "ms": 142
     }
   },
   "breaking": [
     {
-      "title": "US warship spotted off Cuba coast sparks military strike fears",
-      "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
-      "source": "The Independent",
-      "published": "2026-12-26T17:36:44+00:00",
-      "score": 5,
+      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+      "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+      "source": "SCMP",
+      "published": "2026-12-26T19:13:34+00:00",
+      "score": 6,
       "other_sources": [
         {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+          "title": "US warship spotted off Cuba coast sparks military strike fears",
+          "published": "2026-12-26T17:36:44+00:00"
+        },
+        {
           "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-          "title": "US warship spotted off the coast of Cuba amid mounting tensions",
-          "published": "2026-12-26T11:11:43+00:00"
+          "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+          "title": "US warship spotted off Cuban coast",
+          "published": "2026-12-26T10:48:12+00:00"
         },
         {
           "source": "The Hindu",
@@ -180,7 +186,7 @@
           "published": "2026-12-26T01:43:00+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 6.5
     },
     {
       "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
@@ -211,6 +217,34 @@
       "consensus": 5.0
     },
     {
+      "title": "Brazilian care home fire leaves at least 14 dead on Christmas Day",
+      "url": "https://www.independent.co.uk/news/world/americas/porto-belo-brazil-fire-lirios-do-campo-b3108694.html",
+      "source": "The Independent",
+      "published": "2026-12-26T18:50:06+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/brazil-fire-retirement-home-kills-14-6737721",
+          "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
+          "published": "2026-12-26T17:06:34+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+          "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+          "published": "2026-12-26T15:25:56+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
+          "title": "Retirement home fire kills 14, injures eight in Brazil",
+          "published": "2026-12-26T06:27:19+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
       "title": "Can the US block China’s access to AI chips?",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
       "source": "Al Jazeera",
@@ -233,59 +267,51 @@
       "consensus": 3.5
     },
     {
-      "title": "Brazilian care home fire leaves at least 14 dead on Christmas Day",
-      "url": "https://www.independent.co.uk/news/world/americas/porto-belo-brazil-fire-lirios-do-campo-b3108694.html",
-      "source": "The Independent",
-      "published": "2026-12-26T18:50:06+00:00",
-      "score": 3,
+      "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
+      "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
+      "source": "SCMP",
+      "published": "2026-12-26T17:46:58+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/brazil-fire-retirement-home-kills-14-6737721",
-          "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
-          "published": "2026-12-26T17:06:34+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
-          "title": "Retirement home fire kills 14, injures eight in Brazil",
-          "published": "2026-12-26T06:27:19+00:00"
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/france/20261226-french-judge-charges-man-accused-of-throwing-twin-babies-out-of-window",
+          "title": "French judge charges man accused of throwing twin babies out of a window",
+          "published": "2026-12-26T15:07:45+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 2.5
     },
     {
-      "title": "Hobart stadium contract posted online, but 1,000 pages blacked out",
-      "url": "https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838",
-      "source": "ABC Australia",
-      "published": "2026-12-26T19:48:31+00:00",
+      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
+      "url": "https://www.channelnewsasia.com/world/hezbollah-longest-protest-beirut-airport-6737771",
+      "source": "CNA",
+      "published": "2026-12-26T18:30:21+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+          "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+          "published": "2026-12-26T17:21:52+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+      "source": "The Independent",
+      "published": "2026-12-26T20:27:24+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "El Niño may increase shark attack risk in NSW, marine ecologist says",
-      "url": "https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628",
-      "source": "ABC Australia",
-      "published": "2026-12-26T19:48:05+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
-      "url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
-      "source": "Euronews",
-      "published": "2026-12-26T19:36:14+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
       "source": "Al Jazeera",
-      "published": "2026-12-26T19:31:34+00:00",
+      "published": "2026-12-26T20:22:46+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -293,38 +319,32 @@
   ],
   "world": [
     {
-      "title": "Object shot down likely a Russian cruise missile, Finland says",
-      "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
-      "source": "ABC Australia",
-      "published": "2026-12-26T04:35:16+00:00",
-      "score": 5,
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T14:30:37+00:00",
+      "score": 4,
       "other_sources": [
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
-          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-          "published": "2026-12-25T21:36:00+00:00"
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "North Korea's Kim opens ski resort in tourism drive",
+          "published": "2026-12-26T13:47:00+00:00"
         },
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss",
-          "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-          "published": "2026-12-25T20:41:35+00:00"
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
+          "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
+          "published": "2026-12-26T03:57:00+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
-          "title": "Finnish President says downed object was likely Russian cruise missile",
-          "published": "2026-12-25T14:34:08+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617",
-          "title": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile",
-          "published": "2026-12-25T12:09:01+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
+          "title": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
+          "published": "2026-12-26T01:30:11+00:00"
         }
       ],
-      "consensus": 6.5
+      "consensus": 5.0
     },
     {
       "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
@@ -350,34 +370,6 @@
           "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
           "title": "Boko Haram attack kills more than 50 Chadian soldiers",
           "published": "2026-12-26T07:15:13+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "source": "NPR World",
-      "published": "2026-12-26T09:09:57+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T02:56:36+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T00:28:00+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "published": "2026-12-25T04:22:05+00:00"
         }
       ],
       "consensus": 5.0
@@ -411,6 +403,34 @@
       "consensus": 5.0
     },
     {
+      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+      "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+      "source": "The Hindu",
+      "published": "2026-12-26T02:33:22+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
+          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+          "published": "2026-12-26T00:31:00+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "published": "2026-12-25T21:36:00+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss",
+          "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+          "published": "2026-12-25T20:41:35+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
       "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
       "source": "Al Jazeera",
@@ -439,50 +459,6 @@
       "consensus": 4.0
     },
     {
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T14:30:37+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "North Korea's Kim opens ski resort in tourism drive",
-          "published": "2026-12-26T13:47:00+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
-          "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
-          "published": "2026-12-26T03:57:00+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-      "source": "France24",
-      "published": "2026-12-26T16:58:49+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
-          "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
-          "published": "2026-12-26T10:11:22+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
-          "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-          "published": "2026-12-25T23:34:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Ebola death toll surpasses 7,000 in DR Congo",
       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
       "source": "Al Jazeera",
@@ -500,6 +476,50 @@
           "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
           "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
           "published": "2026-12-26T10:12:49+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+      "source": "Euronews",
+      "published": "2026-12-26T11:16:16+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+          "published": "2026-12-26T08:25:23+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+          "published": "2026-12-26T04:15:07+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "source": "NPR World",
+      "published": "2026-12-26T09:09:57+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T02:56:36+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T00:28:00+00:00"
         }
       ],
       "consensus": 3.5
@@ -652,6 +672,22 @@
           "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
           "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
           "published": "2026-12-24T12:51:56+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Pope Leo urges world to 'wake up' in Christmas message",
+      "url": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
+      "source": "ABC Australia",
+      "published": "2026-12-26T07:43:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
+          "title": "Pope Leo urges awakening of the world’s conscience in Christmas message",
+          "published": "2026-12-26T06:00:07+00:00"
         }
       ],
       "consensus": 2.5
@@ -823,6 +859,28 @@
       "consensus": 2.5
     },
     {
+      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+      "source": "France24",
+      "published": "2026-12-26T16:58:49+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
+          "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
+          "published": "2026-12-26T10:11:22+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "published": "2026-12-25T04:22:05+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Boko Haram attacks kill 56 in Chad",
       "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
       "source": "France24",
@@ -834,6 +892,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
           "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
           "published": "2026-12-26T15:19:58+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+      "source": "SCMP",
+      "published": "2026-12-26T15:32:26+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+          "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+          "published": "2026-12-26T15:12:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Japan boy, 3, found dead in ditch during kindergarten trip",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379411/japan-boy-3-found-dead-ditch-during-kindergarten-trip",
+      "source": "SCMP",
+      "published": "2026-12-26T14:11:37+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/3-year-old-boy-in-japan-found-dead-in-ditch-during-kindergarten-trip",
+          "title": "3-year-old boy in Japan found dead in ditch during kindergarten trip",
+          "published": "2026-12-26T13:50:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -855,17 +945,17 @@
       "consensus": 2.0
     },
     {
-      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-      "source": "Euronews",
-      "published": "2026-12-26T11:16:16+00:00",
+      "title": "Residents sue developer GLP Japan to halt data centre project",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
+      "source": "SCMP",
+      "published": "2026-12-26T05:00:13+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-          "published": "2026-12-26T08:25:23+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer",
+          "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+          "published": "2026-12-25T10:37:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -882,22 +972,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel",
           "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
           "published": "2026-12-26T04:20:06+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
-      "source": "The Hindu",
-      "published": "2026-12-26T02:33:22+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
-          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-          "published": "2026-12-26T00:31:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -967,46 +1041,19 @@
       "consensus": 1.5
     },
     {
-      "title": "79-year-old Whangārei woman found safe after missing for days",
-      "url": "https://www.rnz.co.nz/news/emergencies_local/3370580/79-year-old-whangarei-woman-found-safe-after-missing-for-days",
-      "source": "RNZ",
-      "published": "2026-12-26T19:17:41+00:00",
+      "title": "Man kills 4, including 3 children, in Florida stabbing",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
+      "source": "SCMP",
+      "published": "2026-12-26T20:24:59+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-26T19:03:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Mada Masr case puts press freedom on trial in Egypt",
-      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-26T18:59:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
-      "url": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982",
+      "title": "Upcycling to slow down at tree changer's South Gippsland farm",
+      "url": "https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308",
       "source": "ABC Australia",
-      "published": "2026-12-26T18:57:58+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "'What about your partner?': Travellers say going solo still brings scrutiny",
-      "url": "https://www.abc.net.au/news/2026-12-27/solo-travel-while-in-relationship-challenges/107424308",
-      "source": "ABC Australia",
-      "published": "2026-12-26T18:52:40+00:00",
+      "published": "2026-12-26T20:13:06+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1156,10 +1203,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49426.86,
+        "price": 49407.31,
         "currency": "USD",
-        "change": -431.02,
-        "change_percent": -0.86,
+        "change": -450.57,
+        "change_percent": -0.9,
         "name": "Bitcoin"
       }
     ],
@@ -1456,9 +1503,17 @@
         "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
         "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
         "comments_url": "https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-26T19:56:57.124000+00:00"
+      },
+      {
+        "title": "A protocol for malleable software",
+        "url": "https://stevekrouse.com/fabric",
+        "comments_url": "https://lobste.rs/s/qfjprq/protocol_for_malleable_software",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-26T19:28:34.176000+00:00"
       },
       {
         "title": "Building A Skateboard That Talks Trash When You Don’t Land Your Tricks",
@@ -1471,14 +1526,14 @@
       {
         "title": "Proxmox VE flaw lets container console users run commands as root on the host",
         "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "score": 75,
+        "score": 86,
         "source": "Hacker News",
         "published": "2026-12-26T17:35:31+00:00"
       },
       {
         "title": "Ask HN: How are you hoping to build a business in the AI era?",
         "url": "https://news.ycombinator.com/item?id=51063812",
-        "score": 57,
+        "score": 83,
         "source": "Hacker News",
         "published": "2026-12-26T17:23:59+00:00"
       },
@@ -1486,14 +1541,14 @@
         "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
         "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
         "comments_url": "https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case",
-        "score": 8,
+        "score": 10,
         "source": "Lobste.rs",
         "published": "2026-12-26T16:40:00.695000+00:00"
       },
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "score": 457,
+        "score": 491,
         "source": "Hacker News",
         "published": "2026-12-26T16:19:19+00:00"
       },
@@ -1501,14 +1556,14 @@
         "title": "Moonotype, a font that runs Lua",
         "url": "https://moonotype.jross.dev/",
         "comments_url": "https://lobste.rs/s/ggkpun/moonotype_font_runs_lua",
-        "score": 13,
+        "score": 14,
         "source": "Lobste.rs",
         "published": "2026-12-26T15:50:37.612000+00:00"
       },
       {
         "title": "Tell HN: Everyone is building something and no one is using anything",
         "url": "https://news.ycombinator.com/item?id=51061881",
-        "score": 793,
+        "score": 847,
         "source": "Hacker News",
         "published": "2026-12-26T15:10:46+00:00"
       },
@@ -1523,7 +1578,7 @@
       {
         "title": "The bitter lesson of biology: Compute doesn’t always win",
         "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-        "score": 116,
+        "score": 131,
         "source": "Hacker News",
         "published": "2026-12-26T14:51:39+00:00"
       },
@@ -1538,7 +1593,7 @@
       {
         "title": "We are investigating a security incident affecting the Gem platform",
         "url": "https://status.gem.com",
-        "score": 90,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-26T14:28:07+00:00"
       },
@@ -1546,24 +1601,16 @@
         "title": "Publishing Git repos with a static site generator",
         "url": "https://alexwlchan.net/2026/static-git/",
         "comments_url": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site",
-        "score": 37,
+        "score": 38,
         "source": "Lobste.rs",
         "published": "2026-12-26T13:41:39.316000+00:00"
       },
       {
         "title": "Simpler, Faster, Alternative to Nix",
         "url": "https://namios.dev/#",
-        "score": 260,
+        "score": 267,
         "source": "Hacker News",
         "published": "2026-12-26T13:08:10+00:00"
-      },
-      {
-        "title": "10-411: Compilers for Machine Learning",
-        "url": "https://10-411.com/",
-        "comments_url": "https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning",
-        "score": 5,
-        "source": "Lobste.rs",
-        "published": "2026-12-26T11:55:25.899000+00:00"
       }
     ],
     "reddit": [

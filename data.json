@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-26T01:01:07.011323+00:00",
+  "last_updated": "2026-12-26T01:14:55.997697+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 304
+      "ms": 380
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 288
+      "ms": 202
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 163
+      "ms": 95
     },
     "BBC News": {
       "ok": true,
       "count": 23,
       "error": null,
-      "ms": 171
+      "ms": 61
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 202
+      "ms": 127
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 129
+      "ms": 319
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 2337
+      "ms": 2567
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 511
+      "ms": 390
     },
     "Euronews": {
       "ok": true,
       "count": 42,
       "error": null,
-      "ms": 79
+      "ms": 141
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 123
+      "ms": 94
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 445
+      "ms": 474
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 258
+      "ms": 275
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 140
+      "ms": 208
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 5755
+      "ms": 3167
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 2664
+      "ms": 183
     },
     "RNZ": {
       "ok": true,
       "count": 46,
       "error": null,
-      "ms": 283
+      "ms": 272
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 706
+      "ms": 572
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 629
+      "ms": 482
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 616
+      "ms": 469
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 265
+      "ms": 258
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3170
+      "ms": 3084
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 252
+      "ms": 175
     },
     "The Independent": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 529
+      "ms": 118
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 250
+      "ms": 161
     }
   },
   "breaking": [
@@ -171,6 +171,28 @@
       "consensus": 3.5
     },
     {
+      "title": "Russian missiles target Kyiv after Christmas truce ends",
+      "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+      "source": "The Hindu",
+      "published": "2026-12-26T01:05:48+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T00:28:00+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-25T23:34:51+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
       "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
       "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
       "source": "SCMP",
@@ -187,69 +209,46 @@
       "consensus": 2.5
     },
     {
-      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-      "source": "France24",
-      "published": "2026-12-25T22:07:57+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/pakistan-shuts-al-jazeera-office-after-networks-coverage-of-militant-attack",
-          "title": "Al Jazeera slams Pakistan ban as ‘serious escalation’",
-          "published": "2026-12-25T17:37:05+00:00"
-        }
-      ],
-      "consensus": 2.5
+      "title": "39yo allegedly struck police officer with car in Alice Springs",
+      "url": "https://www.abc.net.au/news/2026-12-26/man-charged-hitting-alice-springs-police-officer-with-car/107537770",
+      "source": "ABC Australia",
+      "published": "2026-12-26T01:08:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Russian missiles target Kyiv after Christmas truce ends",
-      "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
-      "source": "Japan Times",
-      "published": "2026-12-26T00:28:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-25T23:34:51+00:00"
-        }
-      ],
-      "consensus": 2.0
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T01:01:03+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Live: Sydney Hobart fleet make final preparations for iconic race",
+      "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
+      "source": "ABC Australia",
+      "published": "2026-12-26T00:58:12+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Live: Black Caps v Australia third test, day one",
+      "url": "https://www.rnz.co.nz/news/sport/3362906/live-black-caps-v-australia-third-test-day-one",
+      "source": "RNZ",
+      "published": "2026-12-26T00:55:31+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "Pelita Air flight makes emergency landing in Surabaya after smoke fills cabin",
       "url": "https://www.straitstimes.com/asia/se-asia/pelita-air-flight-makes-emergency-landing-in-surabaya-after-smoke-fills-cabin",
       "source": "Straits Times",
       "published": "2026-12-26T00:52:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
-      "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
-      "source": "ABC Australia",
-      "published": "2026-12-26T00:49:11+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Why young Hongkongers are hiking hundreds of kilometres on the Camino de Santiago",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379368/why-young-hongkongers-are-hiking-hundreds-kilometres-camino-de-santiago",
-      "source": "SCMP",
-      "published": "2026-12-26T00:30:07+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T00:28:49+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -301,19 +300,13 @@
       "url": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
       "source": "CNA",
       "published": "2026-12-25T20:06:00+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
           "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
           "published": "2026-12-25T16:09:00+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "published": "2026-12-25T14:29:32+00:00"
         },
         {
           "source": "RFI English",
@@ -328,7 +321,35 @@
           "published": "2026-12-25T12:21:37+00:00"
         }
       ],
-      "consensus": 6.5
+      "consensus": 5.0
+    },
+    {
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "url": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T12:51:32+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+          "title": "Kyiv, Moscow trade blame over ceasefire violations",
+          "published": "2026-12-25T11:33:43+00:00"
+        },
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "published": "2026-12-24T14:40:34+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+          "published": "2026-12-24T08:38:11+00:00"
+        }
+      ],
+      "consensus": 5.0
     },
     {
       "title": "Trump says he is weighing military action against Cuba",
@@ -357,40 +378,6 @@
         }
       ],
       "consensus": 5.0
-    },
-    {
-      "title": "Ukraine and Russia accuse each other of violating Christmas truce",
-      "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
-      "source": "RFI English",
-      "published": "2026-12-25T11:43:30+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-          "title": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
-          "published": "2026-12-25T06:18:22+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
-          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-          "published": "2026-12-24T21:19:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
-          "published": "2026-12-24T16:18:19+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
-          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
-          "published": "2026-12-24T08:38:11+00:00"
-        }
-      ],
-      "consensus": 4.5
     },
     {
       "title": "China and US agree to extend trade truce by six months",
@@ -438,28 +425,6 @@
           "url": "https://www.rfi.fr/en/africa/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
           "published": "2026-12-25T14:03:30+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-      "url": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T12:51:32+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-          "title": "Kyiv, Moscow trade blame over ceasefire violations",
-          "published": "2026-12-25T11:33:43+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-          "published": "2026-12-24T14:40:34+00:00"
         }
       ],
       "consensus": 4.0
@@ -581,6 +546,34 @@
       "consensus": 3.5
     },
     {
+      "title": "Ukraine and Russia accuse each other of violating Christmas truce",
+      "url": "https://www.rfi.fr/en/international/20261225-ukraine-and-russia-accuse-each-other-of-violating-christmas-truce",
+      "source": "RFI English",
+      "published": "2026-12-25T11:43:30+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+          "title": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
+          "published": "2026-12-25T06:18:22+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "published": "2026-12-24T21:19:00+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+          "published": "2026-12-24T16:18:19+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
       "url": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
       "source": "France24",
@@ -601,6 +594,22 @@
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+      "source": "France24",
+      "published": "2026-12-25T22:07:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/pakistan-shuts-al-jazeera-office-after-networks-coverage-of-militant-attack",
+          "title": "Al Jazeera slams Pakistan ban as ‘serious escalation’",
+          "published": "2026-12-25T17:37:05+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
@@ -939,6 +948,33 @@
       "consensus": 1.5
     },
     {
+      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+      "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+      "source": "ABC Australia",
+      "published": "2026-12-26T00:49:11+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Why young Hongkongers are hiking hundreds of kilometres on the Camino de Santiago",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379368/why-young-hongkongers-are-hiking-hundreds-kilometres-camino-de-santiago",
+      "source": "SCMP",
+      "published": "2026-12-26T00:30:07+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T00:28:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Trail runners under fire over impact on Perth bushland",
       "url": "https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564",
       "source": "ABC Australia",
@@ -952,42 +988,6 @@
       "url": "https://www.independent.co.uk/news/world/americas/hilary-swank-bellingham-instagram-abc-yellowjackets-b3108506.html",
       "source": "The Independent",
       "published": "2026-12-26T00:05:57+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Relatives urge rethink of famous WA shipwreck after 150 years",
-      "url": "https://www.abc.net.au/news/2026-12-26/sam-isaacs-ss-georgette-wreck-margaret-river-wa/107491538",
-      "source": "ABC Australia",
-      "published": "2026-12-26T00:03:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "NFL player says family receiving death threats after 'dirty' Christmas act",
-      "url": "https://www.abc.net.au/news/2026-12-26/nfl-player-zaire-franklin-says-family-receiving-death-threat/107537694",
-      "source": "ABC Australia",
-      "published": "2026-12-26T00:00:36+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Firefighters continue to battle West Melton blaze",
-      "url": "https://www.rnz.co.nz/news/emergency/3361170/firefighters-continue-to-battle-west-melton-blaze",
-      "source": "RNZ",
-      "published": "2026-12-26T00:00:31+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China ramps up studies of Goguryeo and Balhae kingdoms amid ‘cultural security’ push",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379343/china-ramps-studies-goguryeo-and-balhae-kingdoms-amid-cultural-security-push",
-      "source": "SCMP",
-      "published": "2026-12-26T00:00:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1137,10 +1137,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49844.16,
+        "price": 49815.09,
         "currency": "USD",
-        "change": -13.72,
-        "change_percent": -0.03,
+        "change": -42.79,
+        "change_percent": -0.09,
         "name": "Bitcoin"
       }
     ],
@@ -1434,72 +1434,79 @@
   "web": {
     "tech": [
       {
+        "title": "Bash is the only tool a coding agent needs",
+        "url": "https://ytimesy.com/blog/bash-only",
+        "score": 9,
+        "source": "Hacker News",
+        "published": "2026-12-26T00:25:10+00:00"
+      },
+      {
         "title": "Evil Attractor States in LLMs",
         "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-        "score": 12,
+        "score": 22,
         "source": "Hacker News",
         "published": "2026-12-25T23:17:07+00:00"
       },
       {
         "title": "150 Years of the Telephone",
         "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-        "score": 40,
+        "score": 43,
         "source": "Hacker News",
         "published": "2026-12-25T22:34:07+00:00"
       },
       {
         "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
         "url": "https://github.com/daedlock/hyperbox",
-        "score": 101,
+        "score": 106,
         "source": "Hacker News",
         "published": "2026-12-25T20:26:59+00:00"
       },
       {
         "title": "I Built a Ruby Compiler",
         "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-        "score": 86,
+        "score": 89,
         "source": "Hacker News",
         "published": "2026-12-25T20:05:39+00:00"
       },
       {
         "title": "Ask HN: What fiction books have you been reading in 2026?",
         "url": "https://news.ycombinator.com/item?id=51053147",
-        "score": 128,
+        "score": 139,
         "source": "Hacker News",
         "published": "2026-12-25T19:53:20+00:00"
       },
       {
         "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
         "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-        "score": 110,
+        "score": 117,
         "source": "Hacker News",
         "published": "2026-12-25T18:32:19+00:00"
       },
       {
         "title": "Challenging projects every programmer should try (2019)",
         "url": "https://austinhenley.com/blog/challengingprojects.html",
-        "score": 120,
+        "score": 125,
         "source": "Hacker News",
         "published": "2026-12-25T18:26:27+00:00"
       },
       {
         "title": "Freenet 1.0",
         "url": "https://freenet.org/about/news/freenet-1-0/",
-        "score": 686,
+        "score": 699,
         "source": "Hacker News",
         "published": "2026-12-25T18:01:56+00:00"
       },
       {
         "title": "World's largest telescope dome perform its first half-turn",
         "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-        "score": 68,
+        "score": 70,
         "source": "Hacker News",
         "published": "2026-12-25T17:57:49+00:00"
       },
       {
         "title": "Inference Cooperative",
         "url": "https://docs.inference.coop/",
-        "score": 282,
+        "score": 286,
         "source": "Hacker News",
         "published": "2026-12-25T15:49:54+00:00"
       },
@@ -1507,37 +1514,30 @@
         "title": "The Grug Brained AI-Developer: An LLM appendix",
         "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
         "comments_url": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
-        "score": 30,
+        "score": 31,
         "source": "Lobste.rs",
         "published": "2026-12-25T15:10:08.055000+00:00"
       },
       {
         "title": "Found a backdoor on my NixOS laptop",
         "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-        "score": 510,
+        "score": 512,
         "source": "Hacker News",
         "published": "2026-12-25T14:59:10+00:00"
       },
       {
         "title": "Post-Millennium Problem 1",
         "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-        "score": 97,
+        "score": 101,
         "source": "Hacker News",
         "published": "2026-12-25T14:11:51+00:00"
       },
       {
         "title": "The Grug Brained Developer (2022)",
         "url": "https://grugbrain.dev/",
-        "score": 571,
+        "score": 573,
         "source": "Hacker News",
         "published": "2026-12-25T13:35:44+00:00"
-      },
-      {
-        "title": "The Teletext Museum",
-        "url": "https://teletext.mb21.co.uk/",
-        "score": 50,
-        "source": "Hacker News",
-        "published": "2026-12-25T12:03:11+00:00"
       }
     ],
     "reddit": [

@@ -1,160 +1,166 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-26T13:01:23.896264+00:00",
+  "last_updated": "2026-12-26T13:30:58.662324+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 228
+      "ms": 348
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 367
+      "ms": 322
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 91
+      "ms": 199
     },
     "BBC News": {
       "ok": true,
       "count": 26,
       "error": null,
-      "ms": 86
+      "ms": 355
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 247
+      "ms": 272
     },
     "CNA": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 91
+      "ms": 310
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 84
+      "ms": 97
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 379
+      "ms": 538
     },
     "Euronews": {
       "ok": true,
       "count": 40,
       "error": null,
-      "ms": 43
+      "ms": 193
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 73
+      "ms": 153
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 375
+      "ms": 490
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 284
+      "ms": 261
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 74
+      "ms": 215
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3103
+      "ms": 3180
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 126
+      "ms": 223
     },
     "RNZ": {
       "ok": true,
       "count": 46,
       "error": null,
-      "ms": 128
+      "ms": 404
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 701
+      "ms": 656
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 463
+      "ms": 594
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 518
+      "ms": 671
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 217
+      "ms": 376
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3100
+      "ms": 3177
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 261
+      "ms": 248
     },
     "The Independent": {
       "ok": true,
-      "count": 17,
+      "count": 18,
       "error": null,
-      "ms": 124
+      "ms": 135
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 233
+      "ms": 204
     }
   },
   "breaking": [
     {
-      "title": "Boko Haram attack kills dozens of Chadian soldiers",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-      "source": "NPR World",
-      "published": "2026-12-26T11:32:03+00:00",
-      "score": 4,
+      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+      "source": "Euronews",
+      "published": "2026-12-26T13:09:31+00:00",
+      "score": 6,
       "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "published": "2026-12-26T11:32:03+00:00"
+        },
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
@@ -168,10 +174,44 @@
           "published": "2026-12-26T10:49:05+00:00"
         },
         {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+          "title": "Chad says 56 soldiers killed in Boko Haram attack",
+          "published": "2026-12-26T09:08:28+00:00"
+        },
+        {
           "source": "France24",
           "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
           "title": "Boko Haram attack kills more than 50 Chadian soldiers",
           "published": "2026-12-26T07:15:13+00:00"
+        }
+      ],
+      "consensus": 7.5
+    },
+    {
+      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+      "source": "Euronews",
+      "published": "2026-12-26T11:16:16+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+          "published": "2026-12-26T08:25:23+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+          "title": "17 people killed in landslides and floods in Ecuador",
+          "published": "2026-12-26T06:13:54+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+          "published": "2026-12-26T04:15:07+00:00"
         }
       ],
       "consensus": 5.0
@@ -199,34 +239,6 @@
       "consensus": 4.0
     },
     {
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T10:25:09+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile",
-          "title": "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile",
-          "published": "2026-12-26T10:05:00+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-          "title": "Ex PM Hasina to return to Bangladesh on Monday",
-          "published": "2026-12-26T09:36:30+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile",
-          "title": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
-          "published": "2026-12-25T17:59:14+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
       "title": "Ebola death toll surpasses 7,000 in DR Congo",
       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
       "source": "Al Jazeera",
@@ -249,74 +261,47 @@
       "consensus": 3.5
     },
     {
-      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-      "source": "Euronews",
-      "published": "2026-12-26T11:16:16+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-          "published": "2026-12-26T08:25:23+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-          "title": "17 people killed in landslides and floods in Ecuador",
-          "published": "2026-12-26T06:13:54+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "US warship spotted off the coast of Cuba amid mounting tensions",
-      "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+      "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+      "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
       "source": "France24",
-      "published": "2026-12-26T11:11:43+00:00",
+      "published": "2026-12-26T12:55:31+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-          "title": "US warship spotted near Cuba as military tensions escalate",
-          "published": "2026-12-26T05:16:38+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
+          "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
+          "published": "2026-12-24T12:51:56+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "France condemns Boko Haram's deadly attack on soldiers in Chad",
-      "url": "https://www.rfi.fr/en/africa/20261226-france-condemns-boko-haram-s-deadly-attack-on-soldiers-in-chad",
-      "source": "RFI English",
-      "published": "2026-12-26T10:03:37+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-          "title": "Chad says 56 soldiers killed in Boko Haram attack",
-          "published": "2026-12-26T09:08:28+00:00"
-        }
-      ],
-      "consensus": 2.5
+      "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
+      "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-26T13:22:13+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
-      "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
-      "source": "The Moscow Times",
-      "published": "2026-12-26T10:11:22+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
-          "title": "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends",
-          "published": "2026-12-26T09:05:51+00:00"
-        }
-      ],
-      "consensus": 2.0
+      "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
+      "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
+      "source": "The Hindu",
+      "published": "2026-12-26T13:19:54+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T13:13:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "world": [
@@ -361,46 +346,6 @@
       "consensus": 7.5
     },
     {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "source": "NPR World",
-      "published": "2026-12-26T09:09:57+00:00",
-      "score": 6,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-          "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-          "published": "2026-12-26T06:05:34+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T02:56:36+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T00:28:00+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-25T23:34:00+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "published": "2026-12-25T04:22:05+00:00"
-        }
-      ],
-      "consensus": 6.0
-    },
-    {
       "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
       "url": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
       "source": "CNA",
@@ -429,6 +374,90 @@
       "consensus": 5.0
     },
     {
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "url": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece",
+      "source": "The Hindu",
+      "published": "2026-12-25T12:51:32+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+          "title": "Kyiv, Moscow trade blame over ceasefire violations",
+          "published": "2026-12-25T11:33:43+00:00"
+        },
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "published": "2026-12-24T14:40:34+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
+          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
+          "published": "2026-12-24T08:38:11+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "source": "NPR World",
+      "published": "2026-12-26T09:09:57+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T02:56:36+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T00:28:00+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-25T23:34:00+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T10:25:09+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile",
+          "title": "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile",
+          "published": "2026-12-26T10:05:00+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+          "title": "Ex PM Hasina to return to Bangladesh on Monday",
+          "published": "2026-12-26T09:36:30+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile",
+          "title": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
+          "published": "2026-12-25T17:59:14+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
       "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
       "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
       "source": "Africanews",
@@ -446,50 +475,6 @@
           "url": "https://www.rfi.fr/en/africa/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
           "published": "2026-12-25T14:03:30+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-      "url": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T12:51:32+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-          "title": "Kyiv, Moscow trade blame over ceasefire violations",
-          "published": "2026-12-25T11:33:43+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-          "published": "2026-12-24T14:40:34+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "DRC: At least 115 killed in four days of flooding in Kinshasa",
-      "url": "http://www.africanews.com/2026/12/25/drc-at-least-115-killed-in-four-days-of-flooding-in-kinshasa/",
-      "source": "Africanews",
-      "published": "2026-12-25T12:08:49+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
-          "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-          "published": "2026-12-25T10:38:01+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
-          "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
-          "published": "2026-12-25T01:40:52+00:00"
         }
       ],
       "consensus": 4.0
@@ -605,26 +590,26 @@
       "consensus": 3.5
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-      "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
-      "source": "CNA",
-      "published": "2026-12-24T21:19:00+00:00",
+      "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
+      "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
+      "source": "The Moscow Times",
+      "published": "2026-12-26T10:11:22+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
-          "published": "2026-12-24T16:18:19+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+          "title": "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends",
+          "published": "2026-12-26T09:05:51+00:00"
         },
         {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/24/as-christmas-truce-begins-russia-and-ukraine-trade-blame-over-ceasefire-a812609",
-          "title": "As Christmas Truce Begins, Russia and Ukraine Trade Blame Over Ceasefire Violations",
-          "published": "2026-12-24T08:38:11+00:00"
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "published": "2026-12-25T04:22:05+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 3.0
     },
     {
       "title": "U.S. warship spotted off Cuba as fears of military strike mount",
@@ -687,22 +672,6 @@
       "consensus": 2.5
     },
     {
-      "title": "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
-      "url": "https://www.independent.co.uk/news/world/americas/ecuador-landslides-rains-deaths-el-nino-b3108524.html",
-      "source": "The Independent",
-      "published": "2026-12-26T06:06:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
-          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
-          "published": "2026-12-26T04:15:07+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
       "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
       "source": "France24",
@@ -746,6 +715,22 @@
           "url": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece",
           "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
           "published": "2026-12-25T10:53:31+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "DRC: At least 115 killed in four days of flooding in Kinshasa",
+      "url": "http://www.africanews.com/2026/12/25/drc-at-least-115-killed-in-four-days-of-flooding-in-kinshasa/",
+      "source": "Africanews",
+      "published": "2026-12-25T12:08:49+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
+          "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+          "published": "2026-12-25T01:40:52+00:00"
         }
       ],
       "consensus": 2.5
@@ -981,33 +966,17 @@
       "consensus": 2.0
     },
     {
-      "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
-      "url": "https://www.channelnewsasia.com/world/bethlehem-celebrates-christmas-hopes-brighter-post-war-future-6736451",
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "url": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
       "source": "CNA",
-      "published": "2026-12-24T19:46:00+00:00",
+      "published": "2026-12-24T21:19:00+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
-          "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-          "published": "2026-12-24T13:18:35+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
-      "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-24T12:51:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
-          "published": "2026-12-24T11:58:51+00:00"
+          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+          "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+          "published": "2026-12-24T16:18:19+00:00"
         }
       ],
       "consensus": 2.0
@@ -1029,37 +998,46 @@
       "consensus": 1.5
     },
     {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-26T13:05:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Hong Kong tourists face travel disruption as ‘once-in-a-decade’ snow batters Japan",
+      "url": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
+      "source": "SCMP",
+      "published": "2026-12-26T13:04:25+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "At least 14 US colleges and campuses to shut down in 2027 — here’s where is affected and what to know",
+      "url": "https://www.independent.co.uk/news/world/americas/us-college-campus-closures-2027-locations-list-b3107216.html",
+      "source": "The Independent",
+      "published": "2026-12-26T13:02:36+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "What to expect as Serbia heads to key presidential election?",
+      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T13:00:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Hong Kong food fair draws Boxing Day crowds, but not all stall holders are smiling",
       "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379409/hong-kong-food-fair-draws-boxing-day-crowds-not-all-stall-holders-are-smiling",
       "source": "SCMP",
       "published": "2026-12-26T12:59:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range",
-      "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
-      "source": "SCMP",
-      "published": "2026-12-26T12:53:10+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "How Ukrainian soldiers are using robots to help save people from villages on the front line",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-robots-evacuation-kalynove-b3108588.html",
-      "source": "The Independent",
-      "published": "2026-12-26T12:40:37+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-26T12:38:46+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1209,10 +1187,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49271.44,
+        "price": 49275.98,
         "currency": "USD",
-        "change": -586.44,
-        "change_percent": -1.18,
+        "change": -581.9,
+        "change_percent": -1.17,
         "name": "Bitcoin"
       }
     ],
@@ -1383,6 +1361,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+          "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+          "published": "2026-12-26T13:23:33+00:00",
+          "snippet": "At least one person killed and 13 injured as parts of Kyiv were left without power and water"
+        },
+        {
           "title": "The evolution of music mogul Lyor Cohen",
           "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
           "published": "2026-12-26T11:00:09+00:00",
@@ -1393,12 +1377,6 @@
           "url": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1",
           "published": "2026-12-26T10:42:27+00:00",
           "snippet": "SIS officers reveal why women often make the best spies for our times. First published in 2022"
-        },
-        {
-          "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-          "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-          "published": "2026-12-26T09:33:47+00:00",
-          "snippet": "At least one person killed and 13 injured as parts of Kyiv were left without power and water"
         }
       ]
     },
@@ -1408,22 +1386,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "The Most Outrageous Member of Congress Hasn’t Even Been Sworn In Yet",
-          "url": "https://www.theatlantic.com/politics/2026/12/anthony-constantino-republican-congress/689968/?utm_source=feed",
-          "published": "2026-12-26T12:00:00+00:00",
-          "snippet": "Anthony Constantino—a businessman turned boxer turned MAGA rapper—heads to Congress ready to fight."
+          "title": "The Perfect Book to Read to Face a New Year",
+          "url": "https://www.theatlantic.com/books/2026/12/cazalet-chronicles-elizabeth-jane-howard-book-review/689917/?utm_source=feed",
+          "published": "2026-12-26T13:20:00+00:00",
+          "snippet": "A classic English novel follows one family’s struggle to accept an incoming era."
         },
         {
-          "title": "The Rise of the Uncs",
-          "url": "https://www.theatlantic.com/culture/2026/12/49ers-uncs-age/689959/?utm_source=feed",
-          "published": "2026-12-26T12:00:00+00:00",
-          "snippet": "The San Francisco 49ers have the league’s oldest roster—and its best record."
+          "title": "Photos: The Year in Volcanic Activity",
+          "url": "https://www.theatlantic.com/photography/2026/12/2026-year-volcanic-activity/689800/?utm_source=feed",
+          "published": "2026-12-26T13:00:00+00:00",
+          "snippet": "Images of the wide variety of volcanic activity that took place in 2026"
         },
         {
-          "title": "Cute, Cheerful Extractive-Surveillance Gizmos",
-          "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=feed",
-          "published": "2026-12-26T12:00:00+00:00",
-          "snippet": "Your AI agent isn’t working for you."
+          "title": "What Americans Ate This Year",
+          "url": "https://www.theatlantic.com/newsletters/2026/12/what-americans-ate-this-year/689785/?utm_source=feed",
+          "published": "2026-12-26T13:00:00+00:00",
+          "snippet": "A collection of stories examining how the food that filled our plates in 2026 reflected shifts in palate, climate, and more"
         }
       ]
     },
@@ -1508,14 +1486,14 @@
       {
         "title": "London's facial recognition cameras blur the lines between security and privacy",
         "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-        "score": 55,
+        "score": 65,
         "source": "Hacker News",
         "published": "2026-12-26T11:10:31+00:00"
       },
       {
         "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
         "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-        "score": 74,
+        "score": 96,
         "source": "Hacker News",
         "published": "2026-12-26T10:26:18+00:00"
       },
@@ -1523,28 +1501,28 @@
         "title": "C3 0.8.7 Released",
         "url": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
         "comments_url": "https://lobste.rs/s/abnuoo/c3_0_8_7_released",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-26T09:41:11.950000+00:00"
       },
       {
         "title": "Glibc cbrt is not monotonic",
         "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
-        "score": 14,
+        "score": 22,
         "source": "Hacker News",
         "published": "2026-12-26T08:55:13+00:00"
       },
       {
         "title": "Happy Eyeballs v3 in Firefox",
         "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-        "score": 95,
+        "score": 97,
         "source": "Hacker News",
         "published": "2026-12-26T06:49:32+00:00"
       },
       {
         "title": "Abandonment of safe medical advice by LLMs under patient resistance",
         "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-        "score": 94,
+        "score": 102,
         "source": "Hacker News",
         "published": "2026-12-26T06:21:09+00:00"
       },
@@ -1560,56 +1538,56 @@
         "title": "Freenet 1.0",
         "url": "https://freenet.org/about/news/freenet-1-0/",
         "comments_url": "https://lobste.rs/s/dxvhd8/freenet_1_0",
-        "score": 19,
+        "score": 21,
         "source": "Lobste.rs",
         "published": "2026-12-26T04:30:05.027000+00:00"
       },
       {
         "title": "Thin NbP wires outperform copper in computer chips",
         "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-        "score": 102,
+        "score": 105,
         "source": "Hacker News",
         "published": "2026-12-26T00:39:14+00:00"
       },
       {
         "title": "150 Years of the Telephone",
         "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-        "score": 112,
+        "score": 113,
         "source": "Hacker News",
         "published": "2026-12-25T22:34:07+00:00"
       },
       {
         "title": "End of an Era",
         "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-        "score": 566,
+        "score": 596,
         "source": "Hacker News",
         "published": "2026-12-25T21:29:57+00:00"
       },
       {
         "title": "Ask HN: What fiction books have you been reading in 2026?",
         "url": "https://news.ycombinator.com/item?id=51053147",
-        "score": 477,
+        "score": 486,
         "source": "Hacker News",
         "published": "2026-12-25T19:53:20+00:00"
       },
       {
         "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
         "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-        "score": 191,
+        "score": 194,
         "source": "Hacker News",
         "published": "2026-12-25T18:32:19+00:00"
       },
       {
         "title": "Freenet 1.0",
         "url": "https://freenet.org/about/news/freenet-1-0/",
-        "score": 1233,
+        "score": 1250,
         "source": "Hacker News",
         "published": "2026-12-25T18:01:56+00:00"
       },
       {
         "title": "Inference Cooperative",
         "url": "https://docs.inference.coop/",
-        "score": 390,
+        "score": 395,
         "source": "Hacker News",
         "published": "2026-12-25T15:49:54+00:00"
       }

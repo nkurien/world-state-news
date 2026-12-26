@@ -1,165 +1,171 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-26T19:01:03.471151+00:00",
+  "last_updated": "2026-12-26T19:31:00.318045+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 2302
+      "ms": 391
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 121
+      "ms": 282
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 217
+      "ms": 240
     },
     "BBC News": {
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null,
-      "ms": 47
+      "ms": 228
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 384
+      "ms": 297
     },
     "CNA": {
       "ok": true,
-      "count": 19,
+      "count": 20,
       "error": null,
-      "ms": 363
+      "ms": 351
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 327
+      "ms": 623
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 347
+      "ms": 506
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 73
+      "ms": 150
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 247
+      "ms": 203
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 795
+      "ms": 454
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 324
+      "ms": 261
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 238
+      "ms": 240
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3146
+      "ms": 3748
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 194
+      "ms": 373
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 44,
       "error": null,
-      "ms": 1911
+      "ms": 372
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 612
+      "ms": 653
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 469
+      "ms": 604
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 606
+      "ms": 701
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 287
+      "ms": 420
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3115
+      "ms": 3227
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 197
+      "ms": 264
     },
     "The Independent": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 117
+      "ms": 238
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 159
+      "ms": 199
     }
   },
   "breaking": [
     {
-      "title": "US warship spotted off Cuba coast sparks military strike fears",
-      "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
-      "source": "The Independent",
-      "published": "2026-12-26T17:36:44+00:00",
-      "score": 5,
+      "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+      "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast",
+      "source": "SCMP",
+      "published": "2026-12-26T19:13:34+00:00",
+      "score": 6,
       "other_sources": [
         {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+          "title": "US warship spotted off Cuba coast sparks military strike fears",
+          "published": "2026-12-26T17:36:44+00:00"
+        },
+        {
           "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-          "title": "US warship spotted off the coast of Cuba amid mounting tensions",
-          "published": "2026-12-26T11:11:43+00:00"
+          "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+          "title": "US warship spotted off Cuban coast",
+          "published": "2026-12-26T10:48:12+00:00"
         },
         {
           "source": "The Hindu",
@@ -180,7 +186,7 @@
           "published": "2026-12-26T01:43:00+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 6.5
     },
     {
       "title": "Brazilian care home fire leaves at least 14 dead on Christmas Day",
@@ -209,6 +215,28 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Can the US block China’s access to AI chips?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-26T19:04:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+          "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+          "published": "2026-12-25T06:26:00+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "published": "2026-12-24T23:08:00+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
@@ -265,17 +293,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
-      "url": "https://www.channelnewsasia.com/world/hezbollah-longest-protest-beirut-airport-6737771",
+      "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
+      "url": "https://www.channelnewsasia.com/world/israel-strike-gaza-kill-nine-child-6737801",
       "source": "CNA",
-      "published": "2026-12-26T18:30:21+00:00",
+      "published": "2026-12-26T19:14:09+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
-          "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
-          "published": "2026-12-26T17:21:52+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+          "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+          "published": "2026-12-26T15:40:25+00:00"
         }
       ],
       "consensus": 2.0
@@ -295,15 +323,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "'What about your partner?': Travellers say going solo still brings scrutiny",
-      "url": "https://www.abc.net.au/news/2026-12-27/solo-travel-while-in-relationship-challenges/107424308",
-      "source": "ABC Australia",
-      "published": "2026-12-26T18:52:40+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -504,6 +523,28 @@
       "consensus": 3.5
     },
     {
+      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+      "source": "Euronews",
+      "published": "2026-12-26T11:16:16+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+          "published": "2026-12-26T08:25:23+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+          "published": "2026-12-26T04:15:07+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
       "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
       "source": "The Hindu",
@@ -694,22 +735,6 @@
       "consensus": 2.5
     },
     {
-      "title": "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
-      "url": "https://www.independent.co.uk/news/world/americas/ecuador-landslides-rains-deaths-el-nino-b3108524.html",
-      "source": "The Independent",
-      "published": "2026-12-26T06:06:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
-          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
-          "published": "2026-12-26T04:15:07+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
       "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
       "source": "France24",
@@ -737,22 +762,6 @@
           "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
           "published": "2026-12-25T15:47:53+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Ex-PM Hasina plans to enter Bangladesh",
-      "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-      "source": "France24",
-      "published": "2026-12-25T16:42:59+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
-          "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
-          "published": "2026-12-25T14:46:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -876,6 +885,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
+      "url": "https://www.channelnewsasia.com/world/hezbollah-longest-protest-beirut-airport-6737771",
+      "source": "CNA",
+      "published": "2026-12-26T18:30:21+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+          "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
+          "published": "2026-12-26T17:21:52+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
       "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
       "source": "SCMP",
@@ -919,22 +944,6 @@
           "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
           "title": "Maldives reassures tourists over Christmas celebrations after ban draws criticism from US",
           "published": "2026-12-26T13:44:34+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-      "source": "Euronews",
-      "published": "2026-12-26T11:16:16+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-          "published": "2026-12-26T08:25:23+00:00"
         }
       ],
       "consensus": 2.0
@@ -1020,22 +1029,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-      "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
-      "source": "Japan Times",
-      "published": "2026-12-25T06:26:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
-          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-          "published": "2026-12-24T23:08:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
       "url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
       "source": "Africanews",
@@ -1052,10 +1045,28 @@
       "consensus": 1.5
     },
     {
-      "title": "Windsors weather a wild year of scandal, return and recovery",
-      "url": "https://www.abc.net.au/news/2026-12-27/royal-2026-prince-harry-andrew-king-charles/107533776",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-26T19:03:59+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Mada Masr case puts press freedom on trial in Egypt",
+      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-26T18:59:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
+      "url": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982",
       "source": "ABC Australia",
-      "published": "2026-12-26T18:49:00+00:00",
+      "published": "2026-12-26T18:57:58+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1205,10 +1216,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49538.3,
+        "price": 49446.07,
         "currency": "USD",
-        "change": -319.58,
-        "change_percent": -0.64,
+        "change": -411.81,
+        "change_percent": -0.83,
         "name": "Bitcoin"
       }
     ],
@@ -1512,23 +1523,16 @@
       {
         "title": "Proxmox VE flaw lets container console users run commands as root on the host",
         "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "score": 43,
+        "score": 56,
         "source": "Hacker News",
         "published": "2026-12-26T17:35:31+00:00"
       },
       {
         "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
         "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-        "score": 28,
+        "score": 48,
         "source": "Hacker News",
         "published": "2026-12-26T17:32:50+00:00"
-      },
-      {
-        "title": "My blog does not have DNSSEC any more",
-        "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-        "score": 26,
-        "source": "Hacker News",
-        "published": "2026-12-26T16:48:44+00:00"
       },
       {
         "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
@@ -1541,14 +1545,14 @@
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "score": 330,
+        "score": 392,
         "source": "Hacker News",
         "published": "2026-12-26T16:19:19+00:00"
       },
       {
         "title": "Global Blackboard service outage due to security incident",
         "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-        "score": 72,
+        "score": 84,
         "source": "Hacker News",
         "published": "2026-12-26T16:09:16+00:00"
       },
@@ -1556,21 +1560,14 @@
         "title": "Moonotype, a font that runs Lua",
         "url": "https://moonotype.jross.dev/",
         "comments_url": "https://lobste.rs/s/ggkpun/moonotype_font_runs_lua",
-        "score": 10,
+        "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-26T15:50:37.612000+00:00"
       },
       {
-        "title": "If using Opus 5.6, check your projects and skills with a different provider",
-        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-        "score": 326,
-        "source": "Hacker News",
-        "published": "2026-12-26T15:33:02+00:00"
-      },
-      {
         "title": "Everyone is building something and no one is using anything",
         "url": "https://news.ycombinator.com/item?id=51061881",
-        "score": 633,
+        "score": 726,
         "source": "Hacker News",
         "published": "2026-12-26T15:10:46+00:00"
       },
@@ -1578,14 +1575,14 @@
         "title": "Glibc cbrt is not monotonic",
         "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
         "comments_url": "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic",
-        "score": 13,
+        "score": 14,
         "source": "Lobste.rs",
         "published": "2026-12-26T15:02:29.873000+00:00"
       },
       {
         "title": "The bitter lesson of biology: Compute doesn’t always win",
         "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-        "score": 82,
+        "score": 98,
         "source": "Hacker News",
         "published": "2026-12-26T14:51:39+00:00"
       },
@@ -1600,7 +1597,7 @@
       {
         "title": "We are investigating a security incident affecting the Gem platform",
         "url": "https://status.gem.com",
-        "score": 83,
+        "score": 86,
         "source": "Hacker News",
         "published": "2026-12-26T14:28:07+00:00"
       },
@@ -1608,9 +1605,24 @@
         "title": "Publishing Git repos with a static site generator",
         "url": "https://alexwlchan.net/2026/static-git/",
         "comments_url": "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site",
-        "score": 34,
+        "score": 36,
         "source": "Lobste.rs",
         "published": "2026-12-26T13:41:39.316000+00:00"
+      },
+      {
+        "title": "Simpler, Faster, Alternative to Nix",
+        "url": "https://namios.dev/#",
+        "score": 249,
+        "source": "Hacker News",
+        "published": "2026-12-26T13:08:10+00:00"
+      },
+      {
+        "title": "10-411: Compilers for Machine Learning",
+        "url": "https://10-411.com/",
+        "comments_url": "https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning",
+        "score": 5,
+        "source": "Lobste.rs",
+        "published": "2026-12-26T11:55:25.899000+00:00"
       }
     ],
     "reddit": [

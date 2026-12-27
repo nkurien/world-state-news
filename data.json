@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-27T08:01:07.595535+00:00",
+  "last_updated": "2026-12-27T08:31:04.903861+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 307
+      "ms": 327
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 419
+      "ms": 445
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 180
+      "ms": 156
     },
     "BBC News": {
       "ok": true,
       "count": 32,
       "error": null,
-      "ms": 235
+      "ms": 107
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 136
+      "ms": 399
     },
     "CNA": {
       "ok": true,
       "count": 17,
       "error": null,
-      "ms": 232
+      "ms": 146
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 163
+      "ms": 148
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 630
+      "ms": 745
     },
     "Euronews": {
-      "ok": true,
-      "count": 39,
-      "error": null,
-      "ms": 111
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3166
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 70
+      "ms": 212
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 546
+      "ms": 1081
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 4740
+      "ms": 874
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 335
+      "ms": 98
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3093
+      "ms": 3258
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 145
+      "ms": 199
     },
     "RNZ": {
       "ok": true,
       "count": 47,
       "error": null,
-      "ms": 278
+      "ms": 386
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 712
+      "ms": 841
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 672
+      "ms": 785
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 542
+      "ms": 920
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 194
+      "ms": 278
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3061
+      "ms": 3217
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 352
+      "ms": 274
     },
     "The Independent": {
       "ok": true,
-      "count": 26,
+      "count": 27,
       "error": null,
-      "ms": 85
+      "ms": 148
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 350
+      "ms": 293
     }
   },
   "breaking": [
@@ -153,14 +153,8 @@
       "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
       "source": "The Hindu",
       "published": "2026-12-27T07:07:59+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-          "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-          "published": "2026-12-27T07:00:36+00:00"
-        },
         {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -174,7 +168,23 @@
           "published": "2026-12-27T06:03:18+00:00"
         }
       ],
-      "consensus": 4.5
+      "consensus": 3.5
+    },
+    {
+      "title": "At least 20 women killed in second Nigeria holiday stampede",
+      "url": "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/",
+      "source": "Africanews",
+      "published": "2026-12-27T08:09:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+          "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+          "published": "2026-12-26T19:56:06+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
@@ -225,22 +235,6 @@
       "consensus": 2.5
     },
     {
-      "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T05:06:12+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "published": "2026-12-27T02:07:06+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "China recovers final volume of 2,300-year-old classical text from the US",
       "url": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
       "source": "SCMP",
@@ -257,19 +251,19 @@
       "consensus": 2.0
     },
     {
-      "title": "China’s new Kenyan book hub opens new chapter in soft power drive in Africa",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379432/chinas-new-kenyan-book-hub-opens-new-chapter-soft-power-drive-africa",
+      "title": "How Europe’s 2027 elections could reshape its ties with Moscow and Beijing",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing",
       "source": "SCMP",
-      "published": "2026-12-27T08:00:06+00:00",
+      "published": "2026-12-27T08:30:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "As prices rise, Japanese households rethink how they spend",
-      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/society/japan-household-spending-prices/",
-      "source": "Japan Times",
-      "published": "2026-12-27T08:00:00+00:00",
+      "title": "Sabah’s ex-chief minister urges Philippines to end claim over Malaysian state once and for all",
+      "url": "https://www.straitstimes.com/asia/se-asia/sabahs-ex-chief-minister-urges-philippines-to-end-claim-over-malaysian-state-once-and-for-all",
+      "source": "Straits Times",
+      "published": "2026-12-27T08:22:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -305,29 +299,29 @@
       "consensus": 5.0
     },
     {
-      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-      "source": "Euronews",
-      "published": "2026-12-26T13:09:31+00:00",
+      "title": "Wave of US military aircraft positioning near Cuba: Report",
+      "url": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
+      "source": "CNA",
+      "published": "2026-12-27T01:42:15+00:00",
       "score": 4,
       "other_sources": [
         {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "title": "Boko Haram attack kills dozens of Chadian soldiers",
-          "published": "2026-12-26T11:32:03+00:00"
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+          "title": "US military repositions key aircraft near Cuba",
+          "published": "2026-12-27T00:07:02+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
-          "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
-          "published": "2026-12-26T11:02:34+00:00"
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/us-military-cuba/",
+          "title": "Wave of U.S. military aircraft positioning near Cuba",
+          "published": "2026-12-26T23:03:00+00:00"
         },
         {
           "source": "France24",
-          "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-          "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-          "published": "2026-12-26T07:15:13+00:00"
+          "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+          "title": "Wave of US military aircrafts deploy near Cuba as fears of a strike grow",
+          "published": "2026-12-26T22:57:41+00:00"
         }
       ],
       "consensus": 5.0
@@ -417,23 +411,23 @@
       "consensus": 4.5
     },
     {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
       "source": "NPR World",
-      "published": "2026-12-26T09:09:57+00:00",
+      "published": "2026-12-26T11:32:03+00:00",
       "score": 3,
       "other_sources": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T02:56:36+00:00"
+          "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+          "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+          "published": "2026-12-26T11:02:34+00:00"
         },
         {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "published": "2026-12-25T04:22:05+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+          "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+          "published": "2026-12-26T07:15:13+00:00"
         }
       ],
       "consensus": 4.0
@@ -478,28 +472,6 @@
           "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
           "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
           "published": "2026-12-26T17:21:52+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Wave of US military aircraft positioning near Cuba: Report",
-      "url": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
-      "source": "CNA",
-      "published": "2026-12-27T01:42:15+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
-          "title": "US military repositions key aircraft near Cuba",
-          "published": "2026-12-27T00:07:02+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/us-military-cuba/",
-          "title": "Wave of U.S. military aircraft positioning near Cuba",
-          "published": "2026-12-26T23:03:00+00:00"
         }
       ],
       "consensus": 3.5
@@ -615,28 +587,6 @@
       "consensus": 3.5
     },
     {
-      "title": "China and US agree to extend trade truce by six months",
-      "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
-      "source": "Africanews",
-      "published": "2026-12-24T15:55:42+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
-          "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
-          "published": "2026-12-24T14:39:24+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
-          "title": "US, China extend trade truce amid dispute over export controls",
-          "published": "2026-12-23T22:31:45+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
       "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
       "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
       "source": "The Hindu",
@@ -648,6 +598,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
           "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
           "published": "2026-12-26T16:14:23+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T05:06:12+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "published": "2026-12-27T02:07:06+00:00"
         }
       ],
       "consensus": 2.5
@@ -696,22 +662,6 @@
           "url": "https://www.rfi.fr/en/france/20261226-french-judge-charges-man-accused-of-throwing-twin-babies-out-of-window",
           "title": "French judge charges man accused of throwing twin babies out of a window",
           "published": "2026-12-26T15:07:45+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "North Korea's Kim opens ski resort in tourism drive",
-      "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-26T13:47:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
-          "title": "North Korea’s Kim opens ski resort as daughter hits slopes",
-          "published": "2026-12-26T03:57:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -771,6 +721,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "source": "NPR World",
+      "published": "2026-12-26T09:09:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T02:56:36+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
       "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
       "source": "France24",
@@ -819,22 +785,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Japan approves a record €77.3 billion defence budget",
-      "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
-      "source": "Euronews",
-      "published": "2026-12-25T16:29:51+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
-          "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-          "published": "2026-12-25T09:37:02+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Pope Leo XIV highlights wars, injustice, challenges of AI in Christmas mass",
       "url": "http://www.africanews.com/2026/12/25/pope-leo-xiv-highlights-wars-injustice-challenges-of-ai-in-christmas-mass/",
       "source": "Africanews",
@@ -851,18 +801,28 @@
       "consensus": 2.5
     },
     {
+      "title": "China and US agree to extend trade truce by six months",
+      "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
+      "source": "Africanews",
+      "published": "2026-12-24T15:55:42+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
+          "title": "US, China extend trade truce amid dispute over export controls",
+          "published": "2026-12-23T22:31:45+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
       "published": "2026-12-24T09:52:37+00:00",
-      "score": 3,
+      "score": 2,
       "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-          "title": "UN appoints Catherine Pollard as interim secretary-general",
-          "published": "2026-12-23T21:43:40+00:00"
-        },
         {
           "source": "El País",
           "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
@@ -989,13 +949,19 @@
       "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
       "source": "France24",
       "published": "2026-12-26T16:58:49+00:00",
-      "score": 2,
+      "score": 3,
       "other_sources": [
         {
           "source": "The Moscow Times",
           "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
           "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
           "published": "2026-12-26T10:11:22+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "published": "2026-12-25T04:22:05+00:00"
         }
       ],
       "consensus": 2.0
@@ -1012,6 +978,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
           "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
           "published": "2026-12-26T15:19:58+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+      "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
+      "source": "The Hindu",
+      "published": "2026-12-26T15:32:40+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel",
+          "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+          "published": "2026-12-26T04:20:06+00:00"
         }
       ],
       "consensus": 2.0
@@ -1193,10 +1175,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49546.86,
+        "price": 49672.14,
         "currency": "USD",
-        "change": 249.4,
-        "change_percent": 0.51,
+        "change": 374.68,
+        "change_percent": 0.76,
         "name": "Bitcoin"
       }
     ],
@@ -1490,58 +1472,60 @@
   "web": {
     "tech": [
       {
+        "title": "Rust’s LLM policy doesn’t work",
+        "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+        "comments_url": "https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-27T08:19:01.995000+00:00"
+      },
+      {
+        "title": "NetBSD The operating system that refuses to retire",
+        "url": "https://yespress.io/netbsd",
+        "comments_url": "https://lobste.rs/s/cqrtcv/netbsd_operating_system_refuses_retire",
+        "score": 0,
+        "source": "Lobste.rs",
+        "published": "2026-12-27T08:03:08.729000+00:00"
+      },
+      {
         "title": "Dav1d 1.6.0 Concorde",
         "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-        "score": 23,
+        "score": 45,
         "source": "Hacker News",
         "published": "2026-12-27T06:48:48+00:00"
       },
       {
         "title": "Stryker – What is mutation testing?",
         "url": "https://stryker-mutator.io/docs/",
-        "score": 21,
+        "score": 30,
         "source": "Hacker News",
         "published": "2026-12-27T06:47:44+00:00"
       },
       {
         "title": "Intel GPU D270: Software Ready for Evolving AI Models",
         "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "score": 20,
+        "score": 29,
         "source": "Hacker News",
         "published": "2026-12-27T04:46:00+00:00"
       },
       {
         "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
         "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-        "score": 45,
+        "score": 48,
         "source": "Hacker News",
         "published": "2026-12-27T04:36:46+00:00"
       },
       {
-        "title": "OSAI Defense",
-        "url": "https://osaidefense.org/",
-        "score": 110,
-        "source": "Hacker News",
-        "published": "2026-12-27T04:16:32+00:00"
-      },
-      {
-        "title": "Parrot – Find tests that pass without testing anything",
-        "url": "https://github.com/ghassan-gaidi/parrot",
-        "score": 27,
-        "source": "Hacker News",
-        "published": "2026-12-27T04:11:48+00:00"
-      },
-      {
         "title": "Dither is a programming language for creative coding",
         "url": "https://dither-lang.netlify.app/",
-        "score": 58,
+        "score": 63,
         "source": "Hacker News",
         "published": "2026-12-27T03:57:34+00:00"
       },
       {
         "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
         "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-        "score": 68,
+        "score": 77,
         "source": "Hacker News",
         "published": "2026-12-27T03:47:52+00:00"
       },
@@ -1549,7 +1533,7 @@
         "title": "[sic] is by humans, for humans and about humans - statement of purpose",
         "url": "https://sic.pm/about/purpose/",
         "comments_url": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-27T01:47:06.963000+00:00"
       },
@@ -1557,7 +1541,7 @@
         "title": "News/Merry Christmas 2026! NEVER SEEN",
         "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
         "comments_url": "https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen",
-        "score": 5,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-27T01:05:41.078000+00:00"
       },
@@ -1572,14 +1556,14 @@
       {
         "title": "UK Pirate Radio – Archive of British pirate radio stations",
         "url": "https://ukpirateradio.co.uk/",
-        "score": 178,
+        "score": 179,
         "source": "Hacker News",
         "published": "2026-12-26T20:44:20+00:00"
       },
       {
         "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
         "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "score": 228,
+        "score": 241,
         "source": "Hacker News",
         "published": "2026-12-26T20:01:22+00:00"
       },
@@ -1595,7 +1579,7 @@
         "title": "A protocol for malleable software",
         "url": "https://stevekrouse.com/fabric",
         "comments_url": "https://lobste.rs/s/qfjprq/protocol_for_malleable_software",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-26T19:28:34.176000+00:00"
       }

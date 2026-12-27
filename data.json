@@ -1,153 +1,187 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-27T13:30:56.136268+00:00",
+  "last_updated": "2026-12-27T14:01:05.905574+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 319
+      "ms": 145
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 424
+      "ms": 148
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 415
+      "ms": 168
     },
     "BBC News": {
       "ok": true,
-      "count": 33,
+      "count": 26,
       "error": null,
-      "ms": 357
+      "ms": 402
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 98
+      "ms": 341
     },
     "CNA": {
       "ok": true,
       "count": 18,
       "error": null,
-      "ms": 104
+      "ms": 356
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 156
+      "ms": 549
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 673
+      "ms": 508
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 156
+      "ms": 140
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 183
+      "ms": 353
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 313
+      "ms": 716
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 351
+      "ms": 213
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 310
+      "ms": 163
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3113
+      "ms": 3181
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 109
+      "ms": 113
     },
     "RNZ": {
       "ok": true,
       "count": 46,
       "error": null,
-      "ms": 385
+      "ms": 306
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 816
+      "ms": 584
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 740
+      "ms": 392
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 488
+      "ms": 621
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 328
+      "ms": 289
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3061
+      "ms": 3240
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 297
+      "ms": 146
     },
     "The Independent": {
       "ok": true,
-      "count": 32,
+      "count": 30,
       "error": null,
-      "ms": 86
+      "ms": 160
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 308
+      "ms": 90
     }
   },
   "breaking": [
+    {
+      "title": "Hezbollah commander killed near Beirut",
+      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+      "source": "France24",
+      "published": "2026-12-27T13:36:18+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss",
+          "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+          "published": "2026-12-27T13:15:32+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "published": "2026-12-27T12:53:59+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+          "title": "Hezbollah senior commander killed in Israeli strike, armed group confirms",
+          "published": "2026-12-27T07:07:59+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+          "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+          "published": "2026-12-27T07:00:36+00:00"
+        }
+      ],
+      "consensus": 6.0
+    },
     {
       "title": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
       "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
@@ -175,50 +209,6 @@
         }
       ],
       "consensus": 4.5
-    },
-    {
-      "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
-      "url": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/",
-      "source": "Africanews",
-      "published": "2026-12-27T10:41:57+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-          "published": "2026-12-26T10:48:00+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
-          "title": "Conflict worsens Ebola outbreak in DR Congo",
-          "published": "2026-12-22T23:20:27+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-27T12:53:59+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
-          "title": "Hezbollah senior commander killed in Israeli strike, armed group confirms",
-          "published": "2026-12-27T07:07:59+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-          "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-          "published": "2026-12-27T07:00:36+00:00"
-        }
-      ],
-      "consensus": 3.5
     },
     {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -265,44 +255,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Fire in Japan’s Hokkaido leaves 4 dead, others missing",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing",
-      "source": "SCMP",
-      "published": "2026-12-27T10:48:12+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
-          "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-          "published": "2026-12-27T06:14:17+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/2-bodies-found-after-hokkaido-fire-others-unaccounted-for",
-          "title": "Fire in a town in Japan’s Hokkaido leaves four dead",
-          "published": "2026-12-27T05:09:00+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
-      "title": "Ex PM Hasina to return to Bangladesh",
-      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-      "source": "France24",
-      "published": "2026-12-27T13:17:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
-          "title": "Ousted Bangladesh PM Hasina reaffirms Dec 28 return plan, government dismisses it",
-          "published": "2026-12-26T12:01:52+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "100 arrested, 31 police injured in Israel's anti-government riots",
       "url": "https://www.channelnewsasia.com/world/israel-protest-netanyahu-anti-government-6738291",
       "source": "CNA",
@@ -317,6 +269,40 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "‘There will be no surrender’: Cuban president hits back at threat of US ‘aggression’",
+      "url": "https://www.independent.co.uk/news/world/americas/cuban-military-trump-cuba-diesel-ship-seized-b3108765.html",
+      "source": "The Independent",
+      "published": "2026-12-27T12:36:05+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
+          "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
+          "published": "2026-12-27T03:18:28+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Just 10 pull-ups? US Navy Seal’s fitness test goes viral on Chinese social media",
+      "url": "https://www.scmp.com/news/china/science/article/3379439/just-10-pull-ups-us-navy-seals-fitness-test-goes-viral-chinese-social-media",
+      "source": "SCMP",
+      "published": "2026-12-27T14:00:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T13:34:38+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "world": [
@@ -353,6 +339,28 @@
         }
       ],
       "consensus": 6.0
+    },
+    {
+      "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
+      "url": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/",
+      "source": "Africanews",
+      "published": "2026-12-27T10:41:57+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+          "published": "2026-12-26T10:48:00+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
+          "title": "Conflict worsens Ebola outbreak in DR Congo",
+          "published": "2026-12-22T23:20:27+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "Wave of US military aircraft positioning near Cuba: Report",
@@ -394,50 +402,6 @@
           "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
           "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
           "published": "2026-12-26T11:02:34+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "source": "NPR World",
-      "published": "2026-12-26T09:09:57+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T02:56:36+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "published": "2026-12-25T04:22:05+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
-      "url": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
-      "source": "CNA",
-      "published": "2026-12-25T20:06:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "published": "2026-12-25T16:09:00+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "published": "2026-12-25T12:21:37+00:00"
         }
       ],
       "consensus": 4.0
@@ -575,6 +539,28 @@
       "consensus": 3.5
     },
     {
+      "title": "Fire in Japan’s Hokkaido leaves 4 dead, others missing",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing",
+      "source": "SCMP",
+      "published": "2026-12-27T10:48:12+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
+          "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
+          "published": "2026-12-27T06:14:17+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/2-bodies-found-after-hokkaido-fire-others-unaccounted-for",
+          "title": "Fire in a town in Japan’s Hokkaido leaves four dead",
+          "published": "2026-12-27T05:09:00+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
       "title": "China and US agree to extend trade truce by six months",
       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
       "source": "Africanews",
@@ -597,17 +583,17 @@
       "consensus": 3.0
     },
     {
-      "title": "‘There will be no surrender’: Cuban president hits back at threat of US ‘aggression’",
-      "url": "https://www.independent.co.uk/news/world/americas/cuban-military-trump-cuba-diesel-ship-seized-b3108765.html",
-      "source": "The Independent",
-      "published": "2026-12-27T12:36:05+00:00",
+      "title": "Ex PM Hasina to return to Bangladesh",
+      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+      "source": "France24",
+      "published": "2026-12-27T13:17:31+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/cuban-president-says-will-not-surrender-in-face-of-us-aggression-reports/article71861215.ece",
-          "title": "Cuban President says will not surrender in face of U.S. aggression: reports",
-          "published": "2026-12-27T03:18:28+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
+          "title": "Ousted Bangladesh PM Hasina reaffirms Dec 28 return plan, government dismisses it",
+          "published": "2026-12-26T12:01:52+00:00"
         }
       ],
       "consensus": 2.5
@@ -629,10 +615,10 @@
       "consensus": 2.5
     },
     {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-27T09:13:58+00:00",
+      "title": "Pro-Netanyahu supporters clash with police, set fires",
+      "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+      "source": "France24",
+      "published": "2026-12-27T09:51:51+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -672,6 +658,22 @@
           "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
           "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
           "published": "2026-12-26T19:56:06+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Thousands rally against Israel’s new government, sparking clashes with police",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+      "source": "Japan Times",
+      "published": "2026-12-27T01:12:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
+          "title": "Thousands rally against Israel's new government, sparking clashes with police",
+          "published": "2026-12-26T21:11:41+00:00"
         }
       ],
       "consensus": 2.5
@@ -725,17 +727,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
-      "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
-      "source": "France24",
-      "published": "2026-12-26T12:55:31+00:00",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "source": "NPR World",
+      "published": "2026-12-26T09:09:57+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
-          "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
-          "published": "2026-12-24T12:51:56+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T02:56:36+00:00"
         }
       ],
       "consensus": 2.5
@@ -768,6 +770,22 @@
           "url": "https://www.rfi.fr/en/africa/20261225-drc-kinshasa-floods-leave-at-least-115-dead",
           "title": "DRC: Kinshasa floods leave at least 115 dead",
           "published": "2026-12-25T16:26:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
+      "url": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
+      "source": "CNA",
+      "published": "2026-12-25T20:06:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "published": "2026-12-25T12:21:37+00:00"
         }
       ],
       "consensus": 2.5
@@ -981,29 +999,19 @@
       "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
       "source": "France24",
       "published": "2026-12-26T16:58:49+00:00",
-      "score": 2,
+      "score": 3,
       "other_sources": [
         {
           "source": "The Moscow Times",
           "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
           "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
           "published": "2026-12-26T10:11:22+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Boko Haram attacks kill 56 in Chad",
-      "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
-      "source": "France24",
-      "published": "2026-12-26T16:56:53+00:00",
-      "score": 2,
-      "other_sources": [
+        },
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "published": "2026-12-26T15:19:58+00:00"
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "published": "2026-12-25T04:22:05+00:00"
         }
       ],
       "consensus": 2.0
@@ -1036,22 +1044,6 @@
           "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
           "title": "Maldives reassures tourists over Christmas celebrations after ban draws criticism from US",
           "published": "2026-12-26T13:44:34+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "source": "NPR World",
-      "published": "2026-12-25T10:56:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
-          "title": "Trump says he will sign bill curbing Chinese access to US chips",
-          "published": "2026-12-24T22:15:42+00:00"
         }
       ],
       "consensus": 2.0
@@ -1201,10 +1193,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49788.81,
+        "price": 49594.8,
         "currency": "USD",
-        "change": 491.35,
-        "change_percent": 1.0,
+        "change": 297.34,
+        "change_percent": 0.6,
         "name": "Bitcoin"
       }
     ],
@@ -1406,10 +1398,10 @@
           "snippet": "Her dialogue is fairly perfect. Her characters manage themselves. What’s an enterprising director to do?"
         },
         {
-          "title": "Why Am I Spending So Much on My Hair?",
+          "title": "The $1,915 Hair Appointment",
           "url": "https://www.theatlantic.com/ideas/2026/12/hair-salon-black-women-styling-cost/689920/?utm_source=feed",
           "published": "2026-12-27T13:00:00+00:00",
-          "snippet": "Stylists are charging Black women more and more."
+          "snippet": "Black women are spending more and more on our hair."
         },
         {
           "title": "15 of Our Most-Read Stories of 2026",
@@ -1498,39 +1490,78 @@
   "web": {
     "tech": [
       {
+        "title": "New Collision Attacks on SHA-512",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "comments_url": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-27T13:50:58.213000+00:00"
+      },
+      {
+        "title": "\"Goodbye, World!\" A funeral for coding",
+        "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+        "comments_url": "https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-27T13:49:48.789000+00:00"
+      },
+      {
+        "title": "Adventures in hipsterland: trying out JJ",
+        "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+        "comments_url": "https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-27T13:48:43.010000+00:00"
+      },
+      {
+        "title": "The Confinement Problem in the Age of Agents",
+        "url": "https://nvidia.github.io/OpenShell-Research/dev-notes/posts/2026-12-18-confinement-problem-part-1/",
+        "comments_url": "https://lobste.rs/s/l57z3d/confinement_problem_age_agents",
+        "score": 0,
+        "source": "Lobste.rs",
+        "published": "2026-12-27T13:27:34.339000+00:00"
+      },
+      {
         "title": "Endings and Beginnings of Software Development",
         "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
         "comments_url": "https://lobste.rs/s/tf7snb/endings_beginnings_software",
-        "score": 2,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-27T13:01:36.323000+00:00"
       },
       {
-        "title": "Managers, here's why you should still hire human engineers",
-        "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
-        "score": 17,
+        "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+        "url": "https://news.ycombinator.com/item?id=51073273",
+        "score": 14,
         "source": "Hacker News",
-        "published": "2026-12-27T12:42:29+00:00"
+        "published": "2026-12-27T12:48:39+00:00"
       },
       {
         "title": "40C3: Model Citizens Streaming",
         "url": "https://streaming.media.ccc.de/40c3",
         "comments_url": "https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-27T12:36:57.472000+00:00"
       },
       {
+        "title": "\"Goodbye, World \" A funeral for coding",
+        "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+        "score": 40,
+        "source": "Hacker News",
+        "published": "2026-12-27T12:36:53+00:00"
+      },
+      {
         "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
         "url": "https://eprint.iacr.org/2026/3595",
-        "score": 149,
+        "score": 171,
         "source": "Hacker News",
         "published": "2026-12-27T11:10:56+00:00"
       },
       {
         "title": "He was one of the World's most wanted men. So he bought a west African country",
         "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-        "score": 19,
+        "score": 34,
         "source": "Hacker News",
         "published": "2026-12-27T10:48:46+00:00"
       },
@@ -1538,21 +1569,21 @@
         "title": "conflagrate.software",
         "url": "https://conflagrate.software",
         "comments_url": "https://lobste.rs/s/v3eafa/conflagrate_software",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-27T10:43:16.492000+00:00"
       },
       {
         "title": "Asahi Linux Progress Linux 7.4",
         "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-        "score": 129,
+        "score": 158,
         "source": "Hacker News",
         "published": "2026-12-27T10:13:54+00:00"
       },
       {
         "title": "Full Birch and Swinnerton-Dyer Conjecture",
         "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-        "score": 18,
+        "score": 26,
         "source": "Hacker News",
         "published": "2026-12-27T10:10:21+00:00"
       },
@@ -1568,45 +1599,9 @@
         "title": "Asahi Linux Progress Report: Linux 7.4",
         "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
         "comments_url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4",
-        "score": 21,
+        "score": 26,
         "source": "Lobste.rs",
         "published": "2026-12-27T09:33:17.051000+00:00"
-      },
-      {
-        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-        "url": "https://www.nippon.com/en/articles/-/58275",
-        "score": 204,
-        "source": "Hacker News",
-        "published": "2026-12-27T09:16:39+00:00"
-      },
-      {
-        "title": "Rust’s LLM policy doesn’t work",
-        "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-        "comments_url": "https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work",
-        "score": 13,
-        "source": "Lobste.rs",
-        "published": "2026-12-27T08:19:01.995000+00:00"
-      },
-      {
-        "title": "Dav1d 1.6.0 Concorde",
-        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-        "score": 177,
-        "source": "Hacker News",
-        "published": "2026-12-27T06:48:48+00:00"
-      },
-      {
-        "title": "Dither is a programming language for creative coding",
-        "url": "https://dither-lang.netlify.app/",
-        "score": 121,
-        "source": "Hacker News",
-        "published": "2026-12-27T03:57:34+00:00"
-      },
-      {
-        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-        "score": 126,
-        "source": "Hacker News",
-        "published": "2026-12-27T03:47:52+00:00"
       }
     ],
     "reddit": [

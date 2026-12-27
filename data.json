@@ -1,153 +1,181 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-27T03:01:03.022636+00:00",
+  "last_updated": "2026-12-27T03:30:51.893393+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 236
+      "ms": 146
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 225
+      "ms": 177
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 201
+      "ms": 251
     },
     "BBC News": {
       "ok": true,
       "count": 31,
       "error": null,
-      "ms": 108
+      "ms": 143
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 165
+      "ms": 160
     },
     "CNA": {
       "ok": true,
-      "count": 18,
+      "count": 17,
       "error": null,
-      "ms": 178
+      "ms": 423
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 427
+      "ms": 612
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 374
+      "ms": 349
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 151
+      "ms": 129
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 126
+      "ms": 109
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 358
+      "ms": 702
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 280
+      "ms": 285
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 143
+      "ms": 175
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3157
+      "ms": 3182
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 233
+      "ms": 291
     },
     "RNZ": {
       "ok": true,
-      "count": 44,
+      "count": 45,
       "error": null,
-      "ms": 229
+      "ms": 307
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 549
+      "ms": 729
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 425
+      "ms": 364
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 408
+      "ms": 568
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 314
+      "ms": 270
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3101
+      "ms": 3253
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 151
+      "ms": 128
     },
     "The Independent": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 96
+      "ms": 153
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 154
+      "ms": 161
     }
   },
   "breaking": [
+    {
+      "title": "Israeli military says it struck Hezbollah’s chief of staff",
+      "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T02:49:02+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "published": "2026-12-26T21:37:24+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+          "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+          "published": "2026-12-26T21:15:35+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841",
+          "title": "Israeli military says it struck senior Hezbollah member",
+          "published": "2026-12-26T20:43:34+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
     {
       "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
       "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
@@ -193,28 +221,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Iraq puts security forces on highest alert after militia threat",
-      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/iraq-alert-militia-threat/",
-      "source": "Japan Times",
-      "published": "2026-12-27T00:12:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/iraq-nationwide-security-highest-alert-threat-6737711",
-          "title": "Iraq puts nationwide security forces on highest alert after militia threat",
-          "published": "2026-12-26T16:40:53+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004?cmp=rss",
-          "title": "Iraq puts nationwide security forces on highest alert after militia threat",
-          "published": "2026-12-26T15:38:10+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -231,10 +237,26 @@
       "consensus": 2.5
     },
     {
-      "title": "Singapore in 2026: political shake-ups, a dialect debate and the worst haze in 11 years",
-      "url": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years",
+      "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+      "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T02:04:27+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+          "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+          "published": "2026-12-26T21:43:38+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
+      "url": "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026",
       "source": "SCMP",
-      "published": "2026-12-27T03:00:10+00:00",
+      "published": "2026-12-27T03:20:06+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -243,25 +265,16 @@
       "title": "Hackers 'retrieve information' in attack on police system",
       "url": "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system",
       "source": "RNZ",
-      "published": "2026-12-27T02:48:05+00:00",
+      "published": "2026-12-27T03:14:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Bunnings data breach could be larger than first thought, email suggests",
-      "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
-      "source": "ABC Australia",
-      "published": "2026-12-27T02:36:05+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Woman dead and man fighting for life following house fire south of Brisbane",
-      "url": "https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054",
-      "source": "ABC Australia",
-      "published": "2026-12-27T02:31:34+00:00",
+      "title": "Trumpian turmoil will continue into 2027",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/trump-turmoil-continue/",
+      "source": "Japan Times",
+      "published": "2026-12-27T03:06:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -387,34 +400,6 @@
       "consensus": 4.5
     },
     {
-      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-      "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
-      "source": "The Hindu",
-      "published": "2026-12-26T02:33:22+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/",
-          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-          "published": "2026-12-26T00:31:00+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
-          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-          "published": "2026-12-25T21:36:00+00:00"
-        },
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss",
-          "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-          "published": "2026-12-25T20:41:35+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
       "title": "Russia hits Kyiv with missiles after Christmas truce ends",
       "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
       "source": "NPR World",
@@ -437,23 +422,23 @@
       "consensus": 4.0
     },
     {
-      "title": "Israeli military says it struck Hezbollah’s chief of staff",
-      "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
-      "source": "The Hindu",
-      "published": "2026-12-26T23:51:25+00:00",
+      "title": "Iraq puts security forces on highest alert after militia threat",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/iraq-alert-militia-threat/",
+      "source": "Japan Times",
+      "published": "2026-12-27T00:12:00+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
-          "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
-          "published": "2026-12-26T21:15:35+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/iraq-nationwide-security-highest-alert-threat-6737711",
+          "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+          "published": "2026-12-26T16:40:53+00:00"
         },
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841",
-          "title": "Israeli military says it struck senior Hezbollah member",
-          "published": "2026-12-26T20:43:34+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004?cmp=rss",
+          "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+          "published": "2026-12-26T15:38:10+00:00"
         }
       ],
       "consensus": 3.5
@@ -503,6 +488,28 @@
       "consensus": 3.5
     },
     {
+      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+      "source": "Euronews",
+      "published": "2026-12-26T11:16:16+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+          "published": "2026-12-26T08:25:23+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+          "published": "2026-12-26T04:15:07+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "DR Congo: Ebola outbreak death toll tops 7,000",
       "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
@@ -520,6 +527,28 @@
           "url": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
           "title": "Conflict worsens Ebola outbreak in DR Congo",
           "published": "2026-12-22T23:20:27+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+      "url": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
+      "source": "The Hindu",
+      "published": "2026-12-26T02:33:22+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "published": "2026-12-25T21:36:00+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss",
+          "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+          "published": "2026-12-25T20:41:35+00:00"
         }
       ],
       "consensus": 3.5
@@ -591,28 +620,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Trump says he is weighing military action against Cuba",
-      "url": "https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba",
-      "source": "Semafor",
-      "published": "2026-12-25T11:20:07+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
-          "title": "Trump says weighing whether Cuba military action necessary: reports",
-          "published": "2026-12-25T03:09:57+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
-          "title": "Trump says weighing whether Cuba military action necessary: NBC",
-          "published": "2026-12-25T03:03:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "China and US agree to extend trade truce by six months",
       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
       "source": "Africanews",
@@ -633,22 +640,6 @@
         }
       ],
       "consensus": 3.0
-    },
-    {
-      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-      "source": "SCMP",
-      "published": "2026-12-26T22:40:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-          "published": "2026-12-26T21:37:24+00:00"
-        }
-      ],
-      "consensus": 2.5
     },
     {
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
@@ -769,22 +760,6 @@
       "consensus": 2.5
     },
     {
-      "title": "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
-      "url": "https://www.independent.co.uk/news/world/americas/ecuador-landslides-rains-deaths-el-nino-b3108524.html",
-      "source": "The Independent",
-      "published": "2026-12-26T06:06:13+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
-          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
-          "published": "2026-12-26T04:15:07+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
       "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
       "source": "France24",
@@ -865,6 +840,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Trump says he is weighing military action against Cuba",
+      "url": "https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba",
+      "source": "Semafor",
+      "published": "2026-12-25T11:20:07+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
+          "title": "Trump says weighing whether Cuba military action necessary: reports",
+          "published": "2026-12-25T03:09:57+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Wretched weather in U.S. prompts holiday travel chaos",
       "url": "https://www.thehindu.com/news/international/wretched-weather-in-us-prompts-holiday-travel-chaos/article71855658.ece",
       "source": "The Hindu",
@@ -917,22 +908,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-      "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
-      "source": "The Hindu",
-      "published": "2026-12-26T23:49:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
-          "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
-          "published": "2026-12-26T21:43:38+00:00"
-        }
-      ],
-      "consensus": 2.0
     },
     {
       "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
@@ -1042,6 +1017,38 @@
           "url": "https://www.straitstimes.com/asia/east-asia/3-year-old-boy-in-japan-found-dead-in-ditch-during-kindergarten-trip",
           "title": "3-year-old boy in Japan found dead in ditch during kindergarten trip",
           "published": "2026-12-26T13:50:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+      "url": "https://www.thehindu.com/news/international/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism/article71859377.ece",
+      "source": "The Hindu",
+      "published": "2026-12-26T13:49:30+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism",
+          "title": "Maldives reassures tourists over Christmas celebrations after ban draws criticism from US",
+          "published": "2026-12-26T13:44:34+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Residents sue developer GLP Japan to halt data centre project",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
+      "source": "SCMP",
+      "published": "2026-12-26T05:00:13+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer",
+          "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+          "published": "2026-12-25T10:37:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -1191,10 +1198,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49113.3,
+        "price": 49207.53,
         "currency": "USD",
-        "change": -184.16,
-        "change_percent": -0.37,
+        "change": -89.93,
+        "change_percent": -0.18,
         "name": "Bitcoin"
       }
     ],
@@ -1488,6 +1495,20 @@
   "web": {
     "tech": [
       {
+        "title": "Ask HN: How Would AI Smell?",
+        "url": "https://news.ycombinator.com/item?id=51069669",
+        "score": 10,
+        "source": "Hacker News",
+        "published": "2026-12-27T02:48:26+00:00"
+      },
+      {
+        "title": "Show HN: An ESP32 Car Gauge",
+        "url": "https://github.com/zhengnanli/round-gauge",
+        "score": 16,
+        "source": "Hacker News",
+        "published": "2026-12-27T02:35:48+00:00"
+      },
+      {
         "title": "[sic] is by humans, for humans and about humans - statement of purpose",
         "url": "https://sic.pm/about/purpose/",
         "comments_url": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans",
@@ -1506,7 +1527,7 @@
       {
         "title": "The Art of the Holzhausen",
         "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-        "score": 36,
+        "score": 39,
         "source": "Hacker News",
         "published": "2026-12-26T23:19:56+00:00"
       },
@@ -1521,21 +1542,21 @@
       {
         "title": "Is buffer overflow detection already clean in Qwen3-32B?",
         "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-        "score": 126,
+        "score": 133,
         "source": "Hacker News",
         "published": "2026-12-26T21:18:28+00:00"
       },
       {
         "title": "UK Pirate Radio – Archive of British pirate radio stations",
         "url": "https://ukpirateradio.co.uk/",
-        "score": 137,
+        "score": 139,
         "source": "Hacker News",
         "published": "2026-12-26T20:44:20+00:00"
       },
       {
         "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
         "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "score": 9,
+        "score": 19,
         "source": "Hacker News",
         "published": "2026-12-26T20:01:22+00:00"
       },
@@ -1558,7 +1579,7 @@
       {
         "title": "Proxmox VE flaw lets container console users run commands as root on the host",
         "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "score": 153,
+        "score": 155,
         "source": "Hacker News",
         "published": "2026-12-26T17:35:31+00:00"
       },
@@ -1573,31 +1594,16 @@
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "score": 821,
+        "score": 833,
         "source": "Hacker News",
         "published": "2026-12-26T16:19:19+00:00"
       },
       {
         "title": "How BART Works",
         "url": "https://gaissmai.github.io/bart/",
-        "score": 10,
+        "score": 17,
         "source": "Hacker News",
         "published": "2026-12-26T16:00:24+00:00"
-      },
-      {
-        "title": "Moonotype, a font that runs Lua",
-        "url": "https://moonotype.jross.dev/",
-        "comments_url": "https://lobste.rs/s/ggkpun/moonotype_font_runs_lua",
-        "score": 28,
-        "source": "Lobste.rs",
-        "published": "2026-12-26T15:50:37.612000+00:00"
-      },
-      {
-        "title": "Tell HN: Everyone is building something and no one is using anything",
-        "url": "https://news.ycombinator.com/item?id=51061881",
-        "score": 1381,
-        "source": "Hacker News",
-        "published": "2026-12-26T15:10:46+00:00"
       }
     ],
     "reddit": [

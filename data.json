@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-27T10:31:09.890620+00:00",
+  "last_updated": "2026-12-27T11:01:08.622326+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 258
+      "ms": 283
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 242
+      "ms": 179
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 81
+      "ms": 177
     },
     "BBC News": {
       "ok": true,
       "count": 32,
       "error": null,
-      "ms": 148
+      "ms": 167
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 243
+      "ms": 323
     },
     "CNA": {
       "ok": true,
       "count": 17,
       "error": null,
-      "ms": 134
+      "ms": 263
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 104
+      "ms": 1842
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 358
+      "ms": 309
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 42
+      "ms": 133
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 108
+      "ms": 162
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 629
+      "ms": 536
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 200
+      "ms": 7371
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 137
+      "ms": 188
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3152
+      "ms": 3239
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 88
+      "ms": 189
     },
     "RNZ": {
       "ok": true,
-      "count": 46,
+      "count": 0,
       "error": null,
-      "ms": 269
+      "ms": 187
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 443
+      "ms": 1165
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 415
+      "ms": 384
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 502
+      "ms": 715
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 207
+      "ms": 381
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3102
+      "ms": 3187
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 167
+      "ms": 151
     },
     "The Independent": {
       "ok": true,
-      "count": 30,
+      "count": 31,
       "error": null,
-      "ms": 130
+      "ms": 151
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 126
+      "ms": 170
     }
   },
   "breaking": [
@@ -183,10 +183,32 @@
       "consensus": 6.5
     },
     {
-      "title": "Pro-Netanyahu supporters clash with police, set fires",
-      "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
-      "source": "France24",
-      "published": "2026-12-27T09:51:51+00:00",
+      "title": "Fire in Japan’s Hokkaido leaves 3 dead, others missing",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing",
+      "source": "SCMP",
+      "published": "2026-12-27T10:48:12+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
+          "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
+          "published": "2026-12-27T06:14:17+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/2-bodies-found-after-hokkaido-fire-others-unaccounted-for",
+          "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
+          "published": "2026-12-27T05:09:00+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T09:13:58+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -242,22 +264,6 @@
           "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
           "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
           "published": "2026-12-26T19:56:06+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
-      "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T07:42:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "published": "2026-12-26T16:14:23+00:00"
         }
       ],
       "consensus": 2.5
@@ -679,6 +685,22 @@
       "consensus": 3.0
     },
     {
+      "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+      "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T07:42:23+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "published": "2026-12-26T16:14:23+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
       "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
       "source": "France24",
@@ -904,22 +926,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/us-returns-2300-year-old-silk-manuscript-volume-to-china",
           "title": "US returns final volume of 2,300-year-old Zidanku Silk Manuscript to China",
           "published": "2026-12-27T00:50:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-      "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T06:14:17+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/2-bodies-found-after-hokkaido-fire-others-unaccounted-for",
-          "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-          "published": "2026-12-27T05:09:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -1213,10 +1219,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49825.5,
+        "price": 49762.08,
         "currency": "USD",
-        "change": 528.04,
-        "change_percent": 1.07,
+        "change": 464.62,
+        "change_percent": 0.94,
         "name": "Bitcoin"
       }
     ],
@@ -1510,6 +1516,21 @@
   "web": {
     "tech": [
       {
+        "title": "conflagrate.software",
+        "url": "https://conflagrate.software",
+        "comments_url": "https://lobste.rs/s/v3eafa/conflagrate_software",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-27T10:43:16.492000+00:00"
+      },
+      {
+        "title": "Asahi Linux Progress Linux 7.4",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "score": 17,
+        "source": "Hacker News",
+        "published": "2026-12-27T10:13:54+00:00"
+      },
+      {
         "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
         "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
         "comments_url": "https://lobste.rs/s/sis64k/self_study_cmu_intro_database_systems",
@@ -1521,14 +1542,14 @@
         "title": "Asahi Linux Progress Report: Linux 7.4",
         "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
         "comments_url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4",
-        "score": 2,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-27T09:33:17.051000+00:00"
       },
       {
         "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
         "url": "https://www.nippon.com/en/articles/-/58275",
-        "score": 54,
+        "score": 89,
         "source": "Hacker News",
         "published": "2026-12-27T09:16:39+00:00"
       },
@@ -1536,49 +1557,49 @@
         "title": "Rust’s LLM policy doesn’t work",
         "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
         "comments_url": "https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work",
-        "score": 6,
+        "score": 9,
         "source": "Lobste.rs",
         "published": "2026-12-27T08:19:01.995000+00:00"
       },
       {
         "title": "Dav1d 1.6.0 Concorde",
         "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-        "score": 122,
+        "score": 135,
         "source": "Hacker News",
         "published": "2026-12-27T06:48:48+00:00"
       },
       {
         "title": "Stryker – What is mutation testing?",
         "url": "https://stryker-mutator.io/docs/",
-        "score": 48,
+        "score": 51,
         "source": "Hacker News",
         "published": "2026-12-27T06:47:44+00:00"
       },
       {
         "title": "Intel GPU D270: Software Ready for Evolving AI Models",
         "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "score": 50,
+        "score": 53,
         "source": "Hacker News",
         "published": "2026-12-27T04:46:00+00:00"
       },
       {
         "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
         "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-        "score": 71,
+        "score": 76,
         "source": "Hacker News",
         "published": "2026-12-27T04:36:46+00:00"
       },
       {
         "title": "Dither is a programming language for creative coding",
         "url": "https://dither-lang.netlify.app/",
-        "score": 94,
+        "score": 99,
         "source": "Hacker News",
         "published": "2026-12-27T03:57:34+00:00"
       },
       {
         "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
         "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-        "score": 102,
+        "score": 104,
         "source": "Hacker News",
         "published": "2026-12-27T03:47:52+00:00"
       },
@@ -1586,7 +1607,7 @@
         "title": "[sic] is by humans, for humans and about humans - statement of purpose",
         "url": "https://sic.pm/about/purpose/",
         "comments_url": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans",
-        "score": 13,
+        "score": 14,
         "source": "Lobste.rs",
         "published": "2026-12-27T01:47:06.963000+00:00"
       },
@@ -1594,7 +1615,7 @@
         "title": "News/Merry Christmas 2026! NEVER SEEN",
         "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
         "comments_url": "https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen",
-        "score": 11,
+        "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-27T01:05:41.078000+00:00"
       },
@@ -1605,21 +1626,6 @@
         "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-26T22:02:16.303000+00:00"
-      },
-      {
-        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "score": 323,
-        "source": "Hacker News",
-        "published": "2026-12-26T20:01:22+00:00"
-      },
-      {
-        "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "comments_url": "https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non",
-        "score": 74,
-        "source": "Lobste.rs",
-        "published": "2026-12-26T19:56:57.124000+00:00"
       }
     ],
     "reddit": [

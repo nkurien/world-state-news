@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-27T07:01:06.844867+00:00",
+  "last_updated": "2026-12-27T07:31:15.036601+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 148
+      "ms": 192
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 139
+      "ms": 187
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 163
+      "ms": 98
     },
     "BBC News": {
       "ok": true,
       "count": 32,
       "error": null,
-      "ms": 126
+      "ms": 67
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 344
+      "ms": 318
     },
     "CNA": {
       "ok": true,
-      "count": 16,
+      "count": 17,
       "error": null,
-      "ms": 217
+      "ms": 113
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 2571
+      "ms": 87
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 290
+      "ms": 317
     },
     "Euronews": {
       "ok": true,
-      "count": 38,
+      "count": 39,
       "error": null,
-      "ms": 1080
+      "ms": 45
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 53
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+      "ms": 3210
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 415
+      "ms": 217
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 315
+      "ms": 223
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 97
+      "ms": 141
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3182
+      "ms": 3164
     },
     "RFI English": {
-      "ok": true,
-      "count": 21,
-      "error": null,
-      "ms": 52
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.rfi.fr/en/rss",
+      "ms": 3275
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 47,
       "error": null,
-      "ms": 131
+      "ms": 201
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 656
+      "ms": 457
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 387
+      "ms": 404
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 750
+      "ms": 550
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 433
+      "ms": 231
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3214
+      "ms": 3124
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 140
+      "ms": 187
     },
     "The Independent": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 159
+      "ms": 135
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 146
+      "ms": 128
     }
   },
   "breaking": [
@@ -177,67 +177,39 @@
       "consensus": 5.0
     },
     {
-      "title": "Israeli military says it struck Hezbollah’s chief of staff",
+      "title": "Hezbollah senior commander killed in Israeli strike, armed group confirms",
       "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
       "source": "The Hindu",
-      "published": "2026-12-27T05:20:44+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
-          "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
-          "published": "2026-12-27T04:14:47+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-          "published": "2026-12-26T21:37:24+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841",
-          "title": "Israeli military says it struck senior Hezbollah member",
-          "published": "2026-12-26T20:43:34+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-      "source": "NPR World",
-      "published": "2026-12-27T04:25:20+00:00",
+      "published": "2026-12-27T07:07:59+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
-          "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-          "published": "2026-12-27T02:04:27+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+          "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
+          "published": "2026-12-27T07:00:36+00:00"
         },
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
-          "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
-          "published": "2026-12-26T21:43:38+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "published": "2026-12-27T06:48:17+00:00"
         }
       ],
       "consensus": 3.5
     },
     {
-      "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
-      "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
       "source": "The Hindu",
-      "published": "2026-12-27T06:33:05+00:00",
+      "published": "2026-12-27T07:04:27+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "published": "2026-12-26T16:14:23+00:00"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+          "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "published": "2026-12-27T03:55:34+00:00"
         }
       ],
       "consensus": 2.5
@@ -259,22 +231,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-27T06:48:17+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-          "title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-          "published": "2026-12-27T06:03:18+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "China recovers final volume of 2,300-year-old classical text from the US",
       "url": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
       "source": "SCMP",
@@ -291,10 +247,28 @@
       "consensus": 2.0
     },
     {
-      "title": "Zahid thanks Malaysia’s king for decree on Barisan Nasional’s continued role in federal govt",
-      "url": "https://www.straitstimes.com/asia/se-asia/ahmad-zahid-thanks-malaysias-king-for-decree-on-bns-continued-role-in-federal-govt",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T07:26:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Four killed in Nepal helicopter crash",
+      "url": "https://www.straitstimes.com/asia/south-asia/four-killed-in-nepal-helicopter-crash",
       "source": "Straits Times",
-      "published": "2026-12-27T06:50:00+00:00",
+      "published": "2026-12-27T07:18:30+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump has not lost his power to shape US politics",
+      "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T07:04:44+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -302,18 +276,40 @@
   ],
   "world": [
     {
+      "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+      "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+      "source": "The Independent",
+      "published": "2026-12-27T04:14:47+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+          "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+          "published": "2026-12-26T22:40:34+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "published": "2026-12-26T21:37:24+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841",
+          "title": "Israeli military says it struck senior Hezbollah member",
+          "published": "2026-12-26T20:43:34+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
       "title": "US warship spotted off Cuba coast sparks military strike fears",
       "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
       "source": "The Independent",
       "published": "2026-12-26T23:31:05+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-          "title": "US warship spotted off the coast of Cuba amid mounting tensions",
-          "published": "2026-12-26T11:11:43+00:00"
-        },
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
@@ -333,63 +329,7 @@
           "published": "2026-12-26T01:43:00+00:00"
         }
       ],
-      "consensus": 5.5
-    },
-    {
-      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-      "source": "Euronews",
-      "published": "2026-12-26T13:09:31+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "title": "Boko Haram attack kills dozens of Chadian soldiers",
-          "published": "2026-12-26T11:32:03+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
-          "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
-          "published": "2026-12-26T11:02:34+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-          "title": "Boko Haram attack kills more than 50 Chadian soldiers",
-          "published": "2026-12-26T07:15:13+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
-      "url": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
-      "source": "CNA",
-      "published": "2026-12-25T20:06:00+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "published": "2026-12-25T16:09:00+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-christmas-blessing",
-          "title": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in Christmas blessing",
-          "published": "2026-12-25T12:39:51+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "published": "2026-12-25T12:21:37+00:00"
-        }
-      ],
-      "consensus": 5.0
+      "consensus": 4.5
     },
     {
       "title": "Brazilian care home fire leaves at least 14 dead on Christmas Day",
@@ -418,6 +358,72 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
+      "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+      "source": "Euronews",
+      "published": "2026-12-26T13:09:31+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "published": "2026-12-26T11:32:03+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+          "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+          "published": "2026-12-26T11:02:34+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Pope prays for Gaza, Sudan, Ukraine in Christmas blessing",
+      "url": "https://www.channelnewsasia.com/world/pope-leo-prayers-gaza-sudan-ukraine-christmas-6737196",
+      "source": "CNA",
+      "published": "2026-12-25T20:06:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "published": "2026-12-25T16:09:00+00:00"
+        },
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "published": "2026-12-25T12:21:37+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "source": "NPR World",
+      "published": "2026-12-27T04:25:20+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+          "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+          "published": "2026-12-27T02:04:27+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+          "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+          "published": "2026-12-26T21:43:38+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
@@ -481,50 +487,6 @@
           "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004?cmp=rss",
           "title": "Iraq puts nationwide security forces on highest alert after militia threat",
           "published": "2026-12-26T15:38:10+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
-      "url": "https://www.channelnewsasia.com/world/israel-strike-gaza-kill-nine-child-6737801",
-      "source": "CNA",
-      "published": "2026-12-26T19:14:09+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-          "title": "Israeli strikes on Gaza kill at least 11, including child",
-          "published": "2026-12-26T18:17:40+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
-          "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-          "published": "2026-12-26T15:40:25+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-26T10:48:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-          "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-          "published": "2026-12-26T10:12:49+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
-          "title": "Conflict worsens Ebola outbreak in DR Congo",
-          "published": "2026-12-22T23:20:27+00:00"
         }
       ],
       "consensus": 3.5
@@ -596,49 +558,17 @@
       "consensus": 3.0
     },
     {
-      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-      "source": "France24",
-      "published": "2026-12-26T21:11:33+00:00",
+      "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+      "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T06:33:05+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
-          "published": "2026-12-24T11:58:51+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-      "source": "France24",
-      "published": "2026-12-26T19:35:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
-          "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
-          "published": "2026-12-26T13:19:54+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
-      "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
-      "source": "SCMP",
-      "published": "2026-12-26T17:46:58+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/france/20261226-french-judge-charges-man-accused-of-throwing-twin-babies-out-of-window",
-          "title": "French judge charges man accused of throwing twin babies out of a window",
-          "published": "2026-12-26T15:07:45+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "published": "2026-12-26T16:14:23+00:00"
         }
       ],
       "consensus": 2.5
@@ -660,55 +590,33 @@
       "consensus": 2.5
     },
     {
-      "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
-      "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
-      "source": "France24",
-      "published": "2026-12-26T12:55:31+00:00",
+      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "published": "2026-12-26T10:48:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
-          "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
-          "published": "2026-12-24T12:51:56+00:00"
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
+          "title": "Conflict worsens Ebola outbreak in DR Congo",
+          "published": "2026-12-22T23:20:27+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Ousted Bangladesh PM Hasina reaffirms Dec 28 return plan, government dismisses it",
-      "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
-      "source": "Straits Times",
-      "published": "2026-12-26T12:01:52+00:00",
+      "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
+      "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
+      "source": "The Moscow Times",
+      "published": "2026-12-26T10:11:22+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-          "title": "Ex PM Hasina to return to Bangladesh on Monday",
-          "published": "2026-12-26T09:36:30+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans return from exile",
-      "url": "https://www.straitstimes.com/asia/south-asia/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-return-from-exile",
-      "source": "Straits Times",
-      "published": "2026-12-26T10:05:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
-          "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-          "published": "2026-12-26T09:27:39+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile",
-          "title": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
-          "published": "2026-12-25T17:59:14+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+          "title": "Russia pounds Kyiv with missiles after Christmas ceasefire, one person killed",
+          "published": "2026-12-25T23:34:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -730,22 +638,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-      "source": "France24",
-      "published": "2026-12-25T22:07:57+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/pakistan-shuts-al-jazeera-office-after-networks-coverage-of-militant-attack",
-          "title": "Al Jazeera slams Pakistan ban as ‘serious escalation’",
-          "published": "2026-12-25T17:37:05+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
       "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
       "source": "Africanews",
@@ -757,22 +649,6 @@
           "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
           "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
           "published": "2026-12-25T15:47:53+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
-      "url": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
-      "source": "The Hindu",
-      "published": "2026-12-25T20:23:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/africa/20261225-drc-kinshasa-floods-leave-at-least-115-dead",
-          "title": "DRC: Kinshasa floods leave at least 115 dead",
-          "published": "2026-12-25T16:26:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -848,6 +724,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
+      "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T07:03:22+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-will-be-arrested-immediately-if-she-returns-chief-prosecutor",
+          "title": "Ousted Bangladeshi PM Hasina will be arrested immediately if she returns: Chief prosecutor",
+          "published": "2026-12-27T06:35:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
+      "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T06:14:17+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/2-bodies-found-after-hokkaido-fire-others-unaccounted-for",
+          "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
+          "published": "2026-12-27T05:09:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
       "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
       "source": "Japan Times",
@@ -880,17 +788,17 @@
       "consensus": 2.0
     },
     {
-      "title": "Polish Army Says Airspace Breached by Russian Drone",
-      "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
-      "source": "The Moscow Times",
-      "published": "2026-12-26T20:55:51+00:00",
+      "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
+      "url": "https://www.channelnewsasia.com/world/israel-strike-gaza-kill-nine-child-6737801",
+      "source": "CNA",
+      "published": "2026-12-26T19:14:09+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-          "title": "Polish army says airspace breached by Russian drone",
-          "published": "2026-12-26T06:05:34+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+          "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+          "published": "2026-12-26T15:40:25+00:00"
         }
       ],
       "consensus": 2.0
@@ -907,44 +815,6 @@
           "url": "https://www.thehindu.com/news/international/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism/article71860184.ece",
           "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
           "published": "2026-12-26T18:20:13+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-      "source": "France24",
-      "published": "2026-12-26T16:58:49+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
-          "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
-          "published": "2026-12-26T10:11:22+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "published": "2026-12-25T04:22:05+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Boko Haram attacks kill 56 in Chad",
-      "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
-      "source": "France24",
-      "published": "2026-12-26T16:56:53+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "published": "2026-12-26T15:19:58+00:00"
         }
       ],
       "consensus": 2.0
@@ -998,22 +868,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-      "source": "Euronews",
-      "published": "2026-12-26T11:16:16+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-          "published": "2026-12-26T08:25:23+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
       "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
       "source": "Japan Times",
@@ -1046,6 +900,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
+      "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-24T12:51:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
+          "published": "2026-12-24T11:58:51+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
       "url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
       "source": "Africanews",
@@ -1060,6 +930,58 @@
         }
       ],
       "consensus": 1.5
+    },
+    {
+      "title": "Christmas traditions bring Bethlehem's Manger Square to life",
+      "url": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
+      "source": "Africanews",
+      "published": "2026-12-24T15:30:15+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life",
+          "title": "Christmas traditions bring Bethlehem's Manger Square to life",
+          "published": "2026-12-24T15:21:07+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Pakistan acted as backchannel between U.S., Taliban in case of missing Afghan-American",
+      "url": "https://www.thehindu.com/news/international/pakistan-acted-as-backchannel-between-us-taliban-in-case-of-missing-afghan-american/article71861460.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T07:09:01+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "One killed as two trains collide in northern Egypt",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T06:59:13+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Serbia votes for president in shadow of deadly factory blast",
+      "url": "https://www.channelnewsasia.com/world/serbia-votes-president-in-shadow-deadly-factory-blast-6738146",
+      "source": "CNA",
+      "published": "2026-12-27T06:58:56+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+      "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T06:58:06+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "tickers": [
@@ -1206,10 +1128,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49344.75,
+        "price": 49461.23,
         "currency": "USD",
-        "change": 47.29,
-        "change_percent": 0.1,
+        "change": 163.77,
+        "change_percent": 0.33,
         "name": "Bitcoin"
       }
     ],
@@ -1503,52 +1425,66 @@
   "web": {
     "tech": [
       {
+        "title": "Dav1d 1.6.0 Concorde",
+        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "score": 6,
+        "source": "Hacker News",
+        "published": "2026-12-27T06:48:48+00:00"
+      },
+      {
+        "title": "Stryker – What is mutation testing?",
+        "url": "https://stryker-mutator.io/docs/",
+        "score": 9,
+        "source": "Hacker News",
+        "published": "2026-12-27T06:47:44+00:00"
+      },
+      {
         "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
         "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-        "score": 30,
+        "score": 35,
         "source": "Hacker News",
         "published": "2026-12-27T04:36:46+00:00"
       },
       {
         "title": "OSAI Defense: AI You Control, Not AI That Controls You",
         "url": "https://osaidefense.org/",
-        "score": 62,
+        "score": 91,
         "source": "Hacker News",
         "published": "2026-12-27T04:16:32+00:00"
       },
       {
         "title": "Parrot – Find tests that pass without testing anything",
         "url": "https://github.com/ghassan-gaidi/parrot",
-        "score": 22,
+        "score": 24,
         "source": "Hacker News",
         "published": "2026-12-27T04:11:48+00:00"
       },
       {
         "title": "Dither is a programming language for creative coding",
         "url": "https://dither-lang.netlify.app/",
-        "score": 50,
+        "score": 54,
         "source": "Hacker News",
         "published": "2026-12-27T03:57:34+00:00"
       },
       {
-        "title": "Show HN: An ESP32 Car Gauge",
-        "url": "https://github.com/zhengnanli/round-gauge",
-        "score": 49,
+        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+        "score": 51,
         "source": "Hacker News",
-        "published": "2026-12-27T02:35:48+00:00"
+        "published": "2026-12-27T03:47:52+00:00"
       },
       {
-        "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-        "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-        "score": 50,
+        "title": "Show HN: An ESP32 Car Gauge",
+        "url": "https://github.com/zhengnanli/round-gauge",
+        "score": 54,
         "source": "Hacker News",
-        "published": "2026-12-27T02:28:47+00:00"
+        "published": "2026-12-27T02:35:48+00:00"
       },
       {
         "title": "[sic] is by humans, for humans and about humans - statement of purpose",
         "url": "https://sic.pm/about/purpose/",
         "comments_url": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-27T01:47:06.963000+00:00"
       },
@@ -1556,7 +1492,7 @@
         "title": "News/Merry Christmas 2026! NEVER SEEN",
         "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
         "comments_url": "https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-27T01:05:41.078000+00:00"
       },
@@ -1569,23 +1505,16 @@
         "published": "2026-12-26T22:02:16.303000+00:00"
       },
       {
-        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-        "score": 149,
-        "source": "Hacker News",
-        "published": "2026-12-26T21:18:28+00:00"
-      },
-      {
         "title": "UK Pirate Radio – Archive of British pirate radio stations",
         "url": "https://ukpirateradio.co.uk/",
-        "score": 172,
+        "score": 175,
         "source": "Hacker News",
         "published": "2026-12-26T20:44:20+00:00"
       },
       {
         "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
         "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "score": 191,
+        "score": 209,
         "source": "Hacker News",
         "published": "2026-12-26T20:01:22+00:00"
       },
@@ -1593,7 +1522,7 @@
         "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
         "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
         "comments_url": "https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non",
-        "score": 55,
+        "score": 59,
         "source": "Lobste.rs",
         "published": "2026-12-26T19:56:57.124000+00:00"
       },
@@ -1604,14 +1533,6 @@
         "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-26T19:28:34.176000+00:00"
-      },
-      {
-        "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
-        "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-        "comments_url": "https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case",
-        "score": 18,
-        "source": "Lobste.rs",
-        "published": "2026-12-26T16:40:00.695000+00:00"
       }
     ],
     "reddit": [

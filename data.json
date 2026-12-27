@@ -1,197 +1,153 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-27T21:31:15.626462+00:00",
+  "last_updated": "2026-12-27T22:01:17.547548+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 52
+      "ms": 186
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 156
+      "ms": 215
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 55
+      "ms": 61
     },
     "BBC News": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 44
+      "ms": 69
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 76
+      "ms": 93
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 88
+      "ms": 78
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 62
+      "ms": 245
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 173
+      "ms": 382
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 123
+      "ms": 72
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 66
+      "ms": 57
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 243
+      "ms": 441
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 308
+      "ms": 163
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 94
+      "ms": 86
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3142
+      "ms": 3089
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 81
+      "ms": 112
     },
     "RNZ": {
       "ok": true,
-      "count": 45,
+      "count": 43,
       "error": null,
-      "ms": 55
+      "ms": 152
     },
     "SCMP": {
-      "ok": true,
-      "count": 50,
-      "error": null,
-      "ms": 559
+      "ok": false,
+      "count": 0,
+      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
+      "ms": 3110
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 482
+      "ms": 398
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 297
+      "ms": 283
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 181
+      "ms": 154
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3083
+      "ms": 3054
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 115
+      "ms": 188
     },
     "The Independent": {
       "ok": true,
-      "count": 24,
+      "count": 25,
       "error": null,
-      "ms": 123
+      "ms": 111
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 139
+      "ms": 164
     }
   },
   "breaking": [
-    {
-      "title": "Concert stampede kills 21 people in Cameroon",
-      "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
-      "source": "ABC Australia",
-      "published": "2026-12-27T20:35:02+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-          "published": "2026-12-27T15:21:37+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "published": "2026-12-26T20:45:16+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
-      "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
-      "source": "Euronews",
-      "published": "2026-12-27T21:17:24+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
-          "title": "Trump seeks to ban remittances from U.S. to Somalia",
-          "published": "2026-12-27T19:09:32+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
-          "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
-          "published": "2026-12-27T18:49:04+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
     {
       "title": "Serbia's student-led movement declares victory in presidential election",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
@@ -206,48 +162,42 @@
           "published": "2026-12-27T20:41:01+00:00"
         },
         {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
-          "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
-          "published": "2026-12-27T20:36:36+00:00"
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "published": "2026-12-27T20:31:00+00:00"
         }
       ],
-      "consensus": 3.5
+      "consensus": 3.0
     },
     {
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T19:20:39+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
-          "title": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
-          "published": "2026-12-27T19:06:06+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
-          "title": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
-          "published": "2026-12-27T17:42:39+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Serbia's Saicic set to win presidential vote-pollster",
-      "url": "https://www.channelnewsasia.com/world/serbia-presidential-vote-saicic-set-win-6738621",
-      "source": "CNA",
-      "published": "2026-12-27T20:47:39+00:00",
+      "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+      "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T21:55:12+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
-          "published": "2026-12-27T20:31:00+00:00"
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "published": "2026-12-27T15:21:37+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+      "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+      "source": "Euronews",
+      "published": "2026-12-27T21:17:24+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+          "title": "Trump seeks to ban remittances from U.S. to Somalia",
+          "published": "2026-12-27T19:09:32+00:00"
         }
       ],
       "consensus": 2.5
@@ -269,6 +219,22 @@
       "consensus": 2.5
     },
     {
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T19:20:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate/article71862885.ece",
+          "title": "A group of Caribbean nations offers to mediate as tensions between U.S., Cuba escalate",
+          "published": "2026-12-27T19:06:06+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
       "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
       "source": "NPR World",
@@ -285,10 +251,19 @@
       "consensus": 2.5
     },
     {
-      "title": "Iran war exposes the fragility of America’s encirclement of China",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3379001/iran-war-exposes-fragility-americas-encirclement-china",
-      "source": "SCMP",
-      "published": "2026-12-27T21:30:08+00:00",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T21:55:31+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Gunfire forces mass evacuation at one of the biggest US malls",
+      "url": "https://www.independent.co.uk/news/world/americas/crime/american-dream-mall-shooting-gunfire-b3108917.html",
+      "source": "The Independent",
+      "published": "2026-12-27T21:55:20+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -300,14 +275,8 @@
       "url": "http://www.africanews.com/2026/12/27/at-least-21-killed-in-stampede-before-french-rapper-tiakolas-cameroon-show/",
       "source": "Africanews",
       "published": "2026-12-27T16:38:54+00:00",
-      "score": 6,
+      "score": 5,
       "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
-          "title": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
-          "published": "2026-12-27T15:52:04+00:00"
-        },
         {
           "source": "France24",
           "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
@@ -333,7 +302,7 @@
           "published": "2026-12-27T04:02:05+00:00"
         }
       ],
-      "consensus": 7.0
+      "consensus": 5.5
     },
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -464,50 +433,6 @@
       "consensus": 4.0
     },
     {
-      "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
-      "source": "SCMP",
-      "published": "2026-12-27T18:26:19+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/hezbollah-warn-commander-killing-dangerous-consequences-6738466",
-          "title": "Hezbollah warns commander's slaying will have 'dangerous consequences'",
-          "published": "2026-12-27T16:45:00+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-          "title": "Live: Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’",
-          "published": "2026-12-27T06:03:18+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Helicopter crash in Nepal kills all four on board",
-      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-27T17:59:10+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
-          "title": "Nepal helicopter crash kills 4",
-          "published": "2026-12-27T12:07:11+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/four-killed-in-nepal-helicopter-crash",
-          "title": "Four killed in Nepal helicopter crash",
-          "published": "2026-12-27T07:18:30+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -552,28 +477,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Fire in Japan’s Hokkaido leaves 4 dead, others missing",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing",
-      "source": "SCMP",
-      "published": "2026-12-27T10:48:12+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
-          "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-          "published": "2026-12-27T06:14:17+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/2-bodies-found-after-hokkaido-fire-others-unaccounted-for",
-          "title": "Fire in a town in Japan’s Hokkaido leaves four dead",
-          "published": "2026-12-27T05:09:00+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
       "title": "China and US agree to extend trade truce by six months",
       "url": "http://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/",
       "source": "Africanews",
@@ -594,6 +497,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T17:59:10+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/four-killed-in-nepal-helicopter-crash",
+          "title": "Four killed in Nepal helicopter crash",
+          "published": "2026-12-27T07:18:30+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Ukraine says Russian factory hit with domestic ballistic missile",
@@ -724,22 +643,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-      "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-25T20:41:35+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
-          "title": "Finnish President says downed object was likely Russian cruise missile",
-          "published": "2026-12-25T14:34:08+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
       "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
       "source": "Africanews",
@@ -815,22 +718,6 @@
           "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
           "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
           "published": "2026-12-27T08:14:37+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
-      "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T17:51:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-          "published": "2026-12-27T16:50:39+00:00"
         }
       ],
       "consensus": 2.0
@@ -916,17 +803,17 @@
       "consensus": 2.0
     },
     {
-      "title": "China recovers final volume of 2,300-year-old classical text from the US",
-      "url": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
-      "source": "SCMP",
-      "published": "2026-12-27T06:20:40+00:00",
+      "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
+      "url": "https://www.thehindu.com/news/international/fire-in-a-town-in-japans-hokkaido-leaves-two-dead-three-missing/article71861387.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T06:14:17+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/us-returns-2300-year-old-silk-manuscript-volume-to-china",
-          "title": "US returns final volume of 2,300-year-old Zidanku Silk Manuscript to China",
-          "published": "2026-12-27T00:50:00+00:00"
+          "url": "https://www.straitstimes.com/asia/east-asia/2-bodies-found-after-hokkaido-fire-others-unaccounted-for",
+          "title": "Fire in a town in Japan’s Hokkaido leaves four dead",
+          "published": "2026-12-27T05:09:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -980,10 +867,46 @@
       "consensus": 1.5
     },
     {
+      "title": "Ex-Ponsonby police station empty for seven years, up for sale",
+      "url": "https://www.rnz.co.nz/news/business/3364348/ex-ponsonby-police-station-empty-for-seven-years-up-for-sale",
+      "source": "RNZ",
+      "published": "2026-12-27T21:52:50+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Live: Animals euthanised, winds forecast as blaze battle continues",
+      "url": "https://www.rnz.co.nz/news/regional/3374138/live-animals-euthanised-winds-forecast-as-blaze-battle-continues",
+      "source": "RNZ",
+      "published": "2026-12-27T21:43:40+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Man charged after Sunday flight disruption at Auckland Airport",
+      "url": "https://www.rnz.co.nz/news/regional/3376777/man-charged-after-sunday-flight-disruption-at-auckland-airport",
+      "source": "RNZ",
+      "published": "2026-12-27T21:33:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Powerful nor’easter to hit East Coast with flood warnings and travel chaos",
       "url": "https://www.independent.co.uk/news/world/americas/us-storm-noreaster-east-coast-weather-b3108904.html",
       "source": "The Independent",
       "published": "2026-12-27T21:25:22+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Weather: Last week of 2026 brings the heat, cloud and rain",
+      "url": "https://www.rnz.co.nz/news/weather/3376560/weather-last-week-of-2026-brings-the-heat-cloud-and-rain",
+      "source": "RNZ",
+      "published": "2026-12-27T21:25:18+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1139,7 +1062,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.04,
+        "change_percent": -0.07,
         "name": "EUR/USD"
       },
       {
@@ -1147,7 +1070,7 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.03,
+        "change_percent": -0.02,
         "name": "GBP/USD"
       },
       {
@@ -1160,10 +1083,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49651.08,
+        "price": 49626.13,
         "currency": "USD",
-        "change": 353.62,
-        "change_percent": 0.72,
+        "change": 328.67,
+        "change_percent": 0.67,
         "name": "Bitcoin"
       }
     ],
@@ -1468,21 +1391,28 @@
         "title": "Dither Programming Language",
         "url": "https://dither-lang.netlify.app/",
         "comments_url": "https://lobste.rs/s/8skmvv/dither_programming_language",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-27T21:14:02.320000+00:00"
       },
       {
         "title": "AI debt insurance cost surges to record level",
         "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-        "score": 74,
+        "score": 89,
         "source": "Hacker News",
         "published": "2026-12-27T19:28:49+00:00"
       },
       {
+        "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+        "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+        "score": 15,
+        "source": "Hacker News",
+        "published": "2026-12-27T19:02:55+00:00"
+      },
+      {
         "title": "New stool test detects 90% of colorectal cancer cases",
         "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-        "score": 126,
+        "score": 146,
         "source": "Hacker News",
         "published": "2026-12-27T18:46:34+00:00"
       },
@@ -1490,7 +1420,7 @@
         "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
         "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
         "comments_url": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4",
-        "score": 1,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-27T18:10:59.371000+00:00"
       },
@@ -1513,7 +1443,7 @@
       {
         "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
         "url": "http://chunkofcoal.com/posts/gpu-json/",
-        "score": 340,
+        "score": 352,
         "source": "Hacker News",
         "published": "2026-12-27T16:51:00+00:00"
       },
@@ -1529,28 +1459,28 @@
         "title": "Windows 3.1 source code leaked",
         "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
         "comments_url": "https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked",
-        "score": 23,
+        "score": 25,
         "source": "Lobste.rs",
         "published": "2026-12-27T16:16:47.637000+00:00"
       },
       {
         "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
         "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-        "score": 49,
+        "score": 56,
         "source": "Hacker News",
         "published": "2026-12-27T16:16:26+00:00"
       },
       {
         "title": "Model_Citizens: 40th Chaos Communication Congress",
         "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-        "score": 171,
+        "score": 178,
         "source": "Hacker News",
         "published": "2026-12-27T15:05:27+00:00"
       },
       {
         "title": "Pulling Up the Ladder, Locking Down the Future",
         "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-        "score": 504,
+        "score": 582,
         "source": "Hacker News",
         "published": "2026-12-27T15:02:38+00:00"
       },
@@ -1561,14 +1491,6 @@
         "score": 1,
         "source": "Lobste.rs",
         "published": "2026-12-27T14:37:41.483000+00:00"
-      },
-      {
-        "title": "New Collision Attacks on SHA-512",
-        "url": "https://eprint.iacr.org/2026/3595",
-        "comments_url": "https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512",
-        "score": 16,
-        "source": "Lobste.rs",
-        "published": "2026-12-27T13:50:58.213000+00:00"
       }
     ],
     "reddit": [

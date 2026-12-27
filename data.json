@@ -1,30 +1,30 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-27T01:59:38.564845+00:00",
+  "last_updated": "2026-12-27T02:01:03.963054+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 251
+      "ms": 229
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 284
+      "ms": 199
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 158
+      "ms": 156
     },
     "BBC News": {
       "ok": true,
       "count": 31,
       "error": null,
-      "ms": 180
+      "ms": 135
     },
     "CBC World": {
       "ok": true,
@@ -36,115 +36,115 @@
       "ok": true,
       "count": 18,
       "error": null,
-      "ms": 170
+      "ms": 306
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 76
+      "ms": 2096
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 386
+      "ms": 486
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 47
+      "ms": 130
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 79
+      "ms": 200
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 378
+      "ms": 425
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 276
+      "ms": 257
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 90
+      "ms": 253
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3110
+      "ms": 3190
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 127
+      "ms": 344
     },
     "RNZ": {
       "ok": true,
-      "count": 43,
+      "count": 0,
       "error": null,
-      "ms": 226
+      "ms": 198
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 587
+      "ms": 739
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 428
+      "ms": 551
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 567
+      "ms": 656
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 107
+      "ms": 371
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3087
+      "ms": 3264
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 233
+      "ms": 246
     },
     "The Independent": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 297
+      "ms": 181
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 179
+      "ms": 199
     }
   },
   "breaking": [
@@ -189,34 +189,6 @@
       "consensus": 6.5
     },
     {
-      "title": "Israeli military says it struck Hezbollah’s chief of staff",
-      "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
-      "source": "The Hindu",
-      "published": "2026-12-26T23:51:25+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-          "published": "2026-12-26T21:37:24+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
-          "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
-          "published": "2026-12-26T21:15:35+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841",
-          "title": "Israeli military says it struck senior Hezbollah member",
-          "published": "2026-12-26T20:43:34+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
       "title": "Wave of US military aircraft positioning near Cuba: Report",
       "url": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
       "source": "CNA",
@@ -234,6 +206,28 @@
           "url": "https://www.japantimes.co.jp/news/2026/12/27/world/us-military-cuba/",
           "title": "Wave of U.S. military aircraft positioning near Cuba",
           "published": "2026-12-26T23:03:00+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Israeli military says it struck Hezbollah’s chief of staff",
+      "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+      "source": "The Hindu",
+      "published": "2026-12-26T23:51:25+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+          "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+          "published": "2026-12-26T21:15:35+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841",
+          "title": "Israeli military says it struck senior Hezbollah member",
+          "published": "2026-12-26T20:43:34+00:00"
         }
       ],
       "consensus": 3.5
@@ -287,19 +281,19 @@
       "consensus": 2.0
     },
     {
-      "title": "Indonesia faces risks of rising food prices amid looming El Nino threat",
-      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-faces-risks-of-rising-food-prices-amid-looming-el-nino-threat",
+      "title": "Heavy snow may cause traffic disruption along Sea of Japan coast on Dec 27",
+      "url": "https://www.straitstimes.com/asia/east-asia/heavy-snow-may-cause-traffic-disruption-along-sea-of-japan-coast-on-dec-27",
       "source": "Straits Times",
-      "published": "2026-12-27T01:55:00+00:00",
+      "published": "2026-12-27T01:59:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Live: Quick dismissals leave Australia reeling on third Test, day two",
-      "url": "https://www.rnz.co.nz/news/sport/3371460/live-quick-dismissals-leave-australia-reeling-on-third-test-day-two",
-      "source": "RNZ",
-      "published": "2026-12-27T01:44:31+00:00",
+      "title": "Indonesia faces risks of rising food prices amid looming El Nino threat",
+      "url": "https://www.straitstimes.com/asia/se-asia/indonesia-faces-risks-of-rising-food-prices-amid-looming-el-nino-threat",
+      "source": "Straits Times",
+      "published": "2026-12-27T01:55:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -330,6 +324,34 @@
           "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
           "title": "Boko Haram attack kills more than 50 Chadian soldiers",
           "published": "2026-12-26T07:15:13+00:00"
+        }
+      ],
+      "consensus": 5.0
+    },
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "source": "NPR World",
+      "published": "2026-12-26T09:09:57+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T02:56:36+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T00:28:00+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "published": "2026-12-25T04:22:05+00:00"
         }
       ],
       "consensus": 5.0
@@ -463,28 +485,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
-      "source": "Euronews",
-      "published": "2026-12-26T11:16:16+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-          "published": "2026-12-26T08:25:23+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
-          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
-          "published": "2026-12-26T04:15:07+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "DR Congo: Ebola outbreak death toll tops 7,000",
       "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
@@ -502,28 +502,6 @@
           "url": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
           "title": "Conflict worsens Ebola outbreak in DR Congo",
           "published": "2026-12-22T23:20:27+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "source": "NPR World",
-      "published": "2026-12-26T09:09:57+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T02:56:36+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T00:28:00+00:00"
         }
       ],
       "consensus": 3.5
@@ -655,6 +633,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "source": "SCMP",
+      "published": "2026-12-26T22:40:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "published": "2026-12-26T21:37:24+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
       "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
       "source": "France24",
@@ -768,6 +762,22 @@
           "url": "https://www.rfi.fr/en/international/20261225-bangladeshis-fear-violence-as-ex-leader-hasina-plans-return-from-exile",
           "title": "Bangladeshis fear violence as ex-leader Hasina plans return from exile",
           "published": "2026-12-25T17:59:14+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "At least 17 killed in landslides triggered by heavy rains in northern Ecuador",
+      "url": "https://www.independent.co.uk/news/world/americas/ecuador-landslides-rains-deaths-el-nino-b3108524.html",
+      "source": "The Independent",
+      "published": "2026-12-26T06:06:13+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+          "published": "2026-12-26T04:15:07+00:00"
         }
       ],
       "consensus": 2.5
@@ -959,19 +969,13 @@
       "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
       "source": "France24",
       "published": "2026-12-26T16:58:49+00:00",
-      "score": 3,
+      "score": 2,
       "other_sources": [
         {
           "source": "The Moscow Times",
           "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
           "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
           "published": "2026-12-26T10:11:22+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "published": "2026-12-25T04:22:05+00:00"
         }
       ],
       "consensus": 2.0
@@ -1041,33 +1045,17 @@
       "consensus": 2.0
     },
     {
-      "title": "Residents sue developer GLP Japan to halt data centre project",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
-      "source": "SCMP",
-      "published": "2026-12-26T05:00:13+00:00",
+      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+      "source": "Euronews",
+      "published": "2026-12-26T11:16:16+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer",
-          "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
-          "published": "2026-12-25T10:37:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
-      "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
-      "source": "Japan Times",
-      "published": "2026-12-26T04:43:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel",
-          "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
-          "published": "2026-12-26T04:20:06+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+          "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+          "published": "2026-12-26T08:25:23+00:00"
         }
       ],
       "consensus": 2.0
@@ -1217,10 +1205,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49240.33,
+        "price": 49294.86,
         "currency": "USD",
-        "change": -57.13,
-        "change_percent": -0.12,
+        "change": -2.6,
+        "change_percent": -0.01,
         "name": "Bitcoin"
       }
     ],
@@ -1530,9 +1518,16 @@
         "published": "2026-12-27T01:05:41.078000+00:00"
       },
       {
+        "title": "US bill would require identity checks to download certain AI models",
+        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "score": 77,
+        "source": "Hacker News",
+        "published": "2026-12-26T23:38:35+00:00"
+      },
+      {
         "title": "The Art of the Holzhausen",
         "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-        "score": 28,
+        "score": 29,
         "source": "Hacker News",
         "published": "2026-12-26T23:19:56+00:00"
       },
@@ -1543,13 +1538,6 @@
         "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-26T22:02:16.303000+00:00"
-      },
-      {
-        "title": "Reflections on Gandhi (1949)",
-        "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-        "score": 35,
-        "source": "Hacker News",
-        "published": "2026-12-26T21:38:21+00:00"
       },
       {
         "title": "Is buffer overflow detection already clean in Qwen3-32B?",
@@ -1614,7 +1602,7 @@
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "score": 787,
+        "score": 790,
         "source": "Hacker News",
         "published": "2026-12-26T16:19:19+00:00"
       },

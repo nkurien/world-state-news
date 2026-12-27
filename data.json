@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-27T20:30:58.025513+00:00",
+  "last_updated": "2026-12-27T20:43:44.376769+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 265
+      "ms": 188
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 177
+      "ms": 168
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 140
+      "ms": 165
     },
     "BBC News": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 96
+      "ms": 144
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 198
+      "ms": 255
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 221
+      "ms": 469
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 525
+      "ms": 515
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 352
+      "ms": 988
     },
     "Euronews": {
       "ok": true,
-      "count": 38,
+      "count": 39,
       "error": null,
-      "ms": 1099
+      "ms": 93
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 136
+      "ms": 164
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 422
+      "ms": 794
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 210
+      "ms": 258
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 188
+      "ms": 342
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3210
+      "ms": 3221
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 95
+      "ms": 129
     },
     "RNZ": {
       "ok": true,
       "count": 44,
       "error": null,
-      "ms": 259
+      "ms": 403
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 688
+      "ms": 888
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 434
+      "ms": 348
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 787
+      "ms": 473
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 310
+      "ms": 256
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3176
+      "ms": 3147
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 139
+      "ms": 171
     },
     "The Independent": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 170
+      "ms": 184
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 163
+      "ms": 91
     }
   },
   "breaking": [
@@ -175,6 +175,50 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "Concert stampede kills 21 people in Cameroon",
+      "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+      "source": "ABC Australia",
+      "published": "2026-12-27T20:35:02+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "published": "2026-12-27T15:21:37+00:00"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "published": "2026-12-26T20:45:16+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+      "source": "France24",
+      "published": "2026-12-27T20:41:01+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+          "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
+          "published": "2026-12-27T20:36:36+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
+          "published": "2026-12-27T20:31:00+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
@@ -243,6 +287,22 @@
       "consensus": 3.5
     },
     {
+      "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+      "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+      "source": "Euronews",
+      "published": "2026-12-27T20:38:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+          "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+          "published": "2026-12-27T19:27:35+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
       "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
       "source": "NPR World",
@@ -257,47 +317,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
-      "url": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce",
-      "source": "RFI English",
-      "published": "2026-12-27T17:52:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
-          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-          "published": "2026-12-27T08:14:37+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
-      "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T17:51:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-          "published": "2026-12-27T16:50:39+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Australia will not 'curl up' as US, China challenge rules, Wong says",
-      "url": "https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158",
-      "source": "ABC Australia",
-      "published": "2026-12-27T20:09:22+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -702,22 +721,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Thousands rally against Israel’s new government, sparking clashes with police",
-      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
-      "source": "Japan Times",
-      "published": "2026-12-27T01:12:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
-          "title": "Thousands rally against Israel's new government, sparking clashes with police",
-          "published": "2026-12-26T21:11:41+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Iraq puts security forces on highest alert after militia threat",
       "url": "https://www.japantimes.co.jp/news/2026/12/27/world/iraq-alert-militia-threat/",
       "source": "Japan Times",
@@ -812,6 +815,38 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
+      "url": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce",
+      "source": "RFI English",
+      "published": "2026-12-27T17:52:56+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
+          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+          "published": "2026-12-27T08:14:37+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+      "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T17:51:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "published": "2026-12-27T16:50:39+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "100 arrested, 31 police injured in Israel’s anti-government riots",
@@ -942,22 +977,6 @@
       "consensus": 2.0
     },
     {
-      "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
-      "url": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
-      "source": "The Hindu",
-      "published": "2026-12-26T15:32:40+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel",
-          "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
-          "published": "2026-12-26T04:20:06+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
       "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
       "source": "CBC World",
@@ -990,28 +1009,28 @@
       "consensus": 1.5
     },
     {
-      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-27T20:01:39+00:00",
+      "title": "This remote public pool servicing a region bigger than Victoria could close",
+      "url": "https://www.abc.net.au/news/2026-12-28/barkly-tennant-creek-pool-funding-shortfall-closure-fears/107529522",
+      "source": "ABC Australia",
+      "published": "2026-12-27T20:33:41+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Live: Fear winds might hamper Canterbury blaze battle",
-      "url": "https://www.rnz.co.nz/news/regional/3374138/live-fear-winds-might-hamper-canterbury-blaze-battle",
-      "source": "RNZ",
-      "published": "2026-12-27T20:01:08+00:00",
+      "title": "Sydney Hobart supermaxis make their way down Tasmania's east coast",
+      "url": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
+      "source": "ABC Australia",
+      "published": "2026-12-27T20:29:48+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
-      "url": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
-      "source": "CNA",
-      "published": "2026-12-27T19:54:30+00:00",
+      "title": "Australia will not 'curl up' as US and China challenge rules, Wong says",
+      "url": "https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158",
+      "source": "ABC Australia",
+      "published": "2026-12-27T20:09:22+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1161,10 +1180,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 50248.01,
+        "price": 49968.94,
         "currency": "USD",
-        "change": 950.55,
-        "change_percent": 1.93,
+        "change": 671.48,
+        "change_percent": 1.36,
         "name": "Bitcoin"
       }
     ],
@@ -1458,23 +1477,23 @@
   "web": {
     "tech": [
       {
-        "title": "The anime girl blocking bots from websites",
-        "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-        "score": 29,
+        "title": "You Had No Taste Before AI",
+        "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+        "score": 7,
         "source": "Hacker News",
-        "published": "2026-12-27T19:34:00+00:00"
+        "published": "2026-12-27T19:57:12+00:00"
       },
       {
         "title": "AI debt insurance cost surges to record level",
         "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-        "score": 27,
+        "score": 44,
         "source": "Hacker News",
         "published": "2026-12-27T19:28:49+00:00"
       },
       {
         "title": "New stool test detects 90% of colorectal cancer cases",
         "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-        "score": 83,
+        "score": 99,
         "source": "Hacker News",
         "published": "2026-12-27T18:46:34+00:00"
       },
@@ -1490,7 +1509,7 @@
         "title": "ARMing Java: digging into an obscure hardware JVM",
         "url": "https://fractalfir.github.io/generated_html/jazelle.html",
         "comments_url": "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-27T18:09:04.835000+00:00"
       },
@@ -1505,7 +1524,7 @@
       {
         "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
         "url": "http://chunkofcoal.com/posts/gpu-json/",
-        "score": 277,
+        "score": 295,
         "source": "Hacker News",
         "published": "2026-12-27T16:51:00+00:00"
       },
@@ -1513,7 +1532,7 @@
         "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
         "url": "https://chunkofcoal.com/posts/gpu-json/",
         "comments_url": "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on",
-        "score": 10,
+        "score": 9,
         "source": "Lobste.rs",
         "published": "2026-12-27T16:49:14.828000+00:00"
       },
@@ -1521,28 +1540,28 @@
         "title": "Windows 3.1 source code leaked",
         "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
         "comments_url": "https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked",
-        "score": 18,
+        "score": 19,
         "source": "Lobste.rs",
         "published": "2026-12-27T16:16:47.637000+00:00"
       },
       {
         "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
         "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-        "score": 35,
+        "score": 40,
         "source": "Hacker News",
         "published": "2026-12-27T16:16:26+00:00"
       },
       {
         "title": "Model_Citizens: 40th Chaos Communication Congress",
         "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-        "score": 146,
+        "score": 150,
         "source": "Hacker News",
         "published": "2026-12-27T15:05:27+00:00"
       },
       {
         "title": "Pulling Up the Ladder, Locking Down the Future",
         "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-        "score": 409,
+        "score": 431,
         "source": "Hacker News",
         "published": "2026-12-27T15:02:38+00:00"
       },

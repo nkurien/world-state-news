@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-27T15:01:08.328589+00:00",
+  "last_updated": "2026-12-27T15:30:58.093779+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 281
+      "ms": 354
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 200
+      "ms": 225
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 166
+      "ms": 251
     },
     "BBC News": {
       "ok": true,
-      "count": 25,
+      "count": 26,
       "error": null,
-      "ms": 94
+      "ms": 366
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 295
+      "ms": 243
     },
     "CNA": {
       "ok": true,
       "count": 19,
       "error": null,
-      "ms": 255
+      "ms": 1103
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 2640
+      "ms": 608
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 540
+      "ms": 455
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 1149
+      "ms": 136
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 137
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+      "ms": 3375
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 484
+      "ms": 788
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 277
+      "ms": 349
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 118
+      "ms": 214
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3244
+      "ms": 3184
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 196
+      "ms": 88
     },
     "RNZ": {
       "ok": true,
       "count": 46,
       "error": null,
-      "ms": 546
+      "ms": 390
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 710
+      "ms": 599
     },
     "Semafor": {
       "ok": true,
       "count": 235,
       "error": null,
-      "ms": 585
+      "ms": 608
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 768
+      "ms": 617
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 347
+      "ms": 313
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3120
+      "ms": 3238
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 189
+      "ms": 193
     },
     "The Independent": {
       "ok": true,
-      "count": 29,
+      "count": 28,
       "error": null,
-      "ms": 159
+      "ms": 172
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 202
+      "ms": 139
     }
   },
   "breaking": [
@@ -153,14 +153,8 @@
       "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-27T14:02:39+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-          "title": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
-          "published": "2026-12-27T13:15:52+00:00"
-        },
         {
           "source": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
@@ -180,27 +174,15 @@
           "published": "2026-12-26T02:23:22+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 5.0
     },
     {
-      "title": "Hezbollah commander killed near Beirut",
-      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-      "source": "France24",
-      "published": "2026-12-27T13:36:18+00:00",
-      "score": 5,
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T12:53:59+00:00",
+      "score": 3,
       "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss",
-          "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
-          "published": "2026-12-27T13:15:32+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-          "published": "2026-12-27T12:53:59+00:00"
-        },
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
@@ -214,42 +196,20 @@
           "published": "2026-12-27T07:00:36+00:00"
         }
       ],
-      "consensus": 6.0
-    },
-    {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-27T12:01:12+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/two-women-killed-riyadh-houthi-missile-6737761",
-          "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-          "published": "2026-12-26T18:17:35+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece",
-          "title": "2 women killed in Saudi capital by debris from intercepted missile",
-          "published": "2026-12-26T16:26:51+00:00"
-        }
-      ],
       "consensus": 3.5
     },
     {
-      "title": "Ex PM Hasina to return to Bangladesh",
-      "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-      "source": "France24",
-      "published": "2026-12-27T13:17:31+00:00",
+      "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+      "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+      "source": "Euronews",
+      "published": "2026-12-27T15:26:28+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
-          "title": "Ousted Bangladesh PM Hasina reaffirms Dec 28 return plan, government dismisses it",
-          "published": "2026-12-26T12:01:52+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/paraguay-evacuate-town-flood-el-nino-6737751",
+          "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
+          "published": "2026-12-26T18:02:45+00:00"
         }
       ],
       "consensus": 2.5
@@ -287,19 +247,35 @@
       "consensus": 2.5
     },
     {
-      "title": "Iran says it will continue nuclear activities 'stronger than before'",
-      "url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T14:42:35+00:00",
+      "title": "Ukraine Strikes Russian Arms Plant Using Domestic Missile, Zelensky Says",
+      "url": "https://www.themoscowtimes.com/2026/12/27/ukraine-strikes-russian-arms-plant-using-domestic-missile-zelensky-says-a812622",
+      "source": "The Moscow Times",
+      "published": "2026-12-27T15:26:12+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
+          "title": "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky",
+          "published": "2026-12-27T13:52:29+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "General de Gaulle’s house in French countryside designated a historic monument",
+      "url": "https://www.rfi.fr/en/france/20261227-general-de-gaulle-s-house-in-french-countryside-designated-a-historic-monument",
+      "source": "RFI English",
+      "published": "2026-12-27T15:24:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Maldives reverses Christmas ban after U.S. backlash",
-      "url": "https://www.thehindu.com/news/international/maldives-reverses-christmas-ban-after-us-backlash/article71862328.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T14:37:53+00:00",
+      "title": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+      "url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
+      "source": "Euronews",
+      "published": "2026-12-27T15:10:04+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -311,14 +287,8 @@
       "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
       "published": "2026-12-27T09:46:00+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-          "title": "Serbia votes for new president in wake of deadly arms factory blast",
-          "published": "2026-12-27T07:54:49+00:00"
-        },
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
@@ -338,7 +308,7 @@
           "published": "2026-12-27T06:58:56+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 5.0
     },
     {
       "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
@@ -358,28 +328,6 @@
           "url": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
           "title": "Conflict worsens Ebola outbreak in DR Congo",
           "published": "2026-12-22T23:20:27+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Wave of US military aircraft positioning near Cuba: Report",
-      "url": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
-      "source": "CNA",
-      "published": "2026-12-27T01:42:15+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
-          "title": "US military repositions key aircraft near Cuba",
-          "published": "2026-12-27T00:07:02+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-          "title": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-          "published": "2026-12-26T22:57:41+00:00"
         }
       ],
       "consensus": 4.0
@@ -407,26 +355,26 @@
       "consensus": 4.0
     },
     {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "source": "NPR World",
-      "published": "2026-12-26T09:09:57+00:00",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T12:01:12+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "published": "2026-12-26T02:56:36+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/two-women-killed-riyadh-houthi-missile-6737761",
+          "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+          "published": "2026-12-26T18:17:35+00:00"
         },
         {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
-          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
-          "published": "2026-12-25T04:22:05+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece",
+          "title": "2 women killed in Saudi capital by debris from intercepted missile",
+          "published": "2026-12-26T16:26:51+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 3.5
     },
     {
       "title": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
@@ -495,28 +443,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
-      "url": "https://www.channelnewsasia.com/world/israel-strike-gaza-kill-nine-child-6737801",
-      "source": "CNA",
-      "published": "2026-12-26T19:14:09+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-          "title": "Israeli strikes on Gaza kill at least 11, including child",
-          "published": "2026-12-26T18:17:40+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
-          "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-          "published": "2026-12-26T15:40:25+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Brazilian care home fire leaves at least 14 dead on Christmas Day",
       "url": "https://www.independent.co.uk/news/world/americas/porto-belo-brazil-fire-lirios-do-campo-b3108694.html",
       "source": "The Independent",
@@ -534,6 +460,28 @@
           "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
           "title": "Retirement home fire kills 14, injures eight in Brazil",
           "published": "2026-12-26T06:27:19+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
+      "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
+      "source": "The Moscow Times",
+      "published": "2026-12-26T10:11:22+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+          "title": "Russia pounds Kyiv with missiles after Christmas ceasefire, one person killed",
+          "published": "2026-12-25T23:34:00+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261225-russia-hits-kyiv-with-missiles-as-christmas-ceasefire-ends",
+          "title": "Russia hits Kyiv with missiles as Christmas ceasefire ends",
+          "published": "2026-12-25T04:22:05+00:00"
         }
       ],
       "consensus": 3.5
@@ -643,10 +591,10 @@
       "consensus": 2.5
     },
     {
-      "title": "Pro-Netanyahu supporters clash with police, set fires",
-      "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
-      "source": "France24",
-      "published": "2026-12-27T09:51:51+00:00",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T09:13:58+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -691,49 +639,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Thousands rally against Israel’s new government, sparking clashes with police",
-      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
-      "source": "Japan Times",
-      "published": "2026-12-27T01:12:00+00:00",
+      "title": "Wave of US military aircraft positioning near Cuba: Report",
+      "url": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
+      "source": "CNA",
+      "published": "2026-12-27T01:42:15+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
-          "title": "Thousands rally against Israel's new government, sparking clashes with police",
-          "published": "2026-12-26T21:11:41+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-      "source": "France24",
-      "published": "2026-12-26T21:11:33+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
-          "published": "2026-12-24T11:58:51+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-      "source": "France24",
-      "published": "2026-12-26T19:35:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-beirut-airport-as-anti-government-protests-resume/article71859167.ece",
-          "title": "Hezbollah supporters block Beirut airport as anti-government protests resume",
-          "published": "2026-12-26T13:19:54+00:00"
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+          "title": "US military repositions key aircraft near Cuba",
+          "published": "2026-12-27T00:07:02+00:00"
         }
       ],
       "consensus": 2.5
@@ -750,6 +666,22 @@
           "url": "https://www.rfi.fr/en/france/20261226-french-judge-charges-man-accused-of-throwing-twin-babies-out-of-window",
           "title": "French judge charges man accused of throwing twin babies out of a window",
           "published": "2026-12-26T15:07:45+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "source": "NPR World",
+      "published": "2026-12-26T09:09:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "published": "2026-12-26T02:56:36+00:00"
         }
       ],
       "consensus": 2.5
@@ -807,14 +739,8 @@
       "url": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
       "published": "2026-12-24T09:52:37+00:00",
-      "score": 3,
+      "score": 2,
       "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
-          "title": "UN appoints Catherine Pollard as interim secretary-general",
-          "published": "2026-12-23T21:43:40+00:00"
-        },
         {
           "source": "El País",
           "url": "https://english.elpais.com/international/2026-12-22/un-security-council-recommends-catherine-pollard-as-caretaker-un-secretary-general.html",
@@ -839,22 +765,6 @@
         }
       ],
       "consensus": 2.5
-    },
-    {
-      "title": "At least 21 killed in stadium crush before French rapper's Cameroon concert",
-      "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-      "source": "France24",
-      "published": "2026-12-27T10:08:35+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-          "published": "2026-12-27T07:26:19+00:00"
-        }
-      ],
-      "consensus": 2.0
     },
     {
       "title": "Poland says another Russian drone breached airspace as NATO watches borders",
@@ -937,6 +847,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
+      "url": "https://www.channelnewsasia.com/world/israel-strike-gaza-kill-nine-child-6737801",
+      "source": "CNA",
+      "published": "2026-12-26T19:14:09+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+          "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+          "published": "2026-12-26T15:40:25+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
       "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
       "source": "SCMP",
@@ -964,22 +890,6 @@
           "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
           "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
           "published": "2026-12-26T17:21:52+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-      "source": "France24",
-      "published": "2026-12-26T16:58:49+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
-          "title": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
-          "published": "2026-12-26T10:11:22+00:00"
         }
       ],
       "consensus": 2.0
@@ -1017,17 +927,17 @@
       "consensus": 2.0
     },
     {
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "source": "NPR World",
-      "published": "2026-12-25T10:56:42+00:00",
+      "title": "Christmas truce takes hold in war-weary Ukraine a day after Russian strikes kill 20",
+      "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-24T12:51:56+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
-          "title": "Trump says he will sign bill curbing Chinese access to US chips",
-          "published": "2026-12-24T22:15:42+00:00"
+          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
+          "published": "2026-12-24T11:58:51+00:00"
         }
       ],
       "consensus": 2.0
@@ -1047,6 +957,33 @@
         }
       ],
       "consensus": 1.5
+    },
+    {
+      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T15:06:02+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T15:04:29+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-27T15:00:43+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "tickers": [
@@ -1129,7 +1066,7 @@
         "symbol": "^GDAXI",
         "price": 26305.62,
         "currency": "EUR",
-        "change": 365.69,
+        "change": 365.72,
         "change_percent": 1.41,
         "name": "DAX Index"
       },
@@ -1193,10 +1130,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49810.49,
+        "price": 49935.81,
         "currency": "USD",
-        "change": 513.03,
-        "change_percent": 1.04,
+        "change": 638.35,
+        "change_percent": 1.29,
         "name": "Bitcoin"
       }
     ],
@@ -1392,6 +1329,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Cityscape",
+          "url": "https://www.theatlantic.com/books/2026/12/a-poem-by-georgia-san-li-cityscape/689941/?utm_source=feed",
+          "published": "2026-12-27T15:00:00+00:00",
+          "snippet": "A poem"
+        },
+        {
           "title": "Do Atheists Have Belief?",
           "url": "https://www.theatlantic.com/podcasts/2026/12/christopher-beha/689893/?utm_source=feed",
           "published": "2026-12-27T14:00:00+00:00",
@@ -1402,12 +1345,6 @@
           "url": "https://www.theatlantic.com/culture/2026/12/jane-austen-pride-prejudice-netflix-adaptation/689928/?utm_source=feed",
           "published": "2026-12-27T13:20:00+00:00",
           "snippet": "Her dialogue is fairly perfect. Her characters manage themselves. What’s an enterprising director to do?"
-        },
-        {
-          "title": "The $1,915 Hair Appointment",
-          "url": "https://www.theatlantic.com/ideas/2026/12/hair-salon-black-women-styling-cost/689920/?utm_source=feed",
-          "published": "2026-12-27T13:00:00+00:00",
-          "snippet": "Black women are spending more and more on our hair."
         }
       ]
     },
@@ -1490,12 +1427,26 @@
   "web": {
     "tech": [
       {
+        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "score": 25,
+        "source": "Hacker News",
+        "published": "2026-12-27T15:01:07+00:00"
+      },
+      {
         "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
         "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
         "comments_url": "https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault",
         "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-27T14:37:41.483000+00:00"
+      },
+      {
+        "title": "Ask HN: What software is made by humans?",
+        "url": "https://news.ycombinator.com/item?id=51073954",
+        "score": 34,
+        "source": "Hacker News",
+        "published": "2026-12-27T14:08:15+00:00"
       },
       {
         "title": "New Collision Attacks on SHA-512",
@@ -1509,7 +1460,7 @@
         "title": "\"Goodbye, World!\" A funeral for coding",
         "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
         "comments_url": "https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding",
-        "score": 8,
+        "score": 13,
         "source": "Lobste.rs",
         "published": "2026-12-27T13:49:48.789000+00:00"
       },
@@ -1524,22 +1475,29 @@
       {
         "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
         "url": "https://tinyapps.org/",
-        "score": 18,
+        "score": 42,
         "source": "Hacker News",
         "published": "2026-12-27T13:45:12+00:00"
+      },
+      {
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "score": 29,
+        "source": "Hacker News",
+        "published": "2026-12-27T13:29:24+00:00"
       },
       {
         "title": "Endings and Beginnings of Software Development",
         "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
         "comments_url": "https://lobste.rs/s/tf7snb/endings_beginnings_software",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-27T13:01:36.323000+00:00"
       },
       {
         "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
         "url": "https://news.ycombinator.com/item?id=51073273",
-        "score": 60,
+        "score": 81,
         "source": "Hacker News",
         "published": "2026-12-27T12:48:39+00:00"
       },
@@ -1547,21 +1505,21 @@
         "title": "40C3: Model Citizens Streaming",
         "url": "https://streaming.media.ccc.de/40c3",
         "comments_url": "https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming",
-        "score": 8,
+        "score": 9,
         "source": "Lobste.rs",
         "published": "2026-12-27T12:36:57.472000+00:00"
       },
       {
         "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
         "url": "https://eprint.iacr.org/2026/3595",
-        "score": 228,
+        "score": 257,
         "source": "Hacker News",
         "published": "2026-12-27T11:10:56+00:00"
       },
       {
         "title": "He was one of the World's most wanted men. So he bought a west African country",
         "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-        "score": 69,
+        "score": 91,
         "source": "Hacker News",
         "published": "2026-12-27T10:48:46+00:00"
       },
@@ -1569,39 +1527,16 @@
         "title": "conflagrate.software",
         "url": "https://conflagrate.software",
         "comments_url": "https://lobste.rs/s/v3eafa/conflagrate_software",
-        "score": 15,
+        "score": 14,
         "source": "Lobste.rs",
         "published": "2026-12-27T10:43:16.492000+00:00"
       },
       {
         "title": "Asahi Linux Progress Linux 7.4",
         "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-        "score": 200,
+        "score": 211,
         "source": "Hacker News",
         "published": "2026-12-27T10:13:54+00:00"
-      },
-      {
-        "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
-        "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
-        "comments_url": "https://lobste.rs/s/sis64k/self_study_cmu_intro_database_systems",
-        "score": 1,
-        "source": "Lobste.rs",
-        "published": "2026-12-27T09:41:57.807000+00:00"
-      },
-      {
-        "title": "Asahi Linux Progress Report: Linux 7.4",
-        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-        "comments_url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4",
-        "score": 37,
-        "source": "Lobste.rs",
-        "published": "2026-12-27T09:33:17.051000+00:00"
-      },
-      {
-        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-        "url": "https://www.nippon.com/en/articles/-/58275",
-        "score": 267,
-        "source": "Hacker News",
-        "published": "2026-12-27T09:16:39+00:00"
       }
     ],
     "reddit": [

@@ -1,160 +1,166 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-28T06:01:04.150602+00:00",
+  "last_updated": "2026-12-28T06:30:56.201728+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 406
+      "ms": 154
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 180
+      "ms": 168
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 326
+      "ms": 99
     },
     "BBC News": {
       "ok": true,
       "count": 23,
       "error": null,
-      "ms": 89
+      "ms": 121
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 357
+      "ms": 366
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 169
+      "ms": 198
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 579
+      "ms": 537
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 259
+      "ms": 294
     },
     "Euronews": {
       "ok": true,
-      "count": 39,
+      "count": 38,
       "error": null,
-      "ms": 166
+      "ms": 134
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 147
+      "ms": 99
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 280
+      "ms": 367
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 169
+      "ms": 267
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 132
+      "ms": 146
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3138
+      "ms": 3161
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 1640
+      "ms": 61
     },
     "RNZ": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 326
+      "ms": 162
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 563
+      "ms": 425
     },
     "Semafor": {
       "ok": true,
       "count": 156,
       "error": null,
-      "ms": 361
+      "ms": 308
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 578
+      "ms": 1006
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 296
+      "ms": 239
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3201
+      "ms": 3267
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 166
+      "ms": 123
     },
     "The Independent": {
       "ok": true,
-      "count": 28,
+      "count": 30,
       "error": null,
-      "ms": 160
+      "ms": 177
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 145
+      "ms": 124
     }
   },
   "breaking": [
     {
-      "title": "Trump says he won’t sign chips export control bill",
-      "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
-      "source": "Euronews",
-      "published": "2026-12-28T05:39:33+00:00",
-      "score": 5,
+      "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+      "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+      "source": "The Hindu",
+      "published": "2026-12-28T04:15:43+00:00",
+      "score": 6,
       "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "published": "2026-12-28T01:17:13+00:00"
+        },
         {
           "source": "Japan Times",
           "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
@@ -180,7 +186,29 @@
           "published": "2026-12-27T22:04:26+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 6.5
+    },
+    {
+      "title": "Ousted Bangladesh PM Hasina arrives at India border ahead of risky return home",
+      "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+      "source": "France24",
+      "published": "2026-12-28T06:10:21+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/hundreds-rally-near-india-border-for-hasinas-planned-return-to-bangladesh",
+          "title": "Ousted Bangladesh PM Hasina reaches Indian side of border for risky return amid unrest",
+          "published": "2026-12-28T02:15:45+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+          "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
+          "published": "2026-12-28T02:00:39+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "Sudan declares neighbouring Ethiopia an ‘aggressor state’",
@@ -271,28 +299,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-28T03:10:33+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-          "published": "2026-12-27T20:50:19+00:00"
-        },
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Serbia's student movement declares victory in presidential election",
-          "published": "2026-12-27T20:31:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
       "url": "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/",
       "source": "Japan Times",
@@ -332,6 +338,34 @@
     }
   ],
   "world": [
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-28T03:10:33+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+          "published": "2026-12-27T20:50:19+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+          "published": "2026-12-27T20:41:01+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "published": "2026-12-27T20:31:00+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
     {
       "title": "Hezbollah holds funeral for top military commander killed in Israeli strike",
       "url": "https://www.independent.co.uk/tv/news/israel-lebanon-hezbollah-strike-funeral-eisenkot-netanyahu-video-b3108921.html",
@@ -546,7 +580,7 @@
       "title": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
       "url": "https://www.channelnewsasia.com/world/explosions-in-south-beirut-caused-factory-chemical-reaction-hezbollah-says-6738771",
       "source": "CNA",
-      "published": "2026-12-28T05:55:11+00:00",
+      "published": "2026-12-28T05:55:00+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -570,22 +604,6 @@
           "url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
           "title": "Singapore set to charge Megaspeed over chip diversion",
           "published": "2026-12-25T11:13:21+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Ousted Bangladesh PM Hasina nears border for risky return as deadly violence erupts",
-      "url": "https://www.straitstimes.com/asia/south-asia/hundreds-rally-near-india-border-for-hasinas-planned-return-to-bangladesh",
-      "source": "Straits Times",
-      "published": "2026-12-28T02:15:45+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-          "title": "Ex PM Hasina to return to Bangladesh",
-          "published": "2026-12-27T13:17:31+00:00"
         }
       ],
       "consensus": 2.5
@@ -682,22 +700,6 @@
           "url": "https://www.channelnewsasia.com/world/serbia-presidential-vote-saicic-set-win-6738621",
           "title": "Serbia's Saicic set to win presidential vote",
           "published": "2026-12-27T20:47:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
-      "url": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T23:02:59+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-          "published": "2026-12-27T20:41:01+00:00"
         }
       ],
       "consensus": 2.5
@@ -815,17 +817,33 @@
       "consensus": 2.5
     },
     {
-      "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
-      "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+      "title": "Israeli forces kill four in Gaza including 11-year-old girl: civil defence",
+      "url": "https://www.thehindu.com/news/international/israeli-forces-kill-four-in-gaza-including-11-year-old-girl-civil-defence/article71863890.ece",
       "source": "The Hindu",
-      "published": "2026-12-28T04:15:43+00:00",
+      "published": "2026-12-28T03:34:42+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/israel-force-kill-four-gaza-girl-6738491",
+          "title": "Israeli forces kill four in Gaza including girl: civil defence",
+          "published": "2026-12-27T17:40:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Japan executes two death row inmates including 2016 care home killer",
+      "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece",
+      "source": "The Hindu",
+      "published": "2026-12-28T02:41:40+00:00",
       "score": 2,
       "other_sources": [
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
-          "title": "Trump will not sign China AI chip bill but will let it become law",
-          "published": "2026-12-28T01:17:13+00:00"
+          "url": "https://www.straitstimes.com/asia/east-asia/japan-hangs-two-death-row-inmates-media-reports",
+          "title": "Japan executes two inmates including care home mass killer",
+          "published": "2026-12-28T02:29:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -975,37 +993,37 @@
       "consensus": 1.5
     },
     {
-      "title": "Alleged drug kingpin Devid Udin re-arrested under Malaysia’s security law",
-      "url": "https://www.straitstimes.com/asia/se-asia/alleged-drug-kingpin-devid-udin-re-arrested-under-malaysias-security-law",
-      "source": "Straits Times",
-      "published": "2026-12-28T06:00:00+00:00",
+      "title": "Residents rebuild sand dune washed away by Christmas storms",
+      "url": "https://www.abc.net.au/news/2026-12-28/surfside-residents-rebuild-dune-after-christmas-storm/107540416",
+      "source": "ABC Australia",
+      "published": "2026-12-28T06:27:53+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Embattled education minister Yoshihiro Seki resigns",
-      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns/",
-      "source": "Japan Times",
-      "published": "2026-12-28T05:57:00+00:00",
+      "title": "Arsenal held to another draw as Premier League lead continues to shrink",
+      "url": "https://www.france24.com/en/tv-shows/sports/20261228-arsenal-held-to-another-draw-as-premier-league-lead-continues-to-shrink",
+      "source": "France24",
+      "published": "2026-12-28T06:26:54+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "From Treaty reforms to kaitiakitanga: The Te Ao Māori stories of 2026",
-      "url": "https://www.rnz.co.nz/news/te-manu-korihi/3372758/from-treaty-reforms-to-kaitiakitanga-the-te-ao-maori-stories-of-2026",
-      "source": "RNZ",
-      "published": "2026-12-28T05:50:13+00:00",
+      "title": "Death in custody CCTV footage not yet seen by SA Police chief",
+      "url": "https://www.abc.net.au/news/2026-12-28/death-in-custody-cctv-not-yet-seen-by-police-chief/107540310",
+      "source": "ABC Australia",
+      "published": "2026-12-28T06:15:36+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "High construction costs may raise rents in Sha Tin student hostel project: expert",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3379516/high-construction-costs-may-raise-rents-sha-tin-student-hostel-project-expert",
-      "source": "SCMP",
-      "published": "2026-12-28T05:50:06+00:00",
+      "title": "Man arrested after police discover 92yo's body in Cooma",
+      "url": "https://www.abc.net.au/news/2026-12-28/man-arrested-police-body-elderly-man-death-cooma/107541156",
+      "source": "ABC Australia",
+      "published": "2026-12-28T06:11:59+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1081,10 +1099,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 59933.92,
+        "price": 59977.53,
         "currency": "JPY",
-        "change": -311.12,
-        "change_percent": -0.52,
+        "change": -267.51,
+        "change_percent": -0.44,
         "name": "Nikkei 225"
       },
       {
@@ -1107,26 +1125,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3618.0,
+        "price": 3619.3,
         "currency": "USD",
-        "change": -28.7,
-        "change_percent": -0.79,
+        "change": -27.4,
+        "change_percent": -0.75,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.13,
+        "price": 42.2,
         "currency": "USD",
-        "change": -0.62,
-        "change_percent": -1.46,
+        "change": -0.55,
+        "change_percent": -1.29,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.27,
+        "price": 88.45,
         "currency": "USD",
-        "change": 0.05,
-        "change_percent": 0.06,
+        "change": 0.23,
+        "change_percent": 0.26,
         "name": "Brent Crude"
       },
       {
@@ -1134,7 +1152,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.19,
+        "change_percent": -0.08,
         "name": "EUR/USD"
       },
       {
@@ -1142,23 +1160,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.23,
+        "change_percent": -0.15,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.47,
+        "price": 162.44,
         "currency": "JPY",
-        "change": 0.66,
-        "change_percent": 0.41,
+        "change": 0.64,
+        "change_percent": 0.4,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48415.9,
+        "price": 48366.04,
         "currency": "USD",
-        "change": -825.37,
-        "change_percent": -1.68,
+        "change": -875.23,
+        "change_percent": -1.78,
         "name": "Bitcoin"
       }
     ],
@@ -1452,6 +1470,14 @@
   "web": {
     "tech": [
       {
+        "title": "FM Radio Cartridge for Game Boy",
+        "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+        "comments_url": "https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-28T06:20:18.423000+00:00"
+      },
+      {
         "title": "30 years on Linux, and where I'm going from there",
         "url": "https://chronicles.mad-scientist.club/tales/xxx/",
         "comments_url": "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there",
@@ -1462,14 +1488,14 @@
       {
         "title": "FM Radio Cartridge for Game Boy",
         "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-        "score": 15,
+        "score": 22,
         "source": "Hacker News",
         "published": "2026-12-28T04:39:26+00:00"
       },
       {
         "title": "University of Arizona Systems Down After Cybersecurity Incident",
         "url": "https://it.arizona.edu/incident",
-        "score": 35,
+        "score": 46,
         "source": "Hacker News",
         "published": "2026-12-28T03:45:35+00:00"
       },
@@ -1484,80 +1510,72 @@
       {
         "title": "Writing Leads to Thinking",
         "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-        "score": 124,
+        "score": 155,
         "source": "Hacker News",
         "published": "2026-12-28T02:59:06+00:00"
       },
       {
         "title": "My Little Software Factory",
         "url": "https://obryant.dev/p/little-software-factory/",
-        "score": 31,
+        "score": 35,
         "source": "Hacker News",
         "published": "2026-12-28T02:42:00+00:00"
       },
       {
         "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
         "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-        "score": 742,
+        "score": 832,
         "source": "Hacker News",
         "published": "2026-12-28T02:32:15+00:00"
       },
       {
         "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
         "url": "https://arxiv.org/abs/2612.32252",
-        "score": 64,
+        "score": 69,
         "source": "Hacker News",
         "published": "2026-12-28T01:49:16+00:00"
       },
       {
         "title": "Ask HN: What are you building in your Christmas holidays?",
         "url": "https://news.ycombinator.com/item?id=51080177",
-        "score": 64,
+        "score": 75,
         "source": "Hacker News",
         "published": "2026-12-28T01:14:56+00:00"
       },
       {
         "title": "Why people don't use RSS readers",
         "url": "https://dynomight.net/feed-readers/",
-        "score": 85,
+        "score": 95,
         "source": "Hacker News",
         "published": "2026-12-28T01:08:01+00:00"
       },
       {
         "title": "M4 Max on Linux: up to 2.8× the battery life",
         "url": "https://axxzywastaken.github.io/aurora-feed/",
-        "score": 336,
+        "score": 358,
         "source": "Hacker News",
         "published": "2026-12-28T00:56:44+00:00"
       },
       {
         "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
         "url": "https://status.ansible.community",
-        "score": 114,
+        "score": 118,
         "source": "Hacker News",
         "published": "2026-12-28T00:46:43+00:00"
       },
       {
         "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
         "url": "https://echo.ls/smb1-ace/",
-        "score": 63,
+        "score": 69,
         "source": "Hacker News",
         "published": "2026-12-28T00:21:13+00:00"
       },
       {
         "title": "AI in 2050: Three obsessions and a utopia",
         "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-        "score": 85,
+        "score": 92,
         "source": "Hacker News",
         "published": "2026-12-28T00:19:36+00:00"
-      },
-      {
-        "title": "Vistara: Making CXL Real",
-        "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
-        "comments_url": "https://lobste.rs/s/5zcxj3/vistara_making_cxl_real",
-        "score": 2,
-        "source": "Lobste.rs",
-        "published": "2026-12-27T21:23:09.106000+00:00"
       }
     ],
     "reddit": [

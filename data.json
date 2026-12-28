@@ -1,108 +1,108 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-28T00:01:11.266186+00:00",
+  "last_updated": "2026-12-28T00:18:51.849608+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 259
+      "ms": 216
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 243
+      "ms": 265
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 170
+      "ms": 268
     },
     "BBC News": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 274
+      "ms": 174
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 100
+      "ms": 188
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 273
+      "ms": 279
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 156
+      "ms": 2878
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 511
+      "ms": 428
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 73
+      "ms": 139
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 157
+      "ms": 106
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 455
+      "ms": 420
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 290
+      "ms": 316
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 133
+      "ms": 521
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3159
+      "ms": 3137
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 379
+      "ms": 505
     },
     "RNZ": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 206
+      "ms": 208
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 647
+      "ms": 679
     },
     "Semafor": {
       "ok": true,
@@ -114,47 +114,53 @@
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 537
+      "ms": 473
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 403
+      "ms": 347
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3117
+      "ms": 3125
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 336
+      "ms": 244
     },
     "The Independent": {
       "ok": true,
-      "count": 25,
+      "count": 26,
       "error": null,
-      "ms": 321
+      "ms": 125
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 268
+      "ms": 241
     }
   },
   "breaking": [
     {
-      "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
-      "url": "https://www.channelnewsasia.com/world/us-trump-chip-export-control-bill-law-6738721",
-      "source": "CNA",
-      "published": "2026-12-27T23:00:00+00:00",
-      "score": 5,
+      "title": "Trump says he won’t sign chip export control bill, but will allow it to become law",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+      "source": "Japan Times",
+      "published": "2026-12-28T00:01:00+00:00",
+      "score": 6,
       "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-trump-chip-export-control-bill-law-6738721",
+          "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
+          "published": "2026-12-27T23:00:00+00:00"
+        },
         {
           "source": "France24",
           "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
@@ -180,7 +186,7 @@
           "published": "2026-12-24T22:15:42+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 7.0
     },
     {
       "title": "Hezbollah holds funeral for top military commander killed in Israeli strike",
@@ -215,56 +221,6 @@
         }
       ],
       "consensus": 6.0
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-27T21:08:48+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-          "published": "2026-12-27T20:41:01+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
-          "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
-          "published": "2026-12-27T20:36:36+00:00"
-        },
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Serbia's student movement declares victory in presidential election",
-          "published": "2026-12-27T20:31:00+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
-      "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
-      "source": "Euronews",
-      "published": "2026-12-27T21:17:24+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
-          "title": "Trump seeks to ban remittances from U.S. to Somalia",
-          "published": "2026-12-27T19:09:32+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
-          "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
-          "published": "2026-12-27T18:49:04+00:00"
-        }
-      ],
-      "consensus": 3.5
     },
     {
       "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
@@ -329,6 +285,24 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Invasive freshwater clam found in Lake Tarawera cannot be eradicated",
+      "url": "https://www.rnz.co.nz/news/regional/3373776/invasive-freshwater-clam-found-in-lake-tarawera-cannot-be-eradicated",
+      "source": "RNZ",
+      "published": "2026-12-28T00:09:30+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Former Rep. Lauren Boebert reveals what else she has planned in her free time besides Cameos — and it’s a doozy",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/lauren-boebert-cameo-doula-matt-gaetz-b3108935.html",
+      "source": "The Independent",
+      "published": "2026-12-28T00:04:25+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "world": [
@@ -367,6 +341,34 @@
       "consensus": 5.5
     },
     {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T21:08:48+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+          "published": "2026-12-27T20:41:01+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+          "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
+          "published": "2026-12-27T20:36:36+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "published": "2026-12-27T20:31:00+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
+    {
       "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
       "url": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/",
       "source": "Africanews",
@@ -387,6 +389,28 @@
         }
       ],
       "consensus": 4.0
+    },
+    {
+      "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+      "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+      "source": "Euronews",
+      "published": "2026-12-27T21:17:24+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+          "title": "Trump seeks to ban remittances from U.S. to Somalia",
+          "published": "2026-12-27T19:09:32+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379469/trump-seeks-ban-somalis-sending-money-us-somalia",
+          "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
+          "published": "2026-12-27T18:49:04+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
@@ -956,37 +980,19 @@
       "consensus": 1.0
     },
     {
+      "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T00:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Live: West Melton fire rebuild could take a year - council",
       "url": "https://www.rnz.co.nz/news/regional/3374138/live-west-melton-fire-rebuild-could-take-a-year-council",
       "source": "RNZ",
       "published": "2026-12-27T23:41:11+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "The island that is 'the nearest thing to utopia' is at a turning point",
-      "url": "https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984",
-      "source": "ABC Australia",
-      "published": "2026-12-27T23:37:50+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "What's ahead for the housing market in 2027?",
-      "url": "https://www.rnz.co.nz/news/business/3377496/what-s-ahead-for-the-housing-market-in-2027",
-      "source": "RNZ",
-      "published": "2026-12-27T23:36:03+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Grampians visitors asked to leave before Tuesday's catastrophic fire danger",
-      "url": "https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004",
-      "source": "ABC Australia",
-      "published": "2026-12-27T23:35:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1062,10 +1068,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60245.04,
+        "price": 60019.82,
         "currency": "JPY",
-        "change": -370.36,
-        "change_percent": -0.61,
+        "change": -225.22,
+        "change_percent": -0.37,
         "name": "Nikkei 225"
       },
       {
@@ -1088,26 +1094,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3640.1,
+        "price": 3632.5,
         "currency": "USD",
-        "change": -6.6,
-        "change_percent": -0.18,
+        "change": -14.2,
+        "change_percent": -0.39,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.73,
+        "price": 42.59,
         "currency": "USD",
-        "change": -0.03,
-        "change_percent": -0.07,
+        "change": -0.17,
+        "change_percent": -0.39,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.58,
+        "price": 87.36,
         "currency": "USD",
-        "change": -0.64,
-        "change_percent": -0.73,
+        "change": -0.86,
+        "change_percent": -0.97,
         "name": "Brent Crude"
       },
       {
@@ -1115,7 +1121,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.04,
+        "change_percent": 0.07,
         "name": "EUR/USD"
       },
       {
@@ -1123,23 +1129,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.09,
+        "change_percent": -0.02,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.91,
+        "price": 161.93,
         "currency": "JPY",
-        "change": 0.11,
-        "change_percent": 0.07,
+        "change": 0.13,
+        "change_percent": 0.08,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 49164.81,
+        "price": 49142.25,
         "currency": "USD",
-        "change": -132.65,
-        "change_percent": -0.27,
+        "change": -99.02,
+        "change_percent": -0.2,
         "name": "Bitcoin"
       }
     ],
@@ -1310,6 +1316,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Voters will not wait another decade for change, union chief warns Burnham",
+          "url": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1",
+          "published": "2026-12-28T00:01:00+00:00",
+          "snippet": "TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills"
+        },
+        {
           "title": "Trump says China export controls bill will become law without his signature",
           "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
           "published": "2026-12-27T23:35:47+00:00",
@@ -1320,12 +1332,6 @@
           "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
           "published": "2026-12-27T22:38:57+00:00",
           "snippet": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises"
-        },
-        {
-          "title": "Planning for united Ireland to be stepped up, says deputy Irish PM",
-          "url": "https://www.ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22?syn-25a6b1a6=1",
-          "published": "2026-12-27T17:41:45+00:00",
-          "snippet": "Proposals for ‘next natural step’ towards reunification likely to be presented next year, Simon Harris insists, but UK government dismisses possibility of a..."
         }
       ]
     },
@@ -1435,7 +1441,7 @@
       {
         "title": "Everything Wrong With Anubis('s default configuration)",
         "url": "https://hackerdude.tech/vault/Anubis/",
-        "score": 38,
+        "score": 42,
         "source": "Hacker News",
         "published": "2026-12-27T21:31:43+00:00"
       },
@@ -1451,28 +1457,28 @@
         "title": "Dither Programming Language",
         "url": "https://dither-lang.netlify.app/",
         "comments_url": "https://lobste.rs/s/8skmvv/dither_programming_language",
-        "score": 6,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-27T21:14:02.320000+00:00"
       },
       {
         "title": "AI debt insurance cost surges to record level",
         "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-        "score": 148,
+        "score": 158,
         "source": "Hacker News",
         "published": "2026-12-27T19:28:49+00:00"
       },
       {
         "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
         "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-        "score": 42,
+        "score": 43,
         "source": "Hacker News",
         "published": "2026-12-27T19:02:55+00:00"
       },
       {
         "title": "New stool test detects 90% of colorectal cancer cases",
         "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-        "score": 221,
+        "score": 235,
         "source": "Hacker News",
         "published": "2026-12-27T18:46:34+00:00"
       },
@@ -1503,7 +1509,7 @@
       {
         "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
         "url": "http://chunkofcoal.com/posts/gpu-json/",
-        "score": 424,
+        "score": 428,
         "source": "Hacker News",
         "published": "2026-12-27T16:51:00+00:00"
       },
@@ -1519,7 +1525,7 @@
         "title": "Windows 3.1 source code leaked",
         "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
         "comments_url": "https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked",
-        "score": 26,
+        "score": 27,
         "source": "Lobste.rs",
         "published": "2026-12-27T16:16:47.637000+00:00"
       },
@@ -1533,14 +1539,14 @@
       {
         "title": "Model_Citizens: 40th Chaos Communication Congress",
         "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-        "score": 209,
+        "score": 211,
         "source": "Hacker News",
         "published": "2026-12-27T15:05:27+00:00"
       },
       {
         "title": "Pulling Up the Ladder, Locking Down the Future",
         "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-        "score": 872,
+        "score": 905,
         "source": "Hacker News",
         "published": "2026-12-27T15:02:38+00:00"
       }

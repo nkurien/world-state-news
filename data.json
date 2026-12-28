@@ -1,160 +1,166 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-28T01:30:58.453276+00:00",
+  "last_updated": "2026-12-28T02:01:06.380015+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 271
+      "ms": 315
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 241
+      "ms": 219
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 165
+      "ms": 215
     },
     "BBC News": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 134
+      "ms": 310
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 297
+      "ms": 486
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 153
+      "ms": 345
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 581
+      "ms": 566
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 461
+      "ms": 335
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 100
+      "ms": 180
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 193
+      "ms": 199
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 625
+      "ms": 289
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 235
+      "ms": 265
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 54
+      "ms": 130
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3218
+      "ms": 3352
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 66
+      "ms": 244
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 40,
       "error": null,
-      "ms": 177
+      "ms": 355
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 679
+      "ms": 531
     },
     "Semafor": {
       "ok": true,
       "count": 160,
       "error": null,
-      "ms": 497
+      "ms": 454
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 915
+      "ms": 506
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 226
+      "ms": 311
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3218
+      "ms": 3168
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 165
+      "ms": 168
     },
     "The Independent": {
       "ok": true,
       "count": 27,
       "error": null,
-      "ms": 161
+      "ms": 167
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 291
+      "ms": 139
     }
   },
   "breaking": [
     {
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "url": "https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
-      "source": "Straits Times",
-      "published": "2026-12-28T01:17:13+00:00",
-      "score": 5,
+      "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+      "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+      "source": "The Hindu",
+      "published": "2026-12-28T01:28:32+00:00",
+      "score": 6,
       "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "published": "2026-12-28T01:17:13+00:00"
+        },
         {
           "source": "Japan Times",
           "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
@@ -180,14 +186,36 @@
           "published": "2026-12-27T22:04:26+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 6.5
+    },
+    {
+      "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+      "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+      "source": "France24",
+      "published": "2026-12-28T00:31:23+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-lawmakers-warn-cuba-military-action-6738696",
+          "title": "US lawmakers warn against launching Cuba military action",
+          "published": "2026-12-27T22:42:00+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+          "title": "US lawmakers warn Trump against launching military action against Cuba",
+          "published": "2026-12-27T17:42:39+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
       "url": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece",
       "source": "The Hindu",
       "published": "2026-12-27T23:02:59+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
         {
           "source": "France24",
@@ -200,31 +228,9 @@
           "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
           "title": "After toppling Vucic, Serbia’s student movement declares presidential victory",
           "published": "2026-12-27T20:36:36+00:00"
-        },
-        {
-          "source": "Deutsche Welle",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
-          "title": "Serbia's student movement declares victory in presidential election",
-          "published": "2026-12-27T20:31:00+00:00"
         }
       ],
-      "consensus": 4.5
-    },
-    {
-      "title": "What to know about rising tensions between the U.S. and Cuba",
-      "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
-      "source": "The Hindu",
-      "published": "2026-12-28T01:06:48+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-          "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-          "published": "2026-12-27T19:20:39+00:00"
-        }
-      ],
-      "consensus": 2.5
+      "consensus": 3.5
     },
     {
       "title": "Serbia’s Saicic set to win presidential vote",
@@ -238,22 +244,6 @@
           "url": "https://www.channelnewsasia.com/world/serbia-presidential-vote-saicic-set-win-6738621",
           "title": "Serbia's Saicic set to win presidential vote",
           "published": "2026-12-27T20:47:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
-      "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
-      "source": "France24",
-      "published": "2026-12-28T00:31:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/us-lawmakers-warn-cuba-military-action-6738696",
-          "title": "US lawmakers warn against launching Cuba military action",
-          "published": "2026-12-27T22:42:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -275,19 +265,28 @@
       "consensus": 2.5
     },
     {
-      "title": "Hong Kong must fix its culture of complacency, cheating and cutting corners",
-      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379159/hong-kong-must-fix-its-culture-complacency-cheating-and-cutting-corners",
+      "title": "Chinese boy, 9, goes viral translating for parents’ foreign clients after 2 years of English",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379477/chinese-boy-9-goes-viral-translating-parents-foreign-clients-after-2-years-english",
       "source": "SCMP",
-      "published": "2026-12-28T01:30:07+00:00",
+      "published": "2026-12-28T02:00:10+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Japanese education minister resigns over fundraising scandal",
-      "url": "https://www.straitstimes.com/asia/japanese-education-minister-resigns-over-fundraising-scandal",
-      "source": "Straits Times",
-      "published": "2026-12-28T01:27:37+00:00",
+      "title": "After turbulent 2026, the global AI boom’s reality check for 2027: memory, money and megawatts",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379441/after-turbulent-2026-global-ai-booms-reality-check-2027-memory-money-and-megawatts",
+      "source": "SCMP",
+      "published": "2026-12-28T02:00:05+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "'Not the bee's knees': Diamonds embrace underdogs tag",
+      "url": "https://www.abc.net.au/news/2026-12-28/not-the-bee-s-knees-diamonds-embrace-underdogs-tag/107540222",
+      "source": "ABC Australia",
+      "published": "2026-12-28T01:49:23+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -401,6 +400,28 @@
       "consensus": 3.5
     },
     {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-27T21:08:48+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+          "published": "2026-12-27T20:50:19+00:00"
+        },
+        {
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "published": "2026-12-27T20:31:00+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
       "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
       "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
       "source": "SCMP",
@@ -440,6 +461,28 @@
           "url": "https://www.straitstimes.com/asia/south-asia/four-killed-in-nepal-helicopter-crash",
           "title": "Four killed in Nepal helicopter crash",
           "published": "2026-12-27T07:18:30+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+      "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T17:51:39+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss",
+          "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
+          "published": "2026-12-27T17:21:07+00:00"
+        },
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+          "published": "2026-12-27T16:50:39+00:00"
         }
       ],
       "consensus": 3.5
@@ -511,17 +554,33 @@
       "consensus": 3.0
     },
     {
-      "title": "Bangladesh on edge amid unrest ahead of Hasina’s planned return",
-      "url": "https://www.thehindu.com/news/international/bangladesh-on-edge-amid-unrest-ahead-of-hasinas-planned-return/article71863151.ece",
+      "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+      "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
       "source": "The Hindu",
-      "published": "2026-12-27T23:20:19+00:00",
+      "published": "2026-12-28T01:52:25+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "published": "2026-12-26T16:14:23+00:00"
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "published": "2026-12-27T21:12:10+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "What to know about rising tensions between the U.S. and Cuba",
+      "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
+      "source": "The Hindu",
+      "published": "2026-12-28T01:06:48+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+          "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+          "published": "2026-12-27T19:20:39+00:00"
         }
       ],
       "consensus": 2.5
@@ -554,38 +613,6 @@
           "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-xml-mrss",
           "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
           "published": "2026-12-27T10:53:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-      "source": "NPR World",
-      "published": "2026-12-27T21:12:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
-          "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-          "published": "2026-12-27T17:42:39+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-27T21:08:48+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-          "published": "2026-12-27T20:50:19+00:00"
         }
       ],
       "consensus": 2.5
@@ -719,6 +746,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+      "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+      "source": "The Hindu",
+      "published": "2026-12-27T10:01:25+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "published": "2026-12-26T16:14:23+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Pro-Netanyahu supporters clash with police, set fires",
       "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
       "source": "France24",
@@ -783,6 +826,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Radomir Saicic, from chemistry professor to Serbia's president",
+      "url": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece",
+      "source": "The Hindu",
+      "published": "2026-12-28T01:35:42+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/radomir-saici-serbia-presidential-election-6738671",
+          "title": "Radomir Saicic, from chemistry professor to Serbia's president",
+          "published": "2026-12-27T22:00:12+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
       "url": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce",
       "source": "RFI English",
@@ -794,38 +853,6 @@
           "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
           "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
           "published": "2026-12-27T08:14:37+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
-      "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T17:51:39+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-          "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-          "published": "2026-12-27T16:50:39+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "100 arrested, 31 police injured in Israel’s anti-government riots",
-      "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T16:12:57+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/israel-protest-netanyahu-anti-government-6738291",
-          "title": "100 arrested, 31 police injured in Israel's anti-government riots",
-          "published": "2026-12-27T12:53:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -847,22 +874,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
-      "url": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T15:44:46+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/",
-          "title": "Israel launches strikes on eastern Lebanon after killing Hezbollah commander",
-          "published": "2026-12-27T11:26:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Poland says another Russian drone breached airspace as NATO watches borders",
       "url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html",
       "source": "The Independent",
@@ -874,22 +885,6 @@
           "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
           "title": "Polish Army Says Airspace Breached by Russian Drone",
           "published": "2026-12-26T20:55:51+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
-      "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
-      "source": "The Hindu",
-      "published": "2026-12-27T07:03:22+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/ousted-bangladeshi-pm-hasina-will-be-arrested-immediately-if-she-returns-chief-prosecutor",
-          "title": "Ousted Bangladeshi PM Hasina will be arrested immediately if she returns: Chief prosecutor",
-          "published": "2026-12-27T06:35:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -975,19 +970,28 @@
       "consensus": 1.5
     },
     {
-      "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/air-force-iran-china-study-munitions-b3108876.html",
-      "source": "The Independent",
-      "published": "2026-12-28T01:23:11+00:00",
+      "title": "Malaysia's Anwar to meet king amid political crisis",
+      "url": "https://www.straitstimes.com/asia/malaysias-anwar-to-meet-king-amid-political-crisis",
+      "source": "Straits Times",
+      "published": "2026-12-28T01:49:21+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Man charged over 1970 killing of teenage girl in Colorado",
-      "url": "https://www.abc.net.au/news/2026-12-28/man-charged-over-death-of-marilee-burt-1970/107540228",
-      "source": "ABC Australia",
-      "published": "2026-12-28T01:21:52+00:00",
+      "title": "Cash is still king: Some Malaysians go back to carrying cash amid digital payment disruptions",
+      "url": "https://www.straitstimes.com/asia/se-asia/cash-is-still-king-some-malaysians-go-back-to-carrying-cash-amid-digital-payment-disruptions",
+      "source": "Straits Times",
+      "published": "2026-12-28T01:46:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Fire closes State Highway 5 near Napier",
+      "url": "https://www.rnz.co.nz/news/regional/3377585/fire-closes-state-highway-5-near-napier",
+      "source": "RNZ",
+      "published": "2026-12-28T01:43:40+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1063,10 +1067,10 @@
       },
       {
         "symbol": "^N225",
-        "price": 60126.77,
+        "price": 59931.18,
         "currency": "JPY",
-        "change": -118.27,
-        "change_percent": -0.2,
+        "change": -313.86,
+        "change_percent": -0.52,
         "name": "Nikkei 225"
       },
       {
@@ -1089,26 +1093,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3641.4,
+        "price": 3624.4,
         "currency": "USD",
-        "change": -5.3,
-        "change_percent": -0.15,
+        "change": -22.3,
+        "change_percent": -0.61,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.66,
+        "price": 42.27,
         "currency": "USD",
-        "change": -0.09,
-        "change_percent": -0.21,
+        "change": -0.48,
+        "change_percent": -1.12,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 87.27,
+        "price": 87.99,
         "currency": "USD",
-        "change": -0.95,
-        "change_percent": -1.08,
+        "change": -0.23,
+        "change_percent": -0.26,
         "name": "Brent Crude"
       },
       {
@@ -1116,7 +1120,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.01,
+        "change_percent": -0.1,
         "name": "EUR/USD"
       },
       {
@@ -1124,23 +1128,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.09,
+        "change_percent": -0.18,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 161.96,
+        "price": 162.22,
         "currency": "JPY",
-        "change": 0.16,
-        "change_percent": 0.1,
+        "change": 0.42,
+        "change_percent": 0.26,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48992.38,
+        "price": 48776.31,
         "currency": "USD",
-        "change": -248.89,
-        "change_percent": -0.51,
+        "change": -464.96,
+        "change_percent": -0.94,
         "name": "Bitcoin"
       }
     ],
@@ -1311,6 +1315,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "HSBC cracks down on property loans in Hong Kong",
+          "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+          "published": "2026-12-28T01:31:51+00:00",
+          "snippet": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals"
+        },
+        {
           "title": "Voters will not wait another decade for change, union chief warns Burnham",
           "url": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1",
           "published": "2026-12-28T00:01:00+00:00",
@@ -1321,12 +1331,6 @@
           "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
           "published": "2026-12-27T23:35:47+00:00",
           "snippet": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US"
-        },
-        {
-          "title": "US builds up military presence near Cuba as speculation of strike mounts",
-          "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-          "published": "2026-12-27T22:38:57+00:00",
-          "snippet": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises"
         }
       ]
     },
@@ -1434,53 +1438,46 @@
   "web": {
     "tech": [
       {
-        "title": "Ask HN: What are you building in your Christmas holidays?",
-        "url": "https://news.ycombinator.com/item?id=51080177",
-        "score": 8,
-        "source": "Hacker News",
-        "published": "2026-12-28T01:14:56+00:00"
-      },
-      {
-        "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-        "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-        "score": 53,
-        "source": "Hacker News",
-        "published": "2026-12-28T01:04:18+00:00"
-      },
-      {
         "title": "M4 Max on Linux: up to 2.8× the battery life",
         "url": "https://axxzywastaken.github.io/aurora-feed/",
-        "score": 28,
+        "score": 85,
         "source": "Hacker News",
         "published": "2026-12-28T00:56:44+00:00"
       },
       {
+        "title": "I want my MTV Rewind",
+        "url": "https://wantmymtv.org/",
+        "score": 4,
+        "source": "Hacker News",
+        "published": "2026-12-28T00:54:50+00:00"
+      },
+      {
         "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
         "url": "https://status.ansible.community",
-        "score": 10,
+        "score": 40,
         "source": "Hacker News",
         "published": "2026-12-28T00:46:43+00:00"
       },
       {
-        "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-        "url": "https://int08h.com/post/p-256-obituary/",
-        "score": 7,
-        "source": "Hacker News",
-        "published": "2026-12-28T00:43:51+00:00"
-      },
-      {
         "title": "Open Source Is Broken",
         "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
-        "score": 10,
+        "score": 19,
         "source": "Hacker News",
         "published": "2026-12-28T00:25:12+00:00"
       },
       {
-        "title": "Everything Wrong With Anubis's default configuration",
-        "url": "https://hackerdude.tech/vault/Anubis/",
-        "score": 61,
+        "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+        "url": "https://echo.ls/smb1-ace/",
+        "score": 12,
         "source": "Hacker News",
-        "published": "2026-12-27T21:31:43+00:00"
+        "published": "2026-12-28T00:21:13+00:00"
+      },
+      {
+        "title": "AI in 2050: Three obsessions and a utopia",
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+        "score": 14,
+        "source": "Hacker News",
+        "published": "2026-12-28T00:19:36+00:00"
       },
       {
         "title": "Vistara: Making CXL Real",
@@ -1494,15 +1491,22 @@
         "title": "Dither Programming Language",
         "url": "https://dither-lang.netlify.app/",
         "comments_url": "https://lobste.rs/s/8skmvv/dither_programming_language",
-        "score": 12,
+        "score": 15,
         "source": "Lobste.rs",
         "published": "2026-12-27T21:14:02.320000+00:00"
+      },
+      {
+        "title": "New stool test detects 90% of colorectal cancer cases",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+        "score": 286,
+        "source": "Hacker News",
+        "published": "2026-12-27T18:46:34+00:00"
       },
       {
         "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
         "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
         "comments_url": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4",
-        "score": 10,
+        "score": 11,
         "source": "Lobste.rs",
         "published": "2026-12-27T18:10:59.371000+00:00"
       },
@@ -1525,7 +1529,7 @@
       {
         "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
         "url": "http://chunkofcoal.com/posts/gpu-json/",
-        "score": 458,
+        "score": 464,
         "source": "Hacker News",
         "published": "2026-12-27T16:51:00+00:00"
       },
@@ -1541,7 +1545,7 @@
         "title": "Windows 3.1 source code leaked",
         "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
         "comments_url": "https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked",
-        "score": 29,
+        "score": 32,
         "source": "Lobste.rs",
         "published": "2026-12-27T16:16:47.637000+00:00"
       }

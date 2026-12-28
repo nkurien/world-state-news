@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-28T22:01:22.182692+00:00",
+  "last_updated": "2026-12-28T22:30:56.904638+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 153
+      "ms": 171
     },
     "Africanews": {
       "ok": true,
@@ -18,176 +18,160 @@
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 94
+      "ms": 358
     },
     "BBC News": {
       "ok": true,
       "count": 23,
       "error": null,
-      "ms": 77
+      "ms": 376
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 76
+      "ms": 271
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 102
+      "ms": 253
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 80
+      "ms": 269
     },
     "El País": {
       "ok": true,
       "count": 63,
       "error": null,
-      "ms": 187
+      "ms": 292
     },
     "Euronews": {
-      "ok": true,
-      "count": 39,
-      "error": null,
-      "ms": 102
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3293
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 57
+      "ms": 132
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 389
+      "ms": 813
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 188
+      "ms": 211
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 118
+      "ms": 330
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3110
+      "ms": 3219
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 59
+      "ms": 334
     },
     "RNZ": {
       "ok": true,
       "count": 37,
       "error": null,
-      "ms": 64
+      "ms": 338
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
-      "ms": 3138
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 574
     },
     "Semafor": {
       "ok": true,
-      "count": 144,
+      "count": 149,
       "error": null,
-      "ms": 447
+      "ms": 336
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 325
+      "ms": 487
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 208
+      "ms": 201
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3059
+      "ms": 3233
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 162
+      "ms": 163
     },
     "The Independent": {
       "ok": true,
-      "count": 59,
+      "count": 57,
       "error": null,
-      "ms": 143
+      "ms": 183
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 129
+      "ms": 163
     }
   },
   "breaking": [
-    {
-      "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
-      "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-28T19:13:58+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/russias-putin-admits-finland-missile-incursion-blames-technical-fault-6740201",
-          "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
-          "published": "2026-12-28T19:09:10+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-          "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
-          "published": "2026-12-28T16:27:24+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-          "title": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
-          "published": "2026-12-28T09:45:21+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
     {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "published": "2026-12-28T20:28:25+00:00",
-      "score": 3,
+      "score": 5,
       "other_sources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-          "title": "US launches strike on Cuba: What we know",
-          "published": "2026-12-28T15:22:57+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
+          "title": "Here's what to know about the US military strikes on Cuba",
+          "published": "2026-12-28T13:51:24+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-marco-rubio-raul-castro-nicolas-maduro-port-b3109083.html",
+          "title": "Here's what to know about the US military strikes on Cuba",
+          "published": "2026-12-28T11:30:42+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/united-states-cuba-military-strikes-trump-reaction-6739396",
+          "title": "Dismay, condemnation as world reacts to US military strikes on Cuba",
+          "published": "2026-12-28T10:45:00+00:00"
         },
         {
           "source": "The Hindu",
@@ -196,35 +180,29 @@
           "published": "2026-12-28T01:57:49+00:00"
         }
       ],
-      "consensus": 4.0
+      "consensus": 5.5
     },
     {
-      "title": "11-storey building collapses onto busy Istanbul highway",
-      "url": "http://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/",
-      "source": "Africanews",
-      "published": "2026-12-28T19:44:55+00:00",
-      "score": 3,
+      "title": "World reacts to US strikes on Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T21:54:37+00:00",
+      "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
-          "title": "11-storey building collapses onto busy Istanbul highway",
-          "published": "2026-12-28T19:44:48+00:00"
-        },
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-          "title": "Building in Istanbul collapses onto highway during demolition",
-          "published": "2026-12-28T17:37:18+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-us-strike-uk-reaction-b3109155.html",
+          "title": "World reacts after Donald Trump announces US strikes against Cuba",
+          "published": "2026-12-28T19:53:16+00:00"
         }
       ],
-      "consensus": 3.0
+      "consensus": 2.5
     },
     {
-      "title": "U.S. strikes Cuba LIVE updates: Cuban President says island 'will never attack the U.S.'",
-      "url": "https://www.thehindu.com/news/international/us-attacks-cuba-donald-trump-december-28-2026-live-updates/article71864419.ece",
-      "source": "The Hindu",
-      "published": "2026-12-28T21:11:36+00:00",
+      "title": "Cuba strikes live updates: Trump says ‘we’re not finished’ but poll shows Americans have had enough",
+      "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-b3107528.html",
+      "source": "The Independent",
+      "published": "2026-12-28T21:18:57+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -253,28 +231,51 @@
       "consensus": 2.5
     },
     {
-      "title": "Climate change in 2026: A sobering reality in Japan and abroad",
-      "url": "https://www.japantimes.co.jp/environment/2026/12/29/climate-change/climate-change-reality-2026/",
-      "source": "Japan Times",
-      "published": "2026-12-28T22:00:00+00:00",
+      "title": "11-storey building collapses onto busy Istanbul highway",
+      "url": "http://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/",
+      "source": "Africanews",
+      "published": "2026-12-28T19:44:55+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+          "title": "Building in Istanbul collapses onto highway during demolition",
+          "published": "2026-12-28T17:37:18+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows",
+      "source": "SCMP",
+      "published": "2026-12-28T21:09:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-6739981",
+          "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+          "published": "2026-12-28T18:48:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Attack on Cuba divides US allies",
+      "url": "https://www.semafor.com/article/12/28/2026/attack-on-cuba-divides-us-allies",
+      "source": "Semafor",
+      "published": "2026-12-28T22:28:18+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "A day in Havana: The daily struggle to get by",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6081559/a-day-in-havana-the-daily-struggle-to-get-by",
-      "source": "NPR World",
-      "published": "2026-12-28T21:59:38+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Fires, flooding, and faeces: Why are public toilets being destroyed?",
-      "url": "https://www.rnz.co.nz/news/community/3377496/fires-flooding-and-faeces-why-are-public-toilets-being-destroyed",
-      "source": "RNZ",
-      "published": "2026-12-28T21:59:36+00:00",
+      "title": "Trump signals open-ended action on Cuba",
+      "url": "https://www.semafor.com/article/12/28/2026/trump-signals-open-ended-cuba-action",
+      "source": "Semafor",
+      "published": "2026-12-28T22:27:48+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -282,66 +283,38 @@
   ],
   "world": [
     {
-      "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
-      "url": "http://www.africanews.com/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert/",
-      "source": "Africanews",
-      "published": "2026-12-28T18:58:56+00:00",
+      "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+      "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-28T19:13:58+00:00",
       "score": 5,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
-          "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
-          "published": "2026-12-28T18:58:48+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/russias-putin-admits-finland-missile-incursion-blames-technical-fault-6740201",
+          "title": "Russia's Putin admits Finland missile incursion, blames technical fault",
+          "published": "2026-12-28T19:09:10+00:00"
         },
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/africa/cameroon-tiakola-concert-deaths-sadi-b3109067.html",
-          "title": "Cameroon detains rap concert organisers after 21 killed in crowd crush",
-          "published": "2026-12-28T11:02:00+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
+          "title": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
+          "published": "2026-12-28T16:34:36+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
-          "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
-          "published": "2026-12-27T21:55:12+00:00"
+          "source": "France24",
+          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+          "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+          "published": "2026-12-28T16:27:24+00:00"
         },
         {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/africa/20261227-nine-women-killed-in-crowd-crush-before-french-rapper-s-show-in-cameroon",
-          "title": "At least 21 killed in crowd crush before French rapper's show in Cameroon",
-          "published": "2026-12-27T04:02:05+00:00"
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
+          "title": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
+          "published": "2026-12-28T09:45:21+00:00"
         }
       ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-      "source": "France24",
-      "published": "2026-12-28T17:07:01+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
-          "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
-          "published": "2026-12-28T14:56:56+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
-          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
-          "published": "2026-12-28T12:05:28+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
-          "published": "2026-12-24T11:58:51+00:00"
-        }
-      ],
-      "consensus": 5.0
+      "consensus": 6.0
     },
     {
       "title": "Trump says he will not veto chip restrictions bill",
@@ -372,39 +345,55 @@
       "consensus": 5.0
     },
     {
-      "title": "Miami’s Little Havana erupts in celebrations after US strikes Cuba",
-      "url": "https://www.independent.co.uk/news/world/americas/little-havana-celebration-us-cuba-strike-trump-b3109137.html",
-      "source": "The Independent",
-      "published": "2026-12-28T16:00:14+00:00",
-      "score": 4,
+      "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
+      "url": "http://www.africanews.com/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert/",
+      "source": "Africanews",
+      "published": "2026-12-28T18:58:56+00:00",
+      "score": 3,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
-          "title": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
-          "published": "2026-12-28T14:54:08+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/africa/cameroon-tiakola-concert-deaths-sadi-b3109067.html",
+          "title": "Cameroon detains rap concert organisers after 21 killed in crowd crush",
+          "published": "2026-12-28T11:02:00+00:00"
         },
         {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
-          "title": "Here's what to know about the US military strikes on Cuba",
-          "published": "2026-12-28T13:51:24+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/united-states-cuba-military-strikes-trump-reaction-6739396",
-          "title": "Dismay, condemnation as world reacts to US military strikes on Cuba",
-          "published": "2026-12-28T10:45:00+00:00"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
+          "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+          "published": "2026-12-27T21:55:12+00:00"
         }
       ],
-      "consensus": 4.5
+      "consensus": 4.0
+    },
+    {
+      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+      "source": "France24",
+      "published": "2026-12-28T17:07:01+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+          "published": "2026-12-28T12:05:28+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
+          "published": "2026-12-24T11:58:51+00:00"
+        }
+      ],
+      "consensus": 4.0
     },
     {
       "title": "Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting",
       "url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
       "source": "The Hindu",
       "published": "2026-12-28T16:43:36+00:00",
-      "score": 4,
+      "score": 3,
       "other_sources": [
         {
           "source": "Africanews",
@@ -417,12 +406,6 @@
           "url": "https://www.rfi.fr/en/africa/20261228-mon-8am-sudan-declares-ethiopia-aggressor-state-calls-for-emergency-un-meetingy",
           "title": "Sudan declares Ethiopia 'aggressor state', calls for emergency UN meeting",
           "published": "2026-12-28T07:03:34+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
-          "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
-          "published": "2026-12-27T20:38:54+00:00"
         }
       ],
       "consensus": 4.0
@@ -448,6 +431,50 @@
         }
       ],
       "consensus": 4.0
+    },
+    {
+      "title": "At least 21 killed in stampede before French rapper Tiakola's Cameroon show",
+      "url": "http://www.africanews.com/2026/12/27/at-least-21-killed-in-stampede-before-french-rapper-tiakolas-cameroon-show/",
+      "source": "Africanews",
+      "published": "2026-12-27T16:38:54+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
+          "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+          "published": "2026-12-27T13:32:25+00:00"
+        },
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/africa/20261227-nine-women-killed-in-crowd-crush-before-french-rapper-s-show-in-cameroon",
+          "title": "At least 21 killed in crowd crush before French rapper's show in Cameroon",
+          "published": "2026-12-27T04:02:05+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T18:41:07+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+          "title": "Thai court suspends 25 senators in vote rigging case",
+          "published": "2026-12-28T10:33:50+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
+          "title": "Thai court suspends 25 senators accused of vote rigging",
+          "published": "2026-12-28T09:56:00+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "After failed attempt to return to Bangladesh, deposed PM Sheikh Hasina vows to try again",
@@ -560,39 +587,17 @@
       "consensus": 3.0
     },
     {
-      "title": "Hezbollah holds funeral for top military commander killed in Israeli strike",
-      "url": "https://www.independent.co.uk/tv/news/israel-lebanon-hezbollah-strike-funeral-eisenkot-netanyahu-video-b3108921.html",
-      "source": "The Independent",
-      "published": "2026-12-27T22:16:28+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "published": "2026-12-27T17:51:10+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-          "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
-          "published": "2026-12-27T07:00:36+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
-      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-28T18:41:07+00:00",
+      "title": "Somalis ‘deeply concerned’ by Trump plan to ban money transfers from the US",
+      "url": "https://www.scmp.com/news/world/africa/article/3379598/somalis-deeply-concerned-trump-plan-ban-money-transfers-us",
+      "source": "SCMP",
+      "published": "2026-12-28T18:11:05+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
-          "title": "Thai court suspends 25 senators accused of vote rigging",
-          "published": "2026-12-28T09:56:00+00:00"
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/28/trump-says-he-will-ban-money-transfers-from-us-to-somalia/",
+          "title": "Trump says he will ban money transfers from US to Somalia",
+          "published": "2026-12-28T10:26:14+00:00"
         }
       ],
       "consensus": 2.5
@@ -646,33 +651,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Legendary Figure Skating Coach Tatyana Tarasova Dies at 79",
-      "url": "https://www.themoscowtimes.com/2026/12/28/legendary-figure-skating-coach-tatyana-tarasova-dies-at-79-a812628",
-      "source": "The Moscow Times",
-      "published": "2026-12-28T15:31:23+00:00",
+      "title": "US strikes Cuba: Military response would be 'suicide' for regime",
+      "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime",
+      "source": "France24",
+      "published": "2026-12-28T15:22:10+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/tatyana-tarasova-russian-legend-dies/",
-          "title": "Famed Russian figure skating coach Tatyana Tarasova dies at 79",
-          "published": "2026-12-28T02:02:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "13 dead in Bolivia in El Nino-linked heat wave",
-      "url": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece",
-      "source": "The Hindu",
-      "published": "2026-12-28T09:15:53+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
-          "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
-          "published": "2026-12-27T15:26:28+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba",
+          "title": "China condemns US strikes on Cuba as military hits out at ‘naked imperial ambitions’",
+          "published": "2026-12-28T10:47:43+00:00"
         }
       ],
       "consensus": 2.5
@@ -710,6 +699,22 @@
       "consensus": 2.5
     },
     {
+      "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+      "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
+      "source": "The Hindu",
+      "published": "2026-12-28T01:52:25+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "published": "2026-12-27T21:12:10+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Israel kills senior Hezbollah leader",
       "url": "https://www.semafor.com/article/12/27/2026/israel-kills-senior-hezbollah-leader",
       "source": "Semafor",
@@ -721,22 +726,6 @@
           "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-xml-mrss",
           "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
           "published": "2026-12-27T10:53:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "At least 21 killed in stampede before French rapper Tiakola's Cameroon show",
-      "url": "http://www.africanews.com/2026/12/27/at-least-21-killed-in-stampede-before-french-rapper-tiakolas-cameroon-show/",
-      "source": "Africanews",
-      "published": "2026-12-27T16:38:54+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
-          "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
-          "published": "2026-12-27T13:32:25+00:00"
         }
       ],
       "consensus": 2.5
@@ -774,26 +763,10 @@
       "consensus": 2.5
     },
     {
-      "title": "Cuba severs ties with the US after military strike on Havana",
-      "url": "https://english.elpais.com/international/2026-12-28/cuba-severs-ties-with-the-us-after-military-strike-on-havana.html",
-      "source": "El País",
-      "published": "2026-12-28T17:08:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
-          "title": "Cuba to cut diplomatic ties with US following military strike",
-          "published": "2026-12-28T07:31:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Trump says Cuba has been a base for 'foreign powers' after US strikes on Havana",
-      "url": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana",
-      "source": "Euronews",
-      "published": "2026-12-28T16:01:32+00:00",
+      "title": "Miami’s Little Havana erupts in celebrations after US strikes Cuba",
+      "url": "https://www.independent.co.uk/news/world/americas/little-havana-celebration-us-cuba-strike-trump-b3109137.html",
+      "source": "The Independent",
+      "published": "2026-12-28T16:00:14+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -870,112 +843,100 @@
       "consensus": 2.0
     },
     {
-      "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
-      "url": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce",
-      "source": "RFI English",
-      "published": "2026-12-27T17:52:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
-          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-          "published": "2026-12-27T08:14:37+00:00"
-        }
-      ],
-      "consensus": 2.0
+      "title": "China condemns US strikes on Cuba as 'naked imperial ambition'",
+      "url": "https://www.semafor.com/article/12/28/2026/china-condemns-us-strikes-on-cuba-as-naked-imperial-ambition",
+      "source": "Semafor",
+      "published": "2026-12-28T22:27:05+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
-      "url": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
-      "source": "Africanews",
-      "published": "2026-12-28T21:06:06+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
-          "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
-          "published": "2026-12-27T21:17:24+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "LinkedIn is increasingly being used as a dating site",
+      "url": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+      "source": "Semafor",
+      "published": "2026-12-28T22:26:03+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-      "url": "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/",
-      "source": "Africanews",
-      "published": "2026-12-28T19:10:41+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
-          "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-          "published": "2026-12-28T19:10:34+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "2026 sees major medical breakthroughs",
+      "url": "https://www.semafor.com/article/12/28/2026/2026-sees-major-medical-breakthroughs",
+      "source": "Semafor",
+      "published": "2026-12-28T22:24:45+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump’s Cuba strikes: The 5 scenarios for what happens next",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-strikes-havana-drones-what-next-b3109128.html",
+      "source": "The Independent",
+      "published": "2026-12-28T22:21:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones",
+      "url": "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html",
+      "source": "The Independent",
+      "published": "2026-12-28T22:15:44+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Trump team gave no evidence of Cuba’s ‘imminent threat’ in call with leaders. Now they’ll have to testify",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-threat-congress-hearing-b3109311.html",
+      "source": "The Independent",
+      "published": "2026-12-28T22:04:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "How did Germany end up importing more machinery from China than it exports?",
+      "url": "https://www.scmp.com/economy/global-economy/article/3379563/how-did-germany-end-importing-more-machinery-china-it-exports",
+      "source": "SCMP",
+      "published": "2026-12-28T22:00:20+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Climate change in 2026: A sobering reality in Japan and abroad",
+      "url": "https://www.japantimes.co.jp/environment/2026/12/29/climate-change/climate-change-reality-2026/",
+      "source": "Japan Times",
+      "published": "2026-12-28T22:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Fires, flooding, and faeces: Why are public toilets being destroyed?",
+      "url": "https://www.rnz.co.nz/news/community/3377496/fires-flooding-and-faeces-why-are-public-toilets-being-destroyed",
+      "source": "RNZ",
+      "published": "2026-12-28T21:59:36+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-28T21:59:32+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "Commentary: After turbulent 12 months in Iran, Islamic Republic still exudes control",
       "url": "https://www.channelnewsasia.com/commentary/iran-war-us-islamic-revolutionary-guard-corps-power-6739421",
       "source": "CNA",
       "published": "2026-12-28T21:58:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Cloud and rain dampens the heat, thunderstorm alert",
-      "url": "https://www.rnz.co.nz/news/weather/3379883/cloud-and-rain-dampens-the-heat-thunderstorm-alert",
-      "source": "RNZ",
-      "published": "2026-12-28T21:47:01+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Sheriffs signal plans to resist ICE cooperation across US",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/ice-immigrations-usa-sheriffs-cooperation-b3109314.html",
-      "source": "The Independent",
-      "published": "2026-12-28T21:40:28+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Democrats divide over how to oppose Trump’s Cuba strike",
-      "url": "https://www.semafor.com/article/12/28/2026/democrats-divide-over-how-to-oppose-trumps-cuba-strike",
-      "source": "Semafor",
-      "published": "2026-12-28T21:40:27+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Man dies from chest gunshot wound in north Queensland hospital",
-      "url": "https://www.abc.net.au/news/2026-12-29/cairns-man-arrested-after-man-dies-from-gunshot-wound-in-ayr/107542146",
-      "source": "ABC Australia",
-      "published": "2026-12-28T21:29:46+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "She brought her HOA to its knees without a lawyer. Colorado condo owner reveals how she did it",
-      "url": "https://www.independent.co.uk/news/world/americas/colorado-woman-hoa-lawsuit-victory-win-b3109315.html",
-      "source": "The Independent",
-      "published": "2026-12-28T21:26:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "'The girl from Tahiti': how Jeffrey Epstein's network reached the Pacific",
-      "url": "https://www.rnz.co.nz/news/pacific/586904/the-girl-from-tahiti-pacific-islands-in-the-epstein-files",
-      "source": "RNZ",
-      "published": "2026-12-28T21:23:10+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1077,26 +1038,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3607.3,
+        "price": 3607.0,
         "currency": "USD",
-        "change": -39.4,
-        "change_percent": -1.08,
+        "change": -39.7,
+        "change_percent": -1.09,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.08,
+        "price": 42.1,
         "currency": "USD",
-        "change": -0.67,
-        "change_percent": -1.57,
+        "change": -0.65,
+        "change_percent": -1.53,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.0,
+        "price": 88.07,
         "currency": "USD",
-        "change": -0.22,
-        "change_percent": -0.25,
+        "change": -0.15,
+        "change_percent": -0.17,
         "name": "Brent Crude"
       },
       {
@@ -1104,7 +1065,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.32,
+        "change_percent": -0.27,
         "name": "EUR/USD"
       },
       {
@@ -1112,23 +1073,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.19,
+        "change_percent": -0.18,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.67,
+        "price": 162.64,
         "currency": "JPY",
-        "change": 0.87,
-        "change_percent": 0.54,
+        "change": 0.84,
+        "change_percent": 0.52,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48589.41,
+        "price": 48500.72,
         "currency": "USD",
-        "change": -651.86,
-        "change_percent": -1.32,
+        "change": -740.55,
+        "change_percent": -1.5,
         "name": "Bitcoin"
       }
     ],
@@ -1324,6 +1285,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "The Hottest Book to Carry Around in 2027",
+          "url": "https://www.theatlantic.com/newsletters/2026/12/must-read-book-2027-memoirs-ulysses-grant/689957/?utm_source=feed",
+          "published": "2026-12-28T22:00:00+00:00",
+          "snippet": "It’s The Personal Memoirs of Ulysses S. Grant."
+        },
+        {
           "title": "Trump’s One Moment of Inadvertent Candor",
           "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/?utm_source=feed",
           "published": "2026-12-28T20:18:23+00:00",
@@ -1334,12 +1301,6 @@
           "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/?utm_source=feed",
           "published": "2026-12-28T16:18:21+00:00",
           "snippet": "The stated rationale for the operation doesn’t make much sense."
-        },
-        {
-          "title": "Trump’s Attack on Cuba Proves That He’s No Jack Kennedy",
-          "url": "https://www.theatlantic.com/ideas/2026/12/trump-jfk-cuba/689984/?utm_source=feed",
-          "published": "2026-12-28T14:08:16+00:00",
-          "snippet": "The president’s actions illuminate a disturbing set of truths."
         }
       ]
     },
@@ -1422,65 +1383,72 @@
   "web": {
     "tech": [
       {
+        "title": "Fraude – Anthropic Wall of Shame",
+        "url": "https://edison-land.github.io/fraude/?lang=en",
+        "score": 42,
+        "source": "Hacker News",
+        "published": "2026-12-28T20:39:57+00:00"
+      },
+      {
         "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
         "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-        "score": 48,
+        "score": 59,
         "source": "Hacker News",
         "published": "2026-12-28T20:39:24+00:00"
       },
       {
         "title": "Check if Claude's trojan ran on your device",
         "url": "https://github.com/LayoutXML/Umber-Finch-check",
-        "score": 245,
+        "score": 319,
         "source": "Hacker News",
         "published": "2026-12-28T20:36:56+00:00"
       },
       {
         "title": "Beyond the Git bottleneck: scaling Git on any server",
         "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-        "score": 25,
+        "score": 28,
         "source": "Hacker News",
         "published": "2026-12-28T20:36:38+00:00"
       },
       {
         "title": "Time to DeClaude",
         "url": "https://de-claude.net/",
-        "score": 401,
+        "score": 563,
         "source": "Hacker News",
         "published": "2026-12-28T20:36:07+00:00"
       },
       {
         "title": "Linux man-pages are no longer maintained due to lack of funding",
         "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-        "score": 307,
+        "score": 368,
         "source": "Hacker News",
         "published": "2026-12-28T20:16:25+00:00"
       },
       {
         "title": "The Mind of a DeepSeek Engineer",
         "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-        "score": 89,
+        "score": 130,
         "source": "Hacker News",
         "published": "2026-12-28T19:51:59+00:00"
       },
       {
         "title": "Old cRPGs on a Cheap Plastic Handheld",
         "url": "https://max.engineer/miyoo-flip-crpgs",
-        "score": 46,
+        "score": 56,
         "source": "Hacker News",
         "published": "2026-12-28T19:48:43+00:00"
       },
       {
         "title": "What will enter the public domain in 2027?",
         "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-        "score": 156,
+        "score": 184,
         "source": "Hacker News",
         "published": "2026-12-28T19:39:32+00:00"
       },
       {
         "title": "Mosquito biting preferences at a large music festival",
         "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-        "score": 51,
+        "score": 66,
         "source": "Hacker News",
         "published": "2026-12-28T19:36:56+00:00"
       },
@@ -1488,21 +1456,21 @@
         "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
         "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
         "comments_url": "https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone",
-        "score": 17,
+        "score": 20,
         "source": "Lobste.rs",
         "published": "2026-12-28T17:51:01.660000+00:00"
       },
       {
         "title": "Major breach of Ansible's official registry",
         "url": "https://lava.security/blog/ansible-galaxy-compromise",
-        "score": 336,
+        "score": 359,
         "source": "Hacker News",
         "published": "2026-12-28T17:00:54+00:00"
       },
       {
         "title": "Claymation with Three.js",
         "url": "https://github.com/fournarin/claymation",
-        "score": 474,
+        "score": 496,
         "source": "Hacker News",
         "published": "2026-12-28T16:52:49+00:00"
       },
@@ -1517,17 +1485,9 @@
       {
         "title": "QBasically",
         "url": "https://www.qbasically.com/",
-        "score": 181,
+        "score": 189,
         "source": "Hacker News",
         "published": "2026-12-28T15:40:59+00:00"
-      },
-      {
-        "title": "youre telling me a QR coded this?",
-        "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
-        "comments_url": "https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this",
-        "score": 27,
-        "source": "Lobste.rs",
-        "published": "2026-12-28T13:42:12.820000+00:00"
       }
     ],
     "reddit": [

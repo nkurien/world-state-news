@@ -1,159 +1,187 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-29T04:01:19.782750+00:00",
+  "last_updated": "2026-12-29T04:31:10.475223+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 246
+      "ms": 134
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 106
+      "ms": 181
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 249
+      "ms": 51
     },
     "BBC News": {
       "ok": true,
       "count": 23,
       "error": null,
-      "ms": 224
+      "ms": 38
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 111
+      "ms": 91
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 251
+      "ms": 299
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 207
+      "ms": 78
     },
     "El País": {
       "ok": true,
       "count": 63,
       "error": null,
-      "ms": 277
+      "ms": 241
     },
     "Euronews": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 46
+      "ms": 117
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 132
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+      "ms": 3117
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 223
+      "ms": 314
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 224
+      "ms": 172
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 103
+      "ms": 46
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3124
+      "ms": 3091
     },
     "RFI English": {
-      "ok": true,
-      "count": 21,
-      "error": null,
-      "ms": 91
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.rfi.fr/en/rss",
+      "ms": 3107
     },
     "RNZ": {
       "ok": true,
-      "count": 34,
+      "count": 36,
       "error": null,
-      "ms": 131
+      "ms": 139
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 604
+      "ms": 540
     },
     "Semafor": {
       "ok": true,
       "count": 149,
       "error": null,
-      "ms": 300
+      "ms": 263
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 558
+      "ms": 396
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 167
+      "ms": 147
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3099
+      "ms": 3071
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 103
+      "ms": 114
     },
     "The Independent": {
       "ok": true,
       "count": 57,
       "error": null,
-      "ms": 342
+      "ms": 83
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 114
+      "ms": 76
     }
   },
   "breaking": [
+    {
+      "title": "Gaza war death toll hits 75,000, health ministry says",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+      "source": "SCMP",
+      "published": "2026-12-29T04:21:57+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/29/world/gaza-war-death-toll-75000/",
+          "title": "Number of deaths in Gaza since start of war reaches 75,000, health ministry says",
+          "published": "2026-12-29T00:25:00+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+          "published": "2026-12-28T17:05:27+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss",
+          "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+          "published": "2026-12-28T13:45:59+00:00"
+        }
+      ],
+      "consensus": 4.5
+    },
     {
       "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
       "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-29T02:11:39+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "The Hindu",
@@ -168,87 +196,27 @@
           "published": "2026-12-28T07:32:35+00:00"
         },
         {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/africa/20261228-mon-8am-sudan-declares-ethiopia-aggressor-state-calls-for-emergency-un-meetingy",
-          "title": "Sudan declares Ethiopia 'aggressor state', calls for emergency UN meeting",
-          "published": "2026-12-28T07:03:34+00:00"
-        },
-        {
           "source": "Euronews",
           "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
           "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
           "published": "2026-12-27T20:38:54+00:00"
         }
       ],
-      "consensus": 5.5
+      "consensus": 4.5
     },
     {
-      "title": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
-      "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-      "source": "France24",
-      "published": "2026-12-29T02:48:54+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
-          "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
-          "published": "2026-12-28T23:48:39+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/un-security-council-emergency-meeting-cuba-6740361",
-          "title": "UN Security Council to hold emergency meeting on Cuba",
-          "published": "2026-12-28T22:54:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Thousands rally in Europe against US strikes on Cuba",
-      "url": "https://www.channelnewsasia.com/world/europe-demonstrators-protest-us-cuba-strikes-6740446",
+      "title": "Is the US attack on Cuba legal?",
+      "url": "https://www.channelnewsasia.com/world/us-attack-strike-cuba-havana-legality-6740356",
       "source": "CNA",
-      "published": "2026-12-29T02:37:04+00:00",
+      "published": "2026-12-29T04:17:00+00:00",
       "score": 3,
       "other_sources": [
         {
           "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/europe-rally-us-strikes-cuba/",
-          "title": "Thousands rally in Europe against U.S. strikes on Cuba",
-          "published": "2026-12-29T01:22:00+00:00"
+          "url": "https://www.japantimes.co.jp/news/2026/12/29/world/us-cuba-attack-legal/",
+          "title": "Is the U.S. attack on Cuba legal?",
+          "published": "2026-12-29T00:56:00+00:00"
         },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
-          "title": "Thousands rally in Europe against US strikes on Cuba",
-          "published": "2026-12-28T19:19:40+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland ‘malfunctioned’",
-      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
-      "source": "The Independent",
-      "published": "2026-12-29T03:50:07+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
-          "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
-          "published": "2026-12-28T18:26:46+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "U.S. attack on Cuba LIVE updates: Cuban leaders vow no surrender after U.S. airstrikes, thousands protest in Havana",
-      "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
-      "source": "The Hindu",
-      "published": "2026-12-29T03:45:53+00:00",
-      "score": 2,
-      "other_sources": [
         {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
@@ -256,55 +224,93 @@
           "published": "2026-12-29T00:09:28+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 3.5
     },
     {
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-29T02:58:07+00:00",
-      "score": 2,
+      "title": "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland ‘malfunctioned’",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html",
+      "source": "The Independent",
+      "published": "2026-12-29T04:10:47+00:00",
+      "score": 3,
       "other_sources": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
-          "title": "What to know about rising tensions between the U.S. and Cuba",
-          "published": "2026-12-28T01:57:49+00:00"
+          "url": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
+          "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+          "published": "2026-12-28T18:26:46+00:00"
+        },
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617",
+          "title": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile",
+          "published": "2026-12-25T12:09:01+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "Cuban drones US claims were a threat likened to a 'garage experiment'",
+      "url": "https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212",
+      "source": "ABC Australia",
+      "published": "2026-12-29T04:13:27+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-elliott-abrams-cuban-iran-experts-b3109326.html",
+          "title": "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones",
+          "published": "2026-12-28T22:15:44+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
-      "url": "https://www.cbc.ca/player/play/9.7476113?cmp=rss",
-      "source": "CBC World",
-      "published": "2026-12-29T02:16:40+00:00",
+      "title": "Cuba strikes live updates: Trump warns US may go ‘all the way’ as Havana rejects talks ‘under coercion or intimidation’",
+      "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-b3107528.html",
+      "source": "The Independent",
+      "published": "2026-12-29T04:10:58+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-          "title": "World reacts to US strikes on Cuba",
-          "published": "2026-12-28T21:54:37+00:00"
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
+          "published": "2026-12-28T08:20:42+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
-      "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/eisenkot-israel-100-arrested-riots/",
-      "source": "Japan Times",
-      "published": "2026-12-29T01:06:00+00:00",
+      "title": "13 dead in Bolivia in El Nino-linked heat wave",
+      "url": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece",
+      "source": "The Hindu",
+      "published": "2026-12-29T04:02:33+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/eisenkot-creates-task-force-to-tackle-violence-after-100-arrested-during-riots/article71863951.ece",
-          "title": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
-          "published": "2026-12-28T05:08:24+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+          "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+          "published": "2026-12-27T15:26:28+00:00"
         }
       ],
-      "consensus": 2.0
+      "consensus": 2.5
+    },
+    {
+      "title": "Auckland protesters condemn US strikes on Cuba",
+      "url": "https://www.rnz.co.nz/news/regions_auckland/3382801/auckland-protesters-condemn-us-strikes-on-cuba",
+      "source": "RNZ",
+      "published": "2026-12-29T03:50:37+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/player/play/9.7476113?cmp=rss",
+          "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
+          "published": "2026-12-29T02:16:40+00:00"
+        }
+      ],
+      "consensus": 2.5
     }
   ],
   "world": [
@@ -313,7 +319,7 @@
       "url": "http://www.africanews.com/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert/",
       "source": "Africanews",
       "published": "2026-12-28T18:58:56+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "Euronews",
@@ -332,65 +338,9 @@
           "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
           "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
           "published": "2026-12-27T21:55:12+00:00"
-        },
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/africa/20261227-nine-women-killed-in-crowd-crush-before-french-rapper-s-show-in-cameroon",
-          "title": "At least 21 killed in crowd crush before French rapper's show in Cameroon",
-          "published": "2026-12-27T04:02:05+00:00"
         }
       ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-      "source": "France24",
-      "published": "2026-12-28T17:07:01+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
-          "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
-          "published": "2026-12-28T14:56:56+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
-          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
-          "published": "2026-12-28T12:05:28+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
-          "published": "2026-12-24T11:58:51+00:00"
-        }
-      ],
-      "consensus": 5.0
-    },
-    {
-      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-      "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-      "source": "France24",
-      "published": "2026-12-29T00:47:40+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/world/gaza-war-death-toll-75000/",
-          "title": "Number of deaths in Gaza since start of war reaches 75,000, health ministry says",
-          "published": "2026-12-29T00:25:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
-          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
-          "published": "2026-12-28T17:05:27+00:00"
-        }
-      ],
-      "consensus": 3.5
+      "consensus": 4.0
     },
     {
       "title": "Russia’s Putin admits Finland missile incursion, blames technical fault",
@@ -432,28 +382,6 @@
           "url": "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
           "title": "Thai court suspends 25 senators accused of vote rigging",
           "published": "2026-12-28T09:56:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Putin takes responsibility for Russian missile entering Finland, blames ‘technical malfunction’",
-      "url": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
-      "source": "SCMP",
-      "published": "2026-12-28T16:34:36+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-          "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
-          "published": "2026-12-28T16:27:24+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
-          "title": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
-          "published": "2026-12-28T09:45:21+00:00"
         }
       ],
       "consensus": 3.5
@@ -525,6 +453,22 @@
       "consensus": 3.0
     },
     {
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-29T02:58:07+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
+          "title": "What to know about rising tensions between the U.S. and Cuba",
+          "published": "2026-12-28T01:57:49+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Trump blames Cuba for funding Black Lives Matter protests",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
       "source": "Al Jazeera",
@@ -557,22 +501,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Cuba strikes live updates: Trump says ‘we’re not finished’ but poll shows Americans have had enough",
-      "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-b3107528.html",
-      "source": "The Independent",
-      "published": "2026-12-28T23:59:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-          "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
-          "published": "2026-12-28T08:20:42+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "British couple imprisoned in Iran plead for international help",
       "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
       "source": "Al Jazeera",
@@ -584,6 +512,22 @@
           "url": "https://www.scmp.com/news/world/middle-east/article/3379600/british-couple-jailed-iran-appeal-international-help-secure-their-release",
           "title": "British couple jailed in Iran appeal for international help to secure their release",
           "published": "2026-12-28T18:34:03+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "World reacts after Donald Trump announces US strikes against Cuba",
+      "url": "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-us-strike-uk-reaction-b3109155.html",
+      "source": "The Independent",
+      "published": "2026-12-28T22:46:27+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+          "title": "World reacts to US strikes on Cuba",
+          "published": "2026-12-28T21:54:37+00:00"
         }
       ],
       "consensus": 2.5
@@ -621,6 +565,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Putin takes responsibility for Russian missile entering Finland, blames ‘technical malfunction’",
+      "url": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
+      "source": "SCMP",
+      "published": "2026-12-28T16:34:36+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625",
+          "title": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
+          "published": "2026-12-28T09:45:21+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "U.S. launches military strike on Cuba, warns against retaliation",
       "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
       "source": "The Hindu",
@@ -637,33 +597,17 @@
       "consensus": 2.5
     },
     {
-      "title": "Who is Radomir Saicic, the chemistry professor who will be Serbia's new president?",
-      "url": "https://www.rfi.fr/en/international/20261228-who-is-radomir-saicic-the-chemistry-professor-who-will-be-serbia-s-new-president",
-      "source": "RFI English",
-      "published": "2026-12-28T15:45:15+00:00",
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+      "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+      "source": "The Hindu",
+      "published": "2026-12-28T12:05:28+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/radomir-saicic-from-chemistry-professor-to-serbias-president/article71863789.ece",
-          "title": "Radomir Saicic, from chemistry professor to Serbia's President",
-          "published": "2026-12-28T02:08:37+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
-      "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-      "source": "France24",
-      "published": "2026-12-28T15:29:07+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-us-military-strike-cuba-6739266",
-          "title": "Trump says US military launched precision strike against Cuba",
-          "published": "2026-12-28T07:27:00+00:00"
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
+          "published": "2026-12-24T11:58:51+00:00"
         }
       ],
       "consensus": 2.5
@@ -685,17 +629,17 @@
       "consensus": 2.5
     },
     {
-      "title": "13 dead in Bolivia in El Nino-linked heat wave",
-      "url": "https://www.thehindu.com/news/international/13-dead-in-bolivia-in-el-nino-linked-heat-wave/article71864318.ece",
-      "source": "The Hindu",
-      "published": "2026-12-28T09:15:53+00:00",
+      "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
+      "url": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509?cmp=rss",
+      "source": "CBC World",
+      "published": "2026-12-28T10:29:35+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
-          "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
-          "published": "2026-12-27T15:26:28+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-us-military-strike-cuba-6739266",
+          "title": "Trump says US military launched precision strike against Cuba",
+          "published": "2026-12-28T07:27:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -712,22 +656,6 @@
           "url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
           "title": "Singapore set to charge Megaspeed over chip diversion",
           "published": "2026-12-25T11:13:21+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Finland confirms downed object was Russian cruise missile",
-      "url": "https://www.channelnewsasia.com/world/finland-confirms-downed-object-was-russian-cruise-missile-6738216",
-      "source": "CNA",
-      "published": "2026-12-28T02:10:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617",
-          "title": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile",
-          "published": "2026-12-25T12:09:01+00:00"
         }
       ],
       "consensus": 2.5
@@ -797,6 +725,70 @@
       "consensus": 2.5
     },
     {
+      "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+      "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
+      "source": "The Hindu",
+      "published": "2026-12-29T03:59:08+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role",
+          "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+          "published": "2026-12-29T02:57:50+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Thousands rally in Europe against US strikes on Cuba",
+      "url": "https://www.channelnewsasia.com/world/europe-demonstrators-protest-us-cuba-strikes-6740446",
+      "source": "CNA",
+      "published": "2026-12-29T02:37:04+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/europe-rally-us-strikes-cuba/",
+          "title": "Thousands rally in Europe against U.S. strikes on Cuba",
+          "published": "2026-12-29T01:22:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
+      "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/eisenkot-israel-100-arrested-riots/",
+      "source": "Japan Times",
+      "published": "2026-12-29T01:06:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/eisenkot-creates-task-force-to-tackle-violence-after-100-arrested-during-riots/article71863951.ece",
+          "title": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
+          "published": "2026-12-28T05:08:24+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+      "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+      "source": "The Hindu",
+      "published": "2026-12-28T23:48:39+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/un-security-council-emergency-meeting-cuba-6740361",
+          "title": "UN Security Council to hold emergency meeting on Cuba",
+          "published": "2026-12-28T22:54:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows",
       "source": "SCMP",
@@ -845,22 +837,6 @@
       "consensus": 2.0
     },
     {
-      "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-      "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
-      "source": "The Hindu",
-      "published": "2026-12-28T06:15:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676",
-          "title": "Trump calls Fed the 'biggest' US enemy over China or Russia",
-          "published": "2026-12-28T02:49:10+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Serbia's student-led movement declares victory in presidential election",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -872,38 +848,6 @@
           "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
           "title": "Serbia's student movement declares victory in presidential election",
           "published": "2026-12-27T20:31:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Japan executes two death row inmates including 2016 care home killer",
-      "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece",
-      "source": "The Hindu",
-      "published": "2026-12-28T02:41:40+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-hangs-two-death-row-inmates-media-reports",
-          "title": "Japan executes two inmates including care home mass killer",
-          "published": "2026-12-28T02:29:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
-      "url": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce",
-      "source": "RFI English",
-      "published": "2026-12-27T17:52:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
-          "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-          "published": "2026-12-27T08:14:37+00:00"
         }
       ],
       "consensus": 2.0
@@ -957,37 +901,55 @@
       "consensus": 1.5
     },
     {
-      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T03:57:13+00:00",
+      "title": "Fires, flooding and faeces: Why are public toilets being destroyed?",
+      "url": "https://www.rnz.co.nz/news/community/3377496/fires-flooding-and-faeces-why-are-public-toilets-being-destroyed",
+      "source": "RNZ",
+      "published": "2026-12-29T04:18:06+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Couple arrested for alleged theft of woman’s Cartier bracelet at Hong Kong games arcade",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379623/couple-arrested-alleged-theft-womans-cartier-bracelet-hong-kong-games-arcade",
-      "source": "SCMP",
-      "published": "2026-12-29T03:53:42+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Union boss calls for Queensland Labor renewal",
-      "url": "https://www.abc.net.au/news/2026-12-29/union-boss-calls-for-labor-opposition-renewal/107542828",
+      "title": "Former footballer charged over alleged one-punch attack",
+      "url": "https://www.abc.net.au/news/2026-12-29/kevin-bernard-caton-charged-si-paradiso-one-punch-assault/107543170",
       "source": "ABC Australia",
-      "published": "2026-12-29T03:49:44+00:00",
+      "published": "2026-12-29T04:17:30+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "FIDC says Punta Arenas shipping route is private and unrelated to Sea Lion",
-      "url": "https://en.mercopress.com/2026/12/29/fidc-says-punta-arenas-shipping-route-is-private-and-unrelated-to-sea-lion?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "published": "2026-12-29T03:42:00+00:00",
+      "title": "Cricket: Fans to the fore, as gritty Black Caps sniff history-making win at MCG",
+      "url": "https://www.rnz.co.nz/news/sport/3379700/cricket-fans-to-the-fore-as-gritty-black-caps-sniff-history-making-win-at-mcg",
+      "source": "RNZ",
+      "published": "2026-12-29T04:12:03+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "National security cases, Abby Choi murder: Hong Kong’s biggest trials of 2026",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379626/national-security-cases-abby-choi-murder-hong-kongs-biggest-trials-2026",
+      "source": "SCMP",
+      "published": "2026-12-29T04:09:11+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Good news on Ōamaru water tests, but boil-water notice still in place",
+      "url": "https://www.rnz.co.nz/news/regions_otago/3382802/good-news-on-oamaru-water-tests-but-boil-water-notice-still-in-place",
+      "source": "RNZ",
+      "published": "2026-12-29T04:06:42+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/29/soccer/ronaldo-1000-goals-pressure/",
+      "source": "Japan Times",
+      "published": "2026-12-29T04:01:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1063,9 +1025,9 @@
       },
       {
         "symbol": "^N225",
-        "price": 60470.23,
+        "price": 60466.91,
         "currency": "JPY",
-        "change": 522.96,
+        "change": 519.64,
         "change_percent": 0.87,
         "name": "Nikkei 225"
       },
@@ -1089,26 +1051,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3625.6,
+        "price": 3624.0,
         "currency": "USD",
-        "change": 22.5,
-        "change_percent": 0.62,
+        "change": 20.9,
+        "change_percent": 0.58,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 42.58,
+        "price": 42.66,
         "currency": "USD",
-        "change": 0.68,
-        "change_percent": 1.63,
+        "change": 0.77,
+        "change_percent": 1.83,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 88.96,
+        "price": 89.07,
         "currency": "USD",
-        "change": 0.97,
-        "change_percent": 1.1,
+        "change": 1.08,
+        "change_percent": 1.23,
         "name": "Brent Crude"
       },
       {
@@ -1116,7 +1078,7 @@
         "price": 1.07,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.06,
+        "change_percent": -0.07,
         "name": "EUR/USD"
       },
       {
@@ -1124,23 +1086,23 @@
         "price": 1.28,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": 0.0,
+        "change_percent": 0.03,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.73,
+        "price": 162.66,
         "currency": "JPY",
-        "change": 0.05,
-        "change_percent": 0.03,
+        "change": -0.01,
+        "change_percent": -0.01,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 49058.8,
+        "price": 49152.92,
         "currency": "USD",
-        "change": 93.29,
-        "change_percent": 0.19,
+        "change": 187.41,
+        "change_percent": 0.38,
         "name": "Bitcoin"
       }
     ],
@@ -1434,16 +1396,23 @@
   "web": {
     "tech": [
       {
+        "title": "A rare look inside the shuttered San Francisco Centre mall",
+        "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+        "score": 20,
+        "source": "Hacker News",
+        "published": "2026-12-29T03:28:32+00:00"
+      },
+      {
         "title": "OpenRouter for Uncensored Models",
         "url": "https://openuncensored.com",
-        "score": 34,
+        "score": 42,
         "source": "Hacker News",
         "published": "2026-12-29T01:30:04+00:00"
       },
       {
         "title": "Humane",
         "url": "https://www.yanirnulman.com/humane",
-        "score": 57,
+        "score": 89,
         "source": "Hacker News",
         "published": "2026-12-29T01:13:50+00:00"
       },
@@ -1451,56 +1420,49 @@
         "title": "Linux man-pages are no longer maintained due to lack of funding",
         "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
         "comments_url": "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained",
-        "score": 28,
+        "score": 31,
         "source": "Lobste.rs",
         "published": "2026-12-29T01:08:58.063000+00:00"
       },
       {
-        "title": "Inference Cooperative",
-        "url": "https://inference.coop/",
-        "score": 46,
-        "source": "Hacker News",
-        "published": "2026-12-29T00:18:46+00:00"
-      },
-      {
         "title": "The recovery of the Morris Worm's original source code, after 38 years",
         "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-        "score": 141,
+        "score": 152,
         "source": "Hacker News",
         "published": "2026-12-28T22:13:22+00:00"
       },
       {
         "title": "Check if Claude Desktop's hidden device check ran on your computer",
         "url": "https://github.com/LayoutXML/Umber-Finch-check",
-        "score": 775,
+        "score": 786,
         "source": "Hacker News",
         "published": "2026-12-28T20:36:56+00:00"
       },
       {
         "title": "Time to DeClaude",
         "url": "https://de-claude.net/",
-        "score": 1386,
+        "score": 1417,
         "source": "Hacker News",
         "published": "2026-12-28T20:36:07+00:00"
       },
       {
         "title": "Linux man-pages are no longer maintained due to lack of funding",
         "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-        "score": 684,
+        "score": 691,
         "source": "Hacker News",
         "published": "2026-12-28T20:16:25+00:00"
       },
       {
         "title": "The Mind of a DeepSeek Engineer",
         "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-        "score": 354,
+        "score": 378,
         "source": "Hacker News",
         "published": "2026-12-28T19:51:59+00:00"
       },
       {
         "title": "What will enter the public domain in 2027?",
         "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-        "score": 343,
+        "score": 360,
         "source": "Hacker News",
         "published": "2026-12-28T19:39:32+00:00"
       },
@@ -1515,14 +1477,14 @@
       {
         "title": "Major breach of Ansible's official registry",
         "url": "https://lava.security/blog/ansible-galaxy-compromise",
-        "score": 482,
+        "score": 498,
         "source": "Hacker News",
         "published": "2026-12-28T17:00:54+00:00"
       },
       {
         "title": "Claymation with Three.js",
         "url": "https://github.com/fournarin/claymation",
-        "score": 697,
+        "score": 720,
         "source": "Hacker News",
         "published": "2026-12-28T16:52:49+00:00"
       },

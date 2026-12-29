@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-29T21:31:14.249483+00:00",
+  "last_updated": "2026-12-29T22:01:07.951287+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 181
+      "ms": 504
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 276
+      "ms": 416
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 83
+      "ms": 269
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 98
+      "ms": 138
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 77
+      "ms": 322
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 107
+      "ms": 227
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 151
+      "ms": 226
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 179
+      "ms": 601
     },
     "Euronews": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 37
+      "ms": 76
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 81
+      "ms": 116
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 297
+      "ms": 544
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 300
+      "ms": 567
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 51
+      "ms": 299
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3101
+      "ms": 3217
     },
     "RFI English": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 58
+      "ms": 141
     },
     "RNZ": {
       "ok": true,
-      "count": 35,
+      "count": 34,
       "error": null,
-      "ms": 66
+      "ms": 214
     },
     "SCMP": {
-      "ok": false,
-      "count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.scmp.com/rss/91/feed",
-      "ms": 3153
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "ms": 879
     },
     "Semafor": {
       "ok": true,
       "count": 150,
       "error": null,
-      "ms": 388
+      "ms": 657
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 312
+      "ms": 545
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 210
+      "ms": 212
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3055
+      "ms": 3169
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 271
+      "ms": 330
     },
     "The Independent": {
       "ok": true,
-      "count": 82,
+      "count": 86,
       "error": null,
-      "ms": 141
+      "ms": 262
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 267
+      "ms": 331
     }
   },
   "breaking": [
@@ -175,6 +175,66 @@
         }
       ],
       "consensus": 5.0
+    },
+    {
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-29T19:15:05+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+          "title": "US and China clash at UN Security Council over strikes on Cuba",
+          "published": "2026-12-29T17:48:20+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/29/2026/un-security-council-meets-on-cuba",
+          "title": "UN Security Council meets on Cuba",
+          "published": "2026-12-29T12:07:57+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Trump plans to ban money transfers from the US to Somalia",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
+      "source": "France24",
+      "published": "2026-12-29T21:44:47+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/28/trump-says-he-will-ban-money-transfers-from-us-to-somalia/",
+          "title": "Trump says he will ban money transfers from US to Somalia",
+          "published": "2026-12-28T10:26:14+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+          "title": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+          "published": "2026-12-27T21:17:24+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-29T21:06:31+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
+          "title": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
+          "published": "2026-12-29T14:26:03+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Ukraine-Russia war latest: Putin threatened Europe with missile crossing into Finland, says UK",
@@ -209,60 +269,26 @@
       "consensus": 2.5
     },
     {
-      "title": "UN Security Council members spar over US strike on Cuba, international law",
-      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T19:15:05+00:00",
+      "title": "Astronauts successfully replace cooling pump on International Space Station, Nasa says",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379727/astronauts-successfully-replace-cooling-pump-international-space-station-nasa-says",
+      "source": "SCMP",
+      "published": "2026-12-29T19:05:18+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/29/2026/un-security-council-meets-on-cuba",
-          "title": "UN Security Council meets on Cuba",
-          "published": "2026-12-29T12:07:57+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
+          "title": "Two astronauts successfully replace International Space Station cooling pump",
+          "published": "2026-12-29T13:55:30+00:00"
         }
       ],
       "consensus": 2.5
     },
     {
-      "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
-      "url": "https://www.channelnewsasia.com/world/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-6740871",
-      "source": "CNA",
-      "published": "2026-12-29T18:48:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
-          "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
-          "published": "2026-12-29T11:37:49+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "New details emerge about Cuba military plant bombed by US forces",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/emi-granma-cuba-strike-trump-military-site-b3109273.html",
-      "source": "The Independent",
-      "published": "2026-12-29T21:28:34+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Weather: Cloudy skies, thunderstorms and rain for the last days of 2026",
-      "url": "https://www.rnz.co.nz/news/weather/3382952/weather-cloudy-skies-thunderstorms-and-rain-for-the-last-days-of-2026",
-      "source": "RNZ",
-      "published": "2026-12-29T21:20:10+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Proteas star fined after bat hits spectator during Test win over England",
-      "url": "https://www.abc.net.au/news/2026-12-30/south-africa-england-cricket-test-aiden-markram-fined/107544470",
-      "source": "ABC Australia",
-      "published": "2026-12-29T21:12:42+00:00",
+      "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+      "source": "SCMP",
+      "published": "2026-12-29T22:00:22+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -298,32 +324,32 @@
       "consensus": 5.0
     },
     {
-      "title": "Protests erupt across US against attack on Cuba",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T15:07:20+00:00",
+      "title": "Pope Leo welcomes new Chow Chow puppy at The Vatican for Christmas",
+      "url": "https://www.independent.co.uk/news/world/europe/pope-leo-new-puppy-dog-b3109562.html",
+      "source": "The Independent",
+      "published": "2026-12-29T14:09:47+00:00",
       "score": 4,
       "other_sources": [
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece",
-          "title": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
-          "published": "2026-12-29T03:12:19+00:00"
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss",
+          "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
+          "published": "2026-12-29T13:57:47+00:00"
         },
         {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/",
-          "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-          "published": "2026-12-28T19:10:41+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household",
+          "title": "Pope Leo welcomes new puppy with lion-like mane Max into his household",
+          "published": "2026-12-29T12:33:07+00:00"
         },
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
-          "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-          "published": "2026-12-28T19:10:34+00:00"
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "published": "2026-12-29T11:19:52+00:00"
         }
       ],
-      "consensus": 4.5
+      "consensus": 5.0
     },
     {
       "title": "Protesters in US cities rally against Trump’s military strikes on Cuba",
@@ -398,28 +424,6 @@
       "consensus": 4.0
     },
     {
-      "title": "Pope Leo welcomes new Chow Chow puppy at The Vatican for Christmas",
-      "url": "https://www.independent.co.uk/news/world/europe/pope-leo-new-puppy-dog-b3109562.html",
-      "source": "The Independent",
-      "published": "2026-12-29T14:09:47+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/pope-household-puppy-vatican-max-chow-chow-9.7476205?cmp=rss",
-          "title": "Pope Leo's household has a new member of the fold: Max the chow chow puppy",
-          "published": "2026-12-29T13:57:47+00:00"
-        },
-        {
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-          "published": "2026-12-29T11:19:52+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "China slams Trump’s US strike on Cuba while insisting ties with Washington remain ‘stable’",
       "url": "https://www.independent.co.uk/news/world/americas/us-politics/china-wang-condemns-us-cuba-b3109496.html",
       "source": "The Independent",
@@ -484,6 +488,38 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
+      "url": "https://www.channelnewsasia.com/world/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-6740871",
+      "source": "CNA",
+      "published": "2026-12-29T18:48:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
+          "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+          "published": "2026-12-29T11:37:49+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "German police identify suspect in building collapse that killed 2",
+      "url": "https://www.scmp.com/news/world/europe/article/3379726/german-police-identify-suspect-building-collapse-killed-2",
+      "source": "SCMP",
+      "published": "2026-12-29T18:21:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-police-b3109674.html",
+          "title": "German police suspect deliberate blast after deadly building collapse",
+          "published": "2026-12-29T16:07:31+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Cuba defiant as Trump threatens more U.S. attacks",
@@ -561,6 +597,22 @@
           "url": "https://www.cbc.ca/player/play/9.7476113?cmp=rss",
           "title": "Protesters hit streets around the world after U.S. strikes on Cuba",
           "published": "2026-12-29T02:16:40+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+      "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+      "source": "France24",
+      "published": "2026-12-29T14:43:12+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
+          "published": "2026-12-24T11:58:51+00:00"
         }
       ],
       "consensus": 2.5
@@ -764,22 +816,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
-      "url": "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
-      "source": "The Hindu",
-      "published": "2026-12-28T12:05:28+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-          "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
-          "published": "2026-12-24T11:58:51+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
       "url": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/",
       "source": "Africanews",
@@ -812,6 +848,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
+      "source": "SCMP",
+      "published": "2026-12-29T14:51:06+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/deaths-in-bangladesh-from-unrest-over-hasina-rise-to-17-ex-cricket-captain-held",
+          "title": "Deaths from Bangladesh unrest over ex-PM Hasina’s failed return rise to 17, ex-cricketer held",
+          "published": "2026-12-29T13:03:38+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "One dead and five injured after California Sikh temple shooting",
       "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -823,6 +875,38 @@
           "url": "https://www.independent.co.uk/news/world/americas/crime/california-sikh-temple-shooting-french-camp-b3109425.html",
           "title": "One dead and five wounded in Sikh temple shooting as police reveal suspect has been released",
           "published": "2026-12-29T08:43:07+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "South Korea says expanded naval mission near Hormuz ‘not back-door’ troop push",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
+      "source": "SCMP",
+      "published": "2026-12-29T07:36:48+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-korean-parliament-approves-expanded-naval-mission-near-hormuz",
+          "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
+          "published": "2026-12-29T07:03:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+      "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+      "source": "The Hindu",
+      "published": "2026-12-29T06:59:49+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/un-security-council-emergency-meeting-cuba-6740361",
+          "title": "UN Security Council to hold emergency meeting on Cuba",
+          "published": "2026-12-28T22:54:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -908,46 +992,10 @@
       "consensus": 1.5
     },
     {
-      "title": "Lewandowski and Noem got his-and-hers DHS badges before they got fired: report",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/kristi-noem-corey-lewandowski-dhs-badges-b3109794.html",
-      "source": "The Independent",
-      "published": "2026-12-29T21:24:49+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-stock-market-cuba-strike-b3109803.html",
-      "source": "The Independent",
-      "published": "2026-12-29T21:17:03+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Three hurt, one critically, in eastern BOP crash",
-      "url": "https://www.rnz.co.nz/news/regional/3382951/three-hurt-one-critically-in-eastern-bop-crash",
-      "source": "RNZ",
-      "published": "2026-12-29T21:04:02+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "By attacking Cuba, what is Trump trying to achieve?",
-      "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2026-12-29T21:04:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Sharks make oil rigs home, complicating infrastructure removal plans",
-      "url": "https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066",
-      "source": "ABC Australia",
-      "published": "2026-12-29T21:01:40+00:00",
+      "title": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing",
+      "source": "SCMP",
+      "published": "2026-12-29T22:00:04+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1049,18 +1097,18 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3552.8,
+        "price": 3555.0,
         "currency": "USD",
-        "change": -50.3,
-        "change_percent": -1.4,
+        "change": -48.1,
+        "change_percent": -1.33,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.3,
+        "price": 41.38,
         "currency": "USD",
-        "change": -0.6,
-        "change_percent": -1.43,
+        "change": -0.51,
+        "change_percent": -1.23,
         "name": "Silver"
       },
       {
@@ -1075,8 +1123,8 @@
         "symbol": "EURUSD=X",
         "price": 1.06,
         "currency": "USD",
-        "change": 0.0,
-        "change_percent": -0.43,
+        "change": -0.01,
+        "change_percent": -0.51,
         "name": "EUR/USD"
       },
       {
@@ -1084,23 +1132,23 @@
         "price": 1.27,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.34,
+        "change_percent": -0.27,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.74,
+        "price": 162.67,
         "currency": "JPY",
-        "change": 0.06,
-        "change_percent": 0.04,
+        "change": 0.0,
+        "change_percent": 0.0,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 47981.93,
+        "price": 48079.94,
         "currency": "USD",
-        "change": -983.58,
-        "change_percent": -2.01,
+        "change": -885.57,
+        "change_percent": -1.81,
         "name": "Bitcoin"
       }
     ],
@@ -1394,18 +1442,33 @@
   "web": {
     "tech": [
       {
+        "title": "Riemann",
+        "url": "https://gist.github.com/ontouchstart/2162dbe1521a6341b5cc13a359e4706d#file-riemann-md",
+        "comments_url": "https://lobste.rs/s/jhk96f/riemann",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-29T21:55:43.089000+00:00"
+      },
+      {
         "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
         "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
         "comments_url": "https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-29T21:27:00.784000+00:00"
+      },
+      {
+        "title": "Ask HN: Best short but information dense books?",
+        "url": "https://news.ycombinator.com/item?id=51109767",
+        "score": 49,
+        "source": "Hacker News",
+        "published": "2026-12-29T20:50:58+00:00"
       },
       {
         "title": "glibc local privilege escalation bug",
         "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
         "comments_url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug",
-        "score": 3,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-29T20:41:35.320000+00:00"
       },
@@ -1420,51 +1483,30 @@
       {
         "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-        "score": 41,
+        "score": 65,
         "source": "Hacker News",
         "published": "2026-12-29T20:17:47+00:00"
       },
       {
         "title": "5.4M Solar Panels",
         "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-        "score": 23,
+        "score": 36,
         "source": "Hacker News",
         "published": "2026-12-29T20:13:52+00:00"
       },
       {
         "title": "A 26-year-old glibc bug that gives you root without a password",
         "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "score": 205,
+        "score": 305,
         "source": "Hacker News",
         "published": "2026-12-29T20:01:30+00:00"
       },
       {
-        "title": "SBCL 2.7",
-        "url": "https://sbcl.org/news.html#2.7.0",
-        "score": 87,
-        "source": "Hacker News",
-        "published": "2026-12-29T19:14:39+00:00"
-      },
-      {
         "title": "We have forgotten that privacy is a means, not a goal [video]",
         "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-        "score": 63,
+        "score": 81,
         "source": "Hacker News",
         "published": "2026-12-29T19:14:09+00:00"
-      },
-      {
-        "title": "Discovery of auroral radio emission from the exoplanet β Pictoris b",
-        "url": "https://arxiv.org/abs/2609.16720",
-        "score": 46,
-        "source": "Hacker News",
-        "published": "2026-12-29T18:48:53+00:00"
-      },
-      {
-        "title": "Why Anthropic is a bad company",
-        "url": "https://osano.ai/words/anthropic-is-evil",
-        "score": 459,
-        "source": "Hacker News",
-        "published": "2026-12-29T18:35:08+00:00"
       },
       {
         "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
@@ -1485,7 +1527,7 @@
       {
         "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
         "url": "https://github.com/kpdyer/dualcoll",
-        "score": 105,
+        "score": 112,
         "source": "Hacker News",
         "published": "2026-12-29T17:38:47+00:00"
       },
@@ -1493,15 +1535,22 @@
         "title": "Nice Plaintext Formats",
         "url": "https://aartaka.me/plaintext-formats.html",
         "comments_url": "https://lobste.rs/s/c8ufwt/nice_plaintext_formats",
-        "score": 9,
+        "score": 10,
         "source": "Lobste.rs",
         "published": "2026-12-29T17:08:16.547000+00:00"
+      },
+      {
+        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+        "score": 32,
+        "source": "Hacker News",
+        "published": "2026-12-29T17:06:32+00:00"
       },
       {
         "title": "niri v26.12 released",
         "url": "https://mastodon.online/@YaLTeR/117870110467920545",
         "comments_url": "https://lobste.rs/s/zlspto/niri_v26_12_released",
-        "score": 19,
+        "score": 24,
         "source": "Lobste.rs",
         "published": "2026-12-29T17:00:23.473000+00:00"
       }

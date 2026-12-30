@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-30T10:30:56.081881+00:00",
+  "last_updated": "2026-12-30T11:01:06.805047+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 262
+      "ms": 329
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 113
+      "ms": 204
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 197
+      "ms": 203
     },
     "BBC News": {
       "ok": true,
-      "count": 31,
+      "count": 30,
       "error": null,
-      "ms": 194
+      "ms": 137
     },
     "CBC World": {
       "ok": true,
       "count": 18,
       "error": null,
-      "ms": 288
+      "ms": 267
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 166
+      "ms": 228
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 507
+      "ms": 526
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 284
+      "ms": 221
     },
     "Euronews": {
-      "ok": true,
-      "count": 43,
-      "error": null,
-      "ms": 110
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3106
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 104
+      "ms": 112
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 814
+      "ms": 532
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 222
+      "ms": 1005
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 179
+      "ms": 115
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3155
+      "ms": 3211
     },
     "RFI English": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 125
+      "ms": 136
     },
     "RNZ": {
       "ok": true,
       "count": 36,
       "error": null,
-      "ms": 334
+      "ms": 113
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 507
+      "ms": 724
     },
     "Semafor": {
       "ok": true,
       "count": 156,
       "error": null,
-      "ms": 350
+      "ms": 273
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 521
+      "ms": 837
     },
     "Straits Times": {
       "ok": true,
       "count": 49,
       "error": null,
-      "ms": 259
+      "ms": 363
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3287
+      "ms": 3116
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 149
+      "ms": 204
     },
     "The Independent": {
       "ok": true,
       "count": 74,
       "error": null,
-      "ms": 162
+      "ms": 299
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 145
+      "ms": 122
     }
   },
   "breaking": [
@@ -153,7 +153,7 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
       "source": "Al Jazeera",
       "published": "2026-12-30T10:15:46+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "Africanews",
@@ -162,84 +162,16 @@
           "published": "2026-12-29T11:52:48+00:00"
         },
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/singapore/cuba-mfa-us-strike-travel-advisory-6741176",
-          "title": "Singapore 'deeply concerned' by US military strikes on Cuba, urges restraint",
-          "published": "2026-12-29T10:18:27+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/29/protesters-in-us-cities-rally-against-trumps-military-strikes-on-cuba",
-          "title": "Protesters in US cities rally against Trump’s military strikes on Cuba",
-          "published": "2026-12-29T07:17:22+00:00"
-        },
-        {
           "source": "RNZ",
           "url": "https://www.rnz.co.nz/news/regions_auckland/3382801/auckland-protesters-condemn-us-strikes-on-cuba",
           "title": "Auckland protesters condemn US strikes on Cuba",
           "published": "2026-12-29T03:50:37+00:00"
-        }
-      ],
-      "consensus": 6.0
-    },
-    {
-      "title": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
-      "url": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
-      "source": "Euronews",
-      "published": "2026-12-30T08:50:19+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-          "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-          "published": "2026-12-30T04:59:25+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul-6740896",
-          "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
-          "published": "2026-12-30T02:49:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece",
-          "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
-          "published": "2026-12-30T02:21:46+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-stole-record-9-1-billion-in-cryptocurrency-in-2026-seoul",
-          "title": "North Korea stole record $9.1 billion in cryptocurrency in 2026: Seoul",
-          "published": "2026-12-29T23:47:00+00:00"
-        }
-      ],
-      "consensus": 6.0
-    },
-    {
-      "title": "Hacker copied code for two Gemini AI models, Google says",
-      "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-      "source": "France24",
-      "published": "2026-12-30T08:16:15+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-          "title": "Google says hackers stole code from Gemini AI models",
-          "published": "2026-12-30T06:03:52+00:00"
         },
         {
           "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
-          "title": "Google says some Gemini code stolen",
-          "published": "2026-12-29T22:26:24+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601",
-          "title": "Google says hacker stole code of two Gemini AI models in data breach",
-          "published": "2026-12-29T14:21:00+00:00"
+          "url": "https://www.semafor.com/article/12/28/2026/us-launches-strikes-on-cuba",
+          "title": "US launches military strikes on Cuba",
+          "published": "2026-12-28T11:29:40+00:00"
         }
       ],
       "consensus": 5.5
@@ -265,6 +197,50 @@
         }
       ],
       "consensus": 4.0
+    },
+    {
+      "title": "Hacker copied code for two Gemini AI models, Google says",
+      "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+      "source": "France24",
+      "published": "2026-12-30T08:16:15+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+          "title": "Google says hackers stole code from Gemini AI models",
+          "published": "2026-12-30T06:03:52+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/google-hacker-stole-code-gemini-ai-models-data-breach-6741601",
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "published": "2026-12-29T14:21:00+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T10:49:17+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/south-korea-navy-hormuz-iran/",
+          "title": "South Korea approves expanded naval mission near Hormuz, drawing Iranian ire",
+          "published": "2026-12-30T01:36:00+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-korean-parliament-approves-expanded-naval-mission-near-hormuz",
+          "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
+          "published": "2026-12-29T07:03:00+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Adoption rights campaigner Philomena Lee dies",
@@ -311,28 +287,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
-      "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
-      "source": "Euronews",
-      "published": "2026-12-30T07:55:19+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/united-states-cuba-trump-good-talks-strikes-6742406",
-          "title": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
-          "published": "2026-12-30T04:18:00+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
-          "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
-          "published": "2026-12-30T02:31:00+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Russia and Ukraine to swap hundreds more prisoners of war",
       "url": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/",
       "source": "Africanews",
@@ -347,43 +301,25 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "North Korea’s Kim calls Japan grave ‘security threat’: State media",
+      "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-calls-japan-grave-security-threat-state-media",
+      "source": "Straits Times",
+      "published": "2026-12-30T10:25:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
+          "title": "North Korea’s Kim calls Japan ‘most serious’ regional threat, offers Trump olive branch",
+          "published": "2026-12-30T05:28:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     }
   ],
   "world": [
-    {
-      "title": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
-      "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
-      "source": "Euronews",
-      "published": "2026-12-30T04:58:20+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece",
-          "title": "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike",
-          "published": "2026-12-30T00:37:02+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-condemns-us-attack-on-cuba-as-gravest-form-of-violation-of-sovereignty",
-          "title": "North Korea condemns US ‘violation’ of Cuba sovereignty",
-          "published": "2026-12-29T22:38:00+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-          "title": "UN Condemns U.S. Strikes while Miami cheers",
-          "published": "2026-12-29T22:11:00+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/28/2026/china-condemns-us-strikes-on-cuba-as-naked-imperial-ambition",
-          "title": "China condemns US strikes on Cuba as 'naked imperial ambition'",
-          "published": "2026-12-28T22:27:05+00:00"
-        }
-      ],
-      "consensus": 6.0
-    },
     {
       "title": "Mongolia enthrones boy as Buddhist leader, risking China ire",
       "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
@@ -420,16 +356,16 @@
       "score": 4,
       "other_sources": [
         {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/29/2026/un-meeting-highlights-us-isolation",
-          "title": "UN meeting highlights US isolation over Cuba",
-          "published": "2026-12-29T22:24:52+00:00"
-        },
-        {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232?cmp=rss",
           "title": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
           "published": "2026-12-29T14:31:25+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/29/2026/un-security-council-meets-on-cuba",
+          "title": "UN Security Council meets on Cuba",
+          "published": "2026-12-29T12:07:57+00:00"
         },
         {
           "source": "NPR World",
@@ -439,50 +375,6 @@
         }
       ],
       "consensus": 4.5
-    },
-    {
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-30T07:34:28+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-          "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-          "published": "2026-12-30T05:30:00+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana",
-          "title": "Trump says Cuba has been a base for 'foreign powers' after US strikes on Havana",
-          "published": "2026-12-28T16:01:32+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
-      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/",
-      "source": "Japan Times",
-      "published": "2026-12-30T00:50:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
-          "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
-          "published": "2026-12-29T15:54:55+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/russia-nato-allies-airspace-violations-b3109599.html",
-          "title": "Russia trying to ‘divide’ NATO allies over airspace violations, warns Poland",
-          "published": "2026-12-29T14:36:26+00:00"
-        }
-      ],
-      "consensus": 3.5
     },
     {
       "title": "Pope Leo welcomes new Chow Chow puppy at The Vatican for Christmas",
@@ -502,28 +394,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
           "title": "Pope welcomes Chow Chow puppy Max to Vatican",
           "published": "2026-12-29T11:19:52+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "China slams Trump’s US strike on Cuba while insisting ties with Washington remain ‘stable’",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/china-wang-condemns-us-cuba-b3109496.html",
-      "source": "The Independent",
-      "published": "2026-12-29T10:28:43+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/china-says-it-opposes-us-action-against-cuba",
-          "title": "China condemns US strike on Cuba but hails steady ties with Washington",
-          "published": "2026-12-29T04:00:25+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/28/russia-condemns-us-strike-on-cuba-as-unprovoked-aggression-a812626",
-          "title": "Russia Condemns U.S. Strike on Cuba as ‘Unprovoked Aggression’",
-          "published": "2026-12-28T09:56:45+00:00"
         }
       ],
       "consensus": 3.5
@@ -551,17 +421,39 @@
       "consensus": 3.0
     },
     {
-      "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T09:00:49+00:00",
+      "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
+      "url": "https://www.channelnewsasia.com/east-asia/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul-6740896",
+      "source": "CNA",
+      "published": "2026-12-30T02:49:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece",
+          "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+          "published": "2026-12-30T02:21:46+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-stole-record-9-1-billion-in-cryptocurrency-in-2026-seoul",
+          "title": "North Korea stole record $9.1 billion in cryptocurrency in 2026: Seoul",
+          "published": "2026-12-29T23:47:00+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-30T10:47:35+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
-          "title": "An 11-year-old boy is Mongolia's new spiritual leader",
-          "published": "2026-12-29T09:38:05+00:00"
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
+          "title": "Google says some Gemini code stolen",
+          "published": "2026-12-29T22:26:24+00:00"
         }
       ],
       "consensus": 2.5
@@ -599,6 +491,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-30T07:34:28+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+          "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+          "published": "2026-12-30T05:30:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Does Cuba really pose a military threat to the U.S.?",
       "url": "https://www.thehindu.com/news/international/does-cuba-really-pose-a-military-threat-to-the-us/article71871544.ece",
       "source": "The Hindu",
@@ -631,6 +539,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-30T01:33:11+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/29/2026/un-meeting-highlights-us-isolation",
+          "title": "UN meeting highlights US isolation over Cuba",
+          "published": "2026-12-29T22:24:52+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/",
+      "source": "Japan Times",
+      "published": "2026-12-30T00:50:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/russia-nato-allies-airspace-violations-b3109599.html",
+          "title": "Russia trying to ‘divide’ NATO allies over airspace violations, warns Poland",
+          "published": "2026-12-29T14:36:26+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Trump administration plans to ban money transfers from US to Somalia",
       "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
       "source": "France24",
@@ -658,22 +598,6 @@
           "url": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece",
           "title": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
           "published": "2026-12-29T15:24:24+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Cuba defiant as Trump threatens more U.S. attacks",
-      "url": "https://www.thehindu.com/news/international/cuba-defiant-as-trump-threatens-more-us-attacks/article71870104.ece",
-      "source": "The Hindu",
-      "published": "2026-12-29T17:40:47+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
-          "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
-          "published": "2026-12-29T10:00:40+00:00"
         }
       ],
       "consensus": 2.5
@@ -743,33 +667,17 @@
       "consensus": 2.5
     },
     {
-      "title": "U.S. launches military strike on Cuba, warns against retaliation",
-      "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
-      "source": "The Hindu",
-      "published": "2026-12-29T07:01:33+00:00",
+      "title": "China condemns US strike on Cuba but hails steady ties with Washington",
+      "url": "https://www.straitstimes.com/asia/china-says-it-opposes-us-action-against-cuba",
+      "source": "Straits Times",
+      "published": "2026-12-29T04:00:25+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/28/2026/us-launches-strikes-on-cuba",
-          "title": "US launches military strikes on Cuba",
-          "published": "2026-12-28T11:29:40+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-      "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
-      "source": "The Hindu",
-      "published": "2026-12-29T05:27:58+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january",
-          "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
-          "published": "2026-12-29T04:52:44+00:00"
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/28/russia-condemns-us-strike-on-cuba-as-unprovoked-aggression-a812626",
+          "title": "Russia Condemns U.S. Strike on Cuba as ‘Unprovoked Aggression’",
+          "published": "2026-12-28T09:56:45+00:00"
         }
       ],
       "consensus": 2.5
@@ -823,22 +731,6 @@
       "consensus": 2.5
     },
     {
-      "title": "North Korea’s Kim calls Japan grave ‘security threat’: state media",
-      "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-calls-japan-grave-security-threat-state-media",
-      "source": "Straits Times",
-      "published": "2026-12-30T10:25:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
-          "title": "North Korea’s Kim calls Japan ‘most serious’ regional threat, offers Trump olive branch",
-          "published": "2026-12-30T05:28:00+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
       "title": "Donald Trump defends Cuba strikes at Summit",
       "url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
       "source": "France24",
@@ -887,6 +779,54 @@
       "consensus": 2.0
     },
     {
+      "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+      "url": "https://www.thehindu.com/news/international/two-military-jets-catch-fire-after-colliding-on-ground-at-tucson-international-airport/article71871099.ece",
+      "source": "The Hindu",
+      "published": "2026-12-30T04:37:22+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379742/f-16-fighter-jets-catch-fire-after-colliding-ground-us-airport",
+          "title": "F-16 fighter jets catch fire after colliding on ground at US airport",
+          "published": "2026-12-30T01:56:58+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "China holds naval, air patrols around disputed Scarborough Shoal",
+      "url": "https://www.thehindu.com/news/international/china-holds-naval-air-patrols-around-disputed-scarborough-shoal/article71871271.ece",
+      "source": "The Hindu",
+      "published": "2026-12-30T04:20:06+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-holds-naval-air-patrols-around-disputed-scarborough-shoal",
+          "title": "China holds naval, air patrols around disputed Scarborough Shoal",
+          "published": "2026-12-30T02:26:56+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
+      "url": "https://www.channelnewsasia.com/world/united-states-cuba-trump-good-talks-strikes-6742406",
+      "source": "CNA",
+      "published": "2026-12-30T04:18:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
+          "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
+          "published": "2026-12-30T02:31:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump",
       "url": "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump",
       "source": "Straits Times",
@@ -919,17 +859,17 @@
       "consensus": 2.0
     },
     {
-      "title": "South Korea approves expanded naval mission near Hormuz, drawing Iranian ire",
-      "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/south-korea-navy-hormuz-iran/",
-      "source": "Japan Times",
-      "published": "2026-12-30T01:36:00+00:00",
+      "title": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves",
+      "url": "https://www.thehindu.com/news/international/trump-faces-mounting-questions-over-cuba-strikes-as-us-considers-next-moves/article71870434.ece",
+      "source": "The Hindu",
+      "published": "2026-12-29T23:10:57+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-korean-parliament-approves-expanded-naval-mission-near-hormuz",
-          "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
-          "published": "2026-12-29T07:03:00+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-mounting-questions-cuba-strikes-6740871",
+          "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
+          "published": "2026-12-29T18:48:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -951,92 +891,64 @@
       "consensus": 2.0
     },
     {
-      "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-      "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
-      "source": "Euronews",
-      "published": "2026-12-29T17:31:55+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/28/south-africa-expresses-solidarity-with-cuba-after-us-airstrikes-on-havana/",
-          "title": "South Africa expresses solidarity with Cuba after US airstrikes on Havana",
-          "published": "2026-12-28T16:13:11+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Greek capital glows as thousands release lanterns into the sky",
-      "url": "http://www.africanews.com/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky/",
-      "source": "Africanews",
-      "published": "2026-12-29T12:08:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky",
-          "title": "Greek capital glows as thousands release lanterns into the sky",
-          "published": "2026-12-29T08:02:53+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Chilean protesters clash with police over river pollution",
-      "url": "http://www.africanews.com/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution/",
-      "source": "Africanews",
-      "published": "2026-12-29T10:20:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
-          "title": "Chilean protesters clash with police over river pollution",
-          "published": "2026-12-29T10:20:24+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
-      "url": "http://www.africanews.com/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party/",
-      "source": "Africanews",
-      "published": "2026-12-29T10:17:56+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/29/calabar-carnival-transforms-nigerian-streets-into-africas-biggest-party",
-          "title": "Calabar carnival transforms Nigerian streets into Africa’s biggest party",
-          "published": "2026-12-29T10:17:49+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Four critically injured in Tahuna crash",
-      "url": "https://www.rnz.co.nz/news/emergency/3385162/four-critically-injured-in-tahuna-crash",
-      "source": "RNZ",
-      "published": "2026-12-30T10:15:07+00:00",
+      "title": "How Etihad’s code-share deal could help China’s C919 jet build its international profile",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379811/how-etihads-code-share-deal-could-help-chinas-c919-jet-build-its-international-profile",
+      "source": "SCMP",
+      "published": "2026-12-30T11:00:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "UAE orders trial of flydubai co-pilot on hijacking and attempted murder charges",
-      "url": "https://www.independent.co.uk/news/world/middle-east/flydubai-copilot-court-case-dubai-b3110013.html",
-      "source": "The Independent",
-      "published": "2026-12-30T10:11:20+00:00",
+      "title": "Turkey removes Russian S-400s in major step towards ending US dispute",
+      "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
+      "source": "France24",
+      "published": "2026-12-30T10:57:47+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "'I'm proud of you': Boxing champion Usyk sends message to Ukrainian troops from World Sports Summit in Dubai",
-      "url": "https://www.euronews.com/2026/12/30/im-proud-of-you-boxing-champion-usyk-sends-message-to-ukrainian-troops-from-world-sports-s",
-      "source": "Euronews",
-      "published": "2026-12-30T10:08:57+00:00",
+      "title": "Powerful rebel armies sit out Myanmar's preliminary peace talks",
+      "url": "https://www.straitstimes.com/asia/powerful-rebel-armies-sit-out-myanmars-preliminary-peace-talks",
+      "source": "Straits Times",
+      "published": "2026-12-30T10:53:20+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Hong Kong, Myanmar vow closer law enforcement ties to fight cross-border scams",
+      "url": "https://www.scmp.com/news/hong-kong/politics/article/3379838/hong-kong-myanmar-vow-closer-law-enforcement-ties-fight-cross-border-scams",
+      "source": "SCMP",
+      "published": "2026-12-30T10:53:13+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Fear, uncertainty and tears in Casablanca after Trump’s bombing",
+      "url": "https://english.elpais.com/international/2026-12-30/fear-uncertainty-and-tears-in-casablanca-after-trumps-bombing.html",
+      "source": "El País",
+      "published": "2026-12-30T10:50:53+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "The world isn’t getting worse; it’s getting better: 40 good news stories to start 2027 with optimism",
+      "url": "https://english.elpais.com/opinion/2026-12-30/the-world-isnt-getting-worse-its-getting-better-40-good-news-stories-to-start-2027-with-optimism.html",
+      "source": "El País",
+      "published": "2026-12-30T10:49:16+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "At Least 10 Killed in Ukrainian Strike on Kursk Region",
+      "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641",
+      "source": "The Moscow Times",
+      "published": "2026-12-30T10:45:10+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1053,10 +965,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 144.18,
+      "price": 144.28,
       "currency": "GBP",
-      "change": 0.42,
-      "change_percent": 0.29,
+      "change": 0.52,
+      "change_percent": 0.36,
       "name": "FTSE All-World ETF"
     },
     {
@@ -1069,10 +981,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 10970.85,
+      "price": 10963.82,
       "currency": "GBP",
-      "change": 25.38,
-      "change_percent": 0.23,
+      "change": 18.35,
+      "change_percent": 0.17,
       "name": "FTSE 100"
     }
   ],
@@ -1088,10 +1000,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 10970.85,
+        "price": 10963.82,
         "currency": "GBP",
-        "change": 25.38,
-        "change_percent": 0.23,
+        "change": 18.35,
+        "change_percent": 0.17,
         "name": "FTSE 100"
       },
       {
@@ -1120,44 +1032,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 26583.69,
+        "price": 26577.78,
         "currency": "EUR",
-        "change": 90.05,
-        "change_percent": 0.34,
+        "change": 84.14,
+        "change_percent": 0.32,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8401.91,
+        "price": 8400.52,
         "currency": "EUR",
-        "change": 5.82,
-        "change_percent": 0.07,
+        "change": 4.43,
+        "change_percent": 0.05,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3559.5,
+        "price": 3556.6,
         "currency": "USD",
-        "change": -43.6,
-        "change_percent": -1.21,
+        "change": -7.6,
+        "change_percent": -0.21,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.23,
+        "price": 41.18,
         "currency": "USD",
-        "change": -0.24,
-        "change_percent": -0.58,
+        "change": -0.29,
+        "change_percent": -0.7,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 85.54,
+        "price": 85.49,
         "currency": "USD",
-        "change": -1.64,
-        "change_percent": -1.88,
+        "change": -1.69,
+        "change_percent": -1.94,
         "name": "Brent Crude"
       },
       {
@@ -1180,16 +1092,16 @@
         "symbol": "JPY=X",
         "price": 162.46,
         "currency": "JPY",
-        "change": -0.23,
+        "change": -0.22,
         "change_percent": -0.14,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48563.57,
+        "price": 48867.77,
         "currency": "USD",
-        "change": 529.85,
-        "change_percent": 1.1,
+        "change": 834.05,
+        "change_percent": 1.74,
         "name": "Bitcoin"
       }
     ],
@@ -1284,6 +1196,12 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "The protests that achieved change in 2026",
+          "url": "https://theweek.com/world-news/the-protests-that-achieved-change-in-2026",
+          "published": "2026-12-30T10:49:42+00:00",
+          "snippet": "From Serbia to the US, mass demonstrations led to tangible outcomes"
+        },
+        {
           "title": "Horror movies to watch this winter",
           "url": "https://theweek.com/culture-life/film/horror-movies-to-watch-this-winter",
           "published": "2026-12-29T16:29:07+00:00",
@@ -1294,12 +1212,6 @@
           "url": "https://theweek.com/culture-life/the-internet-obsessions-of-2026",
           "published": "2026-12-29T14:56:54+00:00",
           "snippet": "From Count Binface to Punch the Monkey, the year was packed with memorable moments"
-        },
-        {
-          "title": "Mpox is spreading across the US",
-          "url": "https://theweek.com/health/mpox-is-spreading-across-the-us",
-          "published": "2026-12-29T07:00:00+00:00",
-          "snippet": "The virus can be passed through intimate contact"
         }
       ]
     },
@@ -1460,6 +1372,12 @@
       "column": "tech",
       "entries": [
         {
+          "title": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
+          "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+          "published": "2026-12-30T11:00:00+00:00",
+          "snippet": "The summits of Mt. Everest and Mt. Nuptse above Khumbu glacier in Nepal, 2019."
+        },
+        {
           "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
           "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
           "published": "2026-12-28T11:00:06+00:00",
@@ -1470,12 +1388,6 @@
           "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
           "published": "2026-12-23T11:00:00+00:00",
           "snippet": "Mphatso Salazi, an Opportunity International Malawi Field Support Agent takes a photograph for Ulangizi AI asking how to grow health tomatoes at a farm in..."
-        },
-        {
-          "title": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
-          "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-          "published": "2026-12-21T11:00:00+00:00",
-          "snippet": "Parents of a 15-year-old in Lebanon say ChatGPT reinforced his suicidal thoughts, exposing cross-cultural gaps in safety guardrails."
         }
       ]
     }
@@ -1483,34 +1395,34 @@
   "web": {
     "tech": [
       {
-        "title": "What happens if you randomly close your TCP connections?",
-        "url": "https://octri.dev/blog/what-happens-if-you-randomly-close-1024-tcp-connections",
-        "comments_url": "https://lobste.rs/s/eev7ht/what_happens_if_you_randomly_close_your",
+        "title": "The story of my reward check from Don Knuth",
+        "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
+        "comments_url": "https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth",
         "score": 1,
         "source": "Lobste.rs",
-        "published": "2026-12-30T09:21:04.026000+00:00"
+        "published": "2026-12-30T10:58:40.048000+00:00"
+      },
+      {
+        "title": "Show HN: Websites that closed for the holidays for security reasons",
+        "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "score": 9,
+        "source": "Hacker News",
+        "published": "2026-12-30T10:37:45+00:00"
       },
       {
         "title": "Why I love Julia",
         "url": "https://blog.ofdisorder.de/blogs/006.html",
         "comments_url": "https://lobste.rs/s/hmqabp/why_i_love_julia",
-        "score": 6,
+        "score": 7,
         "source": "Lobste.rs",
         "published": "2026-12-30T08:26:57.129000+00:00"
       },
       {
         "title": "A fast, formally verified, and trustworthy Wasm compiler",
         "url": "https://arxiv.org/abs/2612.42643",
-        "score": 55,
+        "score": 68,
         "source": "Hacker News",
         "published": "2026-12-30T07:55:12+00:00"
-      },
-      {
-        "title": "Surging electricity investment is transforming life in the global south",
-        "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-        "score": 71,
-        "source": "Hacker News",
-        "published": "2026-12-30T07:44:12+00:00"
       },
       {
         "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
@@ -1523,29 +1435,37 @@
       {
         "title": "Beating Neural Nets with Code",
         "url": "https://trinkle23897.github.io/beating-neural-nets/",
-        "score": 117,
+        "score": 127,
         "source": "Hacker News",
         "published": "2026-12-30T06:35:19+00:00"
       },
       {
         "title": "Beating Super Mario Bros. In Under 1 Minute",
         "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-        "score": 46,
+        "score": 51,
         "source": "Hacker News",
         "published": "2026-12-30T05:06:33+00:00"
       },
       {
         "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
         "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-        "score": 520,
+        "score": 552,
         "source": "Hacker News",
         "published": "2026-12-30T04:39:27+00:00"
+      },
+      {
+        "title": "What are Capability-Based Systems? (2016)",
+        "url": "https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html",
+        "comments_url": "https://lobste.rs/s/y741d8/what_are_capability_based_systems_2016",
+        "score": 3,
+        "source": "Lobste.rs",
+        "published": "2026-12-30T04:33:56.142000+00:00"
       },
       {
         "title": "String operations are evil (2025)",
         "url": "https://boppreh.com/strings",
         "comments_url": "https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-30T03:20:37.234000+00:00"
       },
@@ -1553,23 +1473,15 @@
         "title": "File descriptors with strings attached",
         "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
         "comments_url": "https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-30T02:08:21.739000+00:00"
-      },
-      {
-        "title": "Latch",
-        "url": "https://latch.starlightnet.work/",
-        "comments_url": "https://lobste.rs/s/m1g6ps/latch",
-        "score": 4,
-        "source": "Lobste.rs",
-        "published": "2026-12-30T01:35:53.297000+00:00"
       },
       {
         "title": "I'm Leaving GitHub, Personally",
         "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
         "comments_url": "https://lobste.rs/s/yyyevd/i_m_leaving_github_personally",
-        "score": 12,
+        "score": 13,
         "source": "Lobste.rs",
         "published": "2026-12-30T01:32:46.780000+00:00"
       },
@@ -1577,14 +1489,14 @@
         "title": "Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities",
         "url": "https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities",
         "comments_url": "https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s",
-        "score": 5,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-29T23:36:59.125000+00:00"
       },
       {
         "title": "Happy 17th Birthday to Krebsonsecurity.com",
         "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-        "score": 286,
+        "score": 291,
         "source": "Hacker News",
         "published": "2026-12-29T23:33:38+00:00"
       },
@@ -1592,7 +1504,7 @@
         "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
         "url": "https://kpdyer.com/publications/dualcoll.pdf",
         "comments_url": "https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0",
-        "score": 3,
+        "score": 4,
         "source": "Lobste.rs",
         "published": "2026-12-29T22:27:32.778000+00:00"
       }

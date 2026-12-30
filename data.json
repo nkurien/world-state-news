@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-30T17:01:10.846897+00:00",
+  "last_updated": "2026-12-30T17:31:16.779312+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 263
+      "ms": 149
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 122
+      "ms": 58
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 134
+      "ms": 191
     },
     "BBC News": {
       "ok": true,
-      "count": 31,
+      "count": 32,
       "error": null,
-      "ms": 132
+      "ms": 276
     },
     "CBC World": {
       "ok": true,
       "count": 18,
       "error": null,
-      "ms": 106
+      "ms": 115
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 289
+      "ms": 252
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 430
+      "ms": 326
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 286
+      "ms": 156
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 147
+      "ms": 45
     },
     "France24": {
-      "ok": true,
-      "count": 24,
-      "error": null,
-      "ms": 88
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.france24.com/en/rss",
+      "ms": 3259
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 439
+      "ms": 296
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 253
+      "ms": 337
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 355
+      "ms": 80
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3123
+      "ms": 3150
     },
     "RFI English": {
-      "ok": true,
-      "count": 22,
-      "error": null,
-      "ms": 243
+      "ok": false,
+      "count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.rfi.fr/en/rss",
+      "ms": 3314
     },
     "RNZ": {
       "ok": true,
-      "count": 38,
+      "count": 0,
       "error": null,
-      "ms": 159
+      "ms": 70
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 757
+      "ms": 612
     },
     "Semafor": {
       "ok": true,
-      "count": 162,
+      "count": 163,
       "error": null,
-      "ms": 375
+      "ms": 297
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 450
+      "ms": 500
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 254
+      "ms": 177
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3091
+      "ms": 3107
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 143
+      "ms": 127
     },
     "The Independent": {
       "ok": true,
       "count": 73,
       "error": null,
-      "ms": 191
+      "ms": 109
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 177
+      "ms": 112
     }
   },
   "breaking": [
@@ -153,19 +153,13 @@
       "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
       "source": "SCMP",
       "published": "2026-12-30T15:53:31+00:00",
-      "score": 5,
+      "score": 4,
       "other_sources": [
         {
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
           "title": "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow",
           "published": "2026-12-30T14:25:11+00:00"
-        },
-        {
-          "source": "France24",
-          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-          "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-          "published": "2026-12-30T14:12:25+00:00"
         },
         {
           "source": "CNA",
@@ -180,7 +174,7 @@
           "published": "2026-12-30T09:30:11+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 4.5
     },
     {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -205,23 +199,23 @@
       "consensus": 4.0
     },
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2026-12-30T16:25:19+00:00",
+      "published": "2026-12-30T17:24:18+00:00",
       "score": 3,
       "other_sources": [
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-          "published": "2026-12-30T15:31:35+00:00"
+          "source": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-30/adoption-rights-campaigner-philomena-lee-dies/107546198",
+          "title": "Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies",
+          "published": "2026-12-30T09:48:28+00:00"
         },
         {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce",
-          "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
-          "published": "2026-12-27T17:52:56+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html",
+          "title": "Tributes paid after Irish adoption rights campaigner Philomena Lee dies aged 93",
+          "published": "2026-12-30T08:29:35+00:00"
         }
       ],
       "consensus": 3.5
@@ -230,7 +224,7 @@
       "title": "Ukraine-Russia war latest: Moscow and Kyiv trade strikes hours before New Year ceasefire",
       "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-kyiv-strikes-ceasefire-b3109894.html",
       "source": "The Independent",
-      "published": "2026-12-30T15:58:15+00:00",
+      "published": "2026-12-30T16:57:54+00:00",
       "score": 3,
       "other_sources": [
         {
@@ -321,18 +315,12 @@
   ],
   "world": [
     {
-      "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
-      "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
-      "source": "France24",
-      "published": "2026-12-30T11:46:40+00:00",
-      "score": 6,
+      "title": "Trump hails ‘extremely good’ Cuba talks",
+      "url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
+      "source": "Semafor",
+      "published": "2026-12-30T11:03:42+00:00",
+      "score": 5,
       "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
-          "title": "Trump hails ‘extremely good’ Cuba talks",
-          "published": "2026-12-30T11:03:42+00:00"
-        },
         {
           "source": "Euronews",
           "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
@@ -358,7 +346,7 @@
           "published": "2026-12-30T01:19:19+00:00"
         }
       ],
-      "consensus": 7.0
+      "consensus": 6.0
     },
     {
       "title": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
@@ -467,50 +455,6 @@
       "consensus": 4.0
     },
     {
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-30T13:03:45+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-30/adoption-rights-campaigner-philomena-lee-dies/107546198",
-          "title": "Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies",
-          "published": "2026-12-30T09:48:28+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html",
-          "title": "Tributes paid after Irish adoption rights campaigner Philomena Lee dies aged 93",
-          "published": "2026-12-30T08:29:35+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
-      "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T10:53:25+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india",
-          "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return from India",
-          "published": "2026-12-30T08:25:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
-          "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
-          "published": "2026-12-30T03:59:21+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "U.S. attack on Cuba updates on December 29, 2026: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
       "url": "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
       "source": "The Hindu",
@@ -553,6 +497,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-30T16:25:19+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+          "published": "2026-12-30T15:31:35+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
@@ -833,22 +793,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Sudan declares Ethiopia an aggressor state as thousands flee border clashes",
-      "url": "http://www.africanews.com/2026/12/28/sudan-declares-ethiopia-an-aggressor-state-as-thousands-flee-border-clashes/",
-      "source": "Africanews",
-      "published": "2026-12-28T07:32:35+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/africa/20261228-mon-8am-sudan-declares-ethiopia-aggressor-state-calls-for-emergency-un-meetingy",
-          "title": "Sudan declares Ethiopia 'aggressor state', calls for emergency UN meeting",
-          "published": "2026-12-28T07:03:34+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
       "url": "https://www.thehindu.com/news/international/pakistan-central-bank-says-financial-firms-may-suspend-online-services-due-to-cyberrisks/article71872300.ece",
       "source": "The Hindu",
@@ -1025,19 +969,44 @@
       "consensus": 1.5
     },
     {
-      "title": "Early-stage startups face cybersecurity questions",
-      "url": "https://www.semafor.com/article/12/30/2026/early-stage-startups-face-cybersecurity-questions",
-      "source": "Semafor",
-      "published": "2026-12-30T16:54:37+00:00",
+      "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+      "url": "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/",
+      "source": "Africanews",
+      "published": "2026-12-28T19:10:41+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+          "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+          "published": "2026-12-28T19:10:34+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+      "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
+      "source": "The Hindu",
+      "published": "2026-12-30T17:19:51+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "China’s push to bring robots into everyday life",
-      "url": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
-      "source": "The Hindu",
-      "published": "2026-12-30T16:53:09+00:00",
+      "title": "Uzbekistan opens Islamic education complex in Afghanistan",
+      "url": "https://www.euronews.com/2026/12/30/uzbekistan-opens-islamic-education-complex-in-afghanistan",
+      "source": "Euronews",
+      "published": "2026-12-30T17:05:57+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-30T17:04:41+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1046,10 +1015,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7349.16,
+      "price": 7346.27,
       "currency": "USD",
-      "change": -44.24,
-      "change_percent": -0.6,
+      "change": -47.13,
+      "change_percent": -0.64,
       "name": "S&P 500"
     },
     {
@@ -1062,10 +1031,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 24770.97,
+      "price": 24764.46,
       "currency": "USD",
-      "change": -165.37,
-      "change_percent": -0.66,
+      "change": -171.87,
+      "change_percent": -0.69,
       "name": "NASDAQ Composite"
     },
     {
@@ -1081,10 +1050,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7349.16,
+        "price": 7346.27,
         "currency": "USD",
-        "change": -44.24,
-        "change_percent": -0.6,
+        "change": -47.13,
+        "change_percent": -0.64,
         "name": "S&P 500"
       },
       {
@@ -1097,18 +1066,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 50118.5,
+        "price": 50091.71,
         "currency": "USD",
-        "change": -337.44,
-        "change_percent": -0.67,
+        "change": -364.23,
+        "change_percent": -0.72,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24770.97,
+        "price": 24764.46,
         "currency": "USD",
-        "change": -165.37,
-        "change_percent": -0.66,
+        "change": -171.87,
+        "change_percent": -0.69,
         "name": "NASDAQ Composite"
       },
       {
@@ -1139,26 +1108,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3543.7,
+        "price": 3529.5,
         "currency": "USD",
-        "change": -20.5,
-        "change_percent": -0.58,
+        "change": -34.7,
+        "change_percent": -0.97,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 40.88,
+        "price": 40.56,
         "currency": "USD",
-        "change": -0.59,
-        "change_percent": -1.43,
+        "change": -0.91,
+        "change_percent": -2.2,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 84.88,
+        "price": 84.94,
         "currency": "USD",
-        "change": -2.3,
-        "change_percent": -2.64,
+        "change": -2.24,
+        "change_percent": -2.57,
         "name": "Brent Crude"
       },
       {
@@ -1166,7 +1135,7 @@
         "price": 1.06,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.28,
+        "change_percent": -0.26,
         "name": "EUR/USD"
       },
       {
@@ -1179,17 +1148,17 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 162.42,
+        "price": 162.41,
         "currency": "JPY",
-        "change": -0.26,
-        "change_percent": -0.16,
+        "change": -0.27,
+        "change_percent": -0.17,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48600.42,
+        "price": 48602.19,
         "currency": "USD",
-        "change": 566.7,
+        "change": 568.47,
         "change_percent": 1.18,
         "name": "Bitcoin"
       }
@@ -1197,58 +1166,58 @@
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 463.11,
+        "price": 462.82,
         "currency": "USD",
-        "change": 1.27,
-        "change_percent": 0.27,
+        "change": 0.99,
+        "change_percent": 0.21,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 340.35,
+        "price": 340.01,
         "currency": "USD",
-        "change": -3.05,
-        "change_percent": -0.89,
+        "change": -3.38,
+        "change_percent": -0.99,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 137.03,
+        "price": 136.96,
         "currency": "USD",
-        "change": -3.08,
-        "change_percent": -2.19,
+        "change": -3.15,
+        "change_percent": -2.25,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 281.72,
+        "price": 282.08,
         "currency": "USD",
-        "change": -3.83,
-        "change_percent": -1.34,
+        "change": -3.47,
+        "change_percent": -1.22,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 273.18,
+        "price": 273.22,
         "currency": "USD",
-        "change": -0.81,
-        "change_percent": -0.3,
+        "change": -0.77,
+        "change_percent": -0.28,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 385.12,
+        "price": 384.44,
         "currency": "USD",
-        "change": 0.88,
-        "change_percent": 0.23,
+        "change": 0.2,
+        "change_percent": 0.05,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 706.94,
+        "price": 706.04,
         "currency": "USD",
-        "change": -15.13,
-        "change_percent": -2.1,
+        "change": -16.03,
+        "change_percent": -2.22,
         "name": "Meta"
       }
     ]
@@ -1361,6 +1330,12 @@
       "column": "global",
       "entries": [
         {
+          "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+          "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+          "published": "2026-12-30T17:15:26+00:00",
+          "snippet": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground"
+        },
+        {
           "title": "Iran accuses Israel of assassinating scientist",
           "url": "https://www.ft.com/content/f2d9760e-312f-456b-bc14-cfa251d2a426?syn-25a6b1a6=1",
           "published": "2026-12-30T16:46:02+00:00",
@@ -1371,12 +1346,6 @@
           "url": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
           "published": "2026-12-30T15:28:52+00:00",
           "snippet": "The Trump administration appears bent on regime change but has no plan for what comes afterwards"
-        },
-        {
-          "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
-          "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
-          "published": "2026-12-30T15:27:47+00:00",
-          "snippet": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom"
         }
       ]
     },
@@ -1486,42 +1455,50 @@
       {
         "title": "Ladybird is now available for Windows",
         "url": "https://ladybird.org/posts/windows-alpha/",
-        "score": 53,
+        "score": 190,
         "source": "Hacker News",
         "published": "2026-12-30T16:50:14+00:00"
       },
       {
         "title": "How LLMs work, an intuitive and visual guide",
         "url": "https://www.jonathanlhuang.com/llms/",
-        "score": 4,
+        "score": 72,
         "source": "Hacker News",
         "published": "2026-12-30T16:38:29+00:00"
       },
       {
         "title": "Who Gets the Moon's Radio Spectrum?",
         "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-        "score": 31,
+        "score": 39,
         "source": "Hacker News",
         "published": "2026-12-30T15:06:49+00:00"
       },
       {
+        "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
+        "url": "https://tomekw.com/clojure-licensing-gaps/",
+        "comments_url": "https://lobste.rs/s/7lniyd/32_top_100_clojure_projects_have",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-30T15:06:20.116000+00:00"
+      },
+      {
         "title": "Debunking the cats vs. snakes response time myth",
         "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-        "score": 53,
+        "score": 64,
         "source": "Hacker News",
         "published": "2026-12-30T14:28:52+00:00"
       },
       {
         "title": "'I'd like to speak to a human.' In California, that will soon be a right",
         "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-        "score": 153,
+        "score": 206,
         "source": "Hacker News",
         "published": "2026-12-30T14:15:09+00:00"
       },
       {
         "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
         "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-        "score": 93,
+        "score": 108,
         "source": "Hacker News",
         "published": "2026-12-30T13:37:33+00:00"
       },
@@ -1529,7 +1506,7 @@
         "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
         "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
         "comments_url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam",
-        "score": 42,
+        "score": 47,
         "source": "Lobste.rs",
         "published": "2026-12-30T13:00:26.295000+00:00"
       },
@@ -1537,7 +1514,7 @@
         "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
         "url": "https://kol-ot.org/en/",
         "comments_url": "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew",
-        "score": 2,
+        "score": 3,
         "source": "Lobste.rs",
         "published": "2026-12-30T12:10:24.187000+00:00"
       },
@@ -1545,7 +1522,7 @@
         "title": "Upgrading SSH keys",
         "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
         "comments_url": "https://lobste.rs/s/cyikc0/upgrading_ssh_keys",
-        "score": 15,
+        "score": 17,
         "source": "Lobste.rs",
         "published": "2026-12-30T12:03:40.875000+00:00"
       },
@@ -1553,14 +1530,14 @@
         "title": "The story of my reward check from Don Knuth",
         "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
         "comments_url": "https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth",
-        "score": 20,
+        "score": 21,
         "source": "Lobste.rs",
         "published": "2026-12-30T10:58:40.048000+00:00"
       },
       {
         "title": "Show HN: Websites that closed for the holidays for security reasons",
         "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-        "score": 259,
+        "score": 275,
         "source": "Hacker News",
         "published": "2026-12-30T10:37:45+00:00"
       },
@@ -1568,14 +1545,14 @@
         "title": "Why I love Julia",
         "url": "https://blog.ofdisorder.de/blogs/006.html",
         "comments_url": "https://lobste.rs/s/hmqabp/why_i_love_julia",
-        "score": 17,
+        "score": 19,
         "source": "Lobste.rs",
         "published": "2026-12-30T08:26:57.129000+00:00"
       },
       {
         "title": "A fast, formally verified, and trustworthy Wasm compiler",
         "url": "https://arxiv.org/abs/2612.42643",
-        "score": 159,
+        "score": 165,
         "source": "Hacker News",
         "published": "2026-12-30T07:55:12+00:00"
       },
@@ -1586,13 +1563,6 @@
         "score": 12,
         "source": "Lobste.rs",
         "published": "2026-12-30T06:40:17.487000+00:00"
-      },
-      {
-        "title": "Beating Neural Nets with Code",
-        "url": "https://trinkle23897.github.io/beating-neural-nets/",
-        "score": 243,
-        "source": "Hacker News",
-        "published": "2026-12-30T06:35:19+00:00"
       }
     ],
     "reddit": [

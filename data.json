@@ -1,153 +1,187 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-30T11:19:21.297726+00:00",
+  "last_updated": "2026-12-30T11:31:00.626198+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 316
+      "ms": 456
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 321
+      "ms": 312
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 176
+      "ms": 201
     },
     "BBC News": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 399
+      "ms": 154
     },
     "CBC World": {
       "ok": true,
       "count": 18,
       "error": null,
-      "ms": 321
+      "ms": 314
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 105
+      "ms": 258
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 56
+      "ms": 2207
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 396
+      "ms": 427
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 74
+      "ms": 184
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 211
+      "ms": 188
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 404
+      "ms": 379
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 294
+      "ms": 207
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 143
+      "ms": 218
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3178
+      "ms": 3325
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 266
+      "ms": 281
     },
     "RNZ": {
       "ok": true,
       "count": 36,
       "error": null,
-      "ms": 241
+      "ms": 281
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 567
+      "ms": 810
     },
     "Semafor": {
       "ok": true,
       "count": 159,
       "error": null,
-      "ms": 434
+      "ms": 540
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 409
+      "ms": 734
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 340
+      "ms": 488
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3189
+      "ms": 3440
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 215
+      "ms": 287
     },
     "The Independent": {
       "ok": true,
       "count": 74,
       "error": null,
-      "ms": 137
+      "ms": 274
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 200
+      "ms": 239
     }
   },
   "breaking": [
+    {
+      "title": "Amsterdam protesters condemn US military strikes on Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T10:15:46+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/",
+          "title": "African Union condemns US military strikes on Cuba, calls for de-escalation",
+          "published": "2026-12-29T11:52:48+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/29/protesters-in-us-cities-rally-against-trumps-military-strikes-on-cuba",
+          "title": "Protesters in US cities rally against Trump’s military strikes on Cuba",
+          "published": "2026-12-29T07:17:22+00:00"
+        },
+        {
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/news/regions_auckland/3382801/auckland-protesters-condemn-us-strikes-on-cuba",
+          "title": "Auckland protesters condemn US strikes on Cuba",
+          "published": "2026-12-29T03:50:37+00:00"
+        },
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/28/2026/us-launches-strikes-on-cuba",
+          "title": "US launches military strikes on Cuba",
+          "published": "2026-12-28T11:29:40+00:00"
+        }
+      ],
+      "consensus": 6.0
+    },
     {
       "title": "Trump hails ‘extremely good’ Cuba talks",
       "url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
@@ -177,34 +211,6 @@
       "consensus": 5.0
     },
     {
-      "title": "Amsterdam protesters condemn US military strikes on Cuba",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-30T10:15:46+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/",
-          "title": "African Union condemns US military strikes on Cuba, calls for de-escalation",
-          "published": "2026-12-29T11:52:48+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/29/protesters-in-us-cities-rally-against-trumps-military-strikes-on-cuba",
-          "title": "Protesters in US cities rally against Trump’s military strikes on Cuba",
-          "published": "2026-12-29T07:17:22+00:00"
-        },
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/news/regions_auckland/3382801/auckland-protesters-condemn-us-strikes-on-cuba",
-          "title": "Auckland protesters condemn US strikes on Cuba",
-          "published": "2026-12-29T03:50:37+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
       "title": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
       "url": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
       "source": "Euronews",
@@ -231,28 +237,6 @@
         }
       ],
       "consensus": 4.5
-    },
-    {
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-30T08:25:19+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363?cmp=rss",
-          "title": "South Korea set to end year without any foreign adoptions for 1st time in decades",
-          "published": "2026-12-29T16:55:00+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/for-the-first-time-in-decades-south-koreas-foreign-adoptions-are-at-zero",
-          "title": "For the first time in decades, South Korea’s foreign adoptions are at zero",
-          "published": "2026-12-29T14:56:35+00:00"
-        }
-      ],
-      "consensus": 4.0
     },
     {
       "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
@@ -319,6 +303,22 @@
         }
       ],
       "consensus": 3.5
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-30T10:47:35+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
+          "title": "Google says some Gemini code stolen",
+          "published": "2026-12-29T22:26:24+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Somalis fear impact of Trump's plan to ban US money transfers",
@@ -429,6 +429,28 @@
       "consensus": 4.5
     },
     {
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-30T08:25:19+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363?cmp=rss",
+          "title": "South Korea set to end year without any foreign adoptions for 1st time in decades",
+          "published": "2026-12-29T16:55:00+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/for-the-first-time-in-decades-south-koreas-foreign-adoptions-are-at-zero",
+          "title": "For the first time in decades, South Korea’s foreign adoptions are at zero",
+          "published": "2026-12-29T14:56:35+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
       "title": "Hacker copied code for two Gemini AI models, Google says",
       "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
       "source": "France24",
@@ -515,22 +537,6 @@
         }
       ],
       "consensus": 3.0
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-30T10:47:35+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
-          "title": "Google says some Gemini code stolen",
-          "published": "2026-12-29T22:26:24+00:00"
-        }
-      ],
-      "consensus": 2.5
     },
     {
       "title": "Russia and Ukraine to swap hundreds more prisoners of war",
@@ -725,22 +731,6 @@
       "consensus": 2.5
     },
     {
-      "title": "U.S. launches military strike on Cuba, warns against retaliation",
-      "url": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece",
-      "source": "The Hindu",
-      "published": "2026-12-29T07:01:33+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/28/2026/us-launches-strikes-on-cuba",
-          "title": "US launches military strikes on Cuba",
-          "published": "2026-12-28T11:29:40+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
       "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
       "source": "The Hindu",
@@ -885,6 +875,22 @@
       "consensus": 2.0
     },
     {
+      "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+      "url": "https://www.thehindu.com/news/international/two-military-jets-catch-fire-after-colliding-on-ground-at-tucson-international-airport/article71871099.ece",
+      "source": "The Hindu",
+      "published": "2026-12-30T04:37:22+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379742/f-16-fighter-jets-catch-fire-after-colliding-ground-us-airport",
+          "title": "F-16 fighter jets catch fire after colliding on ground at US airport",
+          "published": "2026-12-30T01:56:58+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump",
       "url": "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump",
       "source": "Straits Times",
@@ -1013,19 +1019,19 @@
       "consensus": 1.5
     },
     {
-      "title": "Pakistan central bank says financial firms may suspend online services over cyber risks",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
+      "title": "Will Trump’s offshoring review stall India’s US$100 billion hub boom?",
+      "url": "https://www.scmp.com/week-asia/economics/article/3379839/will-trumps-offshoring-review-stall-indias-us100-billion-hub-boom",
       "source": "SCMP",
-      "published": "2026-12-30T11:13:45+00:00",
+      "published": "2026-12-30T11:30:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-      "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
+      "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
       "source": "CBC World",
-      "published": "2026-12-30T11:10:14+00:00",
+      "published": "2026-12-30T11:16:06+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1042,10 +1048,10 @@
     },
     {
       "symbol": "VWRP.L",
-      "price": 144.22,
+      "price": 144.18,
       "currency": "GBP",
-      "change": 0.46,
-      "change_percent": 0.32,
+      "change": 0.42,
+      "change_percent": 0.29,
       "name": "FTSE All-World ETF"
     },
     {
@@ -1058,10 +1064,10 @@
     },
     {
       "symbol": "^FTSE",
-      "price": 10954.48,
+      "price": 10958.67,
       "currency": "GBP",
-      "change": 9.01,
-      "change_percent": 0.08,
+      "change": 13.2,
+      "change_percent": 0.12,
       "name": "FTSE 100"
     }
   ],
@@ -1077,10 +1083,10 @@
       },
       {
         "symbol": "^FTSE",
-        "price": 10954.48,
+        "price": 10958.67,
         "currency": "GBP",
-        "change": 9.01,
-        "change_percent": 0.08,
+        "change": 13.2,
+        "change_percent": 0.12,
         "name": "FTSE 100"
       },
       {
@@ -1109,44 +1115,44 @@
       },
       {
         "symbol": "^GDAXI",
-        "price": 26558.25,
+        "price": 26569.4,
         "currency": "EUR",
-        "change": 64.61,
-        "change_percent": 0.24,
+        "change": 75.76,
+        "change_percent": 0.29,
         "name": "DAX Index"
       },
       {
         "symbol": "^FCHI",
-        "price": 8395.23,
+        "price": 8397.68,
         "currency": "EUR",
-        "change": -0.86,
-        "change_percent": -0.01,
+        "change": 1.59,
+        "change_percent": 0.02,
         "name": "CAC 40"
       }
     ],
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3555.9,
+        "price": 3555.3,
         "currency": "USD",
-        "change": -8.3,
-        "change_percent": -0.23,
+        "change": -8.9,
+        "change_percent": -0.25,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.15,
+        "price": 41.09,
         "currency": "USD",
-        "change": -0.32,
-        "change_percent": -0.78,
+        "change": -0.39,
+        "change_percent": -0.93,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 85.26,
+        "price": 85.13,
         "currency": "USD",
-        "change": -2.73,
-        "change_percent": -3.1,
+        "change": -2.05,
+        "change_percent": -2.35,
         "name": "Brent Crude"
       },
       {
@@ -1154,7 +1160,7 @@
         "price": 1.06,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.16,
+        "change_percent": -0.18,
         "name": "EUR/USD"
       },
       {
@@ -1162,23 +1168,23 @@
         "price": 1.27,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.17,
+        "change_percent": -0.18,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.45,
+        "price": 162.46,
         "currency": "JPY",
-        "change": -0.24,
-        "change_percent": -0.15,
+        "change": -0.23,
+        "change_percent": -0.14,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48734.5,
+        "price": 48860.19,
         "currency": "USD",
-        "change": 700.78,
-        "change_percent": 1.46,
+        "change": 826.47,
+        "change_percent": 1.72,
         "name": "Bitcoin"
       }
     ],
@@ -1482,7 +1488,7 @@
       {
         "title": "Show HN: Websites that closed for the holidays for security reasons",
         "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-        "score": 22,
+        "score": 34,
         "source": "Hacker News",
         "published": "2026-12-30T10:37:45+00:00"
       },
@@ -1497,7 +1503,7 @@
       {
         "title": "A fast, formally verified, and trustworthy Wasm compiler",
         "url": "https://arxiv.org/abs/2612.42643",
-        "score": 71,
+        "score": 73,
         "source": "Hacker News",
         "published": "2026-12-30T07:55:12+00:00"
       },
@@ -1512,7 +1518,7 @@
       {
         "title": "Beating Neural Nets with Code",
         "url": "https://trinkle23897.github.io/beating-neural-nets/",
-        "score": 131,
+        "score": 136,
         "source": "Hacker News",
         "published": "2026-12-30T06:35:19+00:00"
       },
@@ -1526,7 +1532,7 @@
       {
         "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
         "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-        "score": 578,
+        "score": 593,
         "source": "Hacker News",
         "published": "2026-12-30T04:39:27+00:00"
       },
@@ -1573,7 +1579,7 @@
       {
         "title": "Happy 17th Birthday to Krebsonsecurity.com",
         "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-        "score": 292,
+        "score": 293,
         "source": "Hacker News",
         "published": "2026-12-29T23:33:38+00:00"
       },

@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-30T01:30:58.119640+00:00",
+  "last_updated": "2026-12-30T02:01:07.258548+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 224
+      "ms": 563
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 410
+      "ms": 358
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 247
+      "ms": 211
     },
     "BBC News": {
       "ok": true,
       "count": 28,
       "error": null,
-      "ms": 186
+      "ms": 312
     },
     "CBC World": {
       "ok": true,
-      "count": 19,
+      "count": 18,
       "error": null,
-      "ms": 208
+      "ms": 255
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 175
+      "ms": 226
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 166
+      "ms": 585
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 474
+      "ms": 564
     },
     "Euronews": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 90
+      "ms": 107
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 223
+      "ms": 220
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 375
+      "ms": 394
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 284
+      "ms": 282
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 207
+      "ms": 172
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3128
+      "ms": 3362
     },
     "RFI English": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 272
+      "ms": 286
     },
     "RNZ": {
       "ok": true,
       "count": 36,
       "error": null,
-      "ms": 210
+      "ms": 389
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 589
+      "ms": 690
     },
     "Semafor": {
       "ok": true,
       "count": 156,
       "error": null,
-      "ms": 568
+      "ms": 669
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 598
+      "ms": 593
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 223
+      "ms": 308
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3070
+      "ms": 3180
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 302
+      "ms": 218
     },
     "The Independent": {
       "ok": true,
       "count": 83,
       "error": null,
-      "ms": 169
+      "ms": 223
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 296
+      "ms": 293
     }
   },
   "breaking": [
@@ -289,6 +289,22 @@
       "consensus": 3.5
     },
     {
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-30T01:13:25+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379737/us-arrests-venezuelan-businessman-maduro-ties-money-laundering-charges-doj-says",
+          "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, DoJ says",
+          "published": "2026-12-29T23:49:42+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
       "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
       "source": "France24",
@@ -316,22 +332,6 @@
           "url": "https://www.rnz.co.nz/news/regions_auckland/3382801/auckland-protesters-condemn-us-strikes-on-cuba",
           "title": "Auckland protesters condemn US strikes on Cuba",
           "published": "2026-12-29T03:50:37+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Astronauts complete spacewalk to repair ISS cooling system",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-29T23:58:34+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/science/spacewalk-cooling-pump-replacement-airlock-9.7475754?cmp=rss",
-          "title": "Astronauts complete cooling pump repairs on ISS after 3rd spacewalk; see slight delay re-entering station",
-          "published": "2026-12-29T22:19:40+00:00"
         }
       ],
       "consensus": 2.5
@@ -503,6 +503,22 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Astronauts complete spacewalk to repair ISS cooling system",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2026-12-29T23:58:34+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/science/spacewalk-cooling-pump-replacement-airlock-9.7475754?cmp=rss",
+          "title": "Astronauts complete cooling pump repairs on ISS after 3rd spacewalk; see slight delay re-entering station",
+          "published": "2026-12-29T22:19:40+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
@@ -885,6 +901,38 @@
       "consensus": 2.5
     },
     {
+      "title": "F-16 fighter jets catch fire after colliding on ground at US airport",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379742/f-16-fighter-jets-catch-fire-after-colliding-ground-us-airport",
+      "source": "SCMP",
+      "published": "2026-12-30T01:56:58+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/two-military-jets-catch-fire-after-colliding-on-ground-at-tucson-international-airport/article71871099.ece",
+          "title": "Two military jets catch fire after colliding on ground at Tucson International Airport",
+          "published": "2026-12-29T23:55:55+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Bangladesh lashes out at India over ex-leader’s return bid",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
+      "source": "Japan Times",
+      "published": "2026-12-30T01:38:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-raises-concern-over-possible-india-role-in-hasinas-return-bid",
+          "title": "Bangladesh raises ‘concern’ over possible India role in Hasina’s return bid",
+          "published": "2026-12-29T06:47:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
       "url": "https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece",
       "source": "The Hindu",
@@ -995,54 +1043,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-27T17:51:10+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-          "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
-          "published": "2026-12-27T07:00:36+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-      "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
-      "source": "Euronews",
-      "published": "2026-12-29T17:31:55+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/28/south-africa-expresses-solidarity-with-cuba-after-us-airstrikes-on-havana/",
-          "title": "South Africa expresses solidarity with Cuba after US airstrikes on Havana",
-          "published": "2026-12-28T16:13:11+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Greek capital glows as thousands release lanterns into the sky",
-      "url": "http://www.africanews.com/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky/",
-      "source": "Africanews",
-      "published": "2026-12-29T12:08:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky",
-          "title": "Greek capital glows as thousands release lanterns into the sky",
-          "published": "2026-12-29T08:02:53+00:00"
-        }
-      ],
-      "consensus": 1.5
     }
   ],
   "tickers": [
@@ -1115,9 +1115,9 @@
       },
       {
         "symbol": "^N225",
-        "price": 61073.82,
+        "price": 61070.44,
         "currency": "JPY",
-        "change": 318.01,
+        "change": 314.63,
         "change_percent": 0.52,
         "name": "Nikkei 225"
       },
@@ -1141,26 +1141,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3550.4,
+        "price": 3564.5,
         "currency": "USD",
-        "change": -13.8,
-        "change_percent": -0.39,
+        "change": 0.3,
+        "change_percent": 0.01,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 41.23,
+        "price": 41.49,
         "currency": "USD",
-        "change": -0.25,
-        "change_percent": -0.6,
+        "change": 0.02,
+        "change_percent": 0.04,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 86.49,
+        "price": 86.55,
         "currency": "USD",
-        "change": -0.69,
-        "change_percent": -0.79,
+        "change": -0.63,
+        "change_percent": -0.72,
         "name": "Brent Crude"
       },
       {
@@ -1168,7 +1168,7 @@
         "price": 1.06,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.04,
+        "change_percent": -0.01,
         "name": "EUR/USD"
       },
       {
@@ -1176,23 +1176,23 @@
         "price": 1.27,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.07,
+        "change_percent": -0.04,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.71,
+        "price": 162.73,
         "currency": "JPY",
-        "change": 0.03,
-        "change_percent": 0.02,
+        "change": 0.05,
+        "change_percent": 0.03,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 48185.38,
+        "price": 48128.49,
         "currency": "USD",
-        "change": 151.66,
-        "change_percent": 0.32,
+        "change": 94.77,
+        "change_percent": 0.2,
         "name": "Bitcoin"
       }
     ],
@@ -1363,22 +1363,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "North Korea turns to fences, mines and blockades to fortify border with South",
+          "title": "Japanese stock market suffers worst year for listings in over a decade",
+          "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+          "published": "2026-12-30T01:36:40+00:00",
+          "snippet": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013"
+        },
+        {
+          "title": "North Korea uses fences, mines and blockades to militarise border with South",
           "url": "https://www.ft.com/content/86add59d-c1e9-4d06-bcee-7629b4e07011",
           "published": "2026-12-30T00:40:04+00:00",
-          "snippet": "Kim Jong Un has hired thousands in his push to transform a military demarcation line into a permanent separation"
+          "snippet": "Kim Jong Un deploys thousands to transform demarcation line into permanent separation"
         },
         {
           "title": "Chinese companies expand R&D despite ‘involution’ crackdown",
           "url": "https://www.ft.com/content/140fafa8-09cf-4947-909d-e0c228be55a0?syn-25a6b1a6=1",
           "published": "2026-12-30T00:26:53+00:00",
           "snippet": "Cleantech groups double down on research spending despite government campaign against overcapacity"
-        },
-        {
-          "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
-          "url": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
-          "published": "2026-12-29T22:53:18+00:00",
-          "snippet": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’"
         }
       ]
     },
@@ -1486,24 +1486,39 @@
   "web": {
     "tech": [
       {
-        "title": "One Year of Contributing to C3",
-        "url": "https://manulinares.github.io/blog/a-year-of-c3/",
-        "comments_url": "https://lobste.rs/s/zunzoe/one_year_contributing_c3",
+        "title": "Latch",
+        "url": "https://latch.starlightnet.work/",
+        "comments_url": "https://lobste.rs/s/m1g6ps/latch",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-30T01:35:53.297000+00:00"
+      },
+      {
+        "title": "I'm Leaving GitHub, Personally",
+        "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+        "comments_url": "https://lobste.rs/s/yyyevd/i_m_leaving_github_personally",
         "score": 1,
         "source": "Lobste.rs",
-        "published": "2026-12-30T00:21:01.815000+00:00"
+        "published": "2026-12-30T01:32:46.780000+00:00"
+      },
+      {
+        "title": "ChatGPT is not your friend",
+        "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+        "score": 26,
+        "source": "Hacker News",
+        "published": "2026-12-30T01:09:28+00:00"
       },
       {
         "title": "Happy 17th Birthday to Krebsonsecurity.com",
         "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-        "score": 97,
+        "score": 113,
         "source": "Hacker News",
         "published": "2026-12-29T23:33:38+00:00"
       },
       {
         "title": "Why is everyone making the same game?",
         "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-        "score": 268,
+        "score": 293,
         "source": "Hacker News",
         "published": "2026-12-29T22:09:08+00:00"
       },
@@ -1511,16 +1526,9 @@
         "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
         "comments_url": "https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp",
-        "score": 11,
+        "score": 13,
         "source": "Lobste.rs",
         "published": "2026-12-29T22:02:02.004000+00:00"
-      },
-      {
-        "title": "String operations are evil",
-        "url": "https://boppreh.com/strings",
-        "score": 75,
-        "source": "Hacker News",
-        "published": "2026-12-29T21:29:12+00:00"
       },
       {
         "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
@@ -1533,7 +1541,7 @@
       {
         "title": "Ask HN: Best short but information dense books?",
         "url": "https://news.ycombinator.com/item?id=51109767",
-        "score": 279,
+        "score": 301,
         "source": "Hacker News",
         "published": "2026-12-29T20:50:58+00:00"
       },
@@ -1541,7 +1549,7 @@
         "title": "glibc local privilege escalation bug",
         "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
         "comments_url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug",
-        "score": 14,
+        "score": 16,
         "source": "Lobste.rs",
         "published": "2026-12-29T20:41:35.320000+00:00"
       },
@@ -1549,37 +1557,30 @@
         "title": "The Birth of 386BSD",
         "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
         "comments_url": "https://lobste.rs/s/nherrd/birth_386bsd",
-        "score": 4,
+        "score": 5,
         "source": "Lobste.rs",
         "published": "2026-12-29T20:24:40.504000+00:00"
       },
       {
         "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
         "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-        "score": 154,
+        "score": 159,
         "source": "Hacker News",
         "published": "2026-12-29T20:17:47+00:00"
       },
       {
         "title": "A 26-year-old glibc bug that gives you root without a password",
         "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-        "score": 706,
+        "score": 748,
         "source": "Hacker News",
         "published": "2026-12-29T20:01:30+00:00"
       },
       {
         "title": "We have forgotten that privacy is a means, not a goal [video]",
         "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-        "score": 145,
+        "score": 151,
         "source": "Hacker News",
         "published": "2026-12-29T19:14:09+00:00"
-      },
-      {
-        "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
-        "url": "https://pentester.ca/blog/troomi",
-        "score": 105,
-        "source": "Hacker News",
-        "published": "2026-12-29T19:11:52+00:00"
       },
       {
         "title": "Small, quirky, needy: building language models from scratch (CCC talk)",

@@ -1,153 +1,175 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-31T01:01:24.061107+00:00",
+  "last_updated": "2026-12-31T01:31:00.183365+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 230
+      "ms": 290
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 221
+      "ms": 263
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 197
+      "ms": 244
     },
     "BBC News": {
       "ok": true,
       "count": 27,
       "error": null,
-      "ms": 202
+      "ms": 235
     },
     "CBC World": {
       "ok": true,
       "count": 18,
       "error": null,
-      "ms": 266
+      "ms": 281
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 188
+      "ms": 259
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 13,
       "error": null,
-      "ms": 202
+      "ms": 592
     },
     "El País": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 304
+      "ms": 462
     },
     "Euronews": {
-      "ok": true,
-      "count": 43,
-      "error": null,
-      "ms": 47
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3405
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 96
+      "ms": 113
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 176
+      "ms": 388
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 294
+      "ms": 286
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 80
+      "ms": 283
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3141
+      "ms": 3312
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 129
+      "ms": 250
     },
     "RNZ": {
       "ok": true,
       "count": 47,
       "error": null,
-      "ms": 144
+      "ms": 310
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 581
+      "ms": 817
     },
     "Semafor": {
       "ok": true,
       "count": 164,
       "error": null,
-      "ms": 403
+      "ms": 567
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 544
+      "ms": 843
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 92
+      "ms": 337
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3109
+      "ms": 3383
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 183
+      "ms": 204
     },
     "The Independent": {
       "ok": true,
-      "count": 64,
+      "count": 65,
       "error": null,
-      "ms": 185
+      "ms": 330
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 196
+      "ms": 249
     }
   },
   "breaking": [
+    {
+      "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/",
+      "source": "Japan Times",
+      "published": "2026-12-31T01:21:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/cuba-never-kneel-us-airstrike-6743576",
+          "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+          "published": "2026-12-30T17:56:00+00:00"
+        },
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
+          "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+          "published": "2026-12-30T17:19:51+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
     {
       "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
       "url": "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece",
@@ -165,71 +187,62 @@
       "consensus": 2.5
     },
     {
-      "title": "Russia threatened Starlink satellites, WSJ reports",
-      "url": "https://www.semafor.com/article/12/30/2026/russia-threatened-starlink-satellites-wsj-reports",
-      "source": "Semafor",
-      "published": "2026-12-30T22:21:05+00:00",
+      "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
+      "source": "Japan Times",
+      "published": "2026-12-31T01:26:00+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/russia-musk-starlink-ukraine-trump-b3110071.html",
-          "title": "Russia threatened Musk with strikes on Starlink satellites being used by Ukraine, says report",
-          "published": "2026-12-30T13:04:05+00:00"
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+          "title": "New Year ceasefire goes into effect after Ukraine and Russia swap POWs",
+          "published": "2026-12-30T15:53:31+00:00"
         }
       ],
-      "consensus": 2.5
+      "consensus": 2.0
     },
     {
-      "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-31T01:00:16+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Global insights shape future-ready construction industry leaders as participating professionals learn how AI can be leveraged for more humane builds",
-      "url": "https://www.scmp.com/presented/news/hong-kong/topics/fce-2026-graduation-ceremony/article/3378560/global-insights-shape-future-ready-construction-industry-leaders-participating-professionals-learn",
+      "title": "Can Hong Kong afford its 5-year plan without another property boom?",
+      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379693/can-hong-kong-afford-its-5-year-plan-without-another-property-boom",
       "source": "SCMP",
-      "published": "2026-12-31T01:00:14+00:00",
+      "published": "2026-12-31T01:30:08+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Youths post video on social media of allegedly stolen car being rolled",
-      "url": "https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994",
+      "title": "Malaysia's UMNO delays decision on remaining in government to January",
+      "url": "https://www.straitstimes.com/asia/malaysias-umno-delays-decision-on-remaining-in-government-to-january",
+      "source": "Straits Times",
+      "published": "2026-12-31T01:28:26+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "NT projects that were delivered and delayed in 2026",
+      "url": "https://www.abc.net.au/news/2026-12-31/nt-2026-promise-tracker-what-was-delivered-and-delayed/107528252",
       "source": "ABC Australia",
-      "published": "2026-12-31T00:49:08+00:00",
+      "published": "2026-12-31T01:25:34+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Pacific excellence and service recognised in NY honours",
-      "url": "https://www.rnz.co.nz/news/pacific/3389123/pacific-excellence-and-service-recognised-in-ny-honours",
+      "title": "Award-winning Australian author accused of using AI in writing",
+      "url": "https://www.straitstimes.com/asia/australianz/award-winning-australian-author-accused-of-using-ai-in-writing",
+      "source": "Straits Times",
+      "published": "2026-12-31T01:20:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Firefighters brace for shifting winds at West Melton",
+      "url": "https://www.rnz.co.nz/news/emergencies_local/3388441/firefighters-brace-for-shifting-winds-at-west-melton",
       "source": "RNZ",
-      "published": "2026-12-31T00:41:51+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "China set to start with measured retaliation over U.S. chip curbs",
-      "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
-      "source": "Japan Times",
-      "published": "2026-12-31T00:34:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Swimming ban lifts in Lake Taupo after E.coli warning",
-      "url": "https://www.rnz.co.nz/news/environment/3389070/swimming-ban-lifts-in-lake-taupo-after-e-coli-warning",
-      "source": "RNZ",
-      "published": "2026-12-31T00:33:22+00:00",
+      "published": "2026-12-31T01:19:18+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -237,58 +250,12 @@
   ],
   "world": [
     {
-      "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
-      "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
-      "source": "France24",
-      "published": "2026-12-30T11:46:40+00:00",
-      "score": 6,
+      "title": "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow",
+      "url": "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
+      "source": "The Hindu",
+      "published": "2026-12-30T14:25:11+00:00",
+      "score": 4,
       "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
-          "title": "Trump hails ‘extremely good’ Cuba talks",
-          "published": "2026-12-30T11:03:42+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
-          "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
-          "published": "2026-12-30T07:55:19+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/united-states-cuba-trump-good-talks-strikes-6742406",
-          "title": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
-          "published": "2026-12-30T04:18:00+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
-          "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
-          "published": "2026-12-30T02:31:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
-          "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
-          "published": "2026-12-30T01:19:19+00:00"
-        }
-      ],
-      "consensus": 7.0
-    },
-    {
-      "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
-      "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
-      "source": "SCMP",
-      "published": "2026-12-30T15:53:31+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
-          "title": "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow",
-          "published": "2026-12-30T14:25:11+00:00"
-        },
         {
           "source": "France24",
           "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
@@ -308,69 +275,35 @@
           "published": "2026-12-30T09:30:11+00:00"
         }
       ],
-      "consensus": 6.0
+      "consensus": 5.0
     },
     {
-      "title": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
-      "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
-      "source": "Euronews",
-      "published": "2026-12-30T04:58:20+00:00",
-      "score": 5,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece",
-          "title": "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike",
-          "published": "2026-12-30T00:37:02+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-condemns-us-attack-on-cuba-as-gravest-form-of-violation-of-sovereignty",
-          "title": "North Korea condemns US ‘violation’ of Cuba sovereignty",
-          "published": "2026-12-29T22:38:00+00:00"
-        },
-        {
-          "source": "NPR World",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-          "title": "UN Condemns U.S. Strikes while Miami cheers",
-          "published": "2026-12-29T22:11:00+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/28/2026/china-condemns-us-strikes-on-cuba-as-naked-imperial-ambition",
-          "title": "China condemns US strikes on Cuba as 'naked imperial ambition'",
-          "published": "2026-12-28T22:27:05+00:00"
-        }
-      ],
-      "consensus": 6.0
-    },
-    {
-      "title": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
-      "url": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
-      "source": "Euronews",
-      "published": "2026-12-30T08:50:19+00:00",
+      "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner",
+      "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner",
+      "source": "France24",
+      "published": "2026-12-30T11:46:40+00:00",
       "score": 4,
       "other_sources": [
         {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
+          "title": "Trump hails ‘extremely good’ Cuba talks",
+          "published": "2026-12-30T11:03:42+00:00"
+        },
+        {
           "source": "CNA",
-          "url": "https://www.channelnewsasia.com/east-asia/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul-6740896",
-          "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
-          "published": "2026-12-30T02:49:00+00:00"
+          "url": "https://www.channelnewsasia.com/world/united-states-cuba-trump-good-talks-strikes-6742406",
+          "title": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
+          "published": "2026-12-30T04:18:00+00:00"
         },
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece",
-          "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
-          "published": "2026-12-30T02:21:46+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-stole-record-9-1-billion-in-cryptocurrency-in-2026-seoul",
-          "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
-          "published": "2026-12-29T23:47:00+00:00"
+          "url": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
+          "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+          "published": "2026-12-30T01:19:19+00:00"
         }
       ],
-      "consensus": 4.5
+      "consensus": 5.0
     },
     {
       "title": "Philomena Lee, Irish mother who inspired Oscar-nominated film, has died at 93",
@@ -415,6 +348,28 @@
         }
       ],
       "consensus": 4.0
+    },
+    {
+      "title": "11-year-old elevated as Buddhist leader in Mongolia, drawing China rebuke",
+      "url": "https://www.semafor.com/article/12/30/2026/11-year-old-elevated-as-buddhist-leader-in-mongolia-drawing-china-rebuke",
+      "source": "Semafor",
+      "published": "2026-12-30T22:24:13+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+          "published": "2026-12-29T17:36:55+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader",
+          "title": "Mongolia enthrones 11-year-old boy as Buddhist spiritual leader",
+          "published": "2026-12-29T09:25:37+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "South Africans voice solidarity after US strikes on Cuba",
@@ -531,6 +486,44 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
+      "url": "https://www.channelnewsasia.com/east-asia/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul-6740896",
+      "source": "CNA",
+      "published": "2026-12-30T02:49:00+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece",
+          "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+          "published": "2026-12-30T02:21:46+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-stole-record-9-1-billion-in-cryptocurrency-in-2026-seoul",
+          "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
+          "published": "2026-12-29T23:47:00+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
+      "title": "Russia threatened Starlink satellites, WSJ reports",
+      "url": "https://www.semafor.com/article/12/30/2026/russia-threatened-starlink-satellites-wsj-reports",
+      "source": "Semafor",
+      "published": "2026-12-30T22:21:05+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/russia-musk-starlink-ukraine-trump-b3110071.html",
+          "title": "Russia threatened Musk with strikes on Starlink satellites being used by Ukraine, says report",
+          "published": "2026-12-30T13:04:05+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Massive winter storm brings flood, blizzard conditions to California",
@@ -677,22 +670,6 @@
       "consensus": 2.5
     },
     {
-      "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
-      "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
-      "source": "Euronews",
-      "published": "2026-12-30T11:46:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/28/2026/attack-on-cuba-divides-us-allies",
-          "title": "Attack on Cuba divides US allies",
-          "published": "2026-12-28T22:28:18+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -720,22 +697,6 @@
           "url": "https://www.thehindu.com/news/international/as-us-bombs-hit-cuba-latin-america-hears-trumps-drums-of-war/article71868222.ece",
           "title": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
           "published": "2026-12-29T15:24:24+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Cuba defiant as Trump threatens more U.S. attacks",
-      "url": "https://www.thehindu.com/news/international/cuba-defiant-as-trump-threatens-more-us-attacks/article71870104.ece",
-      "source": "The Hindu",
-      "published": "2026-12-29T17:40:47+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
-          "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
-          "published": "2026-12-29T10:00:40+00:00"
         }
       ],
       "consensus": 2.5
@@ -773,38 +734,6 @@
       "consensus": 2.5
     },
     {
-      "title": "An 11-year-old boy is Mongolia's new spiritual leader",
-      "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
-      "source": "Euronews",
-      "published": "2026-12-29T09:38:05+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader",
-          "title": "Mongolia enthrones 11-year-old boy as Buddhist spiritual leader",
-          "published": "2026-12-29T09:25:37+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "China condemns US strike on Cuba but hails steady ties with Washington",
-      "url": "https://www.straitstimes.com/asia/china-says-it-opposes-us-action-against-cuba",
-      "source": "Straits Times",
-      "published": "2026-12-29T04:00:25+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/28/russia-condemns-us-strike-on-cuba-as-unprovoked-aggression-a812626",
-          "title": "Russia Condemns U.S. Strike on Cuba as ‘Unprovoked Aggression’",
-          "published": "2026-12-28T09:56:45+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say",
       "source": "SCMP",
@@ -832,22 +761,6 @@
           "url": "https://www.independent.co.uk/arts-entertainment/tv/news/celebrity-deaths-2026-dolly-parton-clint-eastwood-b3110053.html",
           "title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
           "published": "2026-12-30T11:04:10+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-      "url": "https://www.channelnewsasia.com/world/cuba-never-kneel-us-airstrike-6743576",
-      "source": "CNA",
-      "published": "2026-12-30T17:56:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
-          "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
-          "published": "2026-12-30T17:19:51+00:00"
         }
       ],
       "consensus": 2.0
@@ -933,68 +846,76 @@
       "consensus": 2.0
     },
     {
-      "title": "Gaza war death toll reaches 75,000, health ministry says",
-      "url": "http://www.africanews.com/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says/",
-      "source": "Africanews",
-      "published": "2026-12-30T10:26:03+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-          "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-          "published": "2026-12-29T12:14:48+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-31T01:16:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-      "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
-      "source": "Euronews",
-      "published": "2026-12-29T17:31:55+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/28/south-africa-expresses-solidarity-with-cuba-after-us-airstrikes-on-havana/",
-          "title": "South Africa expresses solidarity with Cuba after US airstrikes on Havana",
-          "published": "2026-12-28T16:13:11+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Japan’s Lawson plans to increase stores offering avatar-based customer guidance amid labour crunch",
+      "url": "https://www.straitstimes.com/asia/east-asia/japans-lawson-plans-to-increase-stores-offering-avatar-based-customer-guidance-amid-labour-crunch",
+      "source": "Straits Times",
+      "published": "2026-12-31T01:15:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Greek capital glows as thousands release lanterns into the sky",
-      "url": "http://www.africanews.com/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky/",
-      "source": "Africanews",
-      "published": "2026-12-29T12:08:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky",
-          "title": "Greek capital glows as thousands release lanterns into the sky",
-          "published": "2026-12-29T08:02:53+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-31T01:09:09+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
-      "title": "Chilean protesters clash with police over river pollution",
-      "url": "http://www.africanews.com/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution/",
-      "source": "Africanews",
-      "published": "2026-12-29T10:20:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution",
-          "title": "Chilean protesters clash with police over river pollution",
-          "published": "2026-12-29T10:20:24+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Xi has reasons to wait on Taiwan despite Trump invasion warning",
+      "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/politics/xi-taiwan-trump-invasion-warning/",
+      "source": "Japan Times",
+      "published": "2026-12-31T01:08:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Australia’s Woolworths loses $842.9 million in sales to cyberattacks, recovery underway",
+      "url": "https://www.straitstimes.com/asia/australianz/australias-woolworths-loses-842-9-million-in-sales-to-cyberattacks-recovery-underway",
+      "source": "Straits Times",
+      "published": "2026-12-31T01:02:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Global insights shape future-ready construction industry leaders as participating professionals learn how AI can be leveraged for more humane builds",
+      "url": "https://www.scmp.com/presented/news/hong-kong/topics/fce-2026-graduation-ceremony/article/3378560/global-insights-shape-future-ready-construction-industry-leaders-participating-professionals-learn",
+      "source": "SCMP",
+      "published": "2026-12-31T01:00:14+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "U.S. strike hit Cuban army ‘enterprise facility,’ envoy says",
+      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/",
+      "source": "Japan Times",
+      "published": "2026-12-31T01:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Man missing since Christmas Day found safe",
+      "url": "https://www.rnz.co.nz/news/regions_auckland/3382808/man-missing-since-christmas-day-found-safe",
+      "source": "RNZ",
+      "published": "2026-12-31T00:58:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "tickers": [
@@ -1093,26 +1014,26 @@
     "commodities_forex": [
       {
         "symbol": "GC=F",
-        "price": 3530.1,
+        "price": 3521.6,
         "currency": "USD",
-        "change": -34.1,
-        "change_percent": -0.96,
+        "change": -42.6,
+        "change_percent": -1.2,
         "name": "Gold"
       },
       {
         "symbol": "SI=F",
-        "price": 40.56,
+        "price": 40.34,
         "currency": "USD",
-        "change": -0.91,
-        "change_percent": -2.19,
+        "change": -1.13,
+        "change_percent": -2.73,
         "name": "Silver"
       },
       {
         "symbol": "BZ=F",
-        "price": 85.3,
+        "price": 85.87,
         "currency": "USD",
-        "change": -1.88,
-        "change_percent": -2.16,
+        "change": -1.31,
+        "change_percent": -1.5,
         "name": "Brent Crude"
       },
       {
@@ -1120,7 +1041,7 @@
         "price": 1.06,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.02,
+        "change_percent": -0.03,
         "name": "EUR/USD"
       },
       {
@@ -1128,23 +1049,23 @@
         "price": 1.27,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.06,
+        "change_percent": -0.07,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.31,
+        "price": 162.3,
         "currency": "JPY",
         "change": -0.07,
-        "change_percent": -0.04,
+        "change_percent": -0.05,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 51349.62,
+        "price": 51275.06,
         "currency": "USD",
-        "change": 1408.46,
-        "change_percent": 2.82,
+        "change": 1333.9,
+        "change_percent": 2.67,
         "name": "Bitcoin"
       }
     ],
@@ -1438,9 +1359,24 @@
   "web": {
     "tech": [
       {
+        "title": "Computer, Please",
+        "url": "https://computerplease.dev/",
+        "score": 8,
+        "source": "Hacker News",
+        "published": "2026-12-31T01:19:32+00:00"
+      },
+      {
+        "title": "I just stole $960 from the lemmy.1095.me spambots",
+        "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+        "comments_url": "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me",
+        "score": 6,
+        "source": "Lobste.rs",
+        "published": "2026-12-31T00:07:36.455000+00:00"
+      },
+      {
         "title": "The Most Important Question of the Post-AI Era",
         "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-        "score": 21,
+        "score": 37,
         "source": "Hacker News",
         "published": "2026-12-30T23:16:43+00:00"
       },
@@ -1455,7 +1391,7 @@
       {
         "title": "How to install Anubis on SteamOS",
         "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-        "score": 42,
+        "score": 52,
         "source": "Hacker News",
         "published": "2026-12-30T23:00:52+00:00"
       },
@@ -1470,7 +1406,7 @@
       {
         "title": "NIST – Cryptographic Algorithm Transitions",
         "url": "https://csrc.nist.gov/projects/crypto-transitions",
-        "score": 233,
+        "score": 258,
         "source": "Hacker News",
         "published": "2026-12-30T22:47:32+00:00"
       },
@@ -1478,35 +1414,35 @@
         "title": "The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC",
         "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
         "comments_url": "https://lobste.rs/s/kvklwz/nsa_just_dropped_more_info_on",
-        "score": 2,
+        "score": 1,
         "source": "Lobste.rs",
         "published": "2026-12-30T22:46:17.852000+00:00"
       },
       {
         "title": "Running Windows NT on a PlayStation 2",
         "url": "https://rgsilva.com/blog/ps2-nt/",
-        "score": 26,
+        "score": 35,
         "source": "Hacker News",
         "published": "2026-12-30T22:37:27+00:00"
       },
       {
         "title": "BBB(3, 3) > 10 ↑↑↑ 3",
         "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-        "score": 89,
+        "score": 94,
         "source": "Hacker News",
         "published": "2026-12-30T22:09:49+00:00"
       },
       {
         "title": "Cryptography's Main-Character-Syndrome Problem",
         "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-        "score": 122,
+        "score": 131,
         "source": "Hacker News",
         "published": "2026-12-30T21:55:29+00:00"
       },
       {
         "title": "RSS is the best social media network/platform/protocol, here's why",
         "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-        "score": 302,
+        "score": 314,
         "source": "Hacker News",
         "published": "2026-12-30T20:12:23+00:00"
       },
@@ -1521,16 +1457,9 @@
       {
         "title": "Terminal Graphics Kit",
         "url": "https://www.tgk.dev/",
-        "score": 100,
+        "score": 109,
         "source": "Hacker News",
         "published": "2026-12-30T19:51:05+00:00"
-      },
-      {
-        "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-        "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-        "score": 26,
-        "source": "Hacker News",
-        "published": "2026-12-30T18:58:40+00:00"
       },
       {
         "title": "Fonts can do WHAT?",
@@ -1539,13 +1468,6 @@
         "score": 8,
         "source": "Lobste.rs",
         "published": "2026-12-30T17:38:27.910000+00:00"
-      },
-      {
-        "title": "Down the USB-C rabbit hole",
-        "url": "https://chuck.is/usb-c/",
-        "score": 298,
-        "source": "Hacker News",
-        "published": "2026-12-30T17:21:28+00:00"
       }
     ],
     "reddit": [

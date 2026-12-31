@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-31T13:30:54.558552+00:00",
+  "last_updated": "2026-12-31T14:01:06.614275+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 140
+      "ms": 242
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 208
+      "ms": 169
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 215
+      "ms": 381
     },
     "BBC News": {
       "ok": true,
       "count": 33,
       "error": null,
-      "ms": 360
+      "ms": 140
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 216
+      "ms": 278
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 402
+      "ms": 235
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 11,
       "error": null,
-      "ms": 337
+      "ms": 512
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 241
+      "ms": 187
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 223
+      "ms": 178
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 156
+      "ms": 194
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 650
+      "ms": 819
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 183
+      "ms": 852
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 246
+      "ms": 185
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3177
+      "ms": 3166
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 93
+      "ms": 322
     },
     "RNZ": {
       "ok": true,
       "count": 48,
       "error": null,
-      "ms": 311
+      "ms": 331
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 582
+      "ms": 549
     },
     "Semafor": {
       "ok": true,
       "count": 151,
       "error": null,
-      "ms": 345
+      "ms": 337
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 538
+      "ms": 440
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 277
+      "ms": 295
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3180
+      "ms": 3214
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 153
+      "ms": 206
     },
     "The Independent": {
       "ok": true,
-      "count": 58,
+      "count": 57,
       "error": null,
-      "ms": 204
+      "ms": 137
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 132
+      "ms": 138
     }
   },
   "breaking": [
@@ -153,7 +153,7 @@
       "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
       "source": "CBC World",
       "published": "2026-12-31T12:35:42+00:00",
-      "score": 6,
+      "score": 5,
       "other_sources": [
         {
           "source": "BBC News",
@@ -174,19 +174,13 @@
           "published": "2026-12-31T08:29:55+00:00"
         },
         {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
-          "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
-          "published": "2026-12-31T01:26:00+00:00"
-        },
-        {
           "source": "Africanews",
           "url": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/",
           "title": "Russia and Ukraine to swap hundreds more prisoners of war",
           "published": "2026-12-30T09:30:11+00:00"
         }
       ],
-      "consensus": 7.5
+      "consensus": 6.5
     },
     {
       "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
@@ -223,67 +217,87 @@
       "consensus": 6.0
     },
     {
-      "title": "Trump slaps 15% tariff on copper imports",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-      "source": "SCMP",
-      "published": "2026-12-31T10:31:51+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
-          "title": "Trump hits refined copper imports with 15% tariff",
-          "published": "2026-12-31T10:28:00+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
-          "title": "Trump hits refined copper imports with 15% import tariff",
-          "published": "2026-12-31T10:13:00+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
-          "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
-          "published": "2026-12-31T08:15:38+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "Photos: New Year 2027 celebrations around the world",
-      "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T10:38:07+00:00",
+      "title": "New Year celebrations LIVE: World rings in 2027",
+      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "source": "The Hindu",
+      "published": "2026-12-31T13:36:43+00:00",
       "score": 3,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-          "title": "New Year celebrations LIVE: World rings in 2027",
-          "published": "2026-12-31T10:35:04+00:00"
-        },
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/news/regional/3386731/new-year-s-celebrations-planned-around-the-country",
-          "title": "New Year's celebrations planned around the country",
-          "published": "2026-12-30T21:48:39+00:00"
-        }
-      ],
-      "consensus": 4.0
-    },
-    {
-      "title": "Sydney welcomes 2027 with ‘biggest ever’ fireworks display as New Year celebrations begin",
-      "url": "https://www.independent.co.uk/news/world/new-year-world-celebration-2027-kiribati-island-b3110525.html",
-      "source": "The Independent",
-      "published": "2026-12-31T13:11:28+00:00",
-      "score": 2,
       "other_sources": [
         {
           "source": "RNZ",
           "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
           "title": "New Zealanders welcome 2027 with New Year celebrations",
-          "published": "2026-12-31T12:36:56+00:00"
+          "published": "2026-12-31T13:35:22+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+          "title": "Photos: New Year 2027 celebrations around the world",
+          "published": "2026-12-31T10:38:07+00:00"
+        }
+      ],
+      "consensus": 4.0
+    },
+    {
+      "title": "Bus crash on highway in northeast Turkey kills 23 people",
+      "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
+      "source": "France24",
+      "published": "2026-12-31T13:54:58+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss",
+          "title": "Bus crash in eastern Turkey kills 23, state media reports",
+          "published": "2026-12-31T11:05:56+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
+      "url": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece",
+      "source": "The Hindu",
+      "published": "2026-12-31T13:32:48+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "published": "2026-12-31T12:33:17+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2026-12-31T13:29:33+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+          "title": "Dozens killed after avalanche buries village in Kashmir",
+          "published": "2026-12-31T13:28:38+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Ukraine-Russia war latest: New Year ceasefire begins after deadly strikes and prisoner swap",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-ceasefire-strikes-pow-b3110467.html",
+      "source": "The Independent",
+      "published": "2026-12-31T13:27:59+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
+          "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+          "published": "2026-12-31T01:26:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -300,38 +314,6 @@
           "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
           "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
           "published": "2026-12-31T09:45:03+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Sydney Harbour draws huge crowds for New Year's Eve fireworks",
-      "url": "https://www.euronews.com/video/2026/12/31/sydney-harbour-draws-huge-crowds-for-2026-new-years-eve-fireworks",
-      "source": "Euronews",
-      "published": "2026-12-31T13:05:54+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/news/weather/3389489/wellington-sticking-to-new-year-s-eve-fireworks-plan-despite-forecast-winds",
-          "title": "Wellington sticking to New Year's Eve fireworks plan despite forecast winds",
-          "published": "2026-12-31T02:03:23+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "US strikes on Cuba: Trump sets his sights on regime change",
-      "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
-      "source": "France24",
-      "published": "2026-12-31T12:30:54+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/29/2026/trump-vows-cuba-regime-change",
-          "title": "Trump vows Cuba regime change",
-          "published": "2026-12-29T12:07:22+00:00"
         }
       ],
       "consensus": 2.5
@@ -371,6 +353,34 @@
         }
       ],
       "consensus": 5.5
+    },
+    {
+      "title": "Trump slaps 15% tariff on copper imports",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+      "source": "SCMP",
+      "published": "2026-12-31T10:31:51+00:00",
+      "score": 4,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+          "title": "Trump hits refined copper imports with 15% tariff",
+          "published": "2026-12-31T10:28:00+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+          "title": "Trump hits refined copper imports with 15% import tariff",
+          "published": "2026-12-31T10:13:00+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
+          "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
+          "published": "2026-12-31T08:15:38+00:00"
+        }
+      ],
+      "consensus": 4.5
     },
     {
       "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
@@ -515,6 +525,54 @@
         }
       ],
       "consensus": 3.0
+    },
+    {
+      "title": "Sydney Harbour draws huge crowds for New Year's Eve fireworks",
+      "url": "https://www.euronews.com/video/2026/12/31/sydney-harbour-draws-huge-crowds-for-2026-new-years-eve-fireworks",
+      "source": "Euronews",
+      "published": "2026-12-31T13:05:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/news/weather/3389489/wellington-sticking-to-new-year-s-eve-fireworks-plan-despite-forecast-winds",
+          "title": "Wellington sticking to New Year's Eve fireworks plan despite forecast winds",
+          "published": "2026-12-31T02:03:23+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Iran says Israel behind assassination of scientist near Tehran",
+      "url": "http://www.africanews.com/2026/12/31/iran-says-israel-behind-assassination-of-scientist-near-tehran/",
+      "source": "Africanews",
+      "published": "2026-12-31T12:58:42+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/israel-behind-assassination-of-scientist-near-tehran-iran-state-media/article71872867.ece",
+          "title": "Israel behind assassination of scientist near Tehran: Iran state media",
+          "published": "2026-12-30T13:17:31+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "US strikes on Cuba: Trump sets his sights on regime change",
+      "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
+      "source": "France24",
+      "published": "2026-12-31T12:30:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/29/2026/trump-vows-cuba-regime-change",
+          "title": "Trump vows Cuba regime change",
+          "published": "2026-12-29T12:07:22+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "Trump signs order banning money transfers to Somalia from or through the US",
@@ -672,22 +730,6 @@
           "url": "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece",
           "title": "Trump mulling new attacks on Iran: reports",
           "published": "2026-12-31T01:38:18+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-      "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2026-12-31T07:17:31+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/bus-crash-in-eastern-turkiye-several-killed-scored-injured/article71875591.ece",
-          "title": "23 killed, 25 injured in bus crash in eastern Turkiye",
-          "published": "2026-12-31T06:38:25+00:00"
         }
       ],
       "consensus": 2.5
@@ -995,54 +1037,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "Hezbollah supporters block Beirut roads with burning tyres",
-      "url": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
-      "source": "Euronews",
-      "published": "2026-12-31T05:15:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo/",
-          "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
-          "published": "2026-12-30T15:57:08+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Gaza war death toll reaches 75,000, health ministry says",
-      "url": "http://www.africanews.com/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says/",
-      "source": "Africanews",
-      "published": "2026-12-30T10:26:03+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-          "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-          "published": "2026-12-29T12:14:48+00:00"
-        }
-      ],
-      "consensus": 1.5
-    },
-    {
-      "title": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-      "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
-      "source": "Euronews",
-      "published": "2026-12-29T17:31:55+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/28/south-africa-expresses-solidarity-with-cuba-after-us-airstrikes-on-havana/",
-          "title": "South Africa expresses solidarity with Cuba after US airstrikes on Havana",
-          "published": "2026-12-28T16:13:11+00:00"
-        }
-      ],
-      "consensus": 1.5
     }
   ],
   "tickers": [
@@ -1168,7 +1162,7 @@
         "price": 1.06,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.21,
+        "change_percent": -0.22,
         "name": "EUR/USD"
       },
       {
@@ -1176,23 +1170,23 @@
         "price": 1.27,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.05,
+        "change_percent": -0.06,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.65,
+        "price": 162.71,
         "currency": "JPY",
-        "change": 0.27,
-        "change_percent": 0.17,
+        "change": 0.33,
+        "change_percent": 0.2,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 50835.94,
+        "price": 50916.51,
         "currency": "USD",
-        "change": 894.78,
-        "change_percent": 1.79,
+        "change": 975.35,
+        "change_percent": 1.95,
         "name": "Bitcoin"
       }
     ],
@@ -1486,6 +1480,21 @@
   "web": {
     "tech": [
       {
+        "title": "9,502 programming languages in one self-reproducing loop",
+        "url": "https://ghuntley.com/quine/",
+        "score": 7,
+        "source": "Hacker News",
+        "published": "2026-12-31T13:55:13+00:00"
+      },
+      {
+        "title": "I send HTML email, and you probably should, too",
+        "url": "https://roblillack.net/write-html-email",
+        "comments_url": "https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too",
+        "score": 2,
+        "source": "Lobste.rs",
+        "published": "2026-12-31T13:38:29.387000+00:00"
+      },
+      {
         "title": "Where to find me",
         "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
         "comments_url": "https://lobste.rs/s/k5ermq/where_find_me",
@@ -1494,9 +1503,16 @@
         "published": "2026-12-31T12:34:56.172000+00:00"
       },
       {
+        "title": "4chan has now banned real pornography site-wide",
+        "url": "https://news.ycombinator.com/item?id=51131916",
+        "score": 65,
+        "source": "Hacker News",
+        "published": "2026-12-31T12:31:39+00:00"
+      },
+      {
         "title": "Performance Prompts",
         "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-        "score": 33,
+        "score": 55,
         "source": "Hacker News",
         "published": "2026-12-31T12:15:39+00:00"
       },
@@ -1512,14 +1528,14 @@
         "title": "The Alpha AXP: The memory model and atomic memory operations (2017)",
         "url": "https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/",
         "comments_url": "https://lobste.rs/s/emwepb/alpha_axp_memory_model_atomic_memory",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-31T12:09:32.694000+00:00"
       },
       {
         "title": "I just stole $960 from the lemmy.1095.me spambots",
         "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-        "score": 97,
+        "score": 114,
         "source": "Hacker News",
         "published": "2026-12-31T11:11:00+00:00"
       },
@@ -1534,7 +1550,7 @@
       {
         "title": "Tell HN: Happy New Year",
         "url": "https://news.ycombinator.com/item?id=51130763",
-        "score": 254,
+        "score": 296,
         "source": "Hacker News",
         "published": "2026-12-31T10:11:24+00:00"
       },
@@ -1542,59 +1558,37 @@
         "title": "Lobsters Interview with Doug Moen",
         "url": "https://alexalejandre.com/interviews/doug-moen/",
         "comments_url": "https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen",
-        "score": 4,
+        "score": 6,
         "source": "Lobste.rs",
         "published": "2026-12-31T10:02:48.212000+00:00"
       },
       {
-        "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-        "url": "https://news.ycombinator.com/item?id=51130664",
-        "score": 28,
-        "source": "Hacker News",
-        "published": "2026-12-31T09:58:59+00:00"
-      },
-      {
         "title": "ARTEX attacks and how to stop them",
         "url": "https://stopartex.com/ttps",
-        "score": 65,
+        "score": 77,
         "source": "Hacker News",
         "published": "2026-12-31T09:42:04+00:00"
       },
       {
         "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
         "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-        "score": 282,
+        "score": 301,
         "source": "Hacker News",
         "published": "2026-12-31T09:16:33+00:00"
       },
       {
         "title": "Claude Sift Beacon Evidence",
         "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "score": 627,
+        "score": 695,
         "source": "Hacker News",
         "published": "2026-12-31T08:50:46+00:00"
       },
       {
         "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
         "url": "https://github.com/sunmodza/picgrep",
-        "score": 88,
+        "score": 100,
         "source": "Hacker News",
         "published": "2026-12-31T07:55:34+00:00"
-      },
-      {
-        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-        "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-        "score": 115,
-        "source": "Hacker News",
-        "published": "2026-12-31T07:49:12+00:00"
-      },
-      {
-        "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
-        "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-        "comments_url": "https://lobste.rs/s/0fidy2/please_do_not_install_code_generated_by",
-        "score": 13,
-        "source": "Lobste.rs",
-        "published": "2026-12-31T07:19:44.707000+00:00"
       }
     ],
     "reddit": [

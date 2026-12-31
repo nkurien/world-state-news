@@ -1,153 +1,169 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-12-31T18:31:15.193702+00:00",
+  "last_updated": "2026-12-31T19:01:01.627919+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 246
+      "ms": 221
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 158
+      "ms": 369
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 210
+      "ms": 171
     },
     "BBC News": {
       "ok": true,
       "count": 34,
       "error": null,
-      "ms": 310
+      "ms": 210
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 308
+      "ms": 297
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 183
+      "ms": 181
     },
     "Deutsche Welle": {
       "ok": true,
-      "count": 11,
+      "count": 12,
       "error": null,
-      "ms": 161
+      "ms": 41
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 261
+      "ms": 555
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 45
+      "ms": 81
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 89
+      "ms": 67
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 582
+      "ms": 513
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 204
+      "ms": 275
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 113
+      "ms": 106
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3163
+      "ms": 3364
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 101
+      "ms": 254
     },
     "RNZ": {
       "ok": true,
-      "count": 47,
+      "count": 46,
       "error": null,
-      "ms": 133
+      "ms": 398
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 427
+      "ms": 665
     },
     "Semafor": {
       "ok": true,
       "count": 151,
       "error": null,
-      "ms": 294
+      "ms": 568
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 549
+      "ms": 491
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 222
+      "ms": 181
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3109
+      "ms": 3080
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 144
+      "ms": 243
     },
     "The Independent": {
       "ok": true,
-      "count": 50,
+      "count": 51,
       "error": null,
-      "ms": 158
+      "ms": 136
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 157
+      "ms": 291
     }
   },
   "breaking": [
+    {
+      "title": "New Zealanders welcome 2027 with New Year celebrations",
+      "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
+      "source": "RNZ",
+      "published": "2026-12-31T18:19:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+          "title": "New Year celebrations LIVE: World rings in 2027",
+          "published": "2026-12-31T17:31:45+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
     {
       "title": "Hong Kong welcomes 2027 with the largest fireworks display in its history",
       "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history",
@@ -192,22 +208,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
           "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
           "published": "2026-12-31T13:42:20+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "New Year celebrations LIVE: World rings in 2027",
-      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-      "source": "The Hindu",
-      "published": "2026-12-31T17:31:45+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
-          "title": "New Zealanders welcome 2027 with New Year celebrations",
-          "published": "2026-12-31T15:44:38+00:00"
         }
       ],
       "consensus": 2.5
@@ -532,28 +532,6 @@
           "url": "https://www.thehindu.com/news/international/xi-jinping-tells-vladimir-putin-will-maintain-close-exchanges-in-2027-state-media/article71875178.ece",
           "title": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
           "published": "2026-12-31T03:04:26+00:00"
-        }
-      ],
-      "consensus": 3.0
-    },
-    {
-      "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/",
-      "source": "Japan Times",
-      "published": "2026-12-31T01:21:00+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/cuba-never-kneel-us-airstrike-6743576",
-          "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-          "published": "2026-12-30T17:56:00+00:00"
-        },
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
-          "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
-          "published": "2026-12-30T17:19:51+00:00"
         }
       ],
       "consensus": 3.0
@@ -959,6 +937,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/",
+      "source": "Japan Times",
+      "published": "2026-12-31T01:21:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/article71874007.ece",
+          "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
+          "published": "2026-12-30T17:19:51+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Australia’s Woolworths loses $843 million in sales to cyberattacks, recovery under way",
       "url": "https://www.straitstimes.com/asia/australianz/australias-woolworths-loses-842-9-million-in-sales-to-cyberattacks-recovery-underway",
       "source": "Straits Times",
@@ -1042,10 +1036,10 @@
   "tickers": [
     {
       "symbol": "^GSPC",
-      "price": 7235.24,
+      "price": 7238.55,
       "currency": "USD",
-      "change": -96.2,
-      "change_percent": -1.31,
+      "change": -92.89,
+      "change_percent": -1.27,
       "name": "S&P 500"
     },
     {
@@ -1058,10 +1052,10 @@
     },
     {
       "symbol": "^IXIC",
-      "price": 24349.17,
+      "price": 24366.36,
       "currency": "USD",
-      "change": -380.65,
-      "change_percent": -1.54,
+      "change": -363.45,
+      "change_percent": -1.47,
       "name": "NASDAQ Composite"
     },
     {
@@ -1077,10 +1071,10 @@
     "indices": [
       {
         "symbol": "^GSPC",
-        "price": 7235.24,
+        "price": 7238.55,
         "currency": "USD",
-        "change": -96.2,
-        "change_percent": -1.31,
+        "change": -92.89,
+        "change_percent": -1.27,
         "name": "S&P 500"
       },
       {
@@ -1093,18 +1087,18 @@
       },
       {
         "symbol": "^DJI",
-        "price": 49334.87,
+        "price": 49376.6,
         "currency": "USD",
-        "change": -627.64,
-        "change_percent": -1.26,
+        "change": -585.91,
+        "change_percent": -1.17,
         "name": "Dow Jones"
       },
       {
         "symbol": "^IXIC",
-        "price": 24349.17,
+        "price": 24366.36,
         "currency": "USD",
-        "change": -380.65,
-        "change_percent": -1.54,
+        "change": -363.45,
+        "change_percent": -1.47,
         "name": "NASDAQ Composite"
       },
       {
@@ -1162,7 +1156,7 @@
         "price": 1.05,
         "currency": "USD",
         "change": -0.01,
-        "change_percent": -0.56,
+        "change_percent": -0.53,
         "name": "EUR/USD"
       },
       {
@@ -1170,81 +1164,81 @@
         "price": 1.27,
         "currency": "USD",
         "change": 0.0,
-        "change_percent": -0.3,
+        "change_percent": -0.26,
         "name": "GBP/USD"
       },
       {
         "symbol": "JPY=X",
-        "price": 162.91,
+        "price": 162.89,
         "currency": "JPY",
-        "change": 0.53,
+        "change": 0.52,
         "change_percent": 0.32,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 49032.53,
+        "price": 49082.03,
         "currency": "USD",
-        "change": -908.63,
-        "change_percent": -1.82,
+        "change": -859.13,
+        "change_percent": -1.72,
         "name": "Bitcoin"
       }
     ],
     "equities": [
       {
         "symbol": "MSFT",
-        "price": 454.62,
+        "price": 455.15,
         "currency": "USD",
-        "change": -7.55,
-        "change_percent": -1.63,
+        "change": -7.02,
+        "change_percent": -1.52,
         "name": "Microsoft"
       },
       {
         "symbol": "AAPL",
-        "price": 336.46,
+        "price": 336.51,
         "currency": "USD",
-        "change": -3.52,
-        "change_percent": -1.04,
+        "change": -3.47,
+        "change_percent": -1.02,
         "name": "Apple"
       },
       {
         "symbol": "NVDA",
-        "price": 134.31,
+        "price": 134.21,
         "currency": "USD",
-        "change": -2.35,
-        "change_percent": -1.72,
+        "change": -2.46,
+        "change_percent": -1.8,
         "name": "NVIDIA"
       },
       {
         "symbol": "GOOGL",
-        "price": 278.6,
+        "price": 279.05,
         "currency": "USD",
-        "change": -3.45,
-        "change_percent": -1.22,
+        "change": -3.0,
+        "change_percent": -1.06,
         "name": "Alphabet"
       },
       {
         "symbol": "AMZN",
-        "price": 268.59,
+        "price": 268.62,
         "currency": "USD",
-        "change": -3.25,
-        "change_percent": -1.2,
+        "change": -3.22,
+        "change_percent": -1.18,
         "name": "Amazon"
       },
       {
         "symbol": "TSLA",
-        "price": 384.79,
+        "price": 386.9,
         "currency": "USD",
-        "change": -2.75,
-        "change_percent": -0.71,
+        "change": -0.64,
+        "change_percent": -0.17,
         "name": "Tesla"
       },
       {
         "symbol": "META",
-        "price": 695.67,
+        "price": 696.58,
         "currency": "USD",
-        "change": -9.52,
-        "change_percent": -1.35,
+        "change": -8.61,
+        "change_percent": -1.22,
         "name": "Meta"
       }
     ]
@@ -1281,6 +1275,12 @@
       "column": "briefings",
       "entries": [
         {
+          "title": "The year AI turned scary",
+          "url": "https://theweek.com/tech/the-year-ai-turned-scary",
+          "published": "2026-12-31T18:49:06+00:00",
+          "snippet": "Technology brought harbingers of doom in 2026"
+        },
+        {
           "title": "Predictions for 2027",
           "url": "https://theweek.com/world-news/predictions-for-2027",
           "published": "2026-12-31T16:44:09+00:00",
@@ -1291,12 +1291,6 @@
           "url": "https://theweek.com/politics/2027-make-or-break-maga-republicans",
           "published": "2026-12-31T16:24:30+00:00",
           "snippet": "Shifting political winds threaten to swamp the president’s political movement in the new year"
-        },
-        {
-          "title": "January’s books include a satire of NYC publishing and seventh romantasy installment",
-          "url": "https://theweek.com/culture-life/books/january-books-satire-nyc-publishing-seventh-romantasy-installment",
-          "published": "2026-12-30T20:44:02+00:00",
-          "snippet": "Put these books on the top of your ‘to be read’ in January"
         }
       ]
     },
@@ -1480,10 +1474,18 @@
   "web": {
     "tech": [
       {
+        "title": "Performance Prompts",
+        "url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+        "comments_url": "https://lobste.rs/s/8w3ymm/performance_prompts",
+        "score": 1,
+        "source": "Lobste.rs",
+        "published": "2026-12-31T18:47:31.352000+00:00"
+      },
+      {
         "title": "Ruby 4.1 changes",
         "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
         "comments_url": "https://lobste.rs/s/leains/ruby_4_1_changes",
-        "score": 1,
+        "score": 2,
         "source": "Lobste.rs",
         "published": "2026-12-31T18:26:15.522000+00:00"
       },
@@ -1498,7 +1500,7 @@
       {
         "title": "Most frontier labs are tracking you, and you cannot stop them",
         "url": "https://awfulaitools.com/blog",
-        "score": 191,
+        "score": 269,
         "source": "Hacker News",
         "published": "2026-12-31T17:22:05+00:00"
       },
@@ -1519,14 +1521,6 @@
         "published": "2026-12-31T16:52:31.156000+00:00"
       },
       {
-        "title": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs",
-        "url": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
-        "comments_url": "https://lobste.rs/s/calwi4/from_finding_bugs_shipping_fixes_scaling",
-        "score": 2,
-        "source": "Lobste.rs",
-        "published": "2026-12-31T16:50:12.356000+00:00"
-      },
-      {
         "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
         "url": "https://mstdn.ca/@jmcneill/117878391142282560",
         "comments_url": "https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is",
@@ -1537,15 +1531,22 @@
       {
         "title": "Nimony 6.0.0 – The final evolution of Nim",
         "url": "https://nimony.org/version_6_0_0.html",
-        "score": 70,
+        "score": 79,
         "source": "Hacker News",
         "published": "2026-12-31T16:39:45+00:00"
+      },
+      {
+        "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+        "score": 103,
+        "source": "Hacker News",
+        "published": "2026-12-31T16:22:24+00:00"
       },
       {
         "title": "Sysadmins: Just use RSA-4096 and stop caring",
         "url": "https://just-use-rsa-4096-and-stop-caring.com/",
         "comments_url": "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring",
-        "score": 10,
+        "score": 13,
         "source": "Lobste.rs",
         "published": "2026-12-31T16:04:45.632000+00:00"
       },
@@ -1560,21 +1561,21 @@
       {
         "title": "ChatGPT Desktop uploads local code with training and analytics off",
         "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "score": 843,
+        "score": 943,
         "source": "Hacker News",
         "published": "2026-12-31T15:01:25+00:00"
       },
       {
         "title": "Niri 26.12 Released",
         "url": "https://lwn.net/Articles/1117144/",
-        "score": 113,
+        "score": 118,
         "source": "Hacker News",
         "published": "2026-12-31T14:58:42+00:00"
       },
       {
         "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
         "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-        "score": 201,
+        "score": 234,
         "source": "Hacker News",
         "published": "2026-12-31T14:48:13+00:00"
       },
@@ -1582,16 +1583,9 @@
         "title": "Maybe We're All A Bit Liable?",
         "url": "https://leejo.github.io/2026/12/31/liability/",
         "comments_url": "https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable",
-        "score": 11,
+        "score": 13,
         "source": "Lobste.rs",
         "published": "2026-12-31T14:24:59.465000+00:00"
-      },
-      {
-        "title": "\"Good Enough\" Local Inference on Mac",
-        "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-        "score": 146,
-        "source": "Hacker News",
-        "published": "2026-12-31T14:04:36+00:00"
       }
     ],
     "reddit": [

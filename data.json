@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2027-01-01T20:30:50.178154+00:00",
+  "last_updated": "2027-01-01T21:01:03.402239+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 205
+      "ms": 354
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 160
+      "ms": 277
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 359
+      "ms": 265
     },
     "BBC News": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 335
+      "ms": 77
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 382
+      "ms": 157
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 326
+      "ms": 198
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 338
+      "ms": 511
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 290
+      "ms": 280
     },
     "Euronews": {
-      "ok": false,
-      "count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
-      "ms": 3222
+      "ok": true,
+      "count": 42,
+      "error": null,
+      "ms": 275
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 360
+      "ms": 256
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 342
+      "ms": 276
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 192
+      "ms": 298
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 240
+      "ms": 155
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3198
+      "ms": 3157
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 103
+      "ms": 165
     },
     "RNZ": {
       "ok": true,
       "count": 37,
       "error": null,
-      "ms": 337
+      "ms": 270
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 575
+      "ms": 733
     },
     "Semafor": {
       "ok": true,
       "count": 138,
       "error": null,
-      "ms": 360
+      "ms": 395
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 694
+      "ms": 469
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 336
+      "ms": 277
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3178
+      "ms": 3137
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 91
+      "ms": 197
     },
     "The Independent": {
       "ok": true,
       "count": 45,
       "error": null,
-      "ms": 314
+      "ms": 134
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 181
+      "ms": 214
     }
   },
   "breaking": [
@@ -170,11 +170,33 @@
         {
           "source": "France24",
           "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-          "title": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
+          "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
           "published": "2027-01-01T13:34:34+00:00"
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2027-01-01T20:09:27+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+          "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+          "published": "2027-01-01T18:28:11+00:00"
+        },
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
+          "title": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
+          "published": "2027-01-01T10:54:22+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
@@ -199,10 +221,26 @@
       "consensus": 3.0
     },
     {
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990",
+      "source": "ABC Australia",
+      "published": "2027-01-01T20:32:05+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "published": "2027-01-01T18:18:02+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Rose Bowl postponed for first time ever as severe storm batters California",
       "url": "https://www.independent.co.uk/news/world/americas/rose-bowl-game-postponed-moved-saturday-california-b3111164.html",
       "source": "The Independent",
-      "published": "2027-01-01T19:38:20+00:00",
+      "published": "2027-01-01T20:32:13+00:00",
       "score": 2,
       "other_sources": [
         {
@@ -215,46 +253,28 @@
       "consensus": 2.0
     },
     {
-      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T20:18:34+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "published": "2027-01-01T20:09:27+00:00",
+      "published": "2027-01-01T20:52:08+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Sewage discharge in flooded waterways stops oyster harvesting",
-      "url": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456",
+      "title": "Donated ultrasound a family legacy in action for Adelaide wildlife",
+      "url": "https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902",
       "source": "ABC Australia",
-      "published": "2027-01-01T20:03:31+00:00",
+      "published": "2027-01-01T20:43:36+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Murder of 9-year-old Roma girl shocks Hungary",
-      "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "published": "2027-01-01T20:03:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "History of cinemas and theatres spared by 'demolition spree' unearthed",
-      "url": "https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534",
-      "source": "ABC Australia",
-      "published": "2027-01-01T20:02:25+00:00",
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T20:41:10+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -262,35 +282,35 @@
   ],
   "world": [
     {
-      "title": "Cape Town welcomes 2027 with fireworks as world celebrates new year",
-      "url": "http://www.africanews.com/2027/01/01/cape-town-welcomes-2027-with-fireworks-as-world-celebrates-new-year/",
-      "source": "Africanews",
-      "published": "2027-01-01T11:38:14+00:00",
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "source": "NPR World",
+      "published": "2026-12-31T11:13:35+00:00",
       "score": 5,
       "other_sources": [
         {
           "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss",
-          "title": "World welcomes 2027 with fireworks and celebration",
-          "published": "2026-12-31T21:50:40+00:00"
+          "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+          "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
+          "published": "2026-12-31T10:43:02+00:00"
         },
         {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/world-welcomes-2027-with-fireworks-and-hopes-for-peace/article71877865.ece",
-          "title": "World welcomes 2027 with fireworks and hopes for peace",
-          "published": "2026-12-31T20:33:45+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+          "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+          "published": "2026-12-31T08:37:20+00:00"
         },
         {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/new-year-celebrations-2027-fireworks-sydney-6744736",
-          "title": "World welcomes 2027 with fireworks and hopes for peace",
-          "published": "2026-12-31T11:39:00+00:00"
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
+          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+          "published": "2026-12-31T08:36:00+00:00"
         },
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/world-to-welcome-2027-with-fireworks-and-hopes-for-peace",
-          "title": "World welcomes 2027 with fireworks and hopes for peace",
-          "published": "2026-12-31T11:09:46+00:00"
+          "url": "https://www.straitstimes.com/asia/south-asia/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says",
+          "title": "Dozens feared buried under avalanche in Indian Kashmir, official says",
+          "published": "2026-12-31T08:26:47+00:00"
         }
       ],
       "consensus": 6.0
@@ -324,32 +344,54 @@
       "consensus": 5.0
     },
     {
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "source": "NPR World",
-      "published": "2026-12-31T11:13:35+00:00",
+      "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
+      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "source": "The Hindu",
+      "published": "2027-01-01T17:09:05+00:00",
       "score": 4,
       "other_sources": [
         {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-          "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
-          "published": "2026-12-31T10:43:02+00:00"
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
+          "title": "New Zealanders welcome 2027 with New Year celebrations",
+          "published": "2026-12-31T18:19:57+00:00"
         },
         {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
-          "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
-          "published": "2026-12-31T08:36:00+00:00"
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/new-year-celebrations-2027-fireworks-sydney-6744736",
+          "title": "World welcomes 2027 with fireworks and hopes for peace",
+          "published": "2026-12-31T11:39:00+00:00"
         },
         {
           "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says",
-          "title": "Dozens feared buried under avalanche in Indian Kashmir, official says",
-          "published": "2026-12-31T08:26:47+00:00"
+          "url": "https://www.straitstimes.com/asia/world-to-welcome-2027-with-fireworks-and-hopes-for-peace",
+          "title": "World welcomes 2027 with fireworks and hopes for peace",
+          "published": "2026-12-31T11:09:46+00:00"
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Cuba’s Castro makes first address since US attack",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T15:30:23+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+          "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+          "published": "2027-01-01T09:03:58+00:00"
+        },
+        {
+          "source": "France24",
+          "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+          "title": "Raul Castro says Cuba will 'overcome obstacles' as Trump predicts Castro family's exit",
+          "published": "2027-01-01T08:45:27+00:00"
+        }
+      ],
+      "consensus": 3.5
     },
     {
       "title": "Trump escalates trade war with Canada over vehicle tariffs",
@@ -396,26 +438,26 @@
       "consensus": 3.5
     },
     {
-      "title": "Russia, Ukraine accuse each other of ceasefire violations",
-      "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-      "source": "France24",
-      "published": "2027-01-01T16:50:24+00:00",
+      "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+      "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+      "source": "Euronews",
+      "published": "2027-01-01T09:27:06+00:00",
       "score": 3,
       "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+          "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+          "published": "2026-12-31T23:37:08+00:00"
+        },
         {
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "published": "2026-12-31T20:15:31+00:00"
-        },
-        {
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-a812647",
-          "title": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire",
-          "published": "2026-12-31T10:22:14+00:00"
         }
       ],
-      "consensus": 3.0
+      "consensus": 3.5
     },
     {
       "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
@@ -460,22 +502,6 @@
         }
       ],
       "consensus": 3.0
-    },
-    {
-      "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
-      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-      "source": "The Hindu",
-      "published": "2027-01-01T17:09:05+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
-          "title": "New Zealanders welcome 2027 with New Year celebrations",
-          "published": "2026-12-31T18:19:57+00:00"
-        }
-      ],
-      "consensus": 2.5
     },
     {
       "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
@@ -526,22 +552,6 @@
       "consensus": 2.5
     },
     {
-      "title": "14 killed in Israeli strikes on Gaza",
-      "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-      "source": "France24",
-      "published": "2027-01-01T11:43:12+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
-          "title": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
-          "published": "2027-01-01T10:54:22+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir",
       "url": "https://www.cbc.ca/news/world/kashmir-rescue-efforts-snow-avalanche-9.7478873?cmp=rss",
       "source": "CBC World",
@@ -558,6 +568,38 @@
       "consensus": 2.5
     },
     {
+      "title": "Cape Town welcomes 2027 with fireworks as world celebrates new year",
+      "url": "http://www.africanews.com/2027/01/01/cape-town-welcomes-2027-with-fireworks-as-world-celebrates-new-year/",
+      "source": "Africanews",
+      "published": "2027-01-01T11:38:14+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/new-years-celebrations-2027-9.7478548?cmp=rss",
+          "title": "World welcomes 2027 with fireworks and celebration",
+          "published": "2026-12-31T21:50:40+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+      "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+      "source": "Euronews",
+      "published": "2027-01-01T10:07:24+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing",
+          "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+          "published": "2027-01-01T06:13:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move",
       "url": "https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html",
       "source": "The Independent",
@@ -569,6 +611,22 @@
           "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
           "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
           "published": "2027-01-01T05:23:16+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "US planning commission approves Trump's DC golf course project despite public opposition",
+      "url": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
+      "source": "Euronews",
+      "published": "2027-01-01T07:13:41+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/planning-commission-approves-trumps-dc-golf-course-project-despite-overwhelming-public-opposition/article71878875.ece",
+          "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+          "published": "2027-01-01T02:52:00+00:00"
         }
       ],
       "consensus": 2.5
@@ -622,6 +680,22 @@
       "consensus": 2.5
     },
     {
+      "title": "‘New Year’s capital’ Sydney ushers in 2027 with fireworks",
+      "url": "https://www.straitstimes.com/asia/australianz/new-years-capital-sydney-ushers-in-2027-with-fireworks",
+      "source": "Straits Times",
+      "published": "2026-12-31T15:50:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/31/sydney-rings-in-2027-with-biggest-ever-new-years-eve-fireworks-show",
+          "title": "Sydney rings in 2027 with biggest-ever New Year’s Eve fireworks show",
+          "published": "2026-12-31T14:00:44+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
       "url": "https://www.thehindu.com/news/international/iran-loaded-locked-as-trump-reportedly-mulls-new-strikes/article71876710.ece",
       "source": "The Hindu",
@@ -654,22 +728,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2026-12-31T07:20:23+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
-          "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-          "published": "2026-12-31T06:37:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
       "url": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/",
       "source": "Africanews",
@@ -681,6 +739,22 @@
           "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-xml-mrss",
           "title": "African states condemn US strikes on Cuba",
           "published": "2026-12-30T13:29:00+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
+      "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
+      "source": "Euronews",
+      "published": "2026-12-30T11:46:27+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/28/2026/attack-on-cuba-divides-us-allies",
+          "title": "Attack on Cuba divides US allies",
+          "published": "2026-12-28T22:28:18+00:00"
         }
       ],
       "consensus": 2.5
@@ -700,6 +774,44 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "Russia, Ukraine accuse each other of ceasefire violations",
+      "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+      "source": "France24",
+      "published": "2027-01-01T16:50:24+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-a812647",
+          "title": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire",
+          "published": "2026-12-31T10:22:14+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Macron delivers his final New Year's address ahead of departure this spring",
+      "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+      "source": "France24",
+      "published": "2027-01-01T16:41:20+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "RFI English",
+          "url": "https://www.rfi.fr/en/france/20270101-france-s-macron-says-history-will-judge-his-record-in-final-new-year-s-address",
+          "title": "Macron says 'history will judge' his decade in power in final New Year address",
+          "published": "2027-01-01T08:19:20+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
+          "title": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
+          "published": "2027-01-01T05:57:02+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Magnitude 6 earthquake strikes off Indonesia's Java island",
@@ -745,22 +857,6 @@
           "url": "https://www.semafor.com/article/12/29/2026/trump-vows-cuba-regime-change",
           "title": "Trump vows Cuba regime change",
           "published": "2026-12-29T12:07:22+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
-      "source": "SCMP",
-      "published": "2027-01-01T06:18:54+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing",
-          "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-          "published": "2027-01-01T06:13:00+00:00"
         }
       ],
       "consensus": 2.0
@@ -814,91 +910,69 @@
       "consensus": 2.0
     },
     {
+      "title": "‘Protectionist’: Beijing slams US Bill banning Chinese cars through at least 2042",
+      "url": "https://www.straitstimes.com/asia/east-asia/trump-signs-legislation-to-ban-chinese-cars-through-at-least-20421",
+      "source": "Straits Times",
+      "published": "2026-12-31T08:32:08+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+          "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "published": "2026-12-31T06:37:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
+      "title": "Hezbollah supporters block Beirut roads with burning tyres",
+      "url": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
+      "source": "Euronews",
+      "published": "2026-12-31T05:15:42+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo/",
+          "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
+          "published": "2026-12-30T15:57:08+00:00"
+        }
+      ],
+      "consensus": 1.5
+    },
+    {
+      "title": "JD Vance MIA for lavish Trump NYE bash where Marco Rubio happily partied",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-skipped-trump-nye-party-b3111174.html",
+      "source": "The Independent",
+      "published": "2027-01-01T20:52:53+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "published": "2027-01-01T20:38:39+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
       "title": "Governor commutes life sentence for man in Netflix’s Making a Murderer series",
       "url": "https://www.independent.co.uk/news/world/americas/crime/brendan-dassey-commutation-making-a-murderer-release-date-b3111169.html",
       "source": "The Independent",
-      "published": "2027-01-01T20:24:13+00:00",
+      "published": "2027-01-01T20:36:01+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Thousands take part in Dutch new year dive into sea",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T20:00:43+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T19:59:05+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Billionaires gather on Caribbean island for £390bn New Year’s Eve party",
-      "url": "https://www.independent.co.uk/news/world/americas/billionaires-new-years-eve-party-st-barts-superyachts-b3110571.html",
-      "source": "The Independent",
-      "published": "2027-01-01T19:55:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2027-01-01T19:52:32+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Heat goes top of BBL as Hobart suffers injury blow",
-      "url": "https://www.abc.net.au/news/2027-01-02/heat-goes-top-of-bbl-as-hobart-suffers-injury-blow/107550974",
-      "source": "ABC Australia",
-      "published": "2027-01-01T19:51:52+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Trump whisperer Laura Loomer claims another MAGA scalp after State Department official fired",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/laura-loomer-state-department-official-firing-b3111127.html",
-      "source": "The Independent",
-      "published": "2027-01-01T19:46:59+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "The new MPs in town: Opportunity's Daniel Eb",
-      "url": "https://www.rnz.co.nz/news/political/3373089/the-new-mps-in-town-opportunity-s-daniel-eb",
+      "title": "Hamilton police appeal for help finding girl",
+      "url": "https://www.rnz.co.nz/news/regional/3401938/hamilton-police-appeal-for-help-finding-girl",
       "source": "RNZ",
-      "published": "2027-01-01T19:44:39+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T19:23:44+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "UK pulls diplomatic staff from Iran as Trump ‘weighs major new strikes’",
-      "url": "https://www.independent.co.uk/news/world/middle-east/trump-iran-uk-diplomatic-staff-strikes-b3111152.html",
-      "source": "The Independent",
-      "published": "2027-01-01T19:18:15+00:00",
+      "published": "2027-01-01T20:33:33+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1048,10 +1122,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 48860.03,
+        "price": 48757.98,
         "currency": "USD",
-        "change": -462.41,
-        "change_percent": -0.94,
+        "change": -564.46,
+        "change_percent": -1.14,
         "name": "Bitcoin"
       }
     ],
@@ -1345,93 +1419,86 @@
   "web": {
     "tech": [
       {
+        "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+        "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "score": 10,
+        "source": "Hacker News",
+        "published": "2027-01-01T20:14:16+00:00"
+      },
+      {
         "title": "Fil-C's Legacy Capability Models",
         "url": "https://fil-c.org/legacy_capability_models",
-        "score": 12,
+        "score": 21,
         "source": "Hacker News",
         "published": "2027-01-01T20:03:12+00:00"
       },
       {
-        "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-        "url": "https://news.ycombinator.com/item?id=51150910",
-        "score": 47,
-        "source": "Hacker News",
-        "published": "2027-01-01T19:22:16+00:00"
-      },
-      {
         "title": "Tell HN: Travis CI shutting down by July 2027",
         "url": "https://news.ycombinator.com/item?id=51150413",
-        "score": 137,
+        "score": 172,
         "source": "Hacker News",
         "published": "2027-01-01T18:48:35+00:00"
       },
       {
         "title": "OoOpsie: A new project from Matt Godbolt",
         "url": "https://ooopsie.dev/#program=sum-array",
-        "score": 190,
+        "score": 236,
         "source": "Hacker News",
         "published": "2027-01-01T18:32:25+00:00"
       },
       {
         "title": "TRELLIS.3",
         "url": "https://microsoft.github.io/TRELLIS.3/",
-        "score": 355,
+        "score": 411,
         "source": "Hacker News",
         "published": "2027-01-01T17:06:58+00:00"
       },
       {
         "title": "Newer Claude seems more willing to implement user tracking",
         "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-        "score": 162,
+        "score": 182,
         "source": "Hacker News",
         "published": "2027-01-01T16:38:30+00:00"
       },
       {
         "title": "Chongqing on Cyberpunk 35mm",
         "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-        "score": 149,
+        "score": 160,
         "source": "Hacker News",
         "published": "2027-01-01T16:32:13+00:00"
       },
       {
-        "title": "Crusader Kings III and AI Use",
-        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
-        "score": 75,
-        "source": "Hacker News",
-        "published": "2027-01-01T16:24:32+00:00"
-      },
-      {
         "title": "Functor, Applicative, Monad",
         "url": "https://vitez.me/functor-applicative-monad",
-        "score": 82,
+        "score": 87,
         "source": "Hacker News",
         "published": "2027-01-01T16:00:09+00:00"
       },
       {
         "title": "What if the bottleneck is software demand, not supply?",
         "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-        "score": 248,
+        "score": 278,
         "source": "Hacker News",
         "published": "2027-01-01T15:43:02+00:00"
       },
       {
         "title": "Public Domain Day 2027 in Literature",
         "url": "https://standardebooks.org/blog/public-domain-day-2027",
-        "score": 139,
+        "score": 144,
         "source": "Hacker News",
         "published": "2027-01-01T15:09:29+00:00"
       },
       {
         "title": "Ask HN: What career will you switch to when AI replaces developers?",
         "url": "https://news.ycombinator.com/item?id=51146328",
-        "score": 218,
+        "score": 258,
         "source": "Hacker News",
         "published": "2027-01-01T13:04:49+00:00"
       },
       {
         "title": "localhost has automatic subdomains",
         "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-        "score": 720,
+        "score": 739,
         "source": "Hacker News",
         "published": "2027-01-01T12:46:10+00:00"
       },
@@ -1439,14 +1506,21 @@
         "title": "The Mac I Want is Linux",
         "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
         "comments_url": "https://lobste.rs/s/ejjfrn/mac_i_want_is_linux",
-        "score": 81,
+        "score": 84,
         "source": "Lobste.rs",
         "published": "2026-12-31T22:35:04.681000+00:00"
       },
       {
+        "title": "Show HN: Big Wide – A social network built on RSS",
+        "url": "https://bigwide.net/",
+        "score": 79,
+        "source": "Hacker News",
+        "published": "2026-12-31T16:57:51+00:00"
+      },
+      {
         "title": "The Bell: A Muon Detecting Christmas Ornament",
         "url": "https://github.com/idlehandsdev/the-bell",
-        "score": 80,
+        "score": 91,
         "source": "Hacker News",
         "published": "2026-12-29T23:25:45+00:00"
       }

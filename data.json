@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2027-01-01T05:30:53.352505+00:00",
+  "last_updated": "2027-01-01T06:01:01.578708+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 260
+      "ms": 366
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 224
+      "ms": 238
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 259
+      "ms": 236
     },
     "BBC News": {
       "ok": true,
       "count": 37,
       "error": null,
-      "ms": 329
+      "ms": 152
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 164
+      "ms": 276
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 285
+      "ms": 257
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 2713
+      "ms": 605
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 246
+      "ms": 355
     },
     "Euronews": {
-      "ok": true,
-      "count": 43,
-      "error": null,
-      "ms": 178
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3278
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 338
+      "ms": 381
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 414
+      "ms": 464
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 243
+      "ms": 272
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 284
+      "ms": 260
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3479
+      "ms": 3271
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 136
+      "ms": 255
     },
     "RNZ": {
       "ok": true,
       "count": 40,
       "error": null,
-      "ms": 246
+      "ms": 401
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 688
+      "ms": 779
     },
     "Semafor": {
       "ok": true,
       "count": 138,
       "error": null,
-      "ms": 390
+      "ms": 507
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 591
+      "ms": 817
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 361
+      "ms": 399
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3116
+      "ms": 3286
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 198
+      "ms": 197
     },
     "The Independent": {
       "ok": true,
       "count": 57,
       "error": null,
-      "ms": 148
+      "ms": 237
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 144
+      "ms": 200
     }
   },
   "breaking": [
@@ -175,6 +175,44 @@
         }
       ],
       "consensus": 4.5
+    },
+    {
+      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "url": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+      "source": "The Hindu",
+      "published": "2027-01-01T05:29:17+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+          "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+          "published": "2027-01-01T03:22:00+00:00"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+          "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+          "published": "2027-01-01T00:16:17+00:00"
+        }
+      ],
+      "consensus": 3.5
+    },
+    {
+      "title": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "source": "The Hindu",
+      "published": "2027-01-01T05:45:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
+          "title": "New Zealanders welcome 2027 with New Year celebrations",
+          "published": "2026-12-31T18:19:57+00:00"
+        }
+      ],
+      "consensus": 2.5
     },
     {
       "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
@@ -209,53 +247,28 @@
       "consensus": 2.5
     },
     {
-      "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
-      "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
-      "source": "Japan Times",
-      "published": "2027-01-01T03:22:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-          "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
-          "published": "2027-01-01T00:16:17+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "AI and chip demand seen continuing to support Japanese economy in 2027",
-      "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/ai-chips-demand-japanese-economy/",
-      "source": "Japan Times",
-      "published": "2027-01-01T05:19:00+00:00",
+      "title": "Breaking: Major police response to unfolding 'serious incident' in WA town",
+      "url": "https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250",
+      "source": "ABC Australia",
+      "published": "2027-01-01T05:49:12+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T05:17:12+00:00",
+      "title": "New Zealand cybersecurity breaches: Tracking the hacks",
+      "url": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
+      "source": "RNZ",
+      "published": "2027-01-01T05:45:00+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Former Trump staffer says JD Vance must pipe up on Cuba strikes or step down",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-cuba-strikes-trump-caroline-sunshine-b3110929.html",
-      "source": "The Independent",
-      "published": "2027-01-01T05:15:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "What are the 5 Hong Kong IPOs highly anticipated this year?",
-      "url": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year",
+      "title": "Hong Kong’s security remains priority on 30th year of return to Chinese rule: Paul Chan",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380028/hong-kongs-security-remains-priority-30th-year-return-chinese-rule-paul-chan",
       "source": "SCMP",
-      "published": "2027-01-01T05:11:10+00:00",
+      "published": "2027-01-01T05:31:51+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -505,28 +518,6 @@
       "consensus": 3.5
     },
     {
-      "title": "Kim Jong Un puts nuclear units on alert after Donald Trump’s ‘barbaric’ US strikes on Cuba",
-      "url": "https://www.independent.co.uk/news/world/americas/us-politics/kim-jong-un-cuba-donald-trump-us-b3110545.html",
-      "source": "The Independent",
-      "published": "2026-12-31T09:58:10+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
-          "title": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
-          "published": "2026-12-30T04:58:20+00:00"
-        },
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/28/2026/china-condemns-us-strikes-on-cuba-as-naked-imperial-ambition",
-          "title": "China condemns US strikes on Cuba as 'naked imperial ambition'",
-          "published": "2026-12-28T22:27:05+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
       "url": "https://www.channelnewsasia.com/world/cuba-us-intelligence-not-developing-missiles-6744316",
       "source": "CNA",
@@ -571,17 +562,17 @@
       "consensus": 3.0
     },
     {
-      "title": "Taiwan president says ‘Taiwan is Taiwan, China is China’ after Trump remark",
-      "url": "https://www.straitstimes.com/asia/east-asia/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark",
-      "source": "Straits Times",
-      "published": "2027-01-01T02:09:45+00:00",
+      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+      "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+      "source": "The Hindu",
+      "published": "2027-01-01T05:23:16+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
-          "title": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
-          "published": "2026-12-30T05:24:06+00:00"
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/canada-trump-washington-white-house-plants-b3110871.html",
+          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+          "published": "2026-12-31T22:42:15+00:00"
         }
       ],
       "consensus": 2.5
@@ -598,38 +589,6 @@
           "url": "http://www.africanews.com/2026/12/31/cuba-some-flights-to-havana-resume-after-us-military-strikes/",
           "title": "Cuba: Some flights to Havana resume after US military strikes",
           "published": "2026-12-31T12:20:43+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-      "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
-      "source": "The Hindu",
-      "published": "2027-01-01T00:27:41+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/canada-trump-washington-white-house-plants-b3110871.html",
-          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-          "published": "2026-12-31T22:42:15+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "New Year celebrations LIVE: India rings in 2027",
-      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-      "source": "The Hindu",
-      "published": "2027-01-01T00:19:36+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
-          "title": "New Zealanders welcome 2027 with New Year celebrations",
-          "published": "2026-12-31T18:19:57+00:00"
         }
       ],
       "consensus": 2.5
@@ -667,22 +626,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Hong Kong rings in 2027 with its longest-ever fireworks show",
-      "url": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show",
-      "source": "Euronews",
-      "published": "2026-12-31T19:59:20+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379971/atmosphere-amazing-crowds-gather-hong-kongs-fireworks-return",
-          "title": "Hong Kong welcomes 2027 as John Lee says city will ‘shine even brighter’",
-          "published": "2026-12-31T12:02:05+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Former Liberia VP back in prison after house arrest over drug charges",
       "url": "http://www.africanews.com/2026/12/31/former-liberia-vp-back-in-prison-after-house-arrest-over-drug-charges/",
       "source": "Africanews",
@@ -710,22 +653,6 @@
           "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss",
           "title": "Bus crash in eastern Turkey kills 23, state media reports",
           "published": "2026-12-31T11:05:56+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Sydney Harbour draws huge crowds for New Year's Eve fireworks",
-      "url": "https://www.euronews.com/video/2026/12/31/sydney-harbour-draws-huge-crowds-for-2026-new-years-eve-fireworks",
-      "source": "Euronews",
-      "published": "2026-12-31T13:05:54+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/news/weather/3389489/wellington-sticking-to-new-year-s-eve-fireworks-plan-despite-forecast-winds",
-          "title": "Wellington sticking to New Year's Eve fireworks plan despite forecast winds",
-          "published": "2026-12-31T02:03:23+00:00"
         }
       ],
       "consensus": 2.5
@@ -779,22 +706,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
-      "source": "SCMP",
-      "published": "2026-12-31T10:23:12+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
-          "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
-          "published": "2026-12-31T08:37:20+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Flood, avalanche warnings posted as California braces for year-end storms",
       "url": "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861?cmp=rss",
       "source": "CBC World",
@@ -843,22 +754,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
-      "url": "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece",
-      "source": "The Hindu",
-      "published": "2026-12-30T23:39:01+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/esptein-new-mexico-final-report-9.7477622?cmp=rss",
-          "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
-          "published": "2026-12-30T23:22:13+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
       "url": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/",
       "source": "Africanews",
@@ -870,38 +765,6 @@
           "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-xml-mrss",
           "title": "African states condemn US strikes on Cuba",
           "published": "2026-12-30T13:29:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
-      "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
-      "source": "Euronews",
-      "published": "2026-12-30T11:46:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/28/2026/attack-on-cuba-divides-us-allies",
-          "title": "Attack on Cuba divides US allies",
-          "published": "2026-12-28T22:28:18+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Trump hails ‘extremely good’ Cuba talks",
-      "url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
-      "source": "Semafor",
-      "published": "2026-12-30T11:03:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
-          "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
-          "published": "2026-12-30T07:55:19+00:00"
         }
       ],
       "consensus": 2.5
@@ -921,6 +784,22 @@
         }
       ],
       "consensus": 2.5
+    },
+    {
+      "title": "China vows countermeasures over U.S. law banning Chinese cars",
+      "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+      "source": "The Hindu",
+      "published": "2027-01-01T05:45:38+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-vows-countermeasures-over-us-law-banning-chinese-cars",
+          "title": "China vows countermeasures over US law banning Chinese cars",
+          "published": "2027-01-01T05:36:00+00:00"
+        }
+      ],
+      "consensus": 2.0
     },
     {
       "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
@@ -987,42 +866,107 @@
       "consensus": 2.0
     },
     {
-      "title": "At least 23 people die after bus rolls off icy road in Turkey",
-      "url": "https://www.independent.co.uk/news/world/middle-east/turkey-bus-accident-erzurum-deaths-latest-b3110485.html",
-      "source": "The Independent",
-      "published": "2026-12-31T07:04:54+00:00",
+      "title": "Magnitude 6 earthquake strikes off Indonesia's Java island",
+      "url": "https://www.thehindu.com/news/international/magnitude-6-earthquake-strikes-off-indonesias-java-island/article71875295.ece",
+      "source": "The Hindu",
+      "published": "2026-12-31T04:20:20+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey",
-          "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
-          "published": "2026-12-31T07:02:15+00:00"
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/se-asia/magnitude-6-1-earthquake-strikes-off-java-island",
+          "title": "Magnitude 6.1 earthquake strikes off Java island",
+          "published": "2026-12-31T03:50:00+00:00"
         }
       ],
       "consensus": 2.0
     },
     {
-      "title": "Hezbollah supporters block Beirut roads with burning tyres",
-      "url": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
-      "source": "Euronews",
-      "published": "2026-12-31T05:15:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo/",
-          "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
-          "published": "2026-12-30T15:57:08+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "AI and chip demand seen continuing to support Japanese economy in 2027",
+      "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/ai-chips-demand-japanese-economy/",
+      "source": "Japan Times",
+      "published": "2027-01-01T05:19:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T05:17:12+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Former Trump staffer says JD Vance must pipe up on Cuba strikes or step down",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-cuba-strikes-trump-caroline-sunshine-b3110929.html",
+      "source": "The Independent",
+      "published": "2027-01-01T05:15:18+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "What are the 5 Hong Kong IPOs highly anticipated this year?",
+      "url": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year",
+      "source": "SCMP",
+      "published": "2027-01-01T05:11:10+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     },
     {
       "title": "New blood or blockbusters? Experts differ over Hong Kong film fund review",
       "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380025/new-blood-or-blockbusters-experts-differ-over-hong-kong-film-fund-review",
       "source": "SCMP",
       "published": "2027-01-01T05:08:44+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T05:00:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "What’s the next step for Hong Kong as it grows into an offshore yuan hub?",
+      "url": "https://www.scmp.com/business/banking-finance/article/3380020/whats-next-step-hong-kong-it-grows-offshore-yuan-hub",
+      "source": "SCMP",
+      "published": "2027-01-01T05:00:12+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "The year ahead: What the world can expect in 2027",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "source": "NPR World",
+      "published": "2027-01-01T05:00:00+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "A summer of cricket: The grounds that make New Zealand special",
+      "url": "https://www.rnz.co.nz/news/sport/3398284/a-summer-of-cricket-the-grounds-that-make-new-zealand-special",
+      "source": "RNZ",
+      "published": "2027-01-01T04:50:45+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Ukraine-Russia war latest: Putin made ‘almost no progress’ on frontline in 2026 as Kyiv touts biggest territorial gain",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-frontline-gains-ceasefire-b3110927.html",
+      "source": "The Independent",
+      "published": "2027-01-01T04:47:53+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1164,18 +1108,18 @@
       },
       {
         "symbol": "JPY=X",
-        "price": 162.86,
+        "price": 162.55,
         "currency": "JPY",
-        "change": 0.11,
-        "change_percent": 0.07,
+        "change": -0.2,
+        "change_percent": -0.12,
         "name": "USD/JPY"
       },
       {
         "symbol": "BTC-USD",
-        "price": 49089.91,
+        "price": 49120.5,
         "currency": "USD",
-        "change": -232.53,
-        "change_percent": -0.47,
+        "change": -201.94,
+        "change_percent": -0.41,
         "name": "Bitcoin"
       }
     ],
@@ -1346,22 +1290,22 @@
       "column": "global",
       "entries": [
         {
-          "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-          "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-          "published": "2027-01-01T03:19:36+00:00",
-          "snippet": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis"
+          "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+          "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+          "published": "2027-01-01T05:00:19+00:00",
+          "snippet": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown"
         },
         {
-          "title": "Trump says ‘nothing imminent’ on Iran",
-          "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-          "published": "2027-01-01T02:55:23+00:00",
-          "snippet": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes"
+          "title": "Farage is down but he is not yet out",
+          "url": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1",
+          "published": "2027-01-01T05:00:19+00:00",
+          "snippet": "The prospect of him becoming prime minister may have receded, but he can still dance on the British political stage"
         },
         {
-          "title": "Why China is worried about AI’s encryption threat",
-          "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
-          "published": "2027-01-01T01:00:17+00:00",
-          "snippet": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model"
+          "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+          "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+          "published": "2027-01-01T05:00:19+00:00",
+          "snippet": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana"
         }
       ]
     },
@@ -1471,14 +1415,14 @@
       {
         "title": "The Joy of Kintsugi",
         "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-        "score": 20,
+        "score": 27,
         "source": "Hacker News",
         "published": "2027-01-01T04:28:53+00:00"
       },
       {
         "title": "Keeping SSH keys off my laptop",
         "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-        "score": 52,
+        "score": 56,
         "source": "Hacker News",
         "published": "2027-01-01T01:13:03+00:00"
       },
@@ -1486,14 +1430,14 @@
         "title": "Cookies refreshed: RFC 10025",
         "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
         "comments_url": "https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025",
-        "score": 7,
+        "score": 8,
         "source": "Lobste.rs",
         "published": "2027-01-01T00:34:36.366000+00:00"
       },
       {
         "title": "The $25B Eigenvector (2006) [pdf]",
         "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-        "score": 80,
+        "score": 83,
         "source": "Hacker News",
         "published": "2027-01-01T00:33:49+00:00"
       },
@@ -1508,9 +1452,16 @@
       {
         "title": "Open Problems in History",
         "url": "https://historyproblems.com/about",
-        "score": 125,
+        "score": 136,
         "source": "Hacker News",
         "published": "2026-12-31T22:28:34+00:00"
+      },
+      {
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "score": 168,
+        "source": "Hacker News",
+        "published": "2026-12-31T22:05:10+00:00"
       },
       {
         "title": "Contributing to Firefox in 2026",
@@ -1523,14 +1474,14 @@
       {
         "title": "Squid reveal a different evolutionary route to complex nervous systems",
         "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-        "score": 26,
+        "score": 40,
         "source": "Hacker News",
         "published": "2026-12-31T21:37:17+00:00"
       },
       {
         "title": "Grok 5",
         "url": "https://spacexsi.com/news/grok-5",
-        "score": 842,
+        "score": 869,
         "source": "Hacker News",
         "published": "2026-12-31T20:43:39+00:00"
       },
@@ -1538,7 +1489,7 @@
         "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
         "url": "https://zyghost.com/articles/expert-witness.html",
         "comments_url": "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert",
-        "score": 8,
+        "score": 9,
         "source": "Lobste.rs",
         "published": "2026-12-31T20:13:39.373000+00:00"
       },
@@ -1553,28 +1504,21 @@
       {
         "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
         "url": "https://thelastshelf.org/",
-        "score": 107,
+        "score": 147,
         "source": "Hacker News",
         "published": "2026-12-31T19:19:02+00:00"
       },
       {
-        "title": "Optimus Gen 3 plays soccer [video]",
-        "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-        "score": 52,
-        "source": "Hacker News",
-        "published": "2026-12-31T19:00:02+00:00"
-      },
-      {
         "title": "Bliss lies on the other side of boredom",
         "url": "https://www.henrikkarlsson.xyz/p/boredom",
-        "score": 25,
+        "score": 37,
         "source": "Hacker News",
         "published": "2026-12-31T18:36:08+00:00"
       },
       {
         "title": "River-1-Base: 2.66T-parameter open-weight model",
         "url": "https://river.ai/river-1-base",
-        "score": 712,
+        "score": 742,
         "source": "Hacker News",
         "published": "2026-12-31T18:35:42+00:00"
       }

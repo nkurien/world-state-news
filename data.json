@@ -1,153 +1,187 @@
 {
   "schema_version": 2,
-  "last_updated": "2027-01-01T02:01:00.256223+00:00",
+  "last_updated": "2027-01-01T02:12:15.159466+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 70
+      "ms": 146
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 161
+      "ms": 149
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 74
+      "ms": 343
     },
     "BBC News": {
       "ok": true,
       "count": 37,
       "error": null,
-      "ms": 61
+      "ms": 369
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 179
+      "ms": 156
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 93
+      "ms": 272
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 32
+      "ms": 2620
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 198
+      "ms": 275
     },
     "Euronews": {
       "ok": true,
       "count": 43,
       "error": null,
-      "ms": 84
+      "ms": 166
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 124
+      "ms": 186
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 284
+      "ms": 704
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 256
+      "ms": 224
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 44
+      "ms": 151
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3112
+      "ms": 3173
     },
     "RFI English": {
       "ok": true,
       "count": 22,
       "error": null,
-      "ms": 62
+      "ms": 132
     },
     "RNZ": {
       "ok": true,
-      "count": 0,
+      "count": 42,
       "error": null,
-      "ms": 125
+      "ms": 541
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 614
+      "ms": 573
     },
     "Semafor": {
       "ok": true,
       "count": 138,
       "error": null,
-      "ms": 453
+      "ms": 358
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 853
+      "ms": 493
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 152
+      "ms": 228
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3045
+      "ms": 3227
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 135
+      "ms": 128
     },
     "The Independent": {
       "ok": true,
       "count": 56,
       "error": null,
-      "ms": 155
+      "ms": 208
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 144
+      "ms": 132
     }
   },
   "breaking": [
+    {
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-01T01:41:26+00:00",
+      "score": 5,
+      "other_sources": [
+        {
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+          "title": "Trump slaps 15% tariff on copper imports",
+          "published": "2026-12-31T10:31:51+00:00"
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
+          "title": "Trump hits refined copper imports with 15% tariff",
+          "published": "2026-12-31T10:28:00+00:00"
+        },
+        {
+          "source": "Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+          "title": "Trump hits refined copper imports with 15% import tariff",
+          "published": "2026-12-31T10:13:00+00:00"
+        },
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
+          "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
+          "published": "2026-12-31T08:15:38+00:00"
+        }
+      ],
+      "consensus": 6.0
+    },
     {
       "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
       "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
@@ -171,17 +205,33 @@
       "consensus": 3.5
     },
     {
-      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-      "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
-      "source": "The Hindu",
-      "published": "2027-01-01T00:27:41+00:00",
+      "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+      "url": "https://www.straitstimes.com/asia/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark",
+      "source": "Straits Times",
+      "published": "2027-01-01T02:09:45+00:00",
       "score": 2,
       "other_sources": [
         {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/canada-trump-washington-white-house-plants-b3110871.html",
-          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-          "published": "2026-12-31T22:42:15+00:00"
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
+          "title": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts",
+          "published": "2026-12-30T05:24:06+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+      "url": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
+      "source": "The Hindu",
+      "published": "2027-01-01T02:00:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Africanews",
+          "url": "http://www.africanews.com/2026/12/31/cuba-some-flights-to-havana-resume-after-us-military-strikes/",
+          "title": "Cuba: Some flights to Havana resume after US military strikes",
+          "published": "2026-12-31T12:20:43+00:00"
         }
       ],
       "consensus": 2.5
@@ -219,6 +269,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
+      "source": "SCMP",
+      "published": "2027-01-01T02:01:57+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes",
+          "title": "Pakistan military says 18 soldiers killed in clashes with militants in south-west",
+          "published": "2026-12-31T16:35:23+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
       "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
       "source": "Japan Times",
@@ -233,40 +299,6 @@
         }
       ],
       "consensus": 2.0
-    },
-    {
-      "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
-      "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
-      "source": "Japan Times",
-      "published": "2027-01-01T00:00:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi",
-          "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
-          "published": "2026-12-31T05:41:13+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Mainland Chinese woman dies after being hit by taxi in Hong Kong’s Wan Chai",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3380007/mainland-chinese-woman-dies-after-being-hit-taxi-hong-kongs-wan-chai",
-      "source": "SCMP",
-      "published": "2027-01-01T01:57:27+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2027-01-01T01:43:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
     }
   ],
   "world": [
@@ -395,13 +427,19 @@
       "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
       "source": "NPR World",
       "published": "2026-12-31T11:13:35+00:00",
-      "score": 4,
+      "score": 5,
       "other_sources": [
         {
           "source": "CBC World",
           "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
           "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
           "published": "2026-12-31T10:43:02+00:00"
+        },
+        {
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+          "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+          "published": "2026-12-31T08:37:20+00:00"
         },
         {
           "source": "Japan Times",
@@ -416,35 +454,7 @@
           "published": "2026-12-31T08:26:47+00:00"
         }
       ],
-      "consensus": 4.5
-    },
-    {
-      "title": "Trump slaps 15% tariff on copper imports",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-      "source": "SCMP",
-      "published": "2026-12-31T10:31:51+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
-          "title": "Trump hits refined copper imports with 15% tariff",
-          "published": "2026-12-31T10:28:00+00:00"
-        },
-        {
-          "source": "Japan Times",
-          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
-          "title": "Trump hits refined copper imports with 15% import tariff",
-          "published": "2026-12-31T10:13:00+00:00"
-        },
-        {
-          "source": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
-          "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
-          "published": "2026-12-31T08:15:38+00:00"
-        }
-      ],
-      "consensus": 4.5
+      "consensus": 6.0
     },
     {
       "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
@@ -557,6 +567,38 @@
       "consensus": 3.0
     },
     {
+      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+      "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+      "source": "The Hindu",
+      "published": "2027-01-01T00:27:41+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/canada-trump-washington-white-house-plants-b3110871.html",
+          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+          "published": "2026-12-31T22:42:15+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
+      "title": "New Year celebrations LIVE: India rings in 2027",
+      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "source": "The Hindu",
+      "published": "2027-01-01T00:19:36+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
+          "title": "New Zealanders welcome 2027 with New Year celebrations",
+          "published": "2026-12-31T18:19:57+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
       "source": "Al Jazeera",
@@ -621,6 +663,22 @@
       "consensus": 2.5
     },
     {
+      "title": "Sydney Harbour draws huge crowds for New Year's Eve fireworks",
+      "url": "https://www.euronews.com/video/2026/12/31/sydney-harbour-draws-huge-crowds-for-2026-new-years-eve-fireworks",
+      "source": "Euronews",
+      "published": "2026-12-31T13:05:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/news/weather/3389489/wellington-sticking-to-new-year-s-eve-fireworks-plan-despite-forecast-winds",
+          "title": "Wellington sticking to New Year's Eve fireworks plan despite forecast winds",
+          "published": "2026-12-31T02:03:23+00:00"
+        }
+      ],
+      "consensus": 2.5
+    },
+    {
       "title": "US strikes on Cuba: Trump sets his sights on regime change",
       "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
       "source": "France24",
@@ -680,22 +738,6 @@
           "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
           "title": "Tour bus plunges off icy highway in Turkey, killing 23",
           "published": "2026-12-31T07:21:10+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
-      "source": "SCMP",
-      "published": "2026-12-31T10:23:12+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
-          "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
-          "published": "2026-12-31T08:37:20+00:00"
         }
       ],
       "consensus": 2.5
@@ -829,6 +871,22 @@
       "consensus": 2.5
     },
     {
+      "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+      "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+      "source": "Japan Times",
+      "published": "2027-01-01T00:00:00+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi",
+          "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+          "published": "2026-12-31T05:41:13+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Trump says US working to get stranded Americans out of Cuba",
       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
@@ -925,64 +983,46 @@
       "consensus": 1.5
     },
     {
-      "title": "Japan biz leaders lay out visions and hopes for New Year",
-      "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/japan-biz-leaders-new-year/",
-      "source": "Japan Times",
-      "published": "2027-01-01T02:00:00+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Nigeria recalls UN ambassador over Cuba remarks",
-      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T01:34:18+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "How Hong Kong must combat rising sea levels and threat of inundation",
-      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379847/how-hong-kong-must-combat-rising-sea-levels-and-threat-inundation",
-      "source": "SCMP",
-      "published": "2027-01-01T01:30:08+00:00",
-      "score": 1,
-      "other_sources": [],
-      "consensus": 1.0
-    },
-    {
-      "title": "Police renew plea for information over suspected 1990 gay hate murder",
-      "url": "https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360",
+      "title": "'Bloody idiot' motorcyclist allegedly overtakes police at double the speed limit",
+      "url": "https://www.abc.net.au/news/2027-01-01/motorcyclist-allegedly-passes-police-car-at-double-speed-limit/107549612",
       "source": "ABC Australia",
-      "published": "2027-01-01T01:23:38+00:00",
+      "published": "2027-01-01T02:02:28+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "published": "2027-01-01T01:08:55+00:00",
+      "title": "Fate of viral pet tiger sparks debate in China after influencers give up ownership in Ukraine",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380009/fate-viral-pet-tiger-sparks-debate-china-after-influencers-give-ownership-ukraine",
+      "source": "SCMP",
+      "published": "2027-01-01T02:02:18+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "European leaders address war, economic challenges in New Year messages",
-      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-      "source": "Al Jazeera",
-      "published": "2027-01-01T01:05:39+00:00",
+      "title": "Ambition, tragedy, reforms and the milestones that defined the year in Hong Kong",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379994/ambition-tragedy-reforms-and-milestones-defined-year-hong-kong",
+      "source": "SCMP",
+      "published": "2027-01-01T02:00:43+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "The world’s richest got richer for a fourth straight year in 2026",
-      "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/",
-      "source": "Japan Times",
-      "published": "2027-01-01T01:00:00+00:00",
+      "title": "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379975/taiwan-question-and-tech-rivalry-test-us-china-ties-2027-wang-jisi-warns",
+      "source": "SCMP",
+      "published": "2027-01-01T02:00:35+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "'Sorcery' of working dogs makes life easier for this Queensland cattlewoman",
+      "url": "https://www.abc.net.au/news/rural/2027-01-01/what-is-this-sorcery-the-working-dogs-making-life-easier/107522632",
+      "source": "ABC Australia",
+      "published": "2027-01-01T02:00:09+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -1132,10 +1172,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 49103.4,
+        "price": 49172.83,
         "currency": "USD",
-        "change": -219.04,
-        "change_percent": -0.44,
+        "change": -149.61,
+        "change_percent": -0.3,
         "name": "Bitcoin"
       }
     ],
@@ -1438,7 +1478,7 @@
       {
         "title": "Open Game Master – Self Hosted D&D Server with AI DM",
         "url": "https://opengamemaster.com/",
-        "score": 7,
+        "score": 8,
         "source": "Hacker News",
         "published": "2027-01-01T01:22:38+00:00"
       },
@@ -1460,80 +1500,81 @@
       {
         "title": "The $25B Eigenvector [pdf]",
         "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-        "score": 36,
+        "score": 39,
         "source": "Hacker News",
         "published": "2027-01-01T00:33:49+00:00"
       },
       {
         "title": "What Do People Do All Day?",
         "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-        "score": 159,
+        "score": 176,
         "source": "Hacker News",
         "published": "2026-12-31T23:45:18+00:00"
       },
       {
         "title": "Grok 5 and River-1-Base",
         "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-        "score": 60,
+        "score": 63,
         "source": "Hacker News",
         "published": "2026-12-31T23:40:31+00:00"
-      },
-      {
-        "title": "Firecracker for macOS",
-        "url": "https://github.com/exoharness/firecracker-macos",
-        "score": 19,
-        "source": "Hacker News",
-        "published": "2026-12-31T23:20:07+00:00"
       },
       {
         "title": "The Mac I Want is Linux",
         "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
         "comments_url": "https://lobste.rs/s/ejjfrn/mac_i_want_is_linux",
-        "score": 19,
+        "score": 20,
         "source": "Lobste.rs",
         "published": "2026-12-31T22:35:04.681000+00:00"
       },
       {
         "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
         "url": "https://news.ycombinator.com/item?id=51139671",
-        "score": 264,
+        "score": 270,
         "source": "Hacker News",
         "published": "2026-12-31T22:33:02+00:00"
       },
       {
         "title": "Open Problems in History",
         "url": "https://historyproblems.com/about",
-        "score": 82,
+        "score": 85,
         "source": "Hacker News",
         "published": "2026-12-31T22:28:34+00:00"
       },
       {
         "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
         "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-        "score": 129,
+        "score": 131,
         "source": "Hacker News",
         "published": "2026-12-31T22:05:10+00:00"
       },
       {
         "title": "Ask HN: Good Alternatives to Claude?",
         "url": "https://news.ycombinator.com/item?id=51139409",
-        "score": 136,
+        "score": 142,
         "source": "Hacker News",
         "published": "2026-12-31T22:05:00+00:00"
       },
       {
         "title": "Fil-C Forks",
         "url": "https://fil-c.org/forks",
-        "score": 91,
+        "score": 95,
         "source": "Hacker News",
         "published": "2026-12-31T21:41:33+00:00"
       },
       {
         "title": "Grok 5",
         "url": "https://spacexsi.com/news/grok-5",
-        "score": 700,
+        "score": 709,
         "source": "Hacker News",
         "published": "2026-12-31T20:43:39+00:00"
+      },
+      {
+        "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+        "url": "https://zyghost.com/articles/expert-witness.html",
+        "comments_url": "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert",
+        "score": 5,
+        "source": "Lobste.rs",
+        "published": "2026-12-31T20:13:39.373000+00:00"
       }
     ],
     "reddit": [

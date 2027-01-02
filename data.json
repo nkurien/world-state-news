@@ -1,150 +1,150 @@
 {
   "schema_version": 2,
-  "last_updated": "2027-01-02T03:30:49.294543+00:00",
+  "last_updated": "2027-01-02T03:43:16.739909+00:00",
   "sources": {
     "ABC Australia": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 205
+      "ms": 187
     },
     "Africanews": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 180
+      "ms": 125
     },
     "Al Jazeera": {
       "ok": true,
       "count": 25,
       "error": null,
-      "ms": 137
+      "ms": 111
     },
     "BBC News": {
       "ok": true,
       "count": 41,
       "error": null,
-      "ms": 269
+      "ms": 103
     },
     "CBC World": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 169
+      "ms": 173
     },
     "CNA": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 231
+      "ms": 174
     },
     "Deutsche Welle": {
       "ok": true,
       "count": 12,
       "error": null,
-      "ms": 175
+      "ms": 388
     },
     "El País": {
       "ok": true,
       "count": 59,
       "error": null,
-      "ms": 193
+      "ms": 191
     },
     "Euronews": {
-      "ok": true,
-      "count": 42,
-      "error": null,
-      "ms": 121
+      "ok": false,
+      "count": 0,
+      "error": "406 Client Error: Not Acceptable for url: https://www.euronews.com/rss?level=theme&name=news",
+      "ms": 3167
     },
     "France24": {
       "ok": true,
       "count": 24,
       "error": null,
-      "ms": 138
+      "ms": 169
     },
     "Japan Times": {
       "ok": true,
       "count": 30,
       "error": null,
-      "ms": 244
+      "ms": 308
     },
     "MercoPress": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 205
+      "ms": 255
     },
     "NPR World": {
       "ok": true,
       "count": 10,
       "error": null,
-      "ms": 252
+      "ms": 125
     },
     "Politico EU": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.politico.eu/feed/",
-      "ms": 3148
+      "ms": 3177
     },
     "RFI English": {
       "ok": true,
       "count": 21,
       "error": null,
-      "ms": 297
+      "ms": 154
     },
     "RNZ": {
       "ok": true,
-      "count": 32,
+      "count": 0,
       "error": null,
-      "ms": 268
+      "ms": 137
     },
     "SCMP": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 671
+      "ms": 1159
     },
     "Semafor": {
       "ok": true,
       "count": 105,
       "error": null,
-      "ms": 294
+      "ms": 248
     },
     "Spiegel": {
       "ok": true,
       "count": 20,
       "error": null,
-      "ms": 473
+      "ms": 620
     },
     "Straits Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 289
+      "ms": 263
     },
     "The Guardian": {
       "ok": false,
       "count": 0,
       "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-      "ms": 3100
+      "ms": 3089
     },
     "The Hindu": {
       "ok": true,
       "count": 60,
       "error": null,
-      "ms": 80
+      "ms": 138
     },
     "The Independent": {
       "ok": true,
       "count": 39,
       "error": null,
-      "ms": 315
+      "ms": 150
     },
     "The Moscow Times": {
       "ok": true,
       "count": 50,
       "error": null,
-      "ms": 151
+      "ms": 135
     }
   },
   "breaking": [
@@ -153,7 +153,7 @@
       "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
       "source": "Japan Times",
       "published": "2027-01-02T02:45:00+00:00",
-      "score": 6,
+      "score": 4,
       "other_sources": [
         {
           "source": "France24",
@@ -162,22 +162,10 @@
           "published": "2027-01-02T02:29:23+00:00"
         },
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-          "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-          "published": "2027-01-02T00:00:00+00:00"
-        },
-        {
           "source": "NPR World",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
           "title": "The U.S. and Israel have launched new strikes against Iran",
           "published": "2027-01-01T23:48:46+00:00"
-        },
-        {
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-          "title": "US and Israel launch fresh strikes on Iran, targeting nuclear site",
-          "published": "2027-01-01T23:20:58+00:00"
         },
         {
           "source": "CNA",
@@ -186,7 +174,7 @@
           "published": "2027-01-01T22:48:00+00:00"
         }
       ],
-      "consensus": 7.5
+      "consensus": 5.0
     },
     {
       "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
@@ -275,19 +263,19 @@
       "consensus": 2.0
     },
     {
-      "title": "Hong Kong police flag fake website mimicking force’s anti-deception centre",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380103/hong-kong-police-flag-fake-website-mimicking-forces-anti-deception-centre",
-      "source": "SCMP",
-      "published": "2027-01-02T03:28:34+00:00",
+      "title": "Iran-US war latest: Tehran threatens ‘crushing response’ after Trump and Israel launch major wave of new strikes",
+      "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-trump-israel-live-updates-strikes-middle-east-b3111181.html",
+      "source": "The Independent",
+      "published": "2027-01-02T03:28:38+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
     },
     {
-      "title": "Three people fall off jet ski into Auckland's Manukau Harbour",
-      "url": "https://www.rnz.co.nz/news/regions_auckland/3405614/three-people-fall-off-jet-ski-into-auckland-s-manukau-harbour",
-      "source": "RNZ",
-      "published": "2027-01-02T03:13:17+00:00",
+      "title": "Hong Kong police flag fake website mimicking force’s anti-deception centre",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380103/hong-kong-police-flag-fake-website-mimicking-forces-anti-deception-centre",
+      "source": "SCMP",
+      "published": "2027-01-02T03:28:34+00:00",
       "score": 1,
       "other_sources": [],
       "consensus": 1.0
@@ -299,7 +287,7 @@
       "url": "https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686",
       "source": "CNA",
       "published": "2027-01-01T21:54:32+00:00",
-      "score": 7,
+      "score": 6,
       "other_sources": [
         {
           "source": "France24",
@@ -312,12 +300,6 @@
           "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-frontline-gains-ceasefire-b3110927.html",
           "title": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year",
           "published": "2027-01-01T16:01:23+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
-          "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
-          "published": "2027-01-01T09:27:06+00:00"
         },
         {
           "source": "Japan Times",
@@ -338,7 +320,7 @@
           "published": "2026-12-31T20:15:31+00:00"
         }
       ],
-      "consensus": 7.5
+      "consensus": 6.5
     },
     {
       "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
@@ -364,34 +346,6 @@
           "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
           "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
           "published": "2027-01-01T13:34:34+00:00"
-        }
-      ],
-      "consensus": 4.5
-    },
-    {
-      "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
-      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-      "source": "The Hindu",
-      "published": "2027-01-01T17:09:05+00:00",
-      "score": 4,
-      "other_sources": [
-        {
-          "source": "RNZ",
-          "url": "https://www.rnz.co.nz/news/community/3393586/new-zealanders-welcome-2027-with-new-year-celebrations",
-          "title": "New Zealanders welcome 2027 with New Year celebrations",
-          "published": "2026-12-31T18:19:57+00:00"
-        },
-        {
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/world/new-year-celebrations-2027-fireworks-sydney-6744736",
-          "title": "World welcomes 2027 with fireworks and hopes for peace",
-          "published": "2026-12-31T11:39:00+00:00"
-        },
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/world-to-welcome-2027-with-fireworks-and-hopes-for-peace",
-          "title": "World welcomes 2027 with fireworks and hopes for peace",
-          "published": "2026-12-31T11:09:46+00:00"
         }
       ],
       "consensus": 4.5
@@ -463,28 +417,6 @@
       "consensus": 3.5
     },
     {
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "source": "NPR World",
-      "published": "2026-12-31T11:13:35+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "CBC World",
-          "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-          "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
-          "published": "2026-12-31T10:43:02+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
-          "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
-          "published": "2026-12-31T08:37:20+00:00"
-        }
-      ],
-      "consensus": 3.5
-    },
-    {
       "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
       "url": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
       "source": "CNA",
@@ -502,6 +434,28 @@
           "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
           "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
           "published": "2027-01-01T03:22:00+00:00"
+        }
+      ],
+      "consensus": 3.0
+    },
+    {
+      "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
+      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "source": "The Hindu",
+      "published": "2027-01-01T17:09:05+00:00",
+      "score": 3,
+      "other_sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/world/new-year-celebrations-2027-fireworks-sydney-6744736",
+          "title": "World welcomes 2027 with fireworks and hopes for peace",
+          "published": "2026-12-31T11:39:00+00:00"
+        },
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/world-to-welcome-2027-with-fireworks-and-hopes-for-peace",
+          "title": "World welcomes 2027 with fireworks and hopes for peace",
+          "published": "2026-12-31T11:09:46+00:00"
         }
       ],
       "consensus": 3.0
@@ -651,22 +605,6 @@
       "consensus": 2.5
     },
     {
-      "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
-      "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
-      "source": "Euronews",
-      "published": "2027-01-01T10:07:24+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Straits Times",
-          "url": "https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing",
-          "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-          "published": "2027-01-01T06:13:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move",
       "url": "https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html",
       "source": "The Independent",
@@ -699,22 +637,6 @@
       "consensus": 2.5
     },
     {
-      "title": "US planning commission approves Trump's DC golf course project despite public opposition",
-      "url": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
-      "source": "Euronews",
-      "published": "2027-01-01T07:13:41+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/international/planning-commission-approves-trumps-dc-golf-course-project-despite-overwhelming-public-opposition/article71878875.ece",
-          "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
-          "published": "2027-01-01T02:52:00+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "California top court rejects Newsom bid to commute hundreds of death sentences",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences",
       "source": "SCMP",
@@ -742,22 +664,6 @@
           "url": "http://www.africanews.com/2026/12/31/cuba-some-flights-to-havana-resume-after-us-military-strikes/",
           "title": "Cuba: Some flights to Havana resume after US military strikes",
           "published": "2026-12-31T12:20:43+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
-      "title": "‘New Year’s capital’ Sydney ushers in 2027 with fireworks",
-      "url": "https://www.straitstimes.com/asia/australianz/new-years-capital-sydney-ushers-in-2027-with-fireworks",
-      "source": "Straits Times",
-      "published": "2026-12-31T15:50:00+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/31/sydney-rings-in-2027-with-biggest-ever-new-years-eve-fireworks-show",
-          "title": "Sydney rings in 2027 with biggest-ever New Year’s Eve fireworks show",
-          "published": "2026-12-31T14:00:44+00:00"
         }
       ],
       "consensus": 2.5
@@ -811,22 +717,6 @@
       "consensus": 2.5
     },
     {
-      "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
-      "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
-      "source": "Euronews",
-      "published": "2026-12-30T11:46:27+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Semafor",
-          "url": "https://www.semafor.com/article/12/28/2026/attack-on-cuba-divides-us-allies",
-          "title": "Attack on Cuba divides US allies",
-          "published": "2026-12-28T22:28:18+00:00"
-        }
-      ],
-      "consensus": 2.5
-    },
-    {
       "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
       "url": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/",
       "source": "Japan Times",
@@ -870,28 +760,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
           "title": "California's Rose Parade postponed for first time ever over relentless storm",
           "published": "2027-01-01T02:43:08+00:00"
-        }
-      ],
-      "consensus": 2.0
-    },
-    {
-      "title": "Macron delivers his final New Year's address ahead of departure this spring",
-      "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
-      "source": "France24",
-      "published": "2027-01-01T16:41:20+00:00",
-      "score": 3,
-      "other_sources": [
-        {
-          "source": "RFI English",
-          "url": "https://www.rfi.fr/en/france/20270101-france-s-macron-says-history-will-judge-his-record-in-final-new-year-s-address",
-          "title": "Macron says 'history will judge' his decade in power in final New Year address",
-          "published": "2027-01-01T08:19:20+00:00"
-        },
-        {
-          "source": "Euronews",
-          "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
-          "title": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
-          "published": "2027-01-01T05:57:02+00:00"
         }
       ],
       "consensus": 2.0
@@ -961,6 +829,22 @@
       "consensus": 2.0
     },
     {
+      "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+      "source": "SCMP",
+      "published": "2027-01-01T06:18:54+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing",
+          "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+          "published": "2027-01-01T06:13:00+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
       "url": "https://www.channelnewsasia.com/world/us-trump-cold-war-era-communist-control-act-outlaw-6745371",
       "source": "CNA",
@@ -993,6 +877,22 @@
       "consensus": 2.0
     },
     {
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "source": "NPR World",
+      "published": "2026-12-31T11:13:35+00:00",
+      "score": 2,
+      "other_sources": [
+        {
+          "source": "CBC World",
+          "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+          "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
+          "published": "2026-12-31T10:43:02+00:00"
+        }
+      ],
+      "consensus": 2.0
+    },
+    {
       "title": "Trump hits refined copper imports with 15% tariff",
       "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
       "source": "CNA",
@@ -1009,20 +909,49 @@
       "consensus": 2.0
     },
     {
-      "title": "Hezbollah supporters block Beirut roads with burning tyres",
-      "url": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres",
-      "source": "Euronews",
-      "published": "2026-12-31T05:15:42+00:00",
-      "score": 2,
-      "other_sources": [
-        {
-          "source": "Africanews",
-          "url": "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo/",
-          "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
-          "published": "2026-12-30T15:57:08+00:00"
-        }
-      ],
-      "consensus": 1.5
+      "title": "Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87",
+      "url": "https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368",
+      "source": "ABC Australia",
+      "published": "2027-01-02T03:08:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Cyclist fatally struck by crane truck in Tsing Yi industrial area",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3380102/cyclist-fatally-struck-crane-truck-tsing-yi-industrial-area",
+      "source": "SCMP",
+      "published": "2027-01-02T03:06:05+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "What we know about the latest US-Israel strikes against Iran",
+      "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+      "source": "ABC Australia",
+      "published": "2027-01-02T02:50:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Iran missile fire forces Tel Aviv residents underground",
+      "url": "https://www.thehindu.com/news/international/iran-missile-fire-forces-tel-aviv-residents-underground/article71882545.ece",
+      "source": "The Hindu",
+      "published": "2027-01-02T02:48:49+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
+    },
+    {
+      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "published": "2027-01-02T02:47:19+00:00",
+      "score": 1,
+      "other_sources": [],
+      "consensus": 1.0
     }
   ],
   "tickers": [
@@ -1169,10 +1098,10 @@
       },
       {
         "symbol": "BTC-USD",
-        "price": 47233.04,
+        "price": 47280.82,
         "currency": "USD",
-        "change": -104.4,
-        "change_percent": -0.22,
+        "change": -56.62,
+        "change_percent": -0.12,
         "name": "Bitcoin"
       }
     ],
@@ -1368,7 +1297,7 @@
       "column": "global",
       "entries": [
         {
-          "title": "New Strikes on Iran, but No Signs of a New Strategy",
+          "title": "Trump Takes Another Shot at Iran",
           "url": "https://www.theatlantic.com/national-security/2027/01/iran-strikes-trump-israel/689999/?utm_source=feed",
           "published": "2027-01-02T02:47:28+00:00",
           "snippet": "The U.S. and Israel launched attacks on Friday, but offered no explanation for why this time will be different."
@@ -1468,21 +1397,21 @@
       {
         "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
         "url": "https://www.petervijeh.com/projects/iran-strike",
-        "score": 119,
+        "score": 128,
         "source": "Hacker News",
         "published": "2027-01-02T01:59:26+00:00"
       },
       {
         "title": "2026 in LLMs: The year of tools in a loop",
         "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-        "score": 59,
+        "score": 71,
         "source": "Hacker News",
         "published": "2027-01-02T01:14:47+00:00"
       },
       {
         "title": "OpenAudible has been discontinued",
         "url": "https://openaudible.org/",
-        "score": 50,
+        "score": 51,
         "source": "Hacker News",
         "published": "2027-01-02T00:52:42+00:00"
       },
@@ -1496,14 +1425,14 @@
       {
         "title": "Detecting speech without AI in just 18 KiB of C",
         "url": "https://arxiv.org/abs/2612.49265",
-        "score": 162,
+        "score": 163,
         "source": "Hacker News",
         "published": "2027-01-01T20:54:03+00:00"
       },
       {
         "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
         "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-        "score": 171,
+        "score": 175,
         "source": "Hacker News",
         "published": "2027-01-01T20:14:16+00:00"
       },
@@ -1533,14 +1462,14 @@
       {
         "title": "What if the bottleneck is software demand, not supply?",
         "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-        "score": 507,
+        "score": 509,
         "source": "Hacker News",
         "published": "2027-01-01T15:43:02+00:00"
       },
       {
         "title": "The frustrations of Show HN in the AI age",
         "url": "https://timjansen.id/p/feed/post/21",
-        "score": 314,
+        "score": 315,
         "source": "Hacker News",
         "published": "2027-01-01T15:42:20+00:00"
       },
@@ -1548,7 +1477,7 @@
         "title": "Agents Don’t Hallucinate",
         "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
         "comments_url": "https://lobste.rs/s/y8xygr/agents_don_t_hallucinate",
-        "score": 55,
+        "score": 57,
         "source": "Lobste.rs",
         "published": "2027-01-01T15:22:21.831000+00:00"
       },
@@ -1563,14 +1492,14 @@
       {
         "title": "Ask HN: What tools are you using to avoid AI lock in?",
         "url": "https://news.ycombinator.com/item?id=51147014",
-        "score": 344,
+        "score": 365,
         "source": "Hacker News",
         "published": "2027-01-01T14:12:19+00:00"
       },
       {
         "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
         "url": "https://ooopsie.dev/",
-        "score": 181,
+        "score": 183,
         "source": "Hacker News",
         "published": "2027-01-01T13:29:19+00:00"
       }
